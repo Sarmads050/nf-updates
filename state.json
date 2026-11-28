@@ -2457,12 +2457,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-28 23:29",
+  "time": "2026-11-28 23:31",
   "items": 11,
   "sample": [
    "New Zealand 356/10 v India 116/6 *",
    "Matabeleland Tuskers v Southern Rocks",
-   "India Women Under-19s 230/6 v England Women Under-19s 124/10 *"
+   "India Women Under-19s 230/6 v England Women Under-19s 124/10"
   ]
  },
  "agri_news": {
@@ -8323,7 +8323,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-28 23:29",
+  "time": "2026-11-28 23:31",
   "steps": []
  },
  "roundup_am": "2026-11-28",
@@ -8474,14 +8474,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-28",
    "ok": 80,
-   "fail": 65,
+   "fail": 66,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 3,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-28",
-   "ok": 145,
+   "ok": 146,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8489,7 +8489,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-28",
-   "ok": 144,
+   "ok": 145,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8497,7 +8497,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-28",
-   "ok": 144,
+   "ok": 145,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8505,7 +8505,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-28",
-   "ok": 145,
+   "ok": 146,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8513,14 +8513,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-28",
-   "ok": 145,
+   "ok": 146,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-28",
-   "ok": 145,
+   "ok": 146,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8528,7 +8528,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-28",
-   "ok": 144,
+   "ok": 145,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8671,8 +8671,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 17,
-  "old": 17,
+  "found": 25,
+  "old": 25,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8735,8 +8735,8 @@
   "date": "2026-11-28",
   "count": 14,
   "last": 1795885860.099407,
-  "city_i": 12,
-  "dry": 1795890568.34347
+  "city_i": 16,
+  "dry": 1795890672.2646973
  },
  "gemini_day_dead": {
   "day": "2026-11-28",
@@ -9408,13 +9408,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-28 17:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-28 17:10",
    "ok": true,
    "n": 0,
@@ -9682,6 +9675,13 @@
   },
   {
    "t": "11-28 23:29",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-28 23:30",
    "ok": true,
    "n": 0,
    "ids": [],
