@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6930e1ffb4a3c2b3": 1795281065.5833147,
   "64b709d5c4bb3c95": 1795282286.7457001,
   "efdb850b28d10451": 1795283467.1293712,
   "e9ed917f1e3a9275": 1795285259.792898,
@@ -1609,7 +1608,9 @@
   "9146047f20348898": 1795885873.9847236,
   "a87275a0c1bfd945": 1795885873.984724,
   "1a64f60f0b6bea2f": 1795885873.9847255,
-  "0373c92792198900": 1795885873.9847274
+  "0373c92792198900": 1795885873.9847274,
+  "9e8d98e4477316e9": 1795886448.978128,
+  "7c4854696198fbe5": 1795886451.9048247
  },
  "pending": {},
  "queue": [],
@@ -1630,6 +1631,15 @@
    "domain": "propakistani.pk",
    "source": "ProPakistani",
    "ts": 1795868902,
+   "local": false
+  },
+  {
+   "key": "7c4854696198fbe5",
+   "title": "PIMS Hospital Announces 183 Jobs Across 45 Categories",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEVSNmNNTGdDTHJ5TElaWFhZMVRLY3Zwd3pFUGo5a3dobW1Lbm5Lc2l2OGkxX0UxbFJWQ0VuLTZybUpaRzV5ZHNYelhnWWFYd0pKM3VWRi05UHhVXzFHRDZZbFNXd2cySVdMaXJRQlFWLVJ2LW16ZFpOckUtbTlVcEZzTm9zTjFlVGtyeFJMOThQaEXSAZgBQVVfeXFMTjBwVkMybk11ZlVFWnJLdDE4S3BxOVIxMHcxcTduV2FTWGJYaGtOYnFDZjVHcnJwU0gtbUV1SE5hWEJSWmxmR0UzN25CTHZFWlo0RHBVbzZYa1BMTERlSndkZmVhMXF4emlQbF9NaXZBdDRzRnJzam83UF9hVk5QR0VjWlBnYU1BRDFGTEg2MEtIcjRxOENVNHc?oc=5",
+   "domain": "propakistani.pk",
+   "source": "ProPakistani",
+   "ts": 1795867357,
    "local": false
   }
  ],
@@ -2451,7 +2461,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-28 22:13",
+  "time": "2026-11-28 22:20",
   "items": 11,
   "sample": [
    "New Zealand 356/10 v India 116/6 *",
@@ -8317,7 +8327,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-28 22:13",
+  "time": "2026-11-28 22:20",
   "steps": []
  },
  "roundup_am": "2026-11-28",
@@ -8467,7 +8477,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-28",
-   "ok": 78,
+   "ok": 79,
    "fail": 59,
    "items": 10,
    "fail_streak": 0,
@@ -8475,7 +8485,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-28",
-   "ok": 137,
+   "ok": 138,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8483,7 +8493,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-28",
-   "ok": 136,
+   "ok": 137,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8491,7 +8501,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-28",
-   "ok": 136,
+   "ok": 137,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8499,7 +8509,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-28",
-   "ok": 137,
+   "ok": 138,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8507,14 +8517,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-28",
-   "ok": 137,
+   "ok": 138,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-28",
-   "ok": 137,
+   "ok": 138,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8522,7 +8532,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-28",
-   "ok": 136,
+   "ok": 137,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8665,8 +8675,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 8,
-  "old": 8,
+  "found": 16,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9402,13 +9412,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-28 15:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-28 15:50",
    "ok": true,
    "n": 0,
@@ -9676,6 +9679,13 @@
   },
   {
    "t": "11-28 22:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-28 22:20",
    "ok": true,
    "n": 0,
    "ids": [],
