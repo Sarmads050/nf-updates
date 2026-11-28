@@ -1599,7 +1599,17 @@
   "28d4cf68d06c0f96": 1795903289.1622076,
   "9149e5073d697141": 1795906272.1494558,
   "bb7b693e09044fb5": 1795906272.149458,
-  "c3d1195fc9621109": 1795906274.8491876
+  "c3d1195fc9621109": 1795906274.8491876,
+  "7396834a544089a6": 1795909277.7750864,
+  "2bd04209e9fce8bc": 1795909287.663315,
+  "f79ba8d564d87c69": 1795909300.26068,
+  "a2d3696c0e595dfd": 1795909300.260683,
+  "3ab0ff08c3f21f75": 1795909300.260684,
+  "6de78969109d6f81": 1795909300.2606845,
+  "193d1a59d3bbb0bc": 1795909300.2606852,
+  "0a1ebb5bab9ccf95": 1795909300.2606866,
+  "d18b13b9e10da08b": 1795909300.2606878,
+  "bace1ae85c4a3e3c": 1795909300.2609942
  },
  "pending": {},
  "queue": [],
@@ -2450,10 +2460,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 04:31",
+  "time": "2026-11-29 04:41",
   "items": 10,
   "sample": [
-   "New Zealand 356/10 v India 177/8 *",
+   "New Zealand 356/10 v India 194/8 *",
    "Brisbane Heat Women v Perth Scorchers Women",
    "Kowloon Cricket Club v Hong Kong Cricket Club"
   ]
@@ -7965,9 +7975,9 @@
  },
  "ai_usage": {
   "date": "2026-11-29",
-  "ok": 46,
-  "fail": 80,
-  "limit": 80
+  "ok": 58,
+  "fail": 104,
+  "limit": 104
  },
  "posted_heads": [
   {
@@ -8292,7 +8302,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 04:31",
+  "time": "2026-11-29 04:41",
   "steps": []
  },
  "roundup_am": "2026-11-28",
@@ -8395,12 +8405,12 @@
  },
  "article_diag": {
   "date": "2026-11-29",
-  "tried": 6,
-  "decoded": 6,
-  "text": 6,
-  "story": 5
+  "tried": 8,
+  "decoded": 8,
+  "text": 8,
+  "story": 7
  },
- "ai_last_error": "03:51 openrouter thinkingmachines/inkling-small:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: thin",
+ "ai_last_error": "04:41 openrouter thinkingmachines/inkling-small:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: thin",
  "gemini_disc": {
   "date": "2026-11-29",
   "models": [
@@ -8442,7 +8452,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
-   "ok": 19,
+   "ok": 20,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8450,7 +8460,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 28,
+   "ok": 29,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8458,7 +8468,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 28,
+   "ok": 29,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8466,7 +8476,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 28,
+   "ok": 29,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8474,7 +8484,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 28,
+   "ok": 29,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8482,14 +8492,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 28,
+   "ok": 29,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 28,
+   "ok": 29,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8497,7 +8507,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 28,
+   "ok": 29,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8640,8 +8650,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 24,
-  "old": 24,
+  "found": 32,
+  "old": 32,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8705,8 +8715,8 @@
   "date": "2026-11-29",
   "count": 1,
   "last": 1795899679.3677433,
-  "city_i": 8,
-  "dry": 1795906263.6706731
+  "city_i": 12,
+  "dry": 1795909266.2857842
  },
  "gemini_day_dead": {
   "day": "2026-11-28",
@@ -9335,13 +9345,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-28 22:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-28 22:20",
    "ok": true,
    "n": 0,
@@ -9609,6 +9612,13 @@
   },
   {
    "t": "11-29 04:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 04:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13653,11 +13663,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-27 11:01",
-   "new": "ڪراچي ۾ 5 سالن دوران عمارتون ڪرڻ جا 15 واقعا",
-   "old": "ڪراچي: عمارت ڪرڻ واري واقعي تي ڊي جي ايس بي سي اي هٽايو ويو"
-  },
-  {
    "t": "11-27 11:41",
    "new": "ڪراچي: ايڊمن سوسائٽي عمارت حادثو، فوتين جو انگ 6 ٿي ويو",
    "old": "ڪراچي ۾ عمارت ڪرڻ سان فوت ٿيلن جو انگ 6 ٿي ويو"
@@ -13801,6 +13806,11 @@
    "t": "11-29 01:51",
    "new": "پيٽي طرفان سمنڊ اندر ڪيبل مرمت، انٽرنيٽ بحال",
    "old": "پاڪستان ۾ انٽرنيٽ جون سهولتون بحال"
+  },
+  {
+   "t": "11-29 04:41",
+   "new": "پاڪستان پاران ڪڻڪ جي درآمدي حد وڌائي وئي",
+   "old": "ڪڻڪ جي امپورٽ جي حد مقرر"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13817,10 +13827,11 @@
  "quality": {
   "date": "2026-11-29",
   "editor_fixed": 3,
-  "editor_rejected": 0,
+  "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
