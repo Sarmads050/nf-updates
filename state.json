@@ -1622,7 +1622,9 @@
   "ae2448bcf9310f1c": 1795947096.5417118,
   "43f1180a95605fe8": 1795947096.5417147,
   "0765d95b6d87e15c": 1795947096.5417166,
-  "a3322a70f2017716": 1795947665.1071408
+  "a3322a70f2017716": 1795947665.1071408,
+  "9ba8bbff1fa281c7": 1795948288.2932472,
+  "1a9ed8e04f6c1576": 1795948288.293428
  },
  "pending": {},
  "queue": [],
@@ -2447,7 +2449,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 15:21",
+  "time": "2026-11-29 15:31",
   "items": 10,
   "sample": [
    "New Zealand 133/3 & 356/10 * v India 246/10",
@@ -8066,9 +8068,9 @@
  },
  "ai_usage": {
   "date": "2026-11-29",
-  "ok": 199,
-  "fail": 302,
-  "limit": 343
+  "ok": 205,
+  "fail": 308,
+  "limit": 355
  },
  "posted_heads": [
   {
@@ -8393,7 +8395,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 15:21",
+  "time": "2026-11-29 15:31",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8496,12 +8498,12 @@
  },
  "article_diag": {
   "date": "2026-11-29",
-  "tried": 23,
-  "decoded": 23,
-  "text": 22,
+  "tried": 24,
+  "decoded": 24,
+  "text": 23,
   "story": 20
  },
- "ai_last_error": "15:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-29",
   "models": [
@@ -8543,7 +8545,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
-   "ok": 59,
+   "ok": 60,
    "fail": 35,
    "items": 10,
    "fail_streak": 0,
@@ -8551,7 +8553,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 93,
+   "ok": 94,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8559,7 +8561,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 93,
+   "ok": 94,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8567,7 +8569,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8575,7 +8577,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8583,14 +8585,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8598,7 +8600,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8741,8 +8743,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 8,
-  "old": 8,
+  "found": 12,
+  "old": 12,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8806,8 +8808,8 @@
   "date": "2026-11-29",
   "count": 5,
   "last": 1795947077.7480962,
-  "city_i": 16,
-  "dry": 1795945260.568856
+  "city_i": 20,
+  "dry": 1795948273.5206978
  },
  "gemini_day_dead": {
   "day": "2026-11-29",
@@ -9407,7 +9409,8 @@
    "09:30",
    "11:00",
    "12:30",
-   "14:00"
+   "14:00",
+   "15:30"
   ]
  },
  "kawish_queue": [],
@@ -9417,13 +9420,6 @@
   "last": 1795801969.152985
  },
  "tg_debug": [
-  {
-   "t": "11-29 08:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "11-29 09:00",
    "ok": true,
@@ -9692,6 +9688,13 @@
   },
   {
    "t": "11-29 15:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 15:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13627,7 +13630,7 @@
  "quality": {
   "date": "2026-11-29",
   "editor_fixed": 14,
-  "editor_rejected": 3,
+  "editor_rejected": 4,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
