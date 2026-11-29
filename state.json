@@ -1,7 +1,5 @@
 {
  "seen": {
-  "421c4bb9fa0c3b31": 1795324259.1280782,
-  "be9bf18896b69618": 1795324259.1280806,
   "ace5c3e231f1f911": 1795325482.9630673,
   "9ee807d8fd5bec4f": 1795325504.3149135,
   "310ec48d1c4812f4": 1795326671.4419725,
@@ -1624,7 +1622,10 @@
   "90d18029cc40024b": 1795927875.2846124,
   "0ccf1e5f6bae75fb": 1795927875.2847853,
   "cd7af4f2117b3e4a": 1795929065.863757,
-  "c38a59cbc65c52c9": 1795929065.8637595
+  "c38a59cbc65c52c9": 1795929065.8637595,
+  "ec0bf6df618db7b0": 1795929668.1996431,
+  "b70588ea5730745d": 1795929668.1999285,
+  "d6c98c5c77208d23": 1795929680.8368924
  },
  "pending": {},
  "queue": [],
@@ -2446,12 +2447,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 10:11",
+  "time": "2026-11-29 10:21",
   "items": 10,
   "sample": [
-   "New Zealand 119/3 & 356/10 * v India 246/10",
+   "New Zealand 356/10 & 123/3 * v India 246/10",
    "Brisbane Heat Women 162/2 * v Perth Scorchers Women 161/8",
-   "Kowloon Cricket Club 286/6 * v Hong Kong Cricket Club"
+   "Kowloon Cricket Club 307/6 * v Hong Kong Cricket Club"
   ]
  },
  "agri_news": {
@@ -7985,9 +7986,9 @@
  },
  "ai_usage": {
   "date": "2026-11-29",
-  "ok": 126,
-  "fail": 224,
-  "limit": 224
+  "ok": 129,
+  "fail": 230,
+  "limit": 230
  },
  "posted_heads": [
   {
@@ -8312,7 +8313,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 10:11",
+  "time": "2026-11-29 10:21",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8415,12 +8416,12 @@
  },
  "article_diag": {
   "date": "2026-11-29",
-  "tried": 16,
-  "decoded": 16,
-  "text": 16,
-  "story": 14
+  "tried": 17,
+  "decoded": 17,
+  "text": 17,
+  "story": 15
  },
- "ai_last_error": "10:11 openrouter thinkingmachines/inkling-small:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: thin",
+ "ai_last_error": "10:21 openrouter thinkingmachines/inkling-small:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: thin",
  "gemini_disc": {
   "date": "2026-11-29",
   "models": [
@@ -8463,14 +8464,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
    "ok": 44,
-   "fail": 19,
+   "fail": 20,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8478,7 +8479,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8486,7 +8487,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8494,7 +8495,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8502,14 +8503,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8517,7 +8518,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8660,8 +8661,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 7,
-  "old": 7,
+  "found": 14,
+  "old": 14,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9334,13 +9335,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-29 03:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-29 04:00",
    "ok": true,
    "n": 0,
@@ -9608,6 +9602,13 @@
   },
   {
    "t": "11-29 10:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 10:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13523,11 +13524,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-27 12:51",
-   "new": "جي يو آءِ جي سڏ تي ملڪ ۾ احتجاج ختم، ٽريفڪ بحال",
-   "old": "مولانا فضل الرحمان جو ملڪ گير احتجاج ۽ شاهراهون بند ڪرڻ جو سڏ"
-  },
-  {
    "t": "11-27 14:11",
    "new": "پيٽروليم لشڪ ۽ رليف تي غور",
    "old": "پيٽروليم ليوي جي خاتمي ۽ اگهن ۾ گهٽتائي جو امڪان"
@@ -13671,6 +13667,11 @@
    "t": "11-29 08:51",
    "new": "واڌارو: حڪومت پاران ڪڻڪ جي نون درآمد جو اشارو",
    "old": "ڪڻڪ جي امپورٽ جي حد مقرر"
+  },
+  {
+   "t": "11-29 10:21",
+   "new": "پاڪستان ۾ اڄ پرڏيهي ڪرنسي جا اگهه",
+   "old": "پاڪستان ۾ اڄ جا ڪرنسي اگھ جاري"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13691,6 +13692,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
- }
+  "repeat": 6
+ },
+ "_dup": true
 }
