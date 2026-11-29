@@ -1610,7 +1610,13 @@
   "c72319815c028d9a": 1795919481.3108397,
   "d7b200f70751433a": 1795919481.3108423,
   "492d955b7ff14a33": 1795919481.310844,
-  "2b39dafe1fe6f2ef": 1795919481.3110132
+  "2b39dafe1fe6f2ef": 1795919481.3110132,
+  "bafe304755493743": 1795923672.2461421,
+  "71ca1af48bd22983": 1795923672.2461443,
+  "7c207060a9626452": 1795923672.2461455,
+  "4b59a5f65a4c8780": 1795923672.2461467,
+  "6c2c1988a2e68002": 1795923672.2461474,
+  "110cc18f464fe9dd": 1795923672.246324
  },
  "pending": {},
  "queue": [],
@@ -2461,12 +2467,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 08:31",
+  "time": "2026-11-29 08:41",
   "items": 10,
   "sample": [
-   "New Zealand 58/1 & 356/10 * v India 246/10",
-   "Brisbane Heat Women 77/1 * v Perth Scorchers Women 161/8",
-   "Kowloon Cricket Club 99/4 * v Hong Kong Cricket Club"
+   "New Zealand 63/2 & 356/10 * v India 246/10",
+   "Brisbane Heat Women 96/2 * v Perth Scorchers Women 161/8",
+   "Kowloon Cricket Club 122/4 * v Hong Kong Cricket Club"
   ]
  },
  "agri_news": {
@@ -7984,9 +7990,9 @@
  },
  "ai_usage": {
   "date": "2026-11-29",
-  "ok": 88,
-  "fail": 156,
-  "limit": 156
+  "ok": 93,
+  "fail": 166,
+  "limit": 166
  },
  "posted_heads": [
   {
@@ -8311,7 +8317,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 08:31",
+  "time": "2026-11-29 08:41",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8414,12 +8420,12 @@
  },
  "article_diag": {
   "date": "2026-11-29",
-  "tried": 11,
-  "decoded": 11,
-  "text": 11,
-  "story": 9
+  "tried": 12,
+  "decoded": 12,
+  "text": 12,
+  "story": 10
  },
- "ai_last_error": "08:22 openrouter thinkingmachines/inkling-small:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: thin",
+ "ai_last_error": "08:41 openrouter thinkingmachines/inkling-small:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: thin",
  "gemini_disc": {
   "date": "2026-11-29",
   "models": [
@@ -8461,7 +8467,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
-   "ok": 36,
+   "ok": 37,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8469,7 +8475,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8477,7 +8483,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8485,7 +8491,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8493,7 +8499,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8501,14 +8507,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8516,7 +8522,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8659,8 +8665,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 27,
-  "old": 27,
+  "found": 36,
+  "old": 36,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8724,8 +8730,8 @@
   "date": "2026-11-29",
   "count": 1,
   "last": 1795899679.3677433,
-  "city_i": 6,
-  "dry": 1795923072.5467455
+  "city_i": 10,
+  "dry": 1795923659.7883415
  },
  "gemini_day_dead": {
   "day": "2026-11-28",
@@ -9348,13 +9354,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-29 02:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-29 02:20",
    "ok": true,
    "n": 0,
@@ -9622,6 +9621,13 @@
   },
   {
    "t": "11-29 08:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 08:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13837,7 +13843,7 @@
  "quality": {
   "date": "2026-11-29",
   "editor_fixed": 4,
-  "editor_rejected": 1,
+  "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
