@@ -2441,12 +2441,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 09:25",
+  "time": "2026-11-29 09:31",
   "items": 10,
   "sample": [
-   "New Zealand 86/2 & 356/10 * v India 246/10",
+   "New Zealand 356/10 & 87/2 * v India 246/10",
    "Brisbane Heat Women 162/2 * v Perth Scorchers Women 161/8",
-   "Kowloon Cricket Club 179/4 * v Hong Kong Cricket Club"
+   "Kowloon Cricket Club 186/5 * v Hong Kong Cricket Club"
   ]
  },
  "agri_news": {
@@ -8307,7 +8307,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 09:25",
+  "time": "2026-11-29 09:31",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8458,14 +8458,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
    "ok": 40,
-   "fail": 18,
+   "fail": 19,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8473,7 +8473,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8481,7 +8481,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8489,7 +8489,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8497,14 +8497,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8512,7 +8512,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8655,8 +8655,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 8,
-  "old": 8,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9325,7 +9325,8 @@
  "reels": {
   "date": "2026-11-29",
   "done": [
-   "08:00"
+   "08:00",
+   "09:30"
   ]
  },
  "kawish_queue": [],
@@ -9335,13 +9336,6 @@
   "last": 1795801969.152985
  },
  "tg_debug": [
-  {
-   "t": "11-29 03:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "11-29 03:10",
    "ok": true,
@@ -9610,6 +9604,13 @@
   },
   {
    "t": "11-29 09:22",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 09:30",
    "ok": true,
    "n": 0,
    "ids": [],
