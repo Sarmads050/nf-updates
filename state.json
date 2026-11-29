@@ -2456,12 +2456,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-30 04:01",
-  "items": 8,
+  "time": "2026-11-30 04:11",
+  "items": 7,
   "sample": [
-   "New Zealand 356/10 & 184/3 * v India 246/10",
-   "Desert Vipers 118/9 v Gulf Giants 120/6 *",
-   "Rajasthan v Punjab"
+   "New Zealand 356/10 & 187/3 * v India 246/10",
+   "Rajasthan v Punjab",
+   "Keralam v Vidarbha"
   ]
  },
  "agri_news": {
@@ -8362,7 +8362,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-30 04:01",
+  "time": "2026-11-30 04:11",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8512,7 +8512,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-30",
-   "ok": 23,
+   "ok": 24,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8520,7 +8520,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-30",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8528,7 +8528,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-30",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8536,7 +8536,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8544,7 +8544,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8552,14 +8552,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8567,7 +8567,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-30",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8746,8 +8746,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8812,8 +8812,8 @@
   "date": "2026-11-30",
   "count": 1,
   "last": 1795981866.907361,
-  "city_i": 24,
-  "dry": 1795993275.6010077
+  "city_i": 6,
+  "dry": 1795993866.2808845
  },
  "gemini_day_dead": {
   "day": "2026-11-29",
@@ -9362,13 +9362,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-29 21:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-29 21:50",
    "ok": true,
    "n": 0,
@@ -9636,6 +9629,13 @@
   },
   {
    "t": "11-30 04:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-30 04:10",
    "ok": true,
    "n": 0,
    "ids": [],
