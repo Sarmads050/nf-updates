@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ec0410ca8073cab4": 1795336280.5018349,
   "fc098d5efbde2e46": 1795338098.7020283,
   "005651748a33705b": 1795338661.9994586,
   "ccd0deb5d3a1e5f9": 1795339277.5412965,
@@ -1620,7 +1619,9 @@
   "af0d16c533bffa03": 1795940342.5233805,
   "e099ed542cd63faa": 1795940342.5233831,
   "99c248443c9b5ebb": 1795940374.469736,
-  "a1134b1c593210b9": 1795941247.511144
+  "a1134b1c593210b9": 1795941247.511144,
+  "665dd9d756ffc68d": 1795941670.7615132,
+  "473fb2108d5dcb1e": 1795941670.7616878
  },
  "pending": {},
  "queue": [],
@@ -1638,7 +1639,7 @@
   "last_week": "",
   "last_check": "2026-11-29"
  },
- "gemini_model": "gemini-3.1-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1793,20 +1794,8 @@
    "1486216257b08adf"
   ]
  },
- "last_post_id": "1444130002106066_122125547193503839",
+ "last_post_id": "1444130002106066_122125551639503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122125281855503839",
-   "title": "مولانا فضل الرحمان جي رهائشگاهه تي پوليس جو گهيراءُ: جي يو آءِ",
-   "t": 1795848801.997613,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122125281855503839"
-  },
   {
    "id": "1444130002106066_122125284015503839",
    "title": "ملڪ ۾ اٽي جي اگهن ۾ واڌ، حيدرآباد سڀ کان مهانگو",
@@ -2117,6 +2106,16 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122125547193503839"
+  },
+  {
+   "id": "1444130002106066_122125551639503839",
+   "title": "لاهور ۾ آلودگي جو تناسب تمام گهڻو وڌي ويو آهي جنهن سبب اهو دنيا جو ٻيون نمبر سڀ کان وڌيڪ",
+   "t": 1795941797.6414464,
+   "tags": [
+    "general",
+    "local"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122125551639503839"
   }
  ],
  "share_sent": {
@@ -2447,12 +2446,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 13:34",
+  "time": "2026-11-29 13:43",
   "items": 10,
   "sample": [
-   "New Zealand 356/10 & 133/3 * v India 246/10",
+   "New Zealand 133/3 & 356/10 * v India 246/10",
    "Brisbane Heat Women 162/2 * v Perth Scorchers Women 161/8",
-   "Kowloon Cricket Club 322/8 v Hong Kong Cricket Club 171/4 *"
+   "Kowloon Cricket Club 322/8 v Hong Kong Cricket Club 181/4 *"
   ]
  },
  "agri_news": {
@@ -2462,17 +2461,11 @@
  },
  "all_posts": {
   "date": "2026-11-29",
-  "count": 16,
-  "last": 1795940444.5893643
+  "count": 17,
+  "last": 1795941793.8372877
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122122309437503839",
-    "sec": "public_news",
-    "cat": "transport_trade",
-    "t": 1794985912
-   },
    {
     "id": "1444130002106066_122122311297503839",
     "sec": "sindh_stream",
@@ -4866,13 +4859,19 @@
     "sec": "agri_news",
     "cat": "agri_news",
     "t": 1795940448
+   },
+   {
+    "id": "1444130002106066_122125551639503839",
+    "sec": "public_news",
+    "cat": "weather_disaster",
+    "t": 1795941797
    }
   ]
  },
  "public_news": {
   "date": "2026-11-29",
-  "count": 7,
-  "last": 1795933427.3677006
+  "count": 8,
+  "last": 1795941797.6414282
  },
  "trends": {
   "last": 1795936252.9913673,
@@ -8034,15 +8033,11 @@
  },
  "ai_usage": {
   "date": "2026-11-29",
-  "ok": 174,
-  "fail": 282,
-  "limit": 303
+  "ok": 180,
+  "fail": 287,
+  "limit": 313
  },
  "posted_heads": [
-  {
-   "h": "ٺٽو: ڳوٺ شاھ مردان شاهه ويجهو زمين جي تڪرار تان هٿياربندن جي فائرنگ، هڪ ڄڻو قتل",
-   "t": 1795719086
-  },
   {
    "h": "مڪاني حڪومتن جو نظام: اعلان نه، اختيارن جي حقيقي منتقلي گهرجي!",
    "t": 1795722185
@@ -8358,10 +8353,14 @@
   {
    "h": "Layyah Farmers Repay 95% of Kissan Card Loans on Time",
    "t": 1795940448
+  },
+  {
+   "h": "Lahore Ranks Second- Most Polluted City Globally as AQI Hits 456",
+   "t": 1795941798
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 13:34",
+  "time": "2026-11-29 13:43",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8464,12 +8463,12 @@
  },
  "article_diag": {
   "date": "2026-11-29",
-  "tried": 20,
-  "decoded": 20,
-  "text": 20,
-  "story": 18
+  "tried": 21,
+  "decoded": 21,
+  "text": 21,
+  "story": 19
  },
- "ai_last_error": "13:33 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-29",
   "models": [
@@ -8483,12 +8482,12 @@
  },
  "img_diag": {
   "date": "2026-11-29",
-  "tried": 15,
+  "tried": 16,
   "gemini": 0,
-  "pollinations": 9,
+  "pollinations": 10,
   "skip": 1,
-  "fail": 8,
-  "last_note": "women marathon race",
+  "fail": 10,
+  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 964,
   "unverified": 4
  },
@@ -8512,30 +8511,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
    "ok": 53,
-   "fail": 30,
+   "fail": 31,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 82,
+   "ok": 83,
    "fail": 1,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 82,
+   "ok": 83,
    "fail": 1,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8543,7 +8542,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8551,14 +8550,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8566,7 +8565,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8705,12 +8704,12 @@
   "date": "2026-11-29",
   "district": 0,
   "sindh": 5,
-  "pakistan": 10
+  "pakistan": 11
  },
  "report_acc": {
-  "posted": 0,
-  "found": 9,
-  "old": 9,
+  "posted": 1,
+  "found": 14,
+  "old": 14,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8774,8 +8773,8 @@
   "date": "2026-11-29",
   "count": 4,
   "last": 1795940192.1669254,
-  "city_i": 10,
-  "dry": 1795941220.7236898
+  "city_i": 14,
+  "dry": 1795941656.5810902
  },
  "gemini_day_dead": {
   "day": "2026-11-29",
@@ -9350,6 +9349,14 @@
    "t": 1795940448,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "6542c6e70fabe112",
+   "h": "لاهور دنيا جو ٻيون نمبر آلوده شهر",
+   "x": "لاهور 29 نومبر 2026 تي هوا جو معيار خراب ٿيڻ سبب سڄي دنيا جي سڀ کان وڌيڪ آلوده شهرن ۾ ٻئي نمبر تي اچي ويو، جتي مجموعي ايئر ڪوالٽي انڊيڪس يعني AQI 456 رڪارڊ ڪيو ويو. اقبال ٽائون ۾ هوا جي آلودگي جو تناسب خطرناڪ حد تائين 710 تائين پهچي ويو، جڏهن ته شهر جي ٻين ڪيترن ئي علائقن ۾ به خطرناڪ سطح رڪارڊ ڪئي وئي. انهن علائقن ۾ پيراگائيز سٽي ۾ 529، برڪي روڊ تي 523، چمن پارڪ ۾ 519، ايم ايم عالم روڊ تي 517، بيديان روڊ تي 463 ۽ ماڊل ٽائون ۾ 457 AQI رڪارڊ ڪيو ويو. ان کان علاوه ڊي ايڇ اي فائف ۾ 291 ۽ عسكري ٽين ۾ 233 AQI رڪارڊ ڪيو ويو. صحت جي ماهرن شهرين کي احتياطي اپاءَ وٺڻ، غير ضروري ٻاهر نڪرڻ کان پاسو ڪرڻ ۽ ٻاهر نڪرڻ وقت حفاظتي ماسڪ پائڻ جي صلاح ڏني آهي. هوڏانهن پاڪستان ميٽرولاجيڪل ڊپارٽمينٽ ملڪ ۾ برسات جو هڪ نئون سلسلو شروع ٿيڻ جي اڳڪٿي ڪندي ٻڌايو ته 3 ڊسمبر تي هڪ مغربي لهر پاڪستان ۾ داخل ٿيندي. موسمياتي عملدارن جو چوڻ آهي ته ايندڙ برسات سان لاهور ۽ ٻين متاثر علائقن ۾ جاري سمگ جي صورتحال کي گهٽ ٿيڻ ۾ مدد ملندي ۽ گرمي پد ۾ پڻ نمايان گهٽتائي ايندي.",
+   "t": 1795941797,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9368,13 +9375,6 @@
   "last": 1795801969.152985
  },
  "tg_debug": [
-  {
-   "t": "11-29 07:03",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "11-29 07:10",
    "ok": true,
@@ -9643,6 +9643,13 @@
   },
   {
    "t": "11-29 13:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 13:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13377,6 +13384,50 @@
     "ڪارڊ",
     "ڪسان"
    ]
+  },
+  {
+   "t": 1795941797,
+   "h": "لاهور دنيا جو ٻيون نمبر آلوده شهر",
+   "b": "لاهور 29 نومبر 2026 تي هوا جو معيار خراب ٿيڻ سبب سڄي دنيا جي سڀ کان وڌيڪ آلوده شهرن ۾ ٻئي نمبر تي اچي ويو،",
+   "tt": [
+    "الوده",
+    "دنيا",
+    "شهر",
+    "لاهور",
+    "نمبر",
+    "ٻيون"
+   ],
+   "bt": [
+    "#29",
+    "#456",
+    "aqi",
+    "الوده",
+    "انڊيڪس",
+    "ايئر",
+    "اچي",
+    "جتي",
+    "خراب",
+    "دنيا",
+    "رڪارڊ",
+    "سبب",
+    "سڄي",
+    "شهر",
+    "شهرن",
+    "لاهور",
+    "مجموعي",
+    "معيار",
+    "نمبر",
+    "نومبر",
+    "هوا",
+    "ويو،",
+    "وڌيڪ",
+    "يعني",
+    "ٻئي",
+    "ٻيون",
+    "ٿيڻ",
+    "ڪان",
+    "ڪوالٽي"
+   ]
   }
  ],
  "repeat_log": [
@@ -13544,7 +13595,7 @@
  },
  "quality": {
   "date": "2026-11-29",
-  "editor_fixed": 11,
+  "editor_fixed": 12,
   "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
