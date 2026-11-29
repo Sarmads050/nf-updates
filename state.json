@@ -1,7 +1,5 @@
 {
  "seen": {
-  "7c6e399b6a0f49f2": 1795344670.2823923,
-  "479a5866208b72ed": 1795344704.9562874,
   "a44833db43b6804b": 1795345868.4105186,
   "9840bba218784b61": 1795347366.2323847,
   "bb096a9179a7aa03": 1795348275.2791455,
@@ -1622,7 +1620,16 @@
   "0765d95b6d87e15c": 1795947096.5417166,
   "a3322a70f2017716": 1795947665.1071408,
   "9ba8bbff1fa281c7": 1795948288.2932472,
-  "1a9ed8e04f6c1576": 1795948288.293428
+  "1a9ed8e04f6c1576": 1795948288.293428,
+  "2c5af2a52629db22": 1795950085.4354634,
+  "3ffecbaa9f66aafc": 1795950090.0652726,
+  "61b75082a76b5c6f": 1795950090.065275,
+  "6d2ec13d22870dd4": 1795950090.0652766,
+  "9d2c058de684f835": 1795950090.065278,
+  "a7c7d03fdc85f8e8": 1795950090.065279,
+  "f27606ca11b34d59": 1795950090.06528,
+  "988adb7826d205d6": 1795950090.0652807,
+  "8a77b5d977163fee": 1795950090.0654104
  },
  "pending": {},
  "queue": [],
@@ -2447,10 +2454,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 15:51",
+  "time": "2026-11-29 16:01",
   "items": 10,
   "sample": [
-   "New Zealand 356/10 & 133/3 * v India 246/10",
+   "New Zealand 133/3 & 356/10 * v India 246/10",
    "Brisbane Heat Women 162/2 * v Perth Scorchers Women 161/8",
    "Kowloon Cricket Club 322/8 v Hong Kong Cricket Club 237/10 *"
   ]
@@ -8066,9 +8073,9 @@
  },
  "ai_usage": {
   "date": "2026-11-29",
-  "ok": 205,
-  "fail": 308,
-  "limit": 355
+  "ok": 208,
+  "fail": 311,
+  "limit": 361
  },
  "posted_heads": [
   {
@@ -8393,7 +8400,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 15:51",
+  "time": "2026-11-29 16:01",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8496,12 +8503,12 @@
  },
  "article_diag": {
   "date": "2026-11-29",
-  "tried": 24,
-  "decoded": 24,
-  "text": 23,
-  "story": 20
+  "tried": 25,
+  "decoded": 25,
+  "text": 24,
+  "story": 21
  },
- "ai_last_error": "15:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-29",
   "models": [
@@ -8544,14 +8551,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
    "ok": 61,
-   "fail": 36,
+   "fail": 37,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 96,
+   "ok": 97,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8559,7 +8566,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 96,
+   "ok": 97,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8567,7 +8574,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8575,7 +8582,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8583,14 +8590,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8598,7 +8605,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8741,13 +8748,13 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 20,
-  "old": 20,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-11-29 15",
+ "report_hour": "2026-11-29 16",
  "kawish_upload_times": {
   "_date": "2026-11-29",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8806,8 +8813,8 @@
   "date": "2026-11-29",
   "count": 5,
   "last": 1795947077.7480962,
-  "city_i": 6,
-  "dry": 1795949462.521967
+  "city_i": 10,
+  "dry": 1795950075.8419473
  },
  "gemini_day_dead": {
   "day": "2026-11-29",
@@ -9419,13 +9426,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-29 09:22",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-29 09:30",
    "ok": true,
    "n": 0,
@@ -9693,6 +9693,13 @@
   },
   {
    "t": "11-29 15:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 16:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13464,11 +13471,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-27 17:52",
-   "new": "سون جي اگهه ۾ وڏي واڌ",
-   "old": "ملڪ ۾ سون جي اگهن ۾ واڌ"
-  },
-  {
    "t": "11-27 18:43",
    "new": "بلاول ڀٽو پاران رڳو ڏکڻ پنجاب صوبي جي حمايت جو اعلان",
    "old": "پيپلز پارٽي پنجاب ۽ سنڌ بابت هڪ موقف رکي ٿي: بلاول ڀٽو"
@@ -13612,6 +13614,11 @@
    "t": "11-29 15:11",
    "new": "ايس ٽي پي سربراهه ڊاڪٽر قادر مگسي جو ملير پهچڻ تي استقبال",
    "old": "ڪراچيءَ ۾ سنڌ جي وحدت لاءِ ”سنڌ منهنجي امان“ جلسو"
+  },
+  {
+   "t": "11-29 16:01",
+   "new": "بجلي جي اگهن ۾ واڌ جو امڪان",
+   "old": "بجلي جي اگهن ۾ واڌ جو امڪان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13632,7 +13639,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 10
+  "repeat": 11
  },
  "_dup": true
 }
