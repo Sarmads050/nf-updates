@@ -1652,7 +1652,7 @@
  "tg_offset": 92058804,
  "daily": {
   "date": "2026-11-29",
-  "count": 0
+  "count": 1
  },
  "last_digest": "2026-11-29",
  "alert_day": "2026-10-20",
@@ -1709,7 +1709,7 @@
   ]
  },
  "last_daily": "2026-11-29",
- "roundup_pm": "2026-11-28",
+ "roundup_pm": "2026-11-29",
  "replied": [],
  "q_index": 4,
  "last_question": "2026-11-27",
@@ -1817,7 +1817,7 @@
    "1486216257b08adf"
   ]
  },
- "last_post_id": "1444130002106066_122125597887503839",
+ "last_post_id": "1444130002106066_122125601121503839",
  "shareable": [
   {
    "id": "1444130002106066_122125311051503839",
@@ -2463,10 +2463,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 17:51",
+  "time": "2026-11-29 18:01",
   "items": 10,
   "sample": [
-   "New Zealand 133/3 & 356/10 * v India 246/10",
+   "New Zealand 356/10 & 133/3 * v India 246/10",
    "Brisbane Heat Women 162/2 * v Perth Scorchers Women 161/8",
    "Kowloon Cricket Club 322/8 v Hong Kong Cricket Club 237/10 *"
   ]
@@ -2478,8 +2478,8 @@
  },
  "all_posts": {
   "date": "2026-11-29",
-  "count": 23,
-  "last": 1795956099.0775177
+  "count": 24,
+  "last": 1795957292.94917
  },
  "perf": {
   "posts": [
@@ -8082,9 +8082,9 @@
  },
  "ai_usage": {
   "date": "2026-11-29",
-  "ok": 252,
-  "fail": 338,
-  "limit": 416
+  "ok": 253,
+  "fail": 339,
+  "limit": 418
  },
  "posted_heads": [
   {
@@ -8409,7 +8409,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 17:51",
+  "time": "2026-11-29 18:01",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8517,7 +8517,7 @@
   "text": 27,
   "story": 22
  },
- "ai_last_error": "17:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "18:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-29",
   "models": [
@@ -8560,14 +8560,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
    "ok": 68,
-   "fail": 41,
+   "fail": 42,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 108,
+   "ok": 109,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8575,7 +8575,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 108,
+   "ok": 109,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8583,7 +8583,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 109,
+   "ok": 110,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8591,7 +8591,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 109,
+   "ok": 110,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8599,14 +8599,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 109,
+   "ok": 110,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 109,
+   "ok": 110,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8614,7 +8614,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 109,
+   "ok": 110,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8788,18 +8788,18 @@
  "region_posts": {
   "date": "2026-11-29",
   "district": 0,
-  "sindh": 7,
+  "sindh": 8,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 2,
-  "found": 15,
-  "old": 15,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-11-29 17",
+ "report_hour": "2026-11-29 18",
  "kawish_upload_times": {
   "_date": "2026-11-29",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9440,13 +9440,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-29 11:14",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-29 11:20",
    "ok": true,
    "n": 0,
@@ -9714,6 +9707,13 @@
   },
   {
    "t": "11-29 17:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 18:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13195,6 +13195,55 @@
     "ٿيل",
     "ڪندو",
     "ڳڻپ"
+   ]
+  },
+  {
+   "t": 1795957292,
+   "h": "شام جون سنڌ جون اهم خبرون",
+   "b": "29 نومبر 2026 1️⃣ وزيراعظم فيول سبسڊي اسڪيم بابت تفصيل جاري وفاقي وزارت آءِ ٽي پاران وزيراعظم فيول سبسڊي",
+   "tt": [
+    "اهم",
+    "خبرون",
+    "سنڌ",
+    "شام"
+   ],
+   "bt": [
+    "#29",
+    "اربين",
+    "اسڪيم",
+    "اهم",
+    "اهن",
+    "اهن،",
+    "بابت",
+    "تحت",
+    "تفصيل",
+    "جاري",
+    "حاصل",
+    "خبرون",
+    "خرچ",
+    "رليف",
+    "روپيا",
+    "رڪشا",
+    "سبسڊي",
+    "سنڌ",
+    "شام",
+    "شهري",
+    "فائدو",
+    "فيول",
+    "مان",
+    "ماهانه",
+    "موٽرسائيڪل،",
+    "ننڍين",
+    "نومبر",
+    "وارن",
+    "وزارت",
+    "وزيراعظم",
+    "وفاقي",
+    "پاران",
+    "پيو",
+    "چڪا",
+    "ڪروڙين",
+    "گاڏين"
    ]
   }
  ],
