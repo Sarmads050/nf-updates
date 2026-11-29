@@ -1,6 +1,5 @@
 {
  "seen": {
-  "88fd9139192368d2": 1795309281.0057325,
   "416d32dcf51b2e29": 1795310451.7762213,
   "940df0088642243e": 1795311079.2955801,
   "69cb4c07862f7e5b": 1795311079.2955828,
@@ -2461,11 +2460,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 06:01",
+  "time": "2026-11-29 06:11",
   "items": 10,
   "sample": [
-   "New Zealand 356/10 v India 214/8 *",
-   "Brisbane Heat Women v Perth Scorchers Women",
+   "New Zealand 356/10 v India 219/8 *",
+   "Brisbane Heat Women v Perth Scorchers Women 16 *",
    "Kowloon Cricket Club v Hong Kong Cricket Club"
   ]
  },
@@ -8311,7 +8310,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 06:01",
+  "time": "2026-11-29 06:11",
   "steps": []
  },
  "roundup_am": "2026-11-28",
@@ -8462,14 +8461,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
    "ok": 28,
-   "fail": 10,
+   "fail": 11,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8477,7 +8476,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8485,7 +8484,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8493,7 +8492,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8501,14 +8500,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8516,7 +8515,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8659,8 +8658,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8724,8 +8723,8 @@
   "date": "2026-11-29",
   "count": 1,
   "last": 1795899679.3677433,
-  "city_i": 10,
-  "dry": 1795914073.5238218
+  "city_i": 14,
+  "dry": 1795914662.239732
  },
  "gemini_day_dead": {
   "day": "2026-11-28",
@@ -9362,13 +9361,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-28 23:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-28 23:50",
    "ok": true,
    "n": 0,
@@ -9636,6 +9628,13 @@
   },
   {
    "t": "11-29 06:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 06:10",
    "ok": true,
    "n": 0,
    "ids": [],
