@@ -1639,7 +1639,8 @@
   "6d4e553e978b5b78": 1795972254.2522562,
   "e550a89bcd23acbe": 1795972254.2522764,
   "2c13d05ffdca031c": 1795972874.2489061,
-  "bd8c3fdb7932ba15": 1795972874.2489092
+  "bd8c3fdb7932ba15": 1795972874.2489092,
+  "8bbc507418fa4fa2": 1795974062.7401996
  },
  "pending": {},
  "queue": [],
@@ -1813,20 +1814,8 @@
    "9a7a0ce8b9d1ab53"
   ]
  },
- "last_post_id": "1444130002106066_122125653483503839",
+ "last_post_id": "1444130002106066_122125656153503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122125329495503839",
-   "title": "ڪراچي: ڊهي پيل عمارت جي ملبي مان 54 ڪلاڪن بعد مزدور زندهه ڪڍيو ويو",
-   "t": 1795863696.2222939,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122125329495503839"
-  },
   {
    "id": "1444130002106066_122125333155503839",
    "title": "حڪومت آڪٽوبر کان ڊسمبر تائين ايندڙ مهينن لاءِ بجلي جي قيمت ۾ في يونٽ 3 رپيا 4 پئسا واڌ جي",
@@ -2132,6 +2121,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122125653483503839"
+  },
+  {
+   "id": "1444130002106066_122125656153503839",
+   "title": "عوام مولانا فضل الرحمان کي رد ڪري ڇڏيو آهي: راڻا سڪندر",
+   "t": 1795974187.4054742,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122125656153503839"
   }
  ],
  "share_sent": {
@@ -2462,10 +2463,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-29 22:31",
+  "time": "2026-11-29 22:43",
   "items": 6,
   "sample": [
-   "New Zealand 356/10 & 133/3 * v India 246/10",
+   "New Zealand 133/3 & 356/10 * v India 246/10",
    "Sudur Paschim Province Under-19s 151/10 * v Madhesh Province Under-19s 165/10",
    "Bagmati Province Under-19s 207/8 v Koshi Province Under-19s 94/10 *"
   ]
@@ -2477,17 +2478,11 @@
  },
  "all_posts": {
   "date": "2026-11-29",
-  "count": 27,
-  "last": 1795972890.819454
+  "count": 28,
+  "last": 1795974176.5739985
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122122370745503839",
-    "sec": "kawish",
-    "cat": "sindh",
-    "t": 1795002924
-   },
    {
     "id": "1444130002106066_122122374573503839",
     "sec": "kawish",
@@ -4881,6 +4876,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1795972901
+   },
+   {
+    "id": "1444130002106066_122125656153503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1795974187
    }
   ]
  },
@@ -8081,15 +8082,11 @@
  },
  "ai_usage": {
   "date": "2026-11-29",
-  "ok": 279,
-  "fail": 359,
-  "limit": 458
+  "ok": 285,
+  "fail": 362,
+  "limit": 465
  },
  "posted_heads": [
-  {
-   "h": "Lahore Grain Market Rates",
-   "t": 1795754506
-  },
   {
    "h": "Stronger foothold in global markets: PACCC chief urges traders to boost competitiveness",
    "t": 1795755094
@@ -8405,10 +8402,14 @@
   {
    "h": "ڪراچي: لائينز ايريا وٽ ايس ٽي پي جي قافلي تي فائرنگ، هڪ زخمي، ڇڪتاڻ، پوليس جي شيلنگ",
    "t": 1795972901
+  },
+  {
+   "h": "موٽروي بند ڪرڻ واري ڪاڏي ويا؟ عوام مولانا فضل الرحمان کي رد ڪري ڇڏيو آهي: پنجاب جو تعليم وارو وزير",
+   "t": 1795974187
   }
  ],
  "last_errors": {
-  "time": "2026-11-29 22:31",
+  "time": "2026-11-29 22:43",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8516,7 +8517,7 @@
   "text": 28,
   "story": 22
  },
- "ai_last_error": "22:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "22:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-29",
   "models": [
@@ -8530,13 +8531,13 @@
  },
  "img_diag": {
   "date": "2026-11-29",
-  "tried": 25,
+  "tried": 26,
   "gemini": 0,
-  "pollinations": 16,
+  "pollinations": 17,
   "skip": 3,
-  "fail": 12,
-  "last_note": "trophy and gold medals",
-  "mismatch": 967,
+  "fail": 13,
+  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
+  "mismatch": 968,
   "unverified": 4
  },
  "gemini_img": {
@@ -8558,15 +8559,15 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-29",
-   "ok": 86,
+   "ok": 87,
    "fail": 52,
    "items": 10,
-   "fail_streak": 3,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-29",
-   "ok": 137,
+   "ok": 138,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8574,7 +8575,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-29",
-   "ok": 137,
+   "ok": 138,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8582,7 +8583,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 138,
+   "ok": 139,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8590,7 +8591,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 138,
+   "ok": 139,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8598,14 +8599,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-29",
-   "ok": 138,
+   "ok": 139,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-29",
-   "ok": 138,
+   "ok": 139,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8613,7 +8614,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-29",
-   "ok": 138,
+   "ok": 139,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8624,7 +8625,7 @@
   "last": "2026-11-27",
   "idx": 6
  },
- "ai_last_model": "google/gemma-4-31b-it:free",
+ "ai_last_model": "google/gemma-4-26b-a4b-it:free",
  "probe": {
   "date": "2026-10-18",
   "targets": [
@@ -8787,13 +8788,13 @@
  "region_posts": {
   "date": "2026-11-29",
   "district": 0,
-  "sindh": 11,
+  "sindh": 12,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
-  "found": 9,
-  "old": 9,
+  "posted": 2,
+  "found": 12,
+  "old": 12,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8855,9 +8856,9 @@
  },
  "sindh_stream": {
   "date": "2026-11-29",
-  "count": 8,
-  "last": 1795972859.8830492,
-  "city_i": 6,
+  "count": 9,
+  "last": 1795974061.2044563,
+  "city_i": 10,
   "dry": 1795972263.7646394
  },
  "gemini_day_dead": {
@@ -9377,6 +9378,14 @@
    "t": 1795972901,
    "s": true,
    "r": 0
+  },
+  {
+   "k": "42d36a9764ec8ba0",
+   "h": "عوام مولانا فضل الرحمان کي رد ڪري ڇڏيو آهي: راڻا سڪندر",
+   "x": "پنجاب جي تعليم واري وزير راڻا سڪندر حيات چيو آهي ته عوام مولانا فضل الرحمان کي رد ڪري ڇڏيو آهي. پريس ڪانفرنس ڪندي راڻا سڪندر حيات چيو ته ماڻهن کي هاڻي مولانا جي جماعت جي پاليسين جي خبر پئجي چڪي آهي. جمعي تي ملڪ جون موٽر ويز بند ڪرڻ وارا هاڻي ڪيڏانهن ويا؟ سڄي ملڪ جي عوام مولانا فضل الرحمان کي رد ڪري ڇڏيو آهي، جڏهن ته نوجوان پڇي رهيا آهن ته اوهان سندن حقن لاءِ ڪهڙي جدوجهد ڪئي آهي. بيان: پنجاب جو تعليم وارو وزير راڻا سڪندر حيات",
+   "t": 1795974187,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9401,13 +9410,6 @@
   "last": 1795951268.0481102
  },
  "tg_debug": [
-  {
-   "t": "11-29 16:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "11-29 16:20",
    "ok": true,
@@ -9676,6 +9678,13 @@
   },
   {
    "t": "11-29 22:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-29 22:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -12759,6 +12768,54 @@
     "ڪندڙ",
     "ڪندڙن"
    ]
+  },
+  {
+   "t": 1795974187,
+   "h": "عوام مولانا فضل الرحمان کي رد ڪري ڇڏيو آهي: راڻا سڪندر",
+   "b": "پنجاب جي تعليم واري وزير راڻا سڪندر حيات چيو آهي ته عوام مولانا فضل الرحمان کي رد ڪري ڇڏيو آهي. پريس ڪانفرنس",
+   "tt": [
+    "الرحمان",
+    "اهي",
+    "راڻا",
+    "سڪندر",
+    "عوام",
+    "فضل",
+    "مولانا",
+    "ڇڏيو"
+   ],
+   "bt": [
+    "الرحمان",
+    "اهي",
+    "بند",
+    "تعليم",
+    "جماعت",
+    "جمعي",
+    "حيات",
+    "خبر",
+    "راڻا",
+    "سڪندر",
+    "عوام",
+    "فضل",
+    "ماڻهن",
+    "ملڪ",
+    "مولانا",
+    "موٽر",
+    "هاڻي",
+    "وارا",
+    "وزير",
+    "ويا؟",
+    "ويز",
+    "پئجي",
+    "پاليسين",
+    "پريس",
+    "پنجاب",
+    "چڪي",
+    "ڇڏيو",
+    "ڪانفرنس",
+    "ڪرڻ",
+    "ڪندي",
+    "ڪيڏانهن"
+   ]
   }
  ],
  "repeat_log": [
@@ -12926,7 +12983,7 @@
  },
  "quality": {
   "date": "2026-11-29",
-  "editor_fixed": 19,
+  "editor_fixed": 20,
   "editor_rejected": 5,
   "kawish_rejected": 2,
   "kawish_crosschecked": 1,
