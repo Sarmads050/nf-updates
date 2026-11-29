@@ -1,6 +1,5 @@
 {
  "seen": {
-  "547c142dbfea3f0f": 1795386097.980191,
   "2a0f1885816be228": 1795386676.5814402,
   "7b8ecd11de3798a7": 1795387268.810459,
   "9a0cf5fc9cec92dd": 1795387279.1766207,
@@ -1635,7 +1634,16 @@
   "74130e0c4268aabc": 1795988492.658837,
   "afc852f1d6303c04": 1795988492.6588383,
   "7406e9e8df431ae7": 1795988492.6588395,
-  "6931f77f30235d89": 1795988492.6589909
+  "6931f77f30235d89": 1795988492.6589909,
+  "20dfc639438c640b": 1795991476.8836205,
+  "612e5712ad91848a": 1795991476.8836236,
+  "cdc5dc5798a84496": 1795991483.1319275,
+  "7a38442dd22f3715": 1795991483.1319306,
+  "27b4ee0be8f09e2c": 1795991483.131932,
+  "0290c156394cc261": 1795991483.1319327,
+  "9f4bdbe3737bdc6f": 1795991483.1319335,
+  "6e587fd19bc1d767": 1795991483.1319346,
+  "4132b0ccf006162d": 1795991483.1321518
  },
  "pending": {},
  "queue": [],
@@ -2457,10 +2465,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-30 03:21",
+  "time": "2026-11-30 03:31",
   "items": 8,
   "sample": [
-   "New Zealand 356/10 & 146/3 * v India 246/10",
+   "New Zealand 148/3 & 356/10 * v India 246/10",
    "Desert Vipers 118/9 v Gulf Giants 120/6 *",
    "Rajasthan v Punjab"
   ]
@@ -8036,9 +8044,9 @@
  },
  "ai_usage": {
   "date": "2026-11-30",
-  "ok": 30,
-  "fail": 27,
-  "limit": 54
+  "ok": 36,
+  "fail": 31,
+  "limit": 62
  },
  "posted_heads": [
   {
@@ -8363,7 +8371,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-30 03:21",
+  "time": "2026-11-30 03:31",
   "steps": []
  },
  "roundup_am": "2026-11-29",
@@ -8466,12 +8474,12 @@
  },
  "article_diag": {
   "date": "2026-11-30",
-  "tried": 4,
-  "decoded": 4,
-  "text": 4,
-  "story": 4
+  "tried": 5,
+  "decoded": 5,
+  "text": 5,
+  "story": 5
  },
- "ai_last_error": "03:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "03:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-30",
   "models": [
@@ -8513,7 +8521,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-30",
-   "ok": 20,
+   "ok": 21,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8521,7 +8529,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-30",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8529,7 +8537,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-30",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8537,7 +8545,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8545,7 +8553,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8553,14 +8561,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8568,7 +8576,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-30",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8747,8 +8755,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 6,
-  "old": 6,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8813,8 +8821,8 @@
   "date": "2026-11-30",
   "count": 1,
   "last": 1795981866.907361,
-  "city_i": 8,
-  "dry": 1795988472.9324028
+  "city_i": 12,
+  "dry": 1795991468.4210455
  },
  "gemini_day_dead": {
   "day": "2026-11-29",
@@ -9363,13 +9371,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-29 21:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-29 21:10",
    "ok": true,
    "n": 0,
@@ -9637,6 +9638,13 @@
   },
   {
    "t": "11-30 03:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-30 03:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13133,11 +13141,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-28 03:13",
-   "new": "ڪڻڪ جي واردات بابت اهم فيصلو",
-   "old": "ڪڻڪ جي درآمد بابت حڪومت جو غور"
-  },
-  {
    "t": "11-28 04:21",
    "new": "پاڪستان ۾ جعلي دوائن جي سڃاڻپ لاءِ نئين ايپ متعارف",
    "old": "شام جون خبرون | جمعو، 27 نومبر 2026"
@@ -13281,6 +13284,11 @@
    "t": "11-30 02:41",
    "new": "پي آءِ اي جو تاريخي جهازن جو آرڊر",
    "old": "نوشهروفيروز جو اڄ | 29-11-2026"
+  },
+  {
+   "t": "11-30 03:31",
+   "new": "وزيراعظم جي فيول سبسڊي اسڪيم مان 1 ڪروڙ 84 لک ماڻهو مستفيد",
+   "old": "شام جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13301,6 +13309,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 1
- }
+  "repeat": 2
+ },
+ "_dup": true
 }
