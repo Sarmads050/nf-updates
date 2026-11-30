@@ -1,10 +1,5 @@
 {
  "seen": {
-  "311ab71fad7d5c51": 1795423348.3891003,
-  "de9a90fd97c5f0a2": 1795423359.7142384,
-  "2244d3d4ea613178": 1795423375.781738,
-  "a03be63f38ee4c6a": 1795423380.7283406,
-  "a7e425f697e35bc0": 1795423385.4588473,
   "e825c71f2287412c": 1795423849.7694447,
   "c794fa1754be8edf": 1795423854.4576502,
   "25225d6e446e78a1": 1795423882.1308908,
@@ -1636,15 +1631,16 @@
   "4f5974393ac4684d": 1796026542.2165556,
   "b33f1214eecc1d2f": 1796028079.5479205,
   "d4077b0f97a05646": 1796028079.5479224,
-  "b52f52d08b71868f": 1796028079.5479248
+  "b52f52d08b71868f": 1796028079.5479248,
+  "21052798f7a074b7": 1796028651.1861417
  },
  "pending": {},
  "queue": [],
  "jobs": [],
  "tg_offset": 92058804,
  "daily": {
-  "date": "2026-11-29",
-  "count": 3
+  "date": "2026-11-30",
+  "count": 0
  },
  "last_digest": "2026-11-30",
  "alert_day": "2026-10-20",
@@ -2469,12 +2465,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-30 13:43",
+  "time": "2026-11-30 13:52",
   "items": 7,
   "sample": [
-   "New Zealand 356/10 & 307/5 v India 246/10 & 115/1 *",
+   "New Zealand 356/10 & 307/5 v India 115/1 & 246/10 *",
    "Rajasthan 108/2 * v Punjab 104/10",
-   "Keralam 126/8 * v Vidarbha 179/8"
+   "Keralam 134/9 * v Vidarbha 179/8"
   ]
  },
  "agri_news": {
@@ -8056,7 +8052,7 @@
  },
  "ai_usage": {
   "date": "2026-11-30",
-  "ok": 159,
+  "ok": 162,
   "fail": 135,
   "limit": 253
  },
@@ -8383,7 +8379,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-30 13:43",
+  "time": "2026-11-30 13:52",
   "steps": []
  },
  "roundup_am": "2026-11-30",
@@ -8486,10 +8482,10 @@
  },
  "article_diag": {
   "date": "2026-11-30",
-  "tried": 12,
-  "decoded": 12,
-  "text": 12,
-  "story": 10
+  "tried": 13,
+  "decoded": 13,
+  "text": 13,
+  "story": 11
  },
  "ai_last_error": "13:19 gemini-3.8-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
@@ -8533,7 +8529,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-30",
-   "ok": 77,
+   "ok": 78,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8541,7 +8537,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-30",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8549,7 +8545,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-30",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8557,7 +8553,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8565,7 +8561,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8573,14 +8569,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8588,7 +8584,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-30",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8767,8 +8763,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 16,
-  "old": 16,
+  "found": 21,
+  "old": 20,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9354,13 +9350,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-30 07:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-30 07:30",
    "ok": true,
    "n": 0,
@@ -9628,6 +9617,13 @@
   },
   {
    "t": "11-30 13:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-30 13:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13030,7 +13026,7 @@
  "quality": {
   "date": "2026-11-30",
   "editor_fixed": 13,
-  "editor_rejected": 2,
+  "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
