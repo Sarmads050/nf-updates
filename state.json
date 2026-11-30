@@ -1,8 +1,5 @@
 {
  "seen": {
-  "3e80f39a760155d6": 1795438277.8815567,
-  "e10c88c1c93cccad": 1795438277.881559,
-  "5f19105e83b5ad1e": 1795438277.8815608,
   "87e63d7637c385ab": 1795439490.7236218,
   "3e52487982dba1f3": 1795439490.7236247,
   "6a3a0bd3189d4a1d": 1795440079.7183511,
@@ -1637,7 +1634,7 @@
  "tg_offset": 92058804,
  "daily": {
   "date": "2026-11-30",
-  "count": 0
+  "count": 1
  },
  "last_digest": "2026-11-30",
  "alert_day": "2026-10-20",
@@ -1647,7 +1644,7 @@
   "last_week": "",
   "last_check": "2026-11-30"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.1-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1694,7 +1691,7 @@
   ]
  },
  "last_daily": "2026-11-30",
- "roundup_pm": "2026-11-29",
+ "roundup_pm": "2026-11-30",
  "replied": [],
  "q_index": 4,
  "last_question": "2026-11-27",
@@ -1805,7 +1802,7 @@
    "bc70af5858debc5c"
   ]
  },
- "last_post_id": "1444130002106066_122125865073503839",
+ "last_post_id": "1444130002106066_122125868895503839",
  "shareable": [
   {
    "id": "1444130002106066_122125662813503839",
@@ -2461,10 +2458,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-30 17:51",
-  "items": 7,
+  "time": "2026-11-30 18:02",
+  "items": 8,
   "sample": [
-   "New Zealand 356/10 & 307/5 v India 115/1 & 246/10 *",
+   "New Zealand 307/5 & 356/10 v India 115/1 & 246/10 *",
    "Rajasthan 108/2 * v Punjab 104/10",
    "Keralam 134/10 * v Vidarbha 179/8"
   ]
@@ -2476,8 +2473,8 @@
  },
  "all_posts": {
   "date": "2026-11-30",
-  "count": 31,
-  "last": 1796042582.2593563
+  "count": 32,
+  "last": 1796043769.037443
  },
  "perf": {
   "posts": [
@@ -8040,9 +8037,9 @@
  },
  "ai_usage": {
   "date": "2026-11-30",
-  "ok": 258,
-  "fail": 203,
-  "limit": 387
+  "ok": 260,
+  "fail": 207,
+  "limit": 391
  },
  "posted_heads": [
   {
@@ -8367,7 +8364,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-30 17:51",
+  "time": "2026-11-30 18:02",
   "steps": []
  },
  "roundup_am": "2026-11-30",
@@ -8475,7 +8472,7 @@
   "text": 19,
   "story": 15
  },
- "ai_last_error": "17:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "18:02 gemini-3.5-flash-lite 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-11-30",
   "models": [
@@ -8517,7 +8514,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-30",
-   "ok": 102,
+   "ok": 103,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8525,7 +8522,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-30",
-   "ok": 110,
+   "ok": 111,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8533,7 +8530,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-30",
-   "ok": 110,
+   "ok": 111,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8541,7 +8538,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 110,
+   "ok": 111,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8549,7 +8546,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 110,
+   "ok": 111,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8557,14 +8554,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 110,
+   "ok": 111,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 110,
+   "ok": 111,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8572,7 +8569,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-30",
-   "ok": 109,
+   "ok": 110,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8727,18 +8724,18 @@
  "region_posts": {
   "date": "2026-11-30",
   "district": 3,
-  "sindh": 16,
+  "sindh": 17,
   "pakistan": 11
  },
  "report_acc": {
-  "posted": 1,
-  "found": 25,
-  "old": 25,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-11-30 17",
+ "report_hour": "2026-11-30 18",
  "kawish_upload_times": {
   "_date": "2026-11-30",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9348,13 +9345,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-30 11:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-30 11:30",
    "ok": true,
    "n": 0,
@@ -9626,45 +9616,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "11-30 18:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-11-30",
  "recent_posts": [
-  {
-   "t": 1795870889,
-   "h": "شام جون سنڌ جون اهم خبرون",
-   "b": "28 نومبر 2026 1️⃣ ايس آءِ يو ٽي ۾ هزارين گردن جون پيوندڪاريون سنڌ جي وڏي وزير ٻڌايو آهي ته ايس آءِ يو ٽي ۾ هن",
-   "tt": [
-    "اهم",
-    "خبرون",
-    "سنڌ",
-    "شام"
-   ],
-   "bt": [
-    "#28",
-    "اهم",
-    "اهن",
-    "اهي",
-    "ايس",
-    "تائين",
-    "خبرون",
-    "ساڍا",
-    "سنڌ",
-    "شام",
-    "نومبر",
-    "هزار",
-    "هزارين",
-    "وزير",
-    "وقت",
-    "وڌيڪ",
-    "وڏي",
-    "ٻڌايو",
-    "پيوندڪاريون",
-    "چڪيون",
-    "ڪان",
-    "گردن"
-   ]
-  },
   {
    "t": 1795872714,
    "h": "سنڌ هاءِ ڪورٽ بار جي چونڊن ۾ حق نواز ٽالپر سوڀارو",
@@ -12864,6 +12826,55 @@
     "يونٽن",
     "ٿيندو،",
     "ڏيندي",
+    "ڳالهائڻ"
+   ]
+  },
+  {
+   "t": 1796043769,
+   "h": "شام جون سنڌ جون اهم خبرون",
+   "b": "30 نومبر 2026 1️⃣ سنڌ ۾ انتظامي يونٽن بابت وفاقي وزير جو بيان وفاقي ناڻي واري وزير محمد اورنگزيب چيو آهي ته",
+   "tt": [
+    "اهم",
+    "خبرون",
+    "سنڌ",
+    "شام"
+   ],
+   "bt": [
+    "#30",
+    "انتظامي",
+    "انهن",
+    "اهم",
+    "اهي",
+    "اورنگزيب",
+    "بابت",
+    "بيان",
+    "تنهنڪري",
+    "حڪومتن",
+    "خبرون",
+    "سنڌ",
+    "سوسائٽي",
+    "سول",
+    "شام",
+    "صوبائي",
+    "ضروري",
+    "عام",
+    "فائدن",
+    "فائدو",
+    "ماڻهوء",
+    "محمد",
+    "مشاورت",
+    "معاملي",
+    "ناڻي",
+    "نومبر",
+    "نون",
+    "وزير",
+    "وفاق،",
+    "وفاقي",
+    "يونٽن",
+    "ٿيندو،",
+    "ڪرڻ",
+    "گهرجي",
+    "گڏجي",
     "ڳالهائڻ"
    ]
   }
