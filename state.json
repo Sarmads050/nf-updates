@@ -1618,7 +1618,8 @@
   "29964d61e23e9370": 1796059266.2376857,
   "cd52efaee4c11706": 1796059266.2376883,
   "6aec0f852529fe0b": 1796060468.2235894,
-  "cecc28d7e1920d67": 1796060468.2235925
+  "cecc28d7e1920d67": 1796060468.2235925,
+  "a5dab78f67200158": 1796062280.5119703
  },
  "pending": {},
  "queue": [],
@@ -1794,20 +1795,8 @@
    "bc70af5858debc5c"
   ]
  },
- "last_post_id": "1444130002106066_122125922427503839",
+ "last_post_id": "1444130002106066_122125927233503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122125791549503839",
-   "title": "عوامي ڀلائي ۽ جمهوريت تي ڪا سوديبازي نه ٿيندي: صدر زرداري",
-   "t": 1796017991.7529027,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122125791549503839"
-  },
   {
    "id": "1444130002106066_122125795557503839",
    "title": "ڪينجھر جھیل جي ذخیرہ گنجائش ٻه ڳڻي ڪرڻ جي تجويز وزیراعلیٰ سندھ مراد علی شاہ جي زیر صدارت",
@@ -2125,6 +2114,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122125922427503839"
+  },
+  {
+   "id": "1444130002106066_122125927233503839",
+   "title": "ڪراچي ۾ ستين سنڌ ڪاليجز گيمز جا مقابلا شروع",
+   "t": 1796062423.8863654,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122125927233503839"
   }
  ],
  "share_sent": {
@@ -2455,7 +2456,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-30 23:01",
+  "time": "2026-11-30 23:13",
   "items": 8,
   "sample": [
    "New Zealand 356/10 & 307/5 v India 246/10 & 115/1 *",
@@ -2470,17 +2471,11 @@
  },
  "all_posts": {
   "date": "2026-11-30",
-  "count": 42,
-  "last": 1796060488.7574804
+  "count": 43,
+  "last": 1796062410.936501
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122122683573503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795094538
-   },
    {
     "id": "1444130002106066_122122710495503839",
     "sec": "sindh_stream",
@@ -4874,6 +4869,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1796060496
+   },
+   {
+    "id": "1444130002106066_122125927233503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796062423
    }
   ]
  },
@@ -8018,15 +8019,11 @@
  },
  "ai_usage": {
   "date": "2026-11-30",
-  "ok": 328,
-  "fail": 262,
-  "limit": 503
+  "ok": 335,
+  "fail": 266,
+  "limit": 511
  },
  "posted_heads": [
-  {
-   "h": "FBR revises federal excise powers and jurisdiction of IR officers in Karachi, Lahore and Islamabad",
-   "t": 1795842219
-  },
   {
    "h": "Babar Didn’t Speak to Me for Three Weeks After I Said He Was Playing for Himself, Arthur Reveals",
    "t": 1795846307
@@ -8342,10 +8339,14 @@
   {
    "h": "ڀاڻ جي هٿرادو کوٽ: فصل پوکڻ کان اڳ ئي هاريءَ جي کيسي تي ڌاڙو؟ … ڊاڪٽر الطاف سيال",
    "t": 1796060496
+  },
+  {
+   "h": "ڪراچي: ستين سنڌ ڪاليجز گيم 27-2026 تحت شاگردن ۽ شاگردياڻين ۾ مقابلا!",
+   "t": 1796062424
   }
  ],
  "last_errors": {
-  "time": "2026-11-30 23:01",
+  "time": "2026-11-30 23:13",
   "steps": []
  },
  "roundup_am": "2026-11-30",
@@ -8453,7 +8454,7 @@
   "text": 23,
   "story": 18
  },
- "ai_last_error": "22:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "23:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-30",
   "models": [
@@ -8467,13 +8468,13 @@
  },
  "img_diag": {
   "date": "2026-11-30",
-  "tried": 39,
+  "tried": 40,
   "gemini": 0,
-  "pollinations": 20,
+  "pollinations": 21,
   "skip": 8,
   "fail": 26,
-  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
-  "mismatch": 987,
+  "last_note": "volleyball net and ball",
+  "mismatch": 989,
   "unverified": 4
  },
  "gemini_img": {
@@ -8495,7 +8496,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-30",
-   "ok": 134,
+   "ok": 135,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8503,7 +8504,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-30",
-   "ok": 141,
+   "ok": 142,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8511,7 +8512,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-30",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8519,7 +8520,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8527,7 +8528,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8535,14 +8536,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8550,7 +8551,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-30",
-   "ok": 141,
+   "ok": 142,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8705,13 +8706,13 @@
  "region_posts": {
   "date": "2026-11-30",
   "district": 3,
-  "sindh": 22,
+  "sindh": 23,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 0,
-  "found": 0,
-  "old": 0,
+  "posted": 1,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8774,9 +8775,9 @@
  },
  "sindh_stream": {
   "date": "2026-11-30",
-  "count": 20,
-  "last": 1796060465.4658313,
-  "city_i": 22,
+  "count": 21,
+  "last": 1796062278.12973,
+  "city_i": 4,
   "dry": 1796058672.4511733
  },
  "gemini_day_dead": {
@@ -9352,6 +9353,14 @@
    "t": 1796060496,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "8b809af45daf949c",
+   "h": "ڪراچي ۾ ستين سنڌ ڪاليجز گيمز جا مقابلا شروع",
+   "x": "ڪراچي ۾ سيڪريٽري ڪاليج ايجوڪيشن ڊپارٽمينٽ حڪومت سنڌ نديم الرحمٰن ميمڻ جي هدايتن تي ستين سنڌ ڪاليج گيمز 2026-27ع تحت راندين جا مقابلا ڪيا ويا. ان سلسلي ۾ ڇوڪرن ۽ ڇوڪرين جا والي بال مقابلا ڪرايا ويا. ان موقعي تي ڊپٽي ڪمشنر سائوٿ ڪراچي جاويد نبي کوسو خاص مهمان طور شرڪت ڪئي، جڏهن ته گلاب راءِ ريجنل ڊائريڪٽر ڊائريڪٽوريٽ جي آفيسرن سان گڏ اعزازي مهمان طور شرڪت ڪئي. ڇوڪرن جي والي بال مقابلن ۾ ڊي جي سائنس ڪاليج چيمپيئن شپ حاصل ڪئي، جڏهن ته ڇوڪرين جي مقابلن ۾ ايس ايم بي فاطمه ڪاليج چيمپيئن بڻجي وئي.",
+   "t": 1796062423,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9376,13 +9385,6 @@
   "last": 1796034834.060481
  },
  "tg_debug": [
-  {
-   "t": "11-30 16:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "11-30 16:50",
    "ok": true,
@@ -9651,6 +9653,13 @@
   },
   {
    "t": "11-30 23:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-30 23:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13151,6 +13160,48 @@
     "ڪڻڪ",
     "گهريا"
    ]
+  },
+  {
+   "t": 1796062423,
+   "h": "ڪراچي ۾ ستين سنڌ ڪاليجز گيمز جا مقابلا شروع",
+   "b": "ڪراچي ۾ سيڪريٽري ڪاليج ايجوڪيشن ڊپارٽمينٽ حڪومت سنڌ نديم الرحمٰن ميمڻ جي هدايتن تي ستين سنڌ ڪاليج گيمز",
+   "tt": [
+    "ستين",
+    "سنڌ",
+    "شروع",
+    "مقابلا",
+    "ڪاليجز",
+    "ڪراچي",
+    "گيمز"
+   ],
+   "bt": [
+    "#27",
+    "27ع",
+    "الرحمن",
+    "ايجوڪيشن",
+    "بال",
+    "تحت",
+    "حڪومت",
+    "راندين",
+    "ستين",
+    "سلسلي",
+    "سنڌ",
+    "سيڪريٽري",
+    "شروع",
+    "مقابلا",
+    "ميمڻ",
+    "نديم",
+    "هدايتن",
+    "والي",
+    "ڇوڪرن",
+    "ڇوڪرين",
+    "ڊپارٽمينٽ",
+    "ڪاليج",
+    "ڪاليجز",
+    "ڪرايا",
+    "ڪراچي",
+    "گيمز"
+   ]
   }
  ],
  "repeat_log": [
@@ -13318,7 +13369,7 @@
  },
  "quality": {
   "date": "2026-11-30",
-  "editor_fixed": 33,
+  "editor_fixed": 34,
   "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
