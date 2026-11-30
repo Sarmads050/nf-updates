@@ -1628,7 +1628,8 @@
   "f4089ad93d146062": 1796011878.4683878,
   "82d7e9e08d8c4cc6": 1796011878.4683905,
   "31dc5ab4b0d75d85": 1796012473.2281373,
-  "5ecccc0f273f640c": 1796013058.4568
+  "5ecccc0f273f640c": 1796013058.4568,
+  "8336b41aeb46bb97": 1796014889.570924
  },
  "pending": {},
  "queue": [],
@@ -2126,13 +2127,9 @@
   "16": "2026-10-18",
   "21": "2026-10-17",
   "17": "2026-11-29",
-  "10": "2026-11-29"
+  "10": "2026-11-30"
  },
  "share_done": [
-  "1444130002106066_122123307309503839",
-  "1444130002106066_122123300565503839",
-  "1444130002106066_122123280153503839",
-  "1444130002106066_122123275449503839",
   "1444130002106066_122123479917503839",
   "1444130002106066_122123459697503839",
   "1444130002106066_122123435733503839",
@@ -2228,7 +2225,11 @@
   "1444130002106066_122125597887503839",
   "1444130002106066_122125590963503839",
   "1444130002106066_122125551639503839",
-  "1444130002106066_122125547193503839"
+  "1444130002106066_122125547193503839",
+  "1444130002106066_122125776075503839",
+  "1444130002106066_122125771803503839",
+  "1444130002106066_122125761939503839",
+  "1444130002106066_122125704549503839"
  ],
  "group_index": 0,
  "token_check": {
@@ -2448,11 +2449,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-30 09:51",
+  "time": "2026-11-30 10:01",
   "items": 7,
   "sample": [
-   "New Zealand 356/10 & 307/5 v India 246/10 & 99/1 *",
-   "Rajasthan v Punjab 103/9 *",
+   "New Zealand 307/5 & 356/10 v India 103/1 & 246/10 *",
+   "Rajasthan v Punjab 104/10 *",
    "Keralam v Vidarbha"
   ]
  },
@@ -8043,9 +8044,9 @@
  },
  "ai_usage": {
   "date": "2026-11-30",
-  "ok": 79,
-  "fail": 68,
-  "limit": 136
+  "ok": 80,
+  "fail": 69,
+  "limit": 138
  },
  "posted_heads": [
   {
@@ -8370,40 +8371,40 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-30 09:51",
+  "time": "2026-11-30 10:01",
   "steps": []
  },
  "roundup_am": "2026-11-30",
  "group_shares": {
   "1": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "count": 3,
-   "last": 1795928465.3961546
+   "last": 1796014896.6701727
   },
   "14": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "count": 3,
-   "last": 1795928465.3961577
+   "last": 1796014896.6701756
   },
   "0": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "count": 3,
-   "last": 1795928465.3961606
+   "last": 1796014896.670178
   },
   "5": {
-   "date": "2026-11-29",
-   "count": 3,
-   "last": 1795953676.7619898
+   "date": "2026-11-30",
+   "count": 1,
+   "last": 1796014896.6702287
   },
   "10": {
-   "date": "2026-11-29",
-   "count": 3,
-   "last": 1795953676.7619936
+   "date": "2026-11-30",
+   "count": 1,
+   "last": 1796014896.6702344
   },
   "13": {
-   "date": "2026-11-29",
-   "count": 3,
-   "last": 1795953676.7619972
+   "date": "2026-11-30",
+   "count": 1,
+   "last": 1796014896.6702397
   },
   "4": {
    "date": "2026-11-29",
@@ -8478,7 +8479,7 @@
   "text": 9,
   "story": 8
  },
- "ai_last_error": "09:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-30",
   "models": [
@@ -8520,7 +8521,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-30",
-   "ok": 54,
+   "ok": 55,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8528,7 +8529,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-30",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8536,7 +8537,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-30",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8544,7 +8545,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8552,7 +8553,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8560,14 +8561,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8575,7 +8576,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-30",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8753,14 +8754,14 @@
   "pakistan": 6
  },
  "report_acc": {
-  "posted": 1,
-  "found": 18,
-  "old": 17,
-  "irrelevant": 1,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
+  "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-11-30 09",
+ "report_hour": "2026-11-30 10",
  "kawish_upload_times": {
   "_date": "2026-11-30",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8820,8 +8821,8 @@
   "date": "2026-11-30",
   "count": 1,
   "last": 1795981866.907361,
-  "city_i": 8,
-  "dry": 1796014261.633252
+  "city_i": 12,
+  "dry": 1796014880.4329348
  },
  "gemini_day_dead": {
   "day": "2026-11-29",
@@ -9341,13 +9342,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-30 03:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-30 03:40",
    "ok": true,
    "n": 0,
@@ -9615,6 +9609,13 @@
   },
   {
    "t": "11-30 09:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-30 10:00",
    "ok": true,
    "n": 0,
    "ids": [],
