@@ -1,8 +1,5 @@
 {
  "seen": {
-  "d823a4ea591ea5f9": 1795435850.0292928,
-  "73808fdb09ea4257": 1795435928.036154,
-  "9b58bbeb931a1b31": 1795435928.0361567,
   "c7d10e49b9bd010e": 1795436453.5249271,
   "1ce0cf3ead68154f": 1795437070.9264517,
   "3e80f39a760155d6": 1795438277.8815567,
@@ -1629,7 +1626,8 @@
   "b549a7819cd75f9c": 1796040085.36754,
   "7025f4f6c13f959c": 1796040085.3675413,
   "a8b2fa54ab812284": 1796040085.367542,
-  "aafe4c52bca3fff7": 1796040085.3675435
+  "aafe4c52bca3fff7": 1796040085.3675435,
+  "468ba88a70e41d37": 1796041275.0624266
  },
  "pending": {},
  "queue": [],
@@ -2461,7 +2459,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-30 17:10",
+  "time": "2026-11-30 17:21",
   "items": 7,
   "sample": [
    "New Zealand 307/5 & 356/10 v India 115/1 & 246/10 *",
@@ -8040,9 +8038,9 @@
  },
  "ai_usage": {
   "date": "2026-11-30",
-  "ok": 252,
-  "fail": 197,
-  "limit": 375
+  "ok": 254,
+  "fail": 199,
+  "limit": 379
  },
  "posted_heads": [
   {
@@ -8367,7 +8365,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-11-30 17:10",
+  "time": "2026-11-30 17:21",
   "steps": []
  },
  "roundup_am": "2026-11-30",
@@ -8475,7 +8473,7 @@
   "text": 19,
   "story": 15
  },
- "ai_last_error": "17:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-30",
   "models": [
@@ -8517,7 +8515,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-30",
-   "ok": 98,
+   "ok": 99,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8525,7 +8523,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-30",
-   "ok": 106,
+   "ok": 107,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8533,7 +8531,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-30",
-   "ok": 106,
+   "ok": 107,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8541,7 +8539,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 106,
+   "ok": 107,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8549,7 +8547,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 106,
+   "ok": 107,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8557,14 +8555,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 106,
+   "ok": 107,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 106,
+   "ok": 107,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8572,10 +8570,10 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-30",
-   "ok": 105,
+   "ok": 106,
    "fail": 1,
    "items": 15,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 502
   }
  },
@@ -8732,8 +8730,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 5,
-  "old": 5,
+  "found": 10,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8797,8 +8795,8 @@
  "sindh_stream": {
   "date": "2026-11-30",
   "count": 14,
-  "last": 1796040079.3953774,
-  "city_i": 8,
+  "last": 1796041263.1316829,
+  "city_i": 12,
   "dry": 1796038269.403633
  },
  "gemini_day_dead": {
@@ -9340,13 +9338,6 @@
  },
  "tg_debug": [
   {
-   "t": "11-30 10:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "11-30 10:50",
    "ok": true,
    "n": 0,
@@ -9614,6 +9605,13 @@
   },
   {
    "t": "11-30 17:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-30 17:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -12869,11 +12867,6 @@
  "repeat_log": [
   {
    "t": "11-28 06:01",
-   "new": "فاطمه ثناءِ ۽ صاديق کي ڪينٽريڪٽس ملي ويا",
-   "old": "فاطمه ثنا ۽ صاديقا اقبال کي ڪيٽيگري اي ڪانٽريڪٽ"
-  },
-  {
-   "t": "11-28 06:01",
    "new": "پيٽرول اگهه ۾ مامولي گهٽتائي",
    "old": "پيٽرول اگهه ۾ هڪ رپيو گهٽتائي"
   },
@@ -13016,6 +13009,11 @@
    "t": "11-30 16:41",
    "new": "موجوده جمهوري نظام فيل ٿي ويو، نوان صوبا ٺاهيو: علي خورشيدي",
    "old": "سنڌ ۾ نون صوبن جو فيصلو اسيمبليون نه پر عوام ڪندو: مصطفيٰ ڪمال"
+  },
+  {
+   "t": "11-30 17:21",
+   "new": "ڪراچي ۾ ايس ٽي پي ريلي تي پٿراءُ، ڪارڪن زخمي",
+   "old": "ڪراچي جي لائينز ايريا ۾ ايس ٽي پي جي قافلي تي فائرنگ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13036,6 +13034,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
