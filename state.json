@@ -1638,7 +1638,14 @@
   "60db7b6ae51ac601": 1796049676.5092158,
   "94620d2a9f87d87a": 1796051448.1494193,
   "b281d7f305020af7": 1796051470.9687686,
-  "b7884c0aa8dd7070": 1796051470.9689882
+  "b7884c0aa8dd7070": 1796051470.9689882,
+  "1384a7f3bdc472e9": 1796052674.862572,
+  "e1ab2215b6a15885": 1796052674.8625755,
+  "5476fd05e55b9b29": 1796052683.350424,
+  "d0a823dde11fb1fb": 1796052683.3504274,
+  "262474fcede87283": 1796052683.3504286,
+  "a20e2329f0439b16": 1796052683.3504543,
+  "8d59c1b717fcd6d9": 1796052683.350667
  },
  "pending": {},
  "queue": [],
@@ -1814,17 +1821,8 @@
    "bc70af5858debc5c"
   ]
  },
- "last_post_id": "1444130002106066_122125894125503839",
+ "last_post_id": "1444130002106066_122125898445503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122125771803503839",
-   "title": "وزير اعظم شهباز شريف کي تجويز ڪيل فيول ڪاسٽ ميڪانيزم ختم ڪرڻ جي اپيل ڪئي وئي آهي",
-   "t": 1796010795.3858247,
-   "tags": [
-    "general"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122125771803503839"
-  },
   {
    "id": "1444130002106066_122125776075503839",
    "title": "پاکستان ۾ اڄ ڊالر، ريال، درهم ۽ يورو سميت سمورين پرڏيهي ڪرنسين جا اگهه جاري ڪيا ويا آهن",
@@ -2143,6 +2141,15 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122125894125503839"
+  },
+  {
+   "id": "1444130002106066_122125898445503839",
+   "title": "قومي ڪريٽر بابراعظم پنهنجي هڪ خاص مداح سان خوشگوار لمها گذاريا جنهن جي تصوير سوشل مي",
+   "t": 1796052816.2118104,
+   "tags": [
+    "cricket"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122125898445503839"
   }
  ],
  "share_sent": {
@@ -2273,8 +2280,8 @@
  },
  "cricket_news": {
   "date": "2026-11-30",
-  "count": 0,
-  "last": 1795953121.0696628
+  "count": 1,
+  "last": 1796052816.2117896
  },
  "cricket": {
   "httpwwwcricinfocomcienginematch1550713htmlcmpotcrss": {
@@ -2473,10 +2480,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-30 20:20",
+  "time": "2026-11-30 20:33",
   "items": 8,
   "sample": [
-   "New Zealand 307/5 & 356/10 v India 115/1 & 246/10 *",
+   "New Zealand 307/5 & 356/10 v India 246/10 & 115/1 *",
    "Rajasthan 108/2 * v Punjab 104/10",
    "Keralam 134/10 * v Vidarbha 179/8"
   ]
@@ -2488,17 +2495,11 @@
  },
  "all_posts": {
   "date": "2026-11-30",
-  "count": 39,
-  "last": 1796051554.8650465
+  "count": 40,
+  "last": 1796052811.1138647
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122122656597503839",
-    "sec": "public_news",
-    "cat": "fuel",
-    "t": 1795087293
-   },
    {
     "id": "1444130002106066_122122663629503839",
     "sec": "public_news",
@@ -4892,6 +4893,12 @@
     "sec": "public_news",
     "cat": "transport_trade",
     "t": 1796051559
+   },
+   {
+    "id": "1444130002106066_122125898445503839",
+    "sec": "cricket_news",
+    "cat": "cricket_news",
+    "t": 1796052816
    }
   ]
  },
@@ -8068,15 +8075,11 @@
  },
  "ai_usage": {
   "date": "2026-11-30",
-  "ok": 305,
-  "fail": 242,
-  "limit": 463
+  "ok": 317,
+  "fail": 252,
+  "limit": 483
  },
  "posted_heads": [
-  {
-   "h": "As flour prices climb, ECC raises wheat import ceiling to 2.5 million tonnes",
-   "t": 1795837917
-  },
   {
    "h": "Gold price in Pakistan for today, November 28, 2026",
    "t": 1795839722
@@ -8392,10 +8395,14 @@
   {
    "h": "Pakistan Railways Sets Deadline for Repairs of 5 Major Trains",
    "t": 1796051560
+  },
+  {
+   "h": "Babar Azam Shares Heartwarming Moment With Special Fan",
+   "t": 1796052816
   }
  ],
  "last_errors": {
-  "time": "2026-11-30 20:20",
+  "time": "2026-11-30 20:33",
   "steps": []
  },
  "roundup_am": "2026-11-30",
@@ -8498,12 +8505,12 @@
  },
  "article_diag": {
   "date": "2026-11-30",
-  "tried": 22,
-  "decoded": 22,
-  "text": 22,
+  "tried": 23,
+  "decoded": 23,
+  "text": 23,
   "story": 18
  },
- "ai_last_error": "20:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "20:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-30",
   "models": [
@@ -8517,13 +8524,13 @@
  },
  "img_diag": {
   "date": "2026-11-30",
-  "tried": 36,
+  "tried": 37,
   "gemini": 0,
   "pollinations": 19,
   "skip": 7,
-  "fail": 25,
-  "last_note": "passenger train on tracks",
-  "mismatch": 985,
+  "fail": 26,
+  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
+  "mismatch": 987,
   "unverified": 4
  },
  "gemini_img": {
@@ -8545,7 +8552,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-30",
-   "ok": 118,
+   "ok": 119,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8553,7 +8560,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-30",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8561,7 +8568,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-30",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8569,7 +8576,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8577,7 +8584,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8585,14 +8592,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8600,7 +8607,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-30",
-   "ok": 125,
+   "ok": 126,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8756,12 +8763,12 @@
   "date": "2026-11-30",
   "district": 3,
   "sindh": 20,
-  "pakistan": 14
+  "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
-  "found": 12,
-  "old": 11,
+  "posted": 2,
+  "found": 18,
+  "old": 17,
   "irrelevant": 1,
   "blocked": 0,
   "errors": []
@@ -8825,8 +8832,8 @@
  "sindh_stream": {
   "date": "2026-11-30",
   "count": 18,
-  "last": 1796049661.3145845,
-  "city_i": 18,
+  "last": 1796052672.998788,
+  "city_i": 22,
   "dry": 1796051464.802333
  },
  "gemini_day_dead": {
@@ -9386,6 +9393,14 @@
    "t": 1796051559,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "cdf2034fd5b095ae",
+   "h": "بابراعظم جي خاص مداح سان ملاقات",
+   "x": "قومي ڪرڪيٽر بابراعظم پنهنجي هڪ خاص مداح سان خوشگوار لمها گذاريا، جنهن جي تصوير سوشل ميڊيا تي وائرل ٿي رهي آهي.",
+   "t": 1796052816,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9409,13 +9424,6 @@
   "last": 1796034834.060481
  },
  "tg_debug": [
-  {
-   "t": "11-30 14:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "11-30 14:10",
    "ok": true,
@@ -9684,6 +9692,13 @@
   },
   {
    "t": "11-30 20:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-30 20:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13101,14 +13116,38 @@
     "ڏسمبر",
     "ڪرڻ"
    ]
+  },
+  {
+   "t": 1796052816,
+   "h": "بابراعظم جي خاص مداح سان ملاقات",
+   "b": "قومي ڪرڪيٽر بابراعظم پنهنجي هڪ خاص مداح سان خوشگوار لمها گذاريا، جنهن جي تصوير سوشل ميڊيا تي وائرل ٿي رهي آهي.",
+   "tt": [
+    "بابراعظم",
+    "خاص",
+    "مداح",
+    "ملاقات"
+   ],
+   "bt": [
+    "اهي",
+    "بابراعظم",
+    "تصوير",
+    "خاص",
+    "خوشگوار",
+    "رهي",
+    "سوشل",
+    "قومي",
+    "لمها",
+    "مداح",
+    "ملاقات",
+    "ميڊيا",
+    "وائرل",
+    "پنهنجي",
+    "ڪرڪيٽر",
+    "گذاريا،"
+   ]
   }
  ],
  "repeat_log": [
-  {
-   "t": "11-28 06:01",
-   "new": "پيٽرول اگهه ۾ مامولي گهٽتائي",
-   "old": "پيٽرول اگهه ۾ هڪ رپيو گهٽتائي"
-  },
   {
    "t": "11-28 06:02",
    "new": "اي سي سي ڪڻڪ جي درآمد ۾ واڌ ڪري ڇڏي",
@@ -13253,6 +13292,11 @@
    "t": "11-30 17:21",
    "new": "ڪراچي ۾ ايس ٽي پي ريلي تي پٿراءُ، ڪارڪن زخمي",
    "old": "ڪراچي جي لائينز ايريا ۾ ايس ٽي پي جي قافلي تي فائرنگ"
+  },
+  {
+   "t": "11-30 20:31",
+   "new": "وزيراعظم شهباز شريف ٽن ڏينهن جي دوري تي روس پهچي ويو",
+   "old": "وزيراعظم شهباز شريف جو اڄ کان روس جو دورو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13268,11 +13312,11 @@
  },
  "quality": {
   "date": "2026-11-30",
-  "editor_fixed": 30,
+  "editor_fixed": 31,
   "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
+  "repeat": 5
  }
 }
