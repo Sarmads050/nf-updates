@@ -1618,7 +1618,9 @@
   "8d59c1b717fcd6d9": 1796052683.350667,
   "2165b27b63c5288a": 1796059266.237684,
   "29964d61e23e9370": 1796059266.2376857,
-  "cd52efaee4c11706": 1796059266.2376883
+  "cd52efaee4c11706": 1796059266.2376883,
+  "6aec0f852529fe0b": 1796060468.2235894,
+  "cecc28d7e1920d67": 1796060468.2235925
  },
  "pending": {},
  "queue": [],
@@ -1794,20 +1796,8 @@
    "bc70af5858debc5c"
   ]
  },
- "last_post_id": "1444130002106066_122125919229503839",
+ "last_post_id": "1444130002106066_122125922427503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122125786881503839",
-   "title": "دهشتگردي خلاف قومي اتفاق راءِ لاءِ ڪوششون جاري رکڻ گهرجن: بلاول ڀٽو",
-   "t": 1796016807.0116436,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122125786881503839"
-  },
   {
    "id": "1444130002106066_122125791549503839",
    "title": "عوامي ڀلائي ۽ جمهوريت تي ڪا سوديبازي نه ٿيندي: صدر زرداري",
@@ -2125,6 +2115,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122125919229503839"
+  },
+  {
+   "id": "1444130002106066_122125922427503839",
+   "title": "سنڌ جو هاري: فصل پوکڻ کان اڳ ئي کيسي تي ڌاڙو",
+   "t": 1796060496.024414,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122125922427503839"
   }
  ],
  "share_sent": {
@@ -2455,7 +2457,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-11-30 22:31",
+  "time": "2026-11-30 22:41",
   "items": 8,
   "sample": [
    "New Zealand 356/10 & 307/5 v India 115/1 & 246/10 *",
@@ -2470,17 +2472,11 @@
  },
  "all_posts": {
   "date": "2026-11-30",
-  "count": 41,
-  "last": 1796059273.9692585
+  "count": 42,
+  "last": 1796060488.7574804
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122122676655503839",
-    "sec": "public_news",
-    "cat": "water",
-    "t": 1795092728
-   },
    {
     "id": "1444130002106066_122122683573503839",
     "sec": "sindh_stream",
@@ -4874,6 +4870,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1796059280
+   },
+   {
+    "id": "1444130002106066_122125922427503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796060496
    }
   ]
  },
@@ -8018,15 +8020,11 @@
  },
  "ai_usage": {
   "date": "2026-11-30",
-  "ok": 323,
-  "fail": 258,
-  "limit": 495
+  "ok": 328,
+  "fail": 262,
+  "limit": 503
  },
  "posted_heads": [
-  {
-   "h": "Farmer buying fertiliser to earn livelihood is a consumer: LHC",
-   "t": 1795841525
-  },
   {
    "h": "FBR revises federal excise powers and jurisdiction of IR officers in Karachi, Lahore and Islamabad",
    "t": 1795842219
@@ -8342,10 +8340,14 @@
   {
    "h": "ڄامشوري جي هوائن ۾ ڦهلجندڙ ڪوئلي جي رک ۽ ڦلهيار … اشفاق لغاري",
    "t": 1796059280
+  },
+  {
+   "h": "ڀاڻ جي هٿرادو کوٽ: فصل پوکڻ کان اڳ ئي هاريءَ جي کيسي تي ڌاڙو؟ … ڊاڪٽر الطاف سيال",
+   "t": 1796060496
   }
  ],
  "last_errors": {
-  "time": "2026-11-30 22:31",
+  "time": "2026-11-30 22:41",
   "steps": []
  },
  "roundup_am": "2026-11-30",
@@ -8453,7 +8455,7 @@
   "text": 23,
   "story": 18
  },
- "ai_last_error": "22:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "22:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-11-30",
   "models": [
@@ -8467,9 +8469,9 @@
  },
  "img_diag": {
   "date": "2026-11-30",
-  "tried": 38,
+  "tried": 39,
   "gemini": 0,
-  "pollinations": 19,
+  "pollinations": 20,
   "skip": 8,
   "fail": 26,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
@@ -8495,7 +8497,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-11-30",
-   "ok": 131,
+   "ok": 132,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8503,7 +8505,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-11-30",
-   "ok": 138,
+   "ok": 139,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8511,7 +8513,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-11-30",
-   "ok": 139,
+   "ok": 140,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8519,7 +8521,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 139,
+   "ok": 140,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8527,7 +8529,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 139,
+   "ok": 140,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8535,14 +8537,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-11-30",
-   "ok": 139,
+   "ok": 140,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-11-30",
-   "ok": 139,
+   "ok": 140,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8550,7 +8552,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-11-30",
-   "ok": 138,
+   "ok": 139,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8705,13 +8707,13 @@
  "region_posts": {
   "date": "2026-11-30",
   "district": 3,
-  "sindh": 21,
+  "sindh": 22,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
-  "found": 12,
-  "old": 12,
+  "posted": 2,
+  "found": 16,
+  "old": 16,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8774,9 +8776,9 @@
  },
  "sindh_stream": {
   "date": "2026-11-30",
-  "count": 19,
-  "last": 1796059264.2845833,
-  "city_i": 18,
+  "count": 20,
+  "last": 1796060465.4658313,
+  "city_i": 22,
   "dry": 1796058672.4511733
  },
  "gemini_day_dead": {
@@ -9344,6 +9346,14 @@
    "t": 1796059280,
    "s": true,
    "r": 0
+  },
+  {
+   "k": "161b1b7d66970f76",
+   "h": "سنڌ جو هاري: فصل پوکڻ کان اڳ ئي کيسي تي ڌاڙو",
+   "x": "سنڌ جو هاري اڃا ٻنيءَ ۾ ڪڻڪ جو ٻج به ناهي ڇٽيو ته خرچن جو بار سندس ڪلهن تي چڙهڻ شروع ٿي وڃي ٿو. ڪٿي ڀاڻ مهانگو، ڪٿي دڪانن تان غائب، ته ڪٿي مناسب اگهه تي ملڻ بدران وڌيڪ پئسا گهريا وڃن ٿا. هاري جڏهن زمين ۾ ٻج ڇٽي ٿو ته رڳو فصل جي اميد نٿو پوکي، پر پنهنجي ٻچن جي روزي، قرضن جي ادائيگي ۽ ايندڙ موسم جا خواب به زمين حوالي ڪري ٿو. زمين جي تياري، ٻج، پاڻي، ڊيزل ۽ مزدوريءَ جا خرچ اڳ ئي سندس کيسي تي ڳرا آهن، مٿان جيڪڏهن فصل لاءِ ضروري ڀاڻ به وقت تي نه ملي ته هو آخر ڇا ڪري؟ حيرت اها آهي ته جنهن ملڪ جي معيشت هارين جي محنت تي بيٺل آهي، اتي ئي هارين کي بنيادي شيون حاصل ڪرڻ لاءِ سخت تڪليفن کي منهن ڏيڻو پوي ٿو!",
+   "t": 1796060496,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9368,13 +9378,6 @@
   "last": 1796034834.060481
  },
  "tg_debug": [
-  {
-   "t": "11-30 16:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "11-30 16:20",
    "ok": true,
@@ -9643,6 +9646,13 @@
   },
   {
    "t": "11-30 22:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "11-30 22:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13095,6 +13105,54 @@
     "ڪوئلي",
     "ڪول"
    ]
+  },
+  {
+   "t": 1796060496,
+   "h": "سنڌ جو هاري: فصل پوکڻ کان اڳ ئي کيسي تي ڌاڙو",
+   "b": "سنڌ جو هاري اڃا ٻنيءَ ۾ ڪڻڪ جو ٻج به ناهي ڇٽيو ته خرچن جو بار سندس ڪلهن تي چڙهڻ شروع ٿي وڃي ٿو. ڪٿي ڀاڻ",
+   "tt": [
+    "سنڌ",
+    "فصل",
+    "هاري",
+    "پوڪڻ",
+    "ڌاڙو",
+    "ڪان",
+    "ڪيسي"
+   ],
+   "bt": [
+    "اڃا",
+    "اگهه",
+    "بار",
+    "بدران",
+    "تان",
+    "خرچن",
+    "دڪانن",
+    "سندس",
+    "سنڌ",
+    "شروع",
+    "غائب،",
+    "فصل",
+    "ملڻ",
+    "مناسب",
+    "مهانگو،",
+    "ناهي",
+    "هاري",
+    "وڃن",
+    "وڌيڪ",
+    "ٻنيء",
+    "پئسا",
+    "پوڪڻ",
+    "ڀاڻ",
+    "چڙهڻ",
+    "ڇٽيو",
+    "ڌاڙو",
+    "ڪان",
+    "ڪلهن",
+    "ڪيسي",
+    "ڪٿي",
+    "ڪڻڪ",
+    "گهريا"
+   ]
   }
  ],
  "repeat_log": [
@@ -13262,7 +13320,7 @@
  },
  "quality": {
   "date": "2026-11-30",
-  "editor_fixed": 32,
+  "editor_fixed": 33,
   "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
