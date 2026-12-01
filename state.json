@@ -2431,12 +2431,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-01 10:11",
+  "time": "2026-12-01 10:20",
   "items": 8,
   "sample": [
-   "New Zealand 356/10 & 307/5 v India 246/10 & 150/1 *",
-   "Lumbini Province Under-19s v Madhesh Province Under-19s 98/7 *",
-   "Bagmati Province Under-19s v Karnali Province Under-19s 152/6 *"
+   "New Zealand 307/5 & 356/10 v India 246/10 & 150/1 *",
+   "Lumbini Province Under-19s v Madhesh Province Under-19s 99/9 *",
+   "Bagmati Province Under-19s v Karnali Province Under-19s 162/8 *"
   ]
  },
  "agri_news": {
@@ -8297,7 +8297,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-01 10:11",
+  "time": "2026-12-01 10:20",
   "steps": []
  },
  "roundup_am": "2026-12-01",
@@ -8447,7 +8447,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-01",
-   "ok": 62,
+   "ok": 63,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8455,7 +8455,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-01",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8463,7 +8463,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-01",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8471,7 +8471,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8479,7 +8479,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8487,14 +8487,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8502,7 +8502,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-01",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8662,8 +8662,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 4,
-  "old": 4,
+  "found": 8,
+  "old": 8,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9354,13 +9354,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-01 03:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-01 04:00",
    "ok": true,
    "n": 0,
@@ -9628,6 +9621,13 @@
   },
   {
    "t": "12-01 10:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-01 10:20",
    "ok": true,
    "n": 0,
    "ids": [],
