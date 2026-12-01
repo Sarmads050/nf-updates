@@ -1,17 +1,5 @@
 {
  "seen": {
-  "f1ea290e4a44be27": 1795507480.6553693,
-  "0f150c9a715c7fef": 1795507480.6553712,
-  "868271b8b1cb8c26": 1795507480.6553726,
-  "bec583dee4137cb5": 1795507480.6553738,
-  "793efb6c31c90dea": 1795507480.6553748,
-  "91ff05098160833b": 1795507533.3044534,
-  "41a96929825bf1fb": 1795507533.304456,
-  "3c1828682ac2fdd3": 1795507533.3044577,
-  "7fb75e7c123dfc8a": 1795507533.3044589,
-  "482e07bb2e4356be": 1795507533.3044598,
-  "76f935310032f35c": 1795507533.3044608,
-  "0433a93656a99516": 1795507533.3044617,
   "90324d16d20bbd8a": 1795507973.2602172,
   "5a091179be5d9894": 1795508455.0352025,
   "817fd96f012852d4": 1795509060.1989522,
@@ -1614,7 +1602,10 @@
   "b69bd8b42b12ee7e": 1796110866.4215536,
   "2b0f608c49b910b3": 1796111467.1141634,
   "e2feb5621146986e": 1796111467.1141667,
-  "6a32ae65b4dc3d42": 1796111467.1141691
+  "6a32ae65b4dc3d42": 1796111467.1141691,
+  "d3896ed0fae0b7d4": 1796112755.1475875,
+  "7e1fa99a227271d8": 1796112755.1475894,
+  "7d57e6e8bc29b025": 1796112755.147591
  },
  "pending": {},
  "queue": [],
@@ -1632,7 +1623,7 @@
   "last_week": "",
   "last_check": "2026-12-01"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.6-flash",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1792,20 +1783,8 @@
    "b69bd8b42b12ee7e"
   ]
  },
- "last_post_id": "1444130002106066_122126061387503839",
+ "last_post_id": "1444130002106066_122126065581503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122125865073503839",
-   "title": "نون انتظامي يونٽن سان عام ماڻهوءَ کي فائدو ٿيندو: محمد اورنگزيب",
-   "t": 1796042592.1940796,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122125865073503839"
-  },
   {
    "id": "1444130002106066_122125871679503839",
    "title": "ملير گڏاپ مان اغوا ٿيل شخص جو لاش هٿ",
@@ -2109,6 +2088,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126061387503839"
+  },
+  {
+   "id": "1444130002106066_122126065581503839",
+   "title": "سنڌ هاءِ ڪورٽ پاران غيرقانوني اڏاوتن واريون درخواستون خارج، اسٽي آرڊر ختم",
+   "t": 1796113062.0505629,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126065581503839"
   }
  ],
  "share_sent": {
@@ -2439,12 +2430,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-01 13:01",
+  "time": "2026-12-01 13:17",
   "items": 8,
   "sample": [
    "New Zealand 307/5 & 356/10 v India 150/1 & 246/10 *",
    "Lumbini Province Under-19s 57/10 * v Madhesh Province Under-19s 101/10",
-   "Bagmati Province Under-19s 123/6 * v Karnali Province Under-19s 184/10"
+   "Bagmati Province Under-19s 138/6 * v Karnali Province Under-19s 184/10"
   ]
  },
  "agri_news": {
@@ -2454,17 +2445,11 @@
  },
  "all_posts": {
   "date": "2026-12-01",
-  "count": 21,
-  "last": 1796111483.3192167
+  "count": 22,
+  "last": 1796113056.837275
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122122884483503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795158693
-   },
    {
     "id": "1444130002106066_122122896225503839",
     "sec": "sindh_stream",
@@ -4858,6 +4843,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1796111499
+   },
+   {
+    "id": "1444130002106066_122126065581503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796113062
    }
   ]
  },
@@ -7978,15 +7969,11 @@
  },
  "ai_usage": {
   "date": "2026-12-01",
-  "ok": 176,
-  "fail": 151,
-  "limit": 302
+  "ok": 181,
+  "fail": 161,
+  "limit": 304
  },
  "posted_heads": [
-  {
-   "h": "What the State Bank's 5–7% Inflation Target Means, and Why Prices Keep Rising Even When It Is Met",
-   "t": 1795895553
-  },
   {
    "h": "سنڌ سدا هڪ رهڻي آ، آئون ميدان تي اينديس: وڏيري نازو ڌاريجو جو اعلان",
    "t": 1795899800
@@ -8302,10 +8289,14 @@
   {
    "h": "load shedding nawabshah disrupts telecom networks - NewzTodays",
    "t": 1796111499
+  },
+  {
+   "h": "غير قانوني اڏاوتن خلاف داخل اڪثر درخواستن تان عدالت جو اسٽي ختم",
+   "t": 1796113062
   }
  ],
  "last_errors": {
-  "time": "2026-12-01 13:01",
+  "time": "2026-12-01 13:17",
   "steps": []
  },
  "roundup_am": "2026-12-01",
@@ -8413,7 +8404,7 @@
   "text": 16,
   "story": 14
  },
- "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:17 gemini-flash-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-01",
   "models": [
@@ -8427,11 +8418,11 @@
  },
  "img_diag": {
   "date": "2026-12-01",
-  "tried": 20,
+  "tried": 21,
   "gemini": 0,
-  "pollinations": 15,
+  "pollinations": 16,
   "skip": 3,
-  "fail": 5,
+  "fail": 7,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 998,
   "unverified": 4
@@ -8455,7 +8446,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-01",
-   "ok": 79,
+   "ok": 80,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8463,7 +8454,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-01",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8471,7 +8462,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-01",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8479,7 +8470,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8487,7 +8478,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8495,14 +8486,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8510,7 +8501,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-01",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8665,13 +8656,13 @@
  "region_posts": {
   "date": "2026-12-01",
   "district": 0,
-  "sindh": 8,
+  "sindh": 9,
   "pakistan": 12
  },
  "report_acc": {
-  "posted": 0,
-  "found": 0,
-  "old": 0,
+  "posted": 1,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8735,19 +8726,16 @@
  },
  "sindh_stream": {
   "date": "2026-12-01",
-  "count": 6,
-  "last": 1796111460.04277,
-  "city_i": 8,
+  "count": 7,
+  "last": 1796112658.9515858,
+  "city_i": 12,
   "dry": 1796106064.3346167
  },
  "gemini_day_dead": {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "models": [
-   "gemini-3.7-flash",
-   "gemini-flash-latest",
    "gemini-3.8-flash",
-   "gemini-3.6-flash",
-   "gemini-3.5-flash"
+   "gemini-3.7-flash"
   ]
  },
  "tg_done": [
@@ -9361,6 +9349,14 @@
    "t": 1796111499,
    "s": true,
    "r": 7
+  },
+  {
+   "k": "4c2eee5948e8b7c8",
+   "h": "سنڌ هاءِ ڪورٽ پاران غيرقانوني اڏاوتن واريون درخواستون خارج، اسٽي آرڊر ختم",
+   "x": "سنڌ هاءِ ڪورٽ ڪراچي شهر ۾ غيرقانوني اڏاوتن بابت داخل اڪثر درخواستن تي جاري ڪيل اسٽي آرڊر ختم ڪري ڇڏيا آهن. عدالت غيرقانوني اڏاوتن خلاف داخل ڪيترين ئي درخواستن کي پيروي نه ڪرڻ سبب خارج ڪندي لاڳاپيل معاملن بابت اهم هدايتون پڻ جاري ڪيون. ٻڌڻي دوران جسٽس رياضت علي ريمارڪس ڏيندي چيو ته ڪيترن ئي ماڻهن ڊگهي عرصي کان اڏاوتن خلاف اسٽي آرڊر حاصل ڪري رکيا آهن، پر درخواستگذار ڪيسن جي پيروي نٿا ڪن.",
+   "t": 1796113062,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9379,13 +9375,6 @@
   "last": 1796034834.060481
  },
  "tg_debug": [
-  {
-   "t": "12-01 06:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-01 06:50",
    "ok": true,
@@ -9654,6 +9643,13 @@
   },
   {
    "t": "12-01 13:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-01 13:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13670,6 +13666,61 @@
     "ڪمزور",
     "ڪميونيڪيشن"
    ]
+  },
+  {
+   "t": 1796113062,
+   "h": "سنڌ هاءِ ڪورٽ پاران غيرقانوني اڏاوتن واريون درخواستون خارج، اسٽي آرڊر ختم",
+   "b": "سنڌ هاءِ ڪورٽ ڪراچي شهر ۾ غيرقانوني اڏاوتن بابت داخل اڪثر درخواستن تي جاري ڪيل اسٽي آرڊر ختم ڪري ڇڏيا آهن.",
+   "tt": [
+    "ارڊر",
+    "اسٽي",
+    "اڏاوتن",
+    "خارج،",
+    "ختم",
+    "درخواستون",
+    "سنڌ",
+    "غيرقانوني",
+    "هاء",
+    "واريون",
+    "پاران",
+    "ڪورٽ"
+   ],
+   "bt": [
+    "ارڊر",
+    "اسٽي",
+    "اهم",
+    "اهن",
+    "اڏاوتن",
+    "اڪثر",
+    "بابت",
+    "جاري",
+    "خارج",
+    "خارج،",
+    "ختم",
+    "خلاف",
+    "داخل",
+    "درخواستن",
+    "درخواستون",
+    "سبب",
+    "سنڌ",
+    "شهر",
+    "عدالت",
+    "غيرقانوني",
+    "لاڳاپيل",
+    "معاملن",
+    "هاء",
+    "هدايتون",
+    "واريون",
+    "پاران",
+    "پيروي",
+    "ڇڏيا",
+    "ڪراچي",
+    "ڪرڻ",
+    "ڪندي",
+    "ڪورٽ",
+    "ڪيترين",
+    "ڪيل"
+   ]
   }
  ],
  "repeat_log": [
@@ -13837,7 +13888,7 @@
  },
  "quality": {
   "date": "2026-12-01",
-  "editor_fixed": 16,
+  "editor_fixed": 17,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
