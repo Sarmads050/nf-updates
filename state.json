@@ -1,7 +1,5 @@
 {
  "seen": {
-  "b739471acac7c4b6": 1795495270.8995216,
-  "2dccef62ca8b41e6": 1795495279.4613044,
   "115f8316ed47ecaa": 1795495850.169416,
   "1705c7b337c82d6b": 1795496483.0446346,
   "6965e142f60be06e": 1795496483.0448115,
@@ -1608,7 +1606,9 @@
   "c4dac88c7625f7b7": 1796099485.6796193,
   "114d02b888252dca": 1796099485.6796212,
   "85e009793164047c": 1796099485.679623,
-  "2c6f630934e8f854": 1796099485.6797504
+  "2c6f630934e8f854": 1796099485.6797504,
+  "6fc677e0f7584679": 1796100668.4217827,
+  "eabf98e331869bae": 1796100668.421786
  },
  "pending": {},
  "queue": [],
@@ -1785,18 +1785,8 @@
    "ae82c76ca7ca3db0"
   ]
  },
- "last_post_id": "1444130002106066_122126034855503839",
+ "last_post_id": "1444130002106066_122126036799503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122125833021503839",
-   "title": "ڀريا شهر ۾ چانهه جي هوٽل جو سامان باهه ۾ سڙي رک",
-   "t": 1796031763.1015189,
-   "tags": [
-    "local",
-    "padidan"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122125833021503839"
-  },
   {
    "id": "1444130002106066_122125838829503839",
    "title": "هالا: هٿياربندن 8 لک ڦر ڪري ٻن ڄڻن کي زخمي ڪري ڇڏيو",
@@ -2099,6 +2089,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126034855503839"
+  },
+  {
+   "id": "1444130002106066_122126036799503839",
+   "title": "ملير ۾ نينگر سان مبينا زيادتي جو ڪيس داخل",
+   "t": 1796100684.7734225,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126036799503839"
   }
  ],
  "share_sent": {
@@ -2429,12 +2431,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-01 09:40",
+  "time": "2026-12-01 09:51",
   "items": 8,
   "sample": [
    "New Zealand 356/10 & 307/5 v India 246/10 & 150/1 *",
-   "Lumbini Province Under-19s v Madhesh Province Under-19s 66/5 *",
-   "Bagmati Province Under-19s v Karnali Province Under-19s 105/2 *"
+   "Lumbini Province Under-19s v Madhesh Province Under-19s 79/5 *",
+   "Bagmati Province Under-19s v Karnali Province Under-19s 121/2 *"
   ]
  },
  "agri_news": {
@@ -2444,17 +2446,11 @@
  },
  "all_posts": {
   "date": "2026-12-01",
-  "count": 13,
-  "last": 1796099615.693793
+  "count": 14,
+  "last": 1796100678.633913
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122122831539503839",
-    "sec": "public_news",
-    "cat": "budget_tax_imf",
-    "t": 1795141421
-   },
    {
     "id": "1444130002106066_122122846881503839",
     "sec": "public_news",
@@ -4848,6 +4844,12 @@
     "sec": "public_news",
     "cat": "transport_trade",
     "t": 1796099620
+   },
+   {
+    "id": "1444130002106066_122126036799503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796100684
    }
   ]
  },
@@ -7992,15 +7994,11 @@
  },
  "ai_usage": {
   "date": "2026-12-01",
-  "ok": 115,
-  "fail": 99,
-  "limit": 198
+  "ok": 119,
+  "fail": 103,
+  "limit": 206
  },
  "posted_heads": [
-  {
-   "h": "ڪراچي: موت جي ملبي مان 54 ڪلاڪن بعد زندگيءَ ڏانهن واپسي",
-   "t": 1795863696
-  },
   {
    "h": "Govt seeks flat Rs3.04 per unit fuel cost adjustment for Oct-Dec",
    "t": 1795865003
@@ -8316,10 +8314,14 @@
   {
    "h": "Faisalabad gets Direct Flights to Jeddah as Saudi low cost Airline Expands Pakistan Operations",
    "t": 1796099621
+  },
+  {
+   "h": "ملير: 11 ورهين جي نينگر سان مبينا زيادتي جو ڪيس داخل",
+   "t": 1796100685
   }
  ],
  "last_errors": {
-  "time": "2026-12-01 09:40",
+  "time": "2026-12-01 09:51",
   "steps": []
  },
  "roundup_am": "2026-12-01",
@@ -8427,7 +8429,7 @@
   "text": 13,
   "story": 11
  },
- "ai_last_error": "09:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-01",
   "models": [
@@ -8441,10 +8443,10 @@
  },
  "img_diag": {
   "date": "2026-12-01",
-  "tried": 12,
+  "tried": 13,
   "gemini": 0,
   "pollinations": 9,
-  "skip": 1,
+  "skip": 2,
   "fail": 3,
   "last_note": "airplane on airport tarmac",
   "mismatch": 995,
@@ -8469,7 +8471,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-01",
-   "ok": 58,
+   "ok": 59,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8477,7 +8479,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-01",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8485,7 +8487,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-01",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8493,7 +8495,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8501,7 +8503,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8509,14 +8511,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8524,7 +8526,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-01",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8679,13 +8681,13 @@
  "region_posts": {
   "date": "2026-12-01",
   "district": 0,
-  "sindh": 2,
+  "sindh": 3,
   "pakistan": 10
  },
  "report_acc": {
-  "posted": 1,
-  "found": 16,
-  "old": 16,
+  "posted": 2,
+  "found": 20,
+  "old": 20,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8749,9 +8751,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-01",
-  "count": 1,
-  "last": 1796068879.124233,
-  "city_i": 16,
+  "count": 2,
+  "last": 1796100666.2139626,
+  "city_i": 20,
   "dry": 1796099472.5603356
  },
  "gemini_day_dead": {
@@ -9359,6 +9361,14 @@
    "t": 1796099620,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "6519e74f95794785",
+   "h": "ملير ۾ نينگر سان مبينا زيادتي جو ڪيس داخل",
+   "x": "ملير جي سکن ٿاڻي تي 11 ورهين جي نينگر سان مبينا زيادتي ۽ وڊيو ٺاهڻ واري الزام هيٺ هڪ سڃاتل ۽ هڪ اڻڄاتل جوابدار خلاف ڪيس داخل ڪيو ويو آهي. ايف آءِ آر نينگر جي والد جي مدعيت ۾ داخل ڪئي وئي، جنهن موجب 26 نومبر 2026 تي منجهند 3 وڳي جوابدار شاهه لطيف ٽائون جي مصالحه چوڪ کان نينگر کي رڪشي ۾ ويهاري پورٽ قاسم انڊسٽريل ايريا وٺي ويو، جتي مبينا طور ساڻس زيادتي ڪري وڊيو ٺاهي وئي. فريادي موجب جوابدار واقعي بعد نينگر کي واپس ڇڏي ويا. پوليس ڪيس داخل ڪري جاچ شروع ڪري ڏني آهي.",
+   "t": 1796100684,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9375,13 +9385,6 @@
   "last": 1796034834.060481
  },
  "tg_debug": [
-  {
-   "t": "12-01 03:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-01 03:20",
    "ok": true,
@@ -9654,48 +9657,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-01 09:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-01",
  "recent_posts": [
-  {
-   "t": 1795926990,
-   "h": "صبح جون خبرون | آچر، 29 نومبر 2026",
-   "b": "1️⃣ ڪپهه جو بحران پاڪستان ۾ ڪپهه جي پوک کي سخت چئلينجز کي منهن ڏيڻو پئجي رهيو آهي. 2️⃣ ڪراچيءَ ۾ سنڌ جو جلسو",
-   "tt": [
-    "#29",
-    "اچر،",
-    "خبرون",
-    "صبح",
-    "نومبر"
-   ],
-   "bt": [
-    "#29",
-    "امان",
-    "اهي",
-    "اچر،",
-    "بحران",
-    "جلسو",
-    "خبرون",
-    "رهيو",
-    "رٿيل",
-    "سخت",
-    "سنڌ",
-    "صبح",
-    "عنوان",
-    "منهن",
-    "منهنجي",
-    "نومبر",
-    "وحدت",
-    "پئجي",
-    "پاڪستان",
-    "پوڪ",
-    "چئلينجز",
-    "ڏيڻو",
-    "ڪراچيء",
-    "ڪپهه"
-   ]
-  },
   {
    "t": 1795928006,
    "h": "نومبر ۾ مهانگائي 9 کان 10 سيڪڙو رهڻ جو امڪان",
@@ -13661,6 +13633,40 @@
     "ڪان",
     "گهٽ"
    ]
+  },
+  {
+   "t": 1796100684,
+   "h": "ملير ۾ نينگر سان مبينا زيادتي جو ڪيس داخل",
+   "b": "ملير جي سکن ٿاڻي تي 11 ورهين جي نينگر سان مبينا زيادتي ۽ وڊيو ٺاهڻ واري الزام هيٺ هڪ سڃاتل ۽ هڪ اڻڄاتل",
+   "tt": [
+    "داخل",
+    "زيادتي",
+    "مبينا",
+    "ملير",
+    "نينگر",
+    "ڪيس"
+   ],
+   "bt": [
+    "#11",
+    "الزام",
+    "اهي",
+    "اڻڄاتل",
+    "جوابدار",
+    "خلاف",
+    "داخل",
+    "زيادتي",
+    "سڃاتل",
+    "سڪن",
+    "مبينا",
+    "ملير",
+    "نينگر",
+    "هيٺ",
+    "ورهين",
+    "وڊيو",
+    "ٺاهڻ",
+    "ٿاڻي",
+    "ڪيس"
+   ]
   }
  ],
  "repeat_log": [
@@ -13828,7 +13834,7 @@
  },
  "quality": {
   "date": "2026-12-01",
-  "editor_fixed": 8,
+  "editor_fixed": 9,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
