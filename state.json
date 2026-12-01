@@ -1,7 +1,5 @@
 {
  "seen": {
-  "faa3d6f909700975": 1795529545.1286092,
-  "befdba16d02ff0e9": 1795529545.1286128,
   "dee9dcf97c29018d": 1795530053.2918825,
   "f1b91c7170b71a73": 1795531034.1005733,
   "70f859be057a1faa": 1795531034.1005752,
@@ -1598,7 +1596,9 @@
   "dd58b9c82739136e": 1796131268.4697847,
   "e6f3a7bb4f68f64b": 1796131268.469787,
   "4ee46cb67b6b8967": 1796131268.4697893,
-  "00275ff8d62dda59": 1796134280.140172
+  "00275ff8d62dda59": 1796134280.140172,
+  "01c9f38e297b2755": 1796134853.4173696,
+  "12e2e5532ce30fb5": 1796134873.7969134
  },
  "pending": {},
  "queue": [],
@@ -2426,12 +2426,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-01 19:11",
+  "time": "2026-12-01 19:21",
   "items": 8,
   "sample": [
    "Lumbini Province Under-19s 57/10 * v Madhesh Province Under-19s 101/10",
    "Bagmati Province Under-19s 158/10 * v Karnali Province Under-19s 184/10",
-   "South Africa A 282/6 v England Lions 180/6 *"
+   "South Africa A 282/6 v England Lions 220/6 *"
   ]
  },
  "agri_news": {
@@ -7989,9 +7989,9 @@
  },
  "ai_usage": {
   "date": "2026-12-01",
-  "ok": 283,
-  "fail": 224,
-  "limit": 431
+  "ok": 286,
+  "fail": 226,
+  "limit": 435
  },
  "posted_heads": [
   {
@@ -8316,7 +8316,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-01 19:11",
+  "time": "2026-12-01 19:21",
   "steps": []
  },
  "roundup_am": "2026-12-01",
@@ -8424,7 +8424,7 @@
   "text": 20,
   "story": 18
  },
- "ai_last_error": "19:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "19:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-01",
   "models": [
@@ -8466,7 +8466,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-01",
-   "ok": 116,
+   "ok": 117,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8474,7 +8474,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-01",
-   "ok": 117,
+   "ok": 118,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8482,7 +8482,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-01",
-   "ok": 117,
+   "ok": 118,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8490,7 +8490,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 117,
+   "ok": 118,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8498,7 +8498,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 117,
+   "ok": 118,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8506,14 +8506,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 117,
+   "ok": 118,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 117,
+   "ok": 118,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8521,7 +8521,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-01",
-   "ok": 117,
+   "ok": 118,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8681,9 +8681,9 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 5,
-  "old": 5,
-  "irrelevant": 0,
+  "found": 11,
+  "old": 10,
+  "irrelevant": 1,
   "blocked": 0,
   "errors": []
  },
@@ -8747,8 +8747,8 @@
  "sindh_stream": {
   "date": "2026-12-01",
   "count": 14,
-  "last": 1796131266.462655,
-  "city_i": 12,
+  "last": 1796134871.8967047,
+  "city_i": 16,
   "dry": 1796134262.5188859
  },
  "gemini_day_dead": {
@@ -9419,13 +9419,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-01 12:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-01 12:50",
    "ok": true,
    "n": 0,
@@ -9693,6 +9686,13 @@
   },
   {
    "t": "12-01 19:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-01 19:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13836,11 +13836,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-28 12:31",
-   "new": "ايم ڪيو ايم سڀاڻي وارو جلسو ۽ ريلي ملتوي",
-   "old": "سنڌ حڪومت جو ايم ڪيو ايم کي ريلي جي اجازت کان انڪار"
-  },
-  {
    "t": "11-28 15:37",
    "new": "اھڙو معاشي بحران اڳ ناھي ڏٺو: بلاول ڀٽو",
    "old": "ڏکڻ پنجاب کي الڳ صوبو بڻائڻ جي حمايت ڪريون ٿا: بلاول ڀٽو"
@@ -13984,6 +13979,11 @@
    "t": "12-01 19:11",
    "new": "سنڌ | محکمہ موسمیات کی دسمبر میں بارشوں کی پیشگوئی",
    "old": "ملڪ ۾ برساتن جو نئون سلسلو داخل، سنڌ ۾ برسات جو امڪان"
+  },
+  {
+   "t": "12-01 19:21",
+   "new": "مسلم ليگ (ن) نون صوبن جي حامي آهي: خواجا آصف",
+   "old": "پاڪستان ۾ ڪڻڪ ۽ اٽي جا اگھه"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14004,7 +14004,7 @@
   "kawish_rejected": 5,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
+  "repeat": 8
  },
  "_dup": true
 }
