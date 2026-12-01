@@ -1597,7 +1597,10 @@
   "f4579e516b275fb7": 1796141473.006416,
   "935dbd61018eb9b1": 1796141473.0064197,
   "e1c04e4c7f071d5a": 1796146279.8539317,
-  "0ed25852201a8444": 1796148086.4157019
+  "0ed25852201a8444": 1796148086.4157019,
+  "d486f353c32867ce": 1796149864.2694402,
+  "8646e1763a138636": 1796149875.2404773,
+  "81481cae21a10444": 1796149875.2404807
  },
  "pending": {},
  "queue": [],
@@ -2442,12 +2445,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-01 23:21",
+  "time": "2026-12-01 23:31",
   "items": 7,
   "sample": [
-   "Lumbini Province Under-19s 57/10 v Madhesh Province Under-19s 101/10",
-   "Bagmati Province Under-19s 158/10 v Karnali Province Under-19s 184/10",
-   "South Africa A 282/6 v England Lions 283/9 *"
+   "South Africa A 282/6 v England Lions 283/9 *",
+   "South Africa 249/4 * v Bangladesh 245/10",
+   "India Women Under-19s 207/5 v England Women Under-19s 131/10"
   ]
  },
  "agri_news": {
@@ -7973,9 +7976,9 @@
  },
  "ai_usage": {
   "date": "2026-12-01",
-  "ok": 334,
-  "fail": 264,
-  "limit": 511
+  "ok": 336,
+  "fail": 266,
+  "limit": 515
  },
  "posted_heads": [
   {
@@ -8300,7 +8303,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-01 23:21",
+  "time": "2026-12-01 23:31",
   "steps": []
  },
  "roundup_am": "2026-12-01",
@@ -8408,7 +8411,7 @@
   "text": 22,
   "story": 20
  },
- "ai_last_error": "23:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "23:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-01",
   "models": [
@@ -8450,7 +8453,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-01",
-   "ok": 141,
+   "ok": 142,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8458,7 +8461,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8466,7 +8469,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8474,7 +8477,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8482,7 +8485,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8490,14 +8493,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8505,7 +8508,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8665,8 +8668,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 8,
-  "old": 8,
+  "found": 12,
+  "old": 12,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8731,8 +8734,8 @@
  "sindh_stream": {
   "date": "2026-12-01",
   "count": 21,
-  "last": 1796148084.3807356,
-  "city_i": 10,
+  "last": 1796149873.5184088,
+  "city_i": 14,
   "dry": 1796147463.9065497
  },
  "gemini_day_dead": {
@@ -9429,13 +9432,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-01 16:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-01 17:00",
    "ok": true,
    "n": 0,
@@ -9703,6 +9699,13 @@
   },
   {
    "t": "12-01 23:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-01 23:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13943,11 +13946,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-28 15:37",
-   "new": "اھڙو معاشي بحران اڳ ناھي ڏٺو: بلاول ڀٽو",
-   "old": "ڏکڻ پنجاب کي الڳ صوبو بڻائڻ جي حمايت ڪريون ٿا: بلاول ڀٽو"
-  },
-  {
    "t": "11-28 15:51",
    "new": "مهانگائي ۽ اٽي جي اگهن ۾ واڌ جاري",
    "old": "ملڪ ۾ اٽي جي اگهن ۾ واڌ، حيدرآباد سڀ کان مهانگو"
@@ -14091,6 +14089,11 @@
    "t": "12-01 19:21",
    "new": "مسلم ليگ (ن) نون صوبن جي حامي آهي: خواجا آصف",
    "old": "پاڪستان ۾ ڪڻڪ ۽ اٽي جا اگھه"
+  },
+  {
+   "t": "12-01 23:31",
+   "new": "سمنڊ اندر وڇايل تارن جي مرمت، پاڪستان ۾ انٽرنيٽ متاثر ٿيڻ جو خدشو",
+   "old": "پاڪستان ۾ انٽرنيٽ بند يا سست؟"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14111,6 +14114,7 @@
   "kawish_rejected": 5,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
- }
+  "repeat": 9
+ },
+ "_dup": true
 }
