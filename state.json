@@ -1,6 +1,5 @@
 {
  "seen": {
-  "365759a8b7db32f9": 1795515653.8831093,
   "32e12e500e2b420c": 1795516287.6510181,
   "552860d7c8d60b76": 1795517473.5031407,
   "90d191a9e0ecb566": 1795518670.7213836,
@@ -2427,10 +2426,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-01 15:21",
+  "time": "2026-12-01 15:31",
   "items": 8,
   "sample": [
-   "New Zealand 307/5 & 356/10 v India 246/10 & 150/1 *",
+   "New Zealand 307/5 & 356/10 v India 150/1 & 246/10 *",
    "Lumbini Province Under-19s 57/10 * v Madhesh Province Under-19s 101/10",
    "Bagmati Province Under-19s 158/10 * v Karnali Province Under-19s 184/10"
   ]
@@ -8301,7 +8300,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-01 15:21",
+  "time": "2026-12-01 15:31",
   "steps": []
  },
  "roundup_am": "2026-12-01",
@@ -8451,7 +8450,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-01",
-   "ok": 93,
+   "ok": 94,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8459,7 +8458,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-01",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8467,7 +8466,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-01",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8475,7 +8474,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8483,7 +8482,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8491,14 +8490,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8506,7 +8505,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-01",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8666,8 +8665,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 10,
-  "old": 10,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8733,8 +8732,8 @@
   "date": "2026-12-01",
   "count": 9,
   "last": 1796119280.5693285,
-  "city_i": 22,
-  "dry": 1796120460.9086456
+  "city_i": 4,
+  "dry": 1796121072.5007293
  },
  "gemini_day_dead": {
   "day": "2026-12-01",
@@ -9382,7 +9381,8 @@
    "09:30",
    "11:00",
    "12:30",
-   "14:00"
+   "14:00",
+   "15:30"
   ]
  },
  "kawish_queue": [],
@@ -9392,13 +9392,6 @@
   "last": 1796034834.060481
  },
  "tg_debug": [
-  {
-   "t": "12-01 09:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-01 09:10",
    "ok": true,
@@ -9667,6 +9660,13 @@
   },
   {
    "t": "12-01 15:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-01 15:30",
    "ok": true,
    "n": 0,
    "ids": [],
