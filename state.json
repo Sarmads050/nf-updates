@@ -1601,7 +1601,9 @@
   "e515a284ef4442ea": 1796090471.3757071,
   "a67175355590ef39": 1796091672.0414715,
   "f2f0d77c4ca747fc": 1796092262.0762155,
-  "6fb259c327cec6c3": 1796092262.0762491
+  "6fb259c327cec6c3": 1796092262.0762491,
+  "ae82c76ca7ca3db0": 1796095288.4020631,
+  "9f3d9b250101eaf0": 1796095298.4038243
  },
  "pending": {},
  "queue": [],
@@ -1683,7 +1685,7 @@
  "sindh_single": {
   "date": "2026-12-01",
   "count": 0,
-  "last": 1796053884.2794912,
+  "last": 1796095286.7320635,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1784,7 +1786,8 @@
    "1486216257b08adf",
    "9a7a0ce8b9d1ab53",
    "6b54f85020b77c85",
-   "bc70af5858debc5c"
+   "bc70af5858debc5c",
+   "ae82c76ca7ca3db0"
   ]
  },
  "last_post_id": "1444130002106066_122126018217503839",
@@ -2433,10 +2436,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-01 08:10",
+  "time": "2026-12-01 08:21",
   "items": 8,
   "sample": [
-   "New Zealand 356/10 & 307/5 v India 246/10 & 150/1 *",
+   "New Zealand 307/5 & 356/10 v India 246/10 & 150/1 *",
    "Lumbini Province Under-19s v Madhesh Province Under-19s",
    "Bagmati Province Under-19s v Karnali Province Under-19s"
   ]
@@ -7996,9 +7999,9 @@
  },
  "ai_usage": {
   "date": "2026-12-01",
-  "ok": 89,
-  "fail": 76,
-  "limit": 152
+  "ok": 91,
+  "fail": 78,
+  "limit": 156
  },
  "posted_heads": [
   {
@@ -8323,7 +8326,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-01 08:10",
+  "time": "2026-12-01 08:21",
   "steps": []
  },
  "roundup_am": "2026-12-01",
@@ -8431,7 +8434,7 @@
   "text": 10,
   "story": 9
  },
- "ai_last_error": "08:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-01",
   "models": [
@@ -8473,7 +8476,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-01",
-   "ok": 49,
+   "ok": 50,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8481,7 +8484,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8489,7 +8492,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8497,7 +8500,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8505,7 +8508,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8513,14 +8516,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8528,7 +8531,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8688,8 +8691,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 4,
-  "old": 4,
+  "found": 8,
+  "old": 8,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8755,8 +8758,8 @@
   "date": "2026-12-01",
   "count": 1,
   "last": 1796068879.124233,
-  "city_i": 10,
-  "dry": 1796093469.2839286
+  "city_i": 14,
+  "dry": 1796095265.1102505
  },
  "gemini_day_dead": {
   "day": "2026-11-30",
@@ -9379,13 +9382,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-01 01:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-01 01:50",
    "ok": true,
    "n": 0,
@@ -9653,6 +9649,13 @@
   },
   {
    "t": "12-01 08:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-01 08:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13677,11 +13680,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-28 06:31",
-   "new": "پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي",
-   "old": "پيٽرول اگهه ۾ هڪ رپيو گهٽتائي"
-  },
-  {
    "t": "11-28 06:51",
    "new": "پاڪستان جي پاڻي ۽ زراعت لاءِ ڊالر منظور",
    "old": "پاڪستان ۾ پاڻي ۽ زراعت جي ترقي لاءِ قرض منظور"
@@ -13825,6 +13823,11 @@
    "t": "12-01 06:31",
    "new": "ملڪ ۾ اڻبաٺ مهانگائي، ڪڻڪ ۽ اٽو مهانگو",
    "old": "پاڪستان ۾ ڪڻڪ ۽ اٽي جا اگھه"
+  },
+  {
+   "t": "12-01 08:21",
+   "new": "سنڌ | پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي جو اعلان",
+   "old": "پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽاتائي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13845,6 +13848,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
