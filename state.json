@@ -1,13 +1,5 @@
 {
  "seen": {
-  "eb75d064fd9bad54": 1795520549.876759,
-  "c014c81847c9f8c8": 1795520549.8767624,
-  "985db5fb623f7273": 1795520599.2747757,
-  "01ec48c80bfbaf09": 1795520599.2747786,
-  "42340774af4a92ba": 1795520599.2747803,
-  "6e026330fb6814b9": 1795520599.2747812,
-  "c1b05d0ad5bc8b5c": 1795520599.2747822,
-  "524cd13c650f97c9": 1795520599.2749326,
   "49350f4f09e593c9": 1795521673.8720524,
   "79f35d70e4432aa0": 1795521673.8723638,
   "b2860783b5605103": 1795522290.47287,
@@ -2436,12 +2428,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-01 16:41",
+  "time": "2026-12-01 16:50",
   "items": 7,
   "sample": [
    "Lumbini Province Under-19s 57/10 * v Madhesh Province Under-19s 101/10",
    "Bagmati Province Under-19s 158/10 * v Karnali Province Under-19s 184/10",
-   "South Africa A 282/6 * v England Lions"
+   "South Africa A 282/6 v England Lions 9/1 *"
   ]
  },
  "agri_news": {
@@ -8326,7 +8318,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-01 16:41",
+  "time": "2026-12-01 16:50",
   "steps": []
  },
  "roundup_am": "2026-12-01",
@@ -8476,7 +8468,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-01",
-   "ok": 101,
+   "ok": 102,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8484,7 +8476,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-01",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8492,7 +8484,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-01",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8500,7 +8492,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8508,7 +8500,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8516,14 +8508,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-01",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-01",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8531,7 +8523,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-01",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8691,8 +8683,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 20,
-  "old": 20,
+  "found": 25,
+  "old": 25,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9435,13 +9427,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-01 10:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-01 10:20",
    "ok": true,
    "n": 0,
@@ -9709,6 +9694,13 @@
   },
   {
    "t": "12-01 16:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-01 16:50",
    "ok": true,
    "n": 0,
    "ids": [],
