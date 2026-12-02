@@ -1,9 +1,5 @@
 {
  "seen": {
-  "80c19c81502ebd2c": 1795648272.69766,
-  "6833b03a37fd580b": 1795648272.6976619,
-  "860c904b5ba9d34a": 1795648272.697663,
-  "bfad08dbc5c9c5e8": 1795648272.697793,
   "72ab60e87a856e9b": 1795651278.6631672,
   "9ee243388ade540f": 1795651288.1204147,
   "d7e57ff5f6731637": 1795651288.1204169,
@@ -1605,7 +1601,10 @@
   "ccd4707620cdbb86": 1796253079.3273678,
   "a41f6b4a81470947": 1796253079.3273702,
   "23a1ba0b8f183bcb": 1796253079.3273711,
-  "b1884da001988c23": 1796253079.3275511
+  "b1884da001988c23": 1796253079.3275511,
+  "7e8c17413242bec6": 1796253673.459671,
+  "dabaebd8c13663c2": 1796253677.896394,
+  "d008f00470e42a3b": 1796253699.491508
  },
  "pending": {},
  "queue": [],
@@ -2449,7 +2448,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-03 04:11",
+  "time": "2026-12-03 04:21",
   "items": 20,
   "sample": [
    "New South Wales v Western Australia",
@@ -7900,9 +7899,9 @@
  },
  "ai_usage": {
   "date": "2026-12-03",
-  "ok": 54,
-  "fail": 48,
-  "limit": 96
+  "ok": 60,
+  "fail": 54,
+  "limit": 108
  },
  "posted_heads": [
   {
@@ -8227,7 +8226,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-03 04:11",
+  "time": "2026-12-03 04:21",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8330,12 +8329,12 @@
  },
  "article_diag": {
   "date": "2026-12-03",
-  "tried": 8,
-  "decoded": 8,
-  "text": 8,
+  "tried": 9,
+  "decoded": 9,
+  "text": 9,
   "story": 7
  },
- "ai_last_error": "04:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "04:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-03",
   "models": [
@@ -8377,7 +8376,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-03",
-   "ok": 25,
+   "ok": 26,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8385,7 +8384,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-03",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8393,7 +8392,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-03",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8401,7 +8400,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8409,7 +8408,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8417,14 +8416,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 22,
+   "ok": 23,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8432,7 +8431,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-03",
-   "ok": 20,
+   "ok": 21,
    "fail": 6,
    "items": 15,
    "fail_streak": 0,
@@ -8710,8 +8709,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8779,8 +8778,8 @@
   "date": "2026-12-03",
   "count": 1,
   "last": 1796238090.639773,
-  "city_i": 12,
-  "dry": 1796253065.1789837
+  "city_i": 16,
+  "dry": 1796253664.2859812
  },
  "gemini_day_dead": {
   "day": "2026-12-02",
@@ -9481,13 +9480,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-02 21:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-02 22:00",
    "ok": true,
    "n": 0,
@@ -9755,6 +9747,13 @@
   },
   {
    "t": "12-03 04:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-03 04:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14486,11 +14485,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-30 17:21",
-   "new": "ڪراچي ۾ ايس ٽي پي ريلي تي پٿراءُ، ڪارڪن زخمي",
-   "old": "ڪراچي جي لائينز ايريا ۾ ايس ٽي پي جي قافلي تي فائرنگ"
-  },
-  {
    "t": "11-30 20:31",
    "new": "وزيراعظم شهباز شريف ٽن ڏينهن جي دوري تي روس پهچي ويو",
    "old": "وزيراعظم شهباز شريف جو اڄ کان روس جو دورو"
@@ -14634,6 +14628,11 @@
    "t": "12-03 01:11",
    "new": "پنجاب ۾ ڪڻڪ جو اگهه ڪنٽرول ڪرڻ لاءِ امدادي قدم",
    "old": "پنجاب ۾ ڪڻڪ جو اگهه گھٽائڻ لاءِ سپلائي وڌائي وئي"
+  },
+  {
+   "t": "12-03 04:21",
+   "new": "پيٽرول اگهه ۾ واڌ",
+   "old": "ڊيزل جي قيمت ۾ هڪ رپيو گهٽتائي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14654,6 +14653,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
