@@ -1,25 +1,5 @@
 {
  "seen": {
-  "9b23efd7fd44860a": 1795633283.0340533,
-  "507bbcee315d0859": 1795633283.0340548,
-  "dbb2a6eaff9af9cc": 1795633283.0340555,
-  "6e851b59d33dce1d": 1795633283.0340557,
-  "60f7808e565f7fcc": 1795633283.0340562,
-  "a7f965ba858e8f19": 1795633283.0340562,
-  "ecdefd66471db5ed": 1795633283.0340567,
-  "21f342d5debda37c": 1795633283.034057,
-  "44e3a1dd6d6619d8": 1795633283.0340571,
-  "7ec8663832353435": 1795633283.0342004,
-  "410022841cc2dba4": 1795633339.757171,
-  "02eb9fc18eea3f61": 1795633339.7571716,
-  "2db2c543988472a9": 1795633339.757172,
-  "72cf4f9d47e95fd5": 1795633339.7571726,
-  "daf20801279468f2": 1795633339.7571728,
-  "c0fff9a48bcedb30": 1795633339.7571733,
-  "c26b1d390ff464d3": 1795633339.7571733,
-  "0c608e05859139a4": 1795633339.7571738,
-  "4048f5b2cd17ea93": 1795633339.7571743,
-  "d817b423d48c3a85": 1795633339.757302,
   "53f573d479c162fb": 1795633869.172907,
   "165dc4025c0acf0c": 1795636251.8213947,
   "8876cd7e9e099df0": 1795637478.1543145,
@@ -2453,11 +2433,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-03 00:03",
+  "time": "2026-12-03 00:11",
   "items": 21,
   "sample": [
    "Abu Dhabi Knight Riders 139/4 * v Desert Vipers 138/8",
-   "Dubai Capitals 141/10 v MI Emirates 125/4 *",
+   "Dubai Capitals 141/10 v MI Emirates 139/4 *",
    "New South Wales v Western Australia"
   ]
  },
@@ -8223,7 +8203,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-03 00:03",
+  "time": "2026-12-03 00:11",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8373,7 +8353,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-03",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8361,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-03",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8369,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-03",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8377,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8385,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8413,14 +8393,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8428,7 +8408,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-03",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8706,8 +8686,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9485,13 +9465,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-02 17:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-02 17:50",
    "ok": true,
    "n": 0,
@@ -9763,6 +9736,13 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-03 00:10",
+   "ok": false,
+   "n": 0,
+   "ids": [],
+   "err": "{}"
   }
  ],
  "recent_seeded": "2026-12-03",
