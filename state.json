@@ -1,7 +1,5 @@
 {
  "seen": {
-  "0062af739398a44d": 1795580465.3792756,
-  "ecac33828f8145c8": 1795580481.1571198,
   "1263900356223053": 1795581083.8020418,
   "99195fe127f89480": 1795582274.5397146,
   "6aba0fe26593175f": 1795582274.539718,
@@ -1615,7 +1613,9 @@
   "7c8b19d8060a1a0f": 1796184100.547451,
   "5a02250293ff4e60": 1796184666.968092,
   "72c6299383d874fe": 1796184666.968094,
-  "249b01aef5e74d74": 1796184666.968283
+  "249b01aef5e74d74": 1796184666.968283,
+  "a2d0387be45e8a6a": 1796185862.0295012,
+  "82b17a40cfce3251": 1796185881.1632328
  },
  "pending": {},
  "queue": [],
@@ -2456,11 +2456,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-02 09:21",
+  "time": "2026-12-02 09:31",
   "items": 9,
   "sample": [
-   "Koshi Province Under-19s v Lumbini Province Under-19s 48/1 *",
-   "Gandaki Province Under-19s v Karnali Province Under-19s 18/2 *",
+   "Koshi Province Under-19s v Lumbini Province Under-19s 59/3 *",
+   "Gandaki Province Under-19s v Karnali Province Under-19s 27/3 *",
    "Baroda v Keralam"
   ]
  },
@@ -7939,9 +7939,9 @@
  },
  "ai_usage": {
   "date": "2026-12-02",
-  "ok": 119,
-  "fail": 102,
-  "limit": 204
+  "ok": 120,
+  "fail": 103,
+  "limit": 206
  },
  "posted_heads": [
   {
@@ -8266,7 +8266,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-02 09:21",
+  "time": "2026-12-02 09:31",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8374,7 +8374,7 @@
   "text": 14,
   "story": 9
  },
- "ai_last_error": "09:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-02",
   "models": [
@@ -8416,7 +8416,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8424,7 +8424,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-02",
-   "ok": 57,
+   "ok": 58,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8432,7 +8432,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8440,7 +8440,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8448,7 +8448,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8456,14 +8456,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8471,7 +8471,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8631,8 +8631,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 8,
-  "old": 8,
+  "found": 12,
+  "old": 11,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8698,8 +8698,8 @@
  "sindh_stream": {
   "date": "2026-12-02",
   "count": 1,
-  "last": 1796154675.3248038,
-  "city_i": 8,
+  "last": 1796185877.2289355,
+  "city_i": 12,
   "dry": 1796184662.8605523
  },
  "gemini_day_dead": {
@@ -9408,7 +9408,8 @@
  "reels": {
   "date": "2026-12-02",
   "done": [
-   "08:00"
+   "08:00",
+   "09:30"
   ]
  },
  "kawish_queue": [],
@@ -9418,13 +9419,6 @@
   "last": 1796034834.060481
  },
  "tg_debug": [
-  {
-   "t": "12-02 03:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-02 03:10",
    "ok": true,
@@ -9693,6 +9687,13 @@
   },
   {
    "t": "12-02 09:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-02 09:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14403,11 +14404,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-29 01:51",
-   "new": "پيٽي طرفان سمنڊ اندر ڪيبل مرمت، انٽرنيٽ بحال",
-   "old": "پاڪستان ۾ انٽرنيٽ جون سهولتون بحال"
-  },
-  {
    "t": "11-29 04:41",
    "new": "پاڪستان پاران ڪڻڪ جي درآمدي حد وڌائي وئي",
    "old": "ڪڻڪ جي امپورٽ جي حد مقرر"
@@ -14551,6 +14547,11 @@
    "t": "12-02 07:41",
    "new": "آءِ ايم ايف ۽ صنعتڪارن ۾ ٽيرف تي اختلاف",
    "old": "آءِ ايم ايف ۽ صنعتڪارن ۾ ٽيرف تي اختلاف"
+  },
+  {
+   "t": "12-02 09:31",
+   "new": "آبنائي هرمز ۾ حملن سبب تيل جي اگھن ۾ واڌ",
+   "old": "نوشهروفيروز جو اڄ | 02-12-2026"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14571,6 +14572,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
- }
+  "repeat": 6
+ },
+ "_dup": true
 }
