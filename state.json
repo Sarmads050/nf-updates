@@ -1,8 +1,5 @@
 {
  "seen": {
-  "f79366ec54135bc6": 1795613591.9858575,
-  "627d7b5fa5788e40": 1795613591.9858603,
-  "7043a757b9faddc8": 1795613591.9858632,
   "d20c597f8169e64e": 1795614676.3181684,
   "26791942b42f7daa": 1795614676.3181722,
   "2804044d49c98235": 1795615952.524052,
@@ -1605,7 +1602,9 @@
   "d4c631d6418c93f0": 1796215871.5204446,
   "8995d05e52d180de": 1796215871.5204473,
   "bc18635cbedfc0a4": 1796217075.763947,
-  "44f1a7959202c776": 1796217650.729246
+  "44f1a7959202c776": 1796217650.729246,
+  "b9782daa455e139d": 1796218873.2049384,
+  "7924e28a131c3600": 1796218873.2049415
  },
  "pending": {},
  "queue": [],
@@ -1785,17 +1784,8 @@
    "00275ff8d62dda59"
   ]
  },
- "last_post_id": "1444130002106066_122126369535503839",
+ "last_post_id": "1444130002106066_122126371323503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122126213367503839",
-   "title": "ملڪ ۾ بجلي جي ٽيرف ۽ صنعتي پاليسين تي عالمي مالياتي فنڊ يعني آءِ ايم ايف ۽ صنعتڪارن وچ ۾",
-   "t": 1796161429.952625,
-   "tags": [
-    "general"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122126213367503839"
-  },
   {
    "id": "1444130002106066_122126220363503839",
    "title": "پنجاب جي هارين کي صلاح ڏني وئي آهي ته اهي 10 ڊسمبر تائين ڪڻڪ جي پوکائي جو ڪم مڪمل ڪن",
@@ -2110,6 +2100,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126369535503839"
+  },
+  {
+   "id": "1444130002106066_122126371323503839",
+   "title": "ڪراچي تي پنجاب وانگر خرچ ڪيو وڃي ته فرق ختم ٿي وڃي: مرتضيٰ وهاب",
+   "t": 1796218912.7137988,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126371323503839"
   }
  ],
  "share_sent": {
@@ -2440,8 +2442,8 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-02 18:31",
-  "items": 11,
+  "time": "2026-12-02 18:41",
+  "items": 12,
   "sample": [
    "Koshi Province Under-19s 64/10 * v Lumbini Province Under-19s 264/10",
    "Gandaki Province Under-19s 180/6 * v Karnali Province Under-19s 179/10",
@@ -2455,17 +2457,11 @@
  },
  "all_posts": {
   "date": "2026-12-02",
-  "count": 35,
-  "last": 1796218280.7950864
+  "count": 36,
+  "last": 1796218905.0878558
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122123257041503839",
-    "sec": "kawish",
-    "cat": "sindh",
-    "t": 1795258896
-   },
    {
     "id": "1444130002106066_122123261469503839",
     "sec": "kawish",
@@ -4859,6 +4855,12 @@
     "sec": "kawish",
     "cat": "sindh",
     "t": 1796218287
+   },
+   {
+    "id": "1444130002106066_122126371323503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796218912
    }
   ]
  },
@@ -7867,19 +7869,11 @@
  },
  "ai_usage": {
   "date": "2026-12-02",
-  "ok": 309,
-  "fail": 246,
-  "limit": 467
+  "ok": 315,
+  "fail": 250,
+  "limit": 476
  },
  "posted_heads": [
-  {
-   "h": "Khanewal’s Noor Bano wins Punjab cattle show milk competition with 37.22kg daily yield",
-   "t": 1796038979
-  },
-  {
-   "h": "Shaheed Benazirabad Range Police win 30 medals at Sindh Police Games - UrduPoint",
-   "t": 1796040134
-  },
   {
    "h": "نون انتظامي يونٽن سان عام ماڻهوءَ کي فائدو ٿيندو: محمد اورنگزيب",
    "t": 1796042592
@@ -8195,10 +8189,14 @@
   {
    "h": "آمريڪا جو ايران تي حملن جوڳي خبرداري",
    "t": 1796218288
+  },
+  {
+   "h": "وفاق پنجاب جيترو خرچ ڪراچي تي ڪري ته ويڇا ئي ختم ٿي وڃن: مرتضيٰ وهاب",
+   "t": 1796218913
   }
  ],
  "last_errors": {
-  "time": "2026-12-02 18:31",
+  "time": "2026-12-02 18:41",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8301,12 +8299,12 @@
  },
  "article_diag": {
   "date": "2026-12-02",
-  "tried": 24,
-  "decoded": 24,
-  "text": 24,
-  "story": 19
+  "tried": 25,
+  "decoded": 25,
+  "text": 25,
+  "story": 20
  },
- "ai_last_error": "18:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "18:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-02",
   "models": [
@@ -8320,9 +8318,9 @@
  },
  "img_diag": {
   "date": "2026-12-02",
-  "tried": 33,
+  "tried": 34,
   "gemini": 0,
-  "pollinations": 20,
+  "pollinations": 21,
   "skip": 6,
   "fail": 6,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
@@ -8348,7 +8346,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-02",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8356,7 +8354,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-02",
-   "ok": 112,
+   "ok": 113,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8364,7 +8362,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-02",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8372,7 +8370,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8380,7 +8378,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8388,14 +8386,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8403,7 +8401,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-02",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8676,13 +8674,13 @@
  "region_posts": {
   "date": "2026-12-02",
   "district": 1,
-  "sindh": 19,
+  "sindh": 20,
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 2,
-  "found": 17,
-  "old": 16,
+  "posted": 3,
+  "found": 23,
+  "old": 22,
   "irrelevant": 1,
   "blocked": 0,
   "errors": []
@@ -8747,9 +8745,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-02",
-  "count": 12,
-  "last": 1796217072.0309157,
-  "city_i": 20,
+  "count": 13,
+  "last": 1796218864.8220198,
+  "city_i": 24,
   "dry": 1796214678.7284133
  },
  "gemini_day_dead": {
@@ -9453,6 +9451,14 @@
    "t": 1796218287,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "b96f33c1f20fc406",
+   "h": "ڪراچي تي پنجاب وانگر خرچ ڪيو وڃي ته فرق ختم ٿي وڃي: مرتضيٰ وهاب",
+   "x": "ڪراچي ۾ ميئر ڪراچي مرتضيٰ وهاب بيان ڏيندي چيو آهي ته لاهور کان اڳتي به دنيا آهي ۽ وفاق جيڪڏهن پنجاب جيترو خرچ ڪراچي تي ڪري ته سمورا ويڇا ئي ختم ٿي وڃن. هن وڌيڪ چيو ته ڦوهارا چوڪ تي پاڪستان جو جهنڊو لڳل ئي نه هو ۽ هن پنهنجي سڄي زندگي اتي پاڪستان جو جهنڊو ڪڏهن به نه ڏٺو آهي. بيان: ڪراچي جو ميئر مرتضيٰ وهاب",
+   "t": 1796218912,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9514,13 +9520,6 @@
   "last": 1796218287.7561812
  },
  "tg_debug": [
-  {
-   "t": "12-02 12:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-02 12:10",
    "ok": true,
@@ -9789,6 +9788,13 @@
   },
   {
    "t": "12-02 18:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-02 18:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14164,6 +14170,57 @@
     "ڪرڻ",
     "گهرجي"
    ]
+  },
+  {
+   "t": 1796218912,
+   "h": "ڪراچي تي پنجاب وانگر خرچ ڪيو وڃي ته فرق ختم ٿي وڃي: مرتضيٰ وهاب",
+   "b": "ڪراچي ۾ ميئر ڪراچي مرتضيٰ وهاب بيان ڏيندي چيو آهي ته لاهور کان اڳتي به دنيا آهي ۽ وفاق جيڪڏهن پنجاب جيترو خرچ",
+   "tt": [
+    "ختم",
+    "خرچ",
+    "فرق",
+    "مرتضي",
+    "وانگر",
+    "وهاب",
+    "پنجاب",
+    "ڪراچي"
+   ],
+   "bt": [
+    "اتي",
+    "اهي",
+    "اڳتي",
+    "بيان",
+    "جهنڊو",
+    "جيترو",
+    "جيڪڏهن",
+    "ختم",
+    "خرچ",
+    "دنيا",
+    "زندگي",
+    "سمورا",
+    "سڄي",
+    "فرق",
+    "لاهور",
+    "لڳل",
+    "مرتضي",
+    "ميئر",
+    "وانگر",
+    "وفاق",
+    "وهاب",
+    "ويڇا",
+    "وڃن",
+    "وڌيڪ",
+    "پاڪستان",
+    "پنجاب",
+    "پنهنجي",
+    "چوڪ",
+    "ڏيندي",
+    "ڏٺو",
+    "ڦوهارا",
+    "ڪان",
+    "ڪراچي",
+    "ڪڏهن"
+   ]
   }
  ],
  "repeat_log": [
@@ -14331,7 +14388,7 @@
  },
  "quality": {
   "date": "2026-12-02",
-  "editor_fixed": 29,
+  "editor_fixed": 30,
   "editor_rejected": 1,
   "kawish_rejected": 1,
   "kawish_crosschecked": 1,
