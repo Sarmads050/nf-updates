@@ -1611,7 +1611,9 @@
   "02c846b0542ff2d2": 1796206287.4298286,
   "369adfe29fba9ddd": 1796206287.4298294,
   "752b34c0c8fabb83": 1796206287.4298296,
-  "a2213595893751a7": 1796206287.4300027
+  "a2213595893751a7": 1796206287.4300027,
+  "01fe007b7f59e219": 1796207500.6035385,
+  "c51a3660b4926400": 1796207500.603541
  },
  "pending": {},
  "queue": [],
@@ -1791,20 +1793,8 @@
    "00275ff8d62dda59"
   ]
  },
- "last_post_id": "1444130002106066_122126329305503839",
+ "last_post_id": "1444130002106066_122126332719503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122126141265503839",
-   "title": "وزيراعظم شهباز شريف جي روسي صدر ولاديمير پيوٽن سان ملاقات",
-   "t": 1796137902.129363,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122126141265503839"
-  },
   {
    "id": "1444130002106066_122126143803503839",
    "title": "شهيد بينظيرآباد ض ضلعي ۾ سستا اٽا اسٽال قائم",
@@ -2115,6 +2105,18 @@
     "cricket"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126329305503839"
+  },
+  {
+   "id": "1444130002106066_122126332719503839",
+   "title": "سنڌ ۾ صاف پاڻي ۽ نيڪال لاءِ 15 ڪروڙ ڊالر منظور",
+   "t": 1796207628.4540007,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126332719503839"
   }
  ],
  "share_sent": {
@@ -2445,7 +2447,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-02 15:21",
+  "time": "2026-12-02 15:33",
   "items": 9,
   "sample": [
    "Koshi Province Under-19s 64/10 * v Lumbini Province Under-19s 264/10",
@@ -2460,17 +2462,11 @@
  },
  "all_posts": {
   "date": "2026-12-02",
-  "count": 25,
-  "last": 1796206432.3679621
+  "count": 26,
+  "last": 1796207623.5194697
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122123190585503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795246937
-   },
    {
     "id": "1444130002106066_122123196213503839",
     "sec": "sindh_stream",
@@ -4864,6 +4860,12 @@
     "sec": "cricket_news",
     "cat": "cricket_news",
     "t": 1796206435
+   },
+   {
+    "id": "1444130002106066_122126332719503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796207628
    }
   ]
  },
@@ -7888,15 +7890,11 @@
  },
  "ai_usage": {
   "date": "2026-12-02",
-  "ok": 227,
-  "fail": 204,
-  "limit": 383
+  "ok": 234,
+  "fail": 208,
+  "limit": 391
  },
  "posted_heads": [
-  {
-   "h": "Winter knocks at Karachi’s door, but heat refuses to leave",
-   "t": 1796029428
-  },
   {
    "h": "Pakistan Kissan Ittehad President Says Farmers Face Economic Crisis",
    "t": 1796030548
@@ -8212,10 +8210,14 @@
   {
    "h": "Shadab Khan Hits Back at Nepotism Allegations",
    "t": 1796206436
+  },
+  {
+   "h": "سنڌ ۾ صاف پاڻي ۽ نيڪال جي سھولتن لاءِ 15 ڪروڙ ڊالرن جي قرض جي منظوري",
+   "t": 1796207628
   }
  ],
  "last_errors": {
-  "time": "2026-12-02 15:21",
+  "time": "2026-12-02 15:33",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8323,7 +8325,7 @@
   "text": 23,
   "story": 18
  },
- "ai_last_error": "15:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-02",
   "models": [
@@ -8337,13 +8339,13 @@
  },
  "img_diag": {
   "date": "2026-12-02",
-  "tried": 24,
+  "tried": 25,
   "gemini": 0,
   "pollinations": 16,
   "skip": 3,
   "fail": 3,
-  "last_note": "cricket gear and equipment",
-  "mismatch": 1022,
+  "last_note": "clean water pipe and tap",
+  "mismatch": 1025,
   "unverified": 4
  },
  "gemini_img": {
@@ -8365,7 +8367,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-02",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8375,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-02",
-   "ok": 93,
+   "ok": 94,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8383,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-02",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8391,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8399,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,14 +8407,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8422,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-02",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8549,8 +8551,8 @@
    "30-11-2026",
    "01-12-2026"
   ],
-  "last_try": 1796205680.0860057,
-  "last_try_note": "15:01 abhi nahi mila",
+  "last_try": 1796207481.5822098,
+  "last_try_note": "15:31 abhi nahi mila",
   "paper": {
    "date": "01-12-2026",
    "read": [
@@ -8575,13 +8577,13 @@
  "region_posts": {
   "date": "2026-12-02",
   "district": 0,
-  "sindh": 10,
+  "sindh": 11,
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 1,
-  "found": 10,
-  "old": 10,
+  "posted": 2,
+  "found": 14,
+  "old": 14,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8646,9 +8648,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-02",
-  "count": 9,
-  "last": 1796202661.5296805,
-  "city_i": 14,
+  "count": 10,
+  "last": 1796207498.6780868,
+  "city_i": 18,
   "dry": 1796206267.8067074
  },
  "gemini_day_dead": {
@@ -9336,6 +9338,14 @@
    "t": 1796206435,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "a19b94c87b78a2f7",
+   "h": "سنڌ ۾ صاف پاڻي ۽ نيڪال لاءِ 15 ڪروڙ ڊالر منظور",
+   "x": "اسلام آباد (مانيٽرنگ ڊيسڪ) ايشيائي ترقياتي بئنڪ سنڌ ۾ صاف پاڻي ۽ نيڪال جي سهولتن کي بهتر بڻائڻ لاءِ 15 ڪروڙ ڊالرن جي رعايتي قرض جي منظوري ڏئي ڇڏي، جنهن سان سنڌ جي 10 پٺتي پيل ٻهراڙي وارن ضلعن جا لڳ ڀڳ 15 لک ماڻهو فائدو حاصل ڪندا. اسٽار واش ون منصوبي تحت ٻهراڙي وارن علائقن ۾ پيئڻ جي صاف پاڻي، صفائي ۽ صحت جي تحفظ بابت سهولتون بهتر بڻايون وينديون. منصوبي ۾ بنيادي ڍانچي جي بهتري سان گڏ عوام ۾ صفائي ۽ صحت بابت شعور اجاگر ڪرڻ تي پڻ ڌيان ڏنو ويندو.",
+   "t": 1796207628,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9345,7 +9355,8 @@
    "09:30",
    "11:00",
    "12:30",
-   "14:00"
+   "14:00",
+   "15:30"
   ]
  },
  "kawish_queue": [],
@@ -9355,13 +9366,6 @@
   "last": 1796034834.060481
  },
  "tg_debug": [
-  {
-   "t": "12-02 08:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-02 09:00",
    "ok": true,
@@ -9630,6 +9634,13 @@
   },
   {
    "t": "12-02 15:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-02 15:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14030,6 +14041,57 @@
     "ڪارڪردگي",
     "گهليو"
    ]
+  },
+  {
+   "t": 1796207628,
+   "h": "سنڌ ۾ صاف پاڻي ۽ نيڪال لاءِ 15 ڪروڙ ڊالر منظور",
+   "b": "اسلام آباد (مانيٽرنگ ڊيسڪ) ايشيائي ترقياتي بئنڪ سنڌ ۾ صاف پاڻي ۽ نيڪال جي سهولتن کي بهتر بڻائڻ لاءِ 15 ڪروڙ",
+   "tt": [
+    "#15",
+    "سنڌ",
+    "صاف",
+    "منظور",
+    "نيڪال",
+    "پاڻي",
+    "ڊالر",
+    "ڪروڙ"
+   ],
+   "bt": [
+    "#10",
+    "#15",
+    "اباد",
+    "اسلام",
+    "ايشيائي",
+    "بئنڪ",
+    "بهتر",
+    "بڻائڻ",
+    "ترقياتي",
+    "حاصل",
+    "رعايتي",
+    "سنڌ",
+    "سهولتن",
+    "صاف",
+    "ضلعن",
+    "فائدو",
+    "قرض",
+    "مانيٽرنگ",
+    "ماڻهو",
+    "منظور",
+    "منظوري",
+    "نيڪال",
+    "وارن",
+    "ٻهراڙي",
+    "پاڻي",
+    "پيل",
+    "پٺتي",
+    "ڇڏي،",
+    "ڊالر",
+    "ڊالرن",
+    "ڊيسڪ",
+    "ڏئي",
+    "ڪروڙ",
+    "ڪندا"
+   ]
   }
  ],
  "repeat_log": [
@@ -14197,7 +14259,7 @@
  },
  "quality": {
   "date": "2026-12-02",
-  "editor_fixed": 20,
+  "editor_fixed": 21,
   "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
