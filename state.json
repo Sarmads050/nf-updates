@@ -1,8 +1,5 @@
 {
  "seen": {
-  "e8ce3f163d1397c0": 1795605085.0746794,
-  "14f16b9447388be7": 1795605085.0746808,
-  "8ea1ab9c3fd37644": 1795605085.0746834,
   "43657d98f16b1cf7": 1795606866.7400875,
   "607be6668dad1c6d": 1795606866.7400916,
   "ef52083579e2826c": 1795607463.5277107,
@@ -1611,7 +1608,8 @@
   "c51a3660b4926400": 1796207500.603541,
   "e9f97e74fe122592": 1796208650.5796058,
   "617cc1ba442ee5f4": 1796209317.3029964,
-  "9d8e50f948ea1f92": 1796209317.3029993
+  "9d8e50f948ea1f92": 1796209317.3029993,
+  "ba14825a768873c9": 1796210489.6481676
  },
  "pending": {},
  "queue": [],
@@ -2443,7 +2441,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-02 16:11",
+  "time": "2026-12-02 16:21",
   "items": 9,
   "sample": [
    "Koshi Province Under-19s 64/10 * v Lumbini Province Under-19s 264/10",
@@ -7886,9 +7884,9 @@
  },
  "ai_usage": {
   "date": "2026-12-02",
-  "ok": 245,
-  "fail": 216,
-  "limit": 407
+  "ok": 248,
+  "fail": 219,
+  "limit": 413
  },
  "posted_heads": [
   {
@@ -8213,7 +8211,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-02 16:11",
+  "time": "2026-12-02 16:21",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8321,7 +8319,7 @@
   "text": 24,
   "story": 19
  },
- "ai_last_error": "16:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-02",
   "models": [
@@ -8363,7 +8361,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-02",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8371,7 +8369,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-02",
-   "ok": 98,
+   "ok": 99,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8379,7 +8377,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-02",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8387,7 +8385,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8395,7 +8393,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8403,14 +8401,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8418,7 +8416,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-02",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8578,8 +8576,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 5,
-  "old": 5,
+  "found": 11,
+  "old": 11,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8645,8 +8643,8 @@
  "sindh_stream": {
   "date": "2026-12-02",
   "count": 11,
-  "last": 1796209306.2488477,
-  "city_i": 22,
+  "last": 1796210485.285569,
+  "city_i": 4,
   "dry": 1796206267.8067074
  },
  "gemini_day_dead": {
@@ -9363,13 +9361,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-02 09:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-02 09:50",
    "ok": true,
    "n": 0,
@@ -9637,6 +9628,13 @@
   },
   {
    "t": "12-02 16:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-02 16:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14041,11 +14039,6 @@
  ],
  "repeat_log": [
   {
-   "t": "11-29 11:11",
-   "new": "ڊسمبر ۾ بجلي مهانگي ٿيڻ جو امڪان",
-   "old": "بجلي جي اگهن ۾ واڌ جو امڪان"
-  },
-  {
    "t": "11-29 14:21",
    "new": "پيٽروليم شين جي قيمتن بابت اهم خبر",
    "old": "پيٽروليم شين جي قيمتن ۾ گهٽتائي"
@@ -14189,6 +14182,11 @@
    "t": "12-02 15:11",
    "new": "آءِ ايم ايف ٽريف پاليسي تي واپاري اڳواڻن جا سوال",
    "old": "آءِ ايم ايف ۽ صنعتڪارن ۾ ٽيرف تي اختلاف"
+  },
+  {
+   "t": "12-02 16:21",
+   "new": "سنڌ جي وزيراعليٰ پاران عمارت ڪرڻ جي واقعي تي معاوضي جو اعلان",
+   "old": "صبح جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14209,6 +14207,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 11
- }
+  "repeat": 12
+ },
+ "_dup": true
 }
