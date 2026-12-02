@@ -1,6 +1,5 @@
 {
  "seen": {
-  "53f573d479c162fb": 1795633869.172907,
   "165dc4025c0acf0c": 1795636251.8213947,
   "8876cd7e9e099df0": 1795637478.1543145,
   "9242a39f382da1f9": 1795637478.1543171,
@@ -2433,11 +2432,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-03 00:11",
+  "time": "2026-12-03 00:21",
   "items": 21,
   "sample": [
    "Abu Dhabi Knight Riders 139/4 * v Desert Vipers 138/8",
-   "Dubai Capitals 141/10 v MI Emirates 139/4 *",
+   "Dubai Capitals 141/10 v MI Emirates 144/4 *",
    "New South Wales v Western Australia"
   ]
  },
@@ -8203,7 +8202,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-03 00:11",
+  "time": "2026-12-03 00:21",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8353,7 +8352,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-03",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8361,7 +8360,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-03",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8369,7 +8368,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-03",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8377,7 +8376,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8385,7 +8384,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8393,7 +8392,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
@@ -8401,14 +8400,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-03",
    "ok": 2,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
-   "last_status": 502
+   "fail_streak": 1,
+   "last_status": 0
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-03",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8686,8 +8685,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9465,13 +9464,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-02 17:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-02 18:00",
    "ok": true,
    "n": 0,
@@ -9743,6 +9735,13 @@
    "n": 0,
    "ids": [],
    "err": "{}"
+  },
+  {
+   "t": "12-03 00:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-03",
