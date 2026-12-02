@@ -1616,7 +1616,11 @@
   "1c9e5e8bff2431bb": 1796221376.930032,
   "86fcae94d5df5c04": 1796221376.930036,
   "11ea1cff9f4ff248": 1796221376.9300373,
-  "571b4bae9b431edd": 1796221376.9302645
+  "571b4bae9b431edd": 1796221376.9302645,
+  "ad6ef79dc58ad958": 1796222480.4957173,
+  "d2b46244318bdbb5": 1796222480.4957192,
+  "9af0843363499c26": 1796222480.49572,
+  "728658a9195bcd91": 1796222480.4957218
  },
  "pending": {},
  "queue": [],
@@ -1796,18 +1800,8 @@
    "00275ff8d62dda59"
   ]
  },
- "last_post_id": "1444130002106066_122126379009503839",
+ "last_post_id": "1444130002106066_122126382129503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122126240625503839",
-   "title": "سنڌ زراعت يونيورسٽي ٽنڊوجام ۾ مختلف شعبن سان لاڳاپيل چار اسالرز جي پي ايڇ ڊي جي سندن",
-   "t": 1796173459.4292514,
-   "tags": [
-    "agri",
-    "general"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122126240625503839"
-  },
   {
    "id": "1444130002106066_122126252871503839",
    "title": "حڪومت ڊيزل جي قميت ۾ هڪ رپيو في لٽر گهٽتائي ڪري ڇڏي آهي جڏهن ته پيٽرول جو اگهه برقرار",
@@ -2126,6 +2120,18 @@
     "cricket"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126379009503839"
+  },
+  {
+   "id": "1444130002106066_122126382129503839",
+   "title": "نوابشاهه ۾ ميڊيڪل ويٽ اسڪرپ ڊيلرن کي SEPA پاران وارننگ",
+   "t": 1796222512.1446855,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126382129503839"
   }
  ],
  "share_sent": {
@@ -2456,7 +2462,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-02 19:31",
+  "time": "2026-12-02 19:41",
   "items": 12,
   "sample": [
    "Koshi Province Under-19s 64/10 * v Lumbini Province Under-19s 264/10",
@@ -2471,17 +2477,11 @@
  },
  "all_posts": {
   "date": "2026-12-02",
-  "count": 38,
-  "last": 1796221475.8287592
+  "count": 39,
+  "last": 1796222505.076077
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122123270391503839",
-    "sec": "kawish",
-    "cat": "sindh",
-    "t": 1795262484
-   },
    {
     "id": "1444130002106066_122123272269503839",
     "sec": "sindh_stream",
@@ -4875,6 +4875,12 @@
     "sec": "cricket_news",
     "cat": "cricket_news",
     "t": 1796221481
+   },
+   {
+    "id": "1444130002106066_122126382129503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796222512
    }
   ]
  },
@@ -7883,15 +7889,11 @@
  },
  "ai_usage": {
   "date": "2026-12-02",
-  "ok": 325,
-  "fail": 272,
-  "limit": 499
+  "ok": 330,
+  "fail": 276,
+  "limit": 508
  },
  "posted_heads": [
-  {
-   "h": "OGDCL Announces 340 Fully-Funded Scholarships for Students Across Pakistan",
-   "t": 1796046132
-  },
   {
    "h": "Dry Weather Expected Across Most of Sindh, PMD Says",
    "t": 1796047328
@@ -8207,10 +8209,14 @@
   {
    "h": "PAKW vs SCOW, 25th Match, Super Six (B1 v A2), ICC Women's Emerging Nations Trophy, 2026 - Match Info",
    "t": 1796221482
+  },
+  {
+   "h": "SEPA Warns Nawabshah Scrap Dealers Over Medical Waste - UrduPoint",
+   "t": 1796222512
   }
  ],
  "last_errors": {
-  "time": "2026-12-02 19:31",
+  "time": "2026-12-02 19:41",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8313,12 +8319,12 @@
  },
  "article_diag": {
   "date": "2026-12-02",
-  "tried": 27,
-  "decoded": 27,
-  "text": 27,
-  "story": 22
+  "tried": 28,
+  "decoded": 28,
+  "text": 28,
+  "story": 23
  },
- "ai_last_error": "19:24 gemini-3.1-flash-lite 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "19:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-02",
   "models": [
@@ -8332,10 +8338,10 @@
  },
  "img_diag": {
   "date": "2026-12-02",
-  "tried": 36,
+  "tried": 37,
   "gemini": 0,
   "pollinations": 21,
-  "skip": 8,
+  "skip": 9,
   "fail": 6,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1025,
@@ -8360,7 +8366,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-02",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8368,7 +8374,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-02",
-   "ok": 118,
+   "ok": 119,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8377,14 +8383,14 @@
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-02",
    "ok": 115,
-   "fail": 4,
+   "fail": 5,
    "items": 10,
-   "fail_streak": 4,
+   "fail_streak": 5,
    "last_status": 404
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8392,7 +8398,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8400,14 +8406,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-02",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-02",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8415,7 +8421,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-02",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8426,7 +8432,7 @@
   "last": "2026-11-27",
   "idx": 6
  },
- "ai_last_model": "google/gemma-4-31b-it:free",
+ "ai_last_model": "google/gemma-4-26b-a4b-it:free",
  "probe": {
   "date": "2026-10-18",
   "targets": [
@@ -8688,13 +8694,13 @@
  "region_posts": {
   "date": "2026-12-02",
   "district": 1,
-  "sindh": 21,
+  "sindh": 22,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
-  "found": 12,
-  "old": 12,
+  "posted": 2,
+  "found": 16,
+  "old": 16,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8759,9 +8765,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-02",
-  "count": 13,
-  "last": 1796220662.3544984,
-  "city_i": 6,
+  "count": 14,
+  "last": 1796222468.9194133,
+  "city_i": 10,
   "dry": 1796220665.0972407
  },
  "gemini_day_dead": {
@@ -9465,6 +9471,14 @@
    "t": 1796221481,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "d2ef6b753c6ac263",
+   "h": "نوابشاهه ۾ طبي فضلو رکڻ تي ڪباڙين کي سيپا پاران وارنينگ",
+   "x": "سنڌ انوائرنمينٽل پروٽيڪشن ايجنسي (سيپا) شهيد بينظيرآباد نوابشاهه ۾ طبي فضلي جي غلط گڏ ڪرڻ ۽ رکڻ جو سخت نوٽيس ورتو آهي. هي قدم سنڌ حڪومت جي ماحوليات، موسمياتي تبديلي ۽ ساحلي ترقي جي صلاحڪار جي خاص هدايتن تي کنيو ويو. مهم دوران سيپا جي علائقائي انچارج ڊاڪٽر گل امير سمبل نوابشاهه ۾ حليم احمد ۽ فراز احمد جي ڪباڙ جي دڪانن جو معائنو ڪيو، جتي طبي فضلو مليو. موقعي تي سيپا جي علائقائي انچارج ٻنهي دڪاندارن کي سختي سان هدايت ڪئي ته هو مستقبل ۾ ڪنهن به قسم جو طبي فضلو گڏ نه ڪن، ذخيرو نه ڪن، خريد يا وڪرو نه ڪن. هن خبردار ڪيو ته مستقبل ۾ اهڙي خلاف ورزي ڪرڻ تي سنڌ ماحولياتي تحفظ ايڪٽ 2014 جي لاڳاپيل شقن تحت سخت قانوني ڪاروائي ڪئي ويندي. ڊاڪٽر گل امير سمبل زور ڏنو ته طبي فضلي کي مقرر ڪيل ماحولياتي ضابطن ۽ معيارن مطابق محفوظ طريقي سان گڏ ڪيو وڃي، سنڀاليو وڃي ۽ نيڪال ڪيو وڃي، ڇاڪاڻ ته ان جي غلط سنڀال ۽ نيڪال انساني صحت ۽ ماحول لاءِ سخت خطرا پيدا ڪري سگهي ٿي. هن چيو ته سنڌ انوائرنمينٽل پروٽيڪشن ايجنسي ماحول جي حفاظت، خطرناڪ فضلي جي ڪري ٿيندڙ آلودگي کي روڪڻ ۽ ماحولياتي قانونن جي خلاف ورزي ڪندڙن خلاف سخت ڪاروائي ڪرڻ لاءِ پرعزم آهي. بيان: سنڌ ماحولياتي تحفظ بورڊ (SEPA) جو آفيسر",
+   "t": 1796222512,
+   "s": true,
+   "r": 7
   }
  ],
  "reels": {
@@ -9487,13 +9501,6 @@
   "last": 1796220095.546694
  },
  "tg_debug": [
-  {
-   "t": "12-02 13:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-02 13:13",
    "ok": true,
@@ -9762,6 +9769,13 @@
   },
   {
    "t": "12-02 19:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-02 19:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14134,6 +14148,55 @@
     "پاڪستاني",
     "ڪيڏجڻ"
    ]
+  },
+  {
+   "t": 1796222512,
+   "h": "نوابشاهه ۾ طبي فضلو رکڻ تي ڪباڙين کي سيپا پاران وارنينگ",
+   "b": "سنڌ انوائرنمينٽل پروٽيڪشن ايجنسي (سيپا) شهيد بينظيرآباد نوابشاهه ۾ طبي فضلي جي غلط گڏ ڪرڻ ۽ رکڻ جو سخت نوٽيس",
+   "tt": [
+    "رڪڻ",
+    "سيپا",
+    "طبي",
+    "فضلو",
+    "نوابشاهه",
+    "وارنينگ",
+    "پاران",
+    "ڪباڙين"
+   ],
+   "bt": [
+    "انوائرنمينٽل",
+    "اهي",
+    "ايجنسي",
+    "بينظيراباد",
+    "تبديلي",
+    "ترقي",
+    "حڪومت",
+    "خاص",
+    "رڪڻ",
+    "ساحلي",
+    "سخت",
+    "سنڌ",
+    "سيپا",
+    "شهيد",
+    "صلاحڪار",
+    "طبي",
+    "غلط",
+    "فضلو",
+    "فضلي",
+    "قدم",
+    "ماحوليات،",
+    "موسمياتي",
+    "نوابشاهه",
+    "نوٽيس",
+    "هدايتن",
+    "وارنينگ",
+    "ورتو",
+    "پاران",
+    "پروٽيڪشن",
+    "ڪباڙين",
+    "ڪرڻ",
+    "ڪنيو"
+   ]
   }
  ],
  "repeat_log": [
@@ -14301,7 +14364,7 @@
  },
  "quality": {
   "date": "2026-12-02",
-  "editor_fixed": 30,
+  "editor_fixed": 31,
   "editor_rejected": 1,
   "kawish_rejected": 1,
   "kawish_crosschecked": 1,
