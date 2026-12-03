@@ -1610,7 +1610,18 @@
   "e63040619b89213b": 1796258489.7691386,
   "07d80bf502ec595f": 1796258489.769142,
   "6c44fe98b92aaf2b": 1796258489.7692914,
-  "7ddc95d369fbd050": 1796260282.8760219
+  "7ddc95d369fbd050": 1796260282.8760219,
+  "c84d51b2963427c3": 1796261474.1694498,
+  "ed56cf7ed53c32a6": 1796261474.1694522,
+  "b8d2b9c83619c871": 1796261474.1694534,
+  "97c2c4fe918be5d9": 1796261474.1694546,
+  "48af6f0874a61b94": 1796261474.1694553,
+  "baaf49feab02a1cc": 1796261474.1694562,
+  "da6b815e94b52728": 1796261474.1694572,
+  "8277057efa77c6a7": 1796261474.169458,
+  "6a34849199eceeef": 1796261474.1694584,
+  "418f9c0975655c3e": 1796261474.1696258,
+  "7ae08daf1087a7ac": 1796261489.2456992
  },
  "pending": {},
  "queue": [],
@@ -2455,12 +2466,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-03 06:21",
+  "time": "2026-12-03 06:31",
   "items": 20,
   "sample": [
-   "New South Wales 104/2 * v Western Australia",
-   "Victoria 54 * v Queensland",
-   "South Australia 31/2 * v Tasmania"
+   "New South Wales 115/2 * v Western Australia",
+   "Victoria 61 * v Queensland",
+   "South Australia 33/3 * v Tasmania"
   ]
  },
  "agri_news": {
@@ -7954,9 +7965,9 @@
  },
  "ai_usage": {
   "date": "2026-12-03",
-  "ok": 82,
-  "fail": 75,
-  "limit": 150
+  "ok": 87,
+  "fail": 80,
+  "limit": 160
  },
  "posted_heads": [
   {
@@ -8281,7 +8292,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-03 06:21",
+  "time": "2026-12-03 06:31",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8384,12 +8395,12 @@
  },
  "article_diag": {
   "date": "2026-12-03",
-  "tried": 14,
-  "decoded": 12,
-  "text": 12,
-  "story": 10
+  "tried": 15,
+  "decoded": 13,
+  "text": 13,
+  "story": 11
  },
- "ai_last_error": "06:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-03",
   "models": [
@@ -8431,7 +8442,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-03",
-   "ok": 38,
+   "ok": 39,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8439,7 +8450,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-03",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8447,7 +8458,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-03",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8455,7 +8466,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8463,7 +8474,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8471,14 +8482,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 35,
+   "ok": 36,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8486,7 +8497,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-03",
-   "ok": 33,
+   "ok": 34,
    "fail": 6,
    "items": 15,
    "fail_streak": 0,
@@ -8764,8 +8775,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 6,
-  "old": 6,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8833,8 +8844,8 @@
   "date": "2026-12-03",
   "count": 1,
   "last": 1796238090.639773,
-  "city_i": 12,
-  "dry": 1796260870.093773
+  "city_i": 16,
+  "dry": 1796261469.907454
  },
  "gemini_day_dead": {
   "day": "2026-12-02",
@@ -9527,13 +9538,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-02 23:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-03 00:00",
    "ok": true,
    "n": 0,
@@ -9801,6 +9805,13 @@
   },
   {
    "t": "12-03 06:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-03 06:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14668,7 +14679,7 @@
  "quality": {
   "date": "2026-12-03",
   "editor_fixed": 2,
-  "editor_rejected": 3,
+  "editor_rejected": 4,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
