@@ -1606,7 +1606,10 @@
   "5017298257c846ee": 1796273468.891782,
   "c23a5d349eb31150": 1796273475.8174765,
   "a7c6128317cb3aa0": 1796274662.8736672,
-  "702cce59a2b222c7": 1796274662.8736699
+  "702cce59a2b222c7": 1796274662.8736699,
+  "599c26c659c836d9": 1796275873.5646105,
+  "be7e7947f029965e": 1796275873.5646126,
+  "791f853cc55d3437": 1796275873.564615
  },
  "pending": {},
  "queue": [],
@@ -1787,17 +1790,8 @@
    "071c122c4ef992cb"
   ]
  },
- "last_post_id": "1444130002106066_122126526819503839",
+ "last_post_id": "1444130002106066_122126529903503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122126325711503839",
-   "title": "موٽر وي پوليس روڊن جي بندش،ڌند ۽ ٽريفڪ جي صورتحال بابت آن لائن ايڊوائزري جاري ڪري ڇڏي آهي",
-   "t": 1796205102.829305,
-   "tags": [
-    "general"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122126325711503839"
-  },
   {
    "id": "1444130002106066_122126329305503839",
    "title": "قومي ڪرڪيٽ ٽيم جي راندگار شاداب خان پهريان وارين جي الزامات تي کلندي چيو ته مان پنهنجي",
@@ -2116,6 +2110,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126526819503839"
+  },
+  {
+   "id": "1444130002106066_122126529903503839",
+   "title": "بدين جي شاگردياڻي ملالا شيخ پي ايم سي ٽيسٽ ۾ پهرين پوزيشن ماڻي",
+   "t": 1796275947.251617,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126529903503839"
   }
  ],
  "share_sent": {
@@ -2446,12 +2452,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-03 10:20",
+  "time": "2026-12-03 10:32",
   "items": 20,
   "sample": [
-   "New South Wales 255/5 * v Western Australia",
-   "Victoria 176/2 * v Queensland",
-   "South Australia 145/6 * v Tasmania"
+   "New South Wales 269/6 * v Western Australia",
+   "Victoria 192/2 * v Queensland",
+   "South Australia 156/6 * v Tasmania"
   ]
  },
  "agri_news": {
@@ -2461,17 +2467,11 @@
  },
  "all_posts": {
   "date": "2026-12-03",
-  "count": 12,
-  "last": 1796274780.2955897
+  "count": 13,
+  "last": 1796275941.9189494
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122123428017503839",
-    "sec": "agri_news",
-    "cat": "agri_news",
-    "t": 1795306949
-   },
    {
     "id": "1444130002106066_122123435733503839",
     "sec": "sindh_stream",
@@ -4865,6 +4865,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1796274785
+   },
+   {
+    "id": "1444130002106066_122126529903503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796275947
    }
   ]
  },
@@ -7937,15 +7943,11 @@
  },
  "ai_usage": {
   "date": "2026-12-03",
-  "ok": 156,
-  "fail": 138,
-  "limit": 276
+  "ok": 161,
+  "fail": 142,
+  "limit": 284
  },
  "posted_heads": [
-  {
-   "h": "Pakistan Wheat Prices | Expensive Flour | New Provinces Debate - Aaj News",
-   "t": 1796086382
-  },
   {
    "h": "Gold price per tola gains Rs1,000 in Pakistan",
    "t": 1796089347
@@ -8261,10 +8263,14 @@
   {
    "h": "ايران خلاف آمريڪي جنگ جي مذمت ٿيڻ گهرجي: اسماعيل بقائي",
    "t": 1796274786
+  },
+  {
+   "h": "بدين جي سرڪاري اسڪول جي شاگردياڻي ملالا شيخ پي ايم سي ٽيسٽ 2026 ۾ حيدرآباد ڊويزن اندر پهرين پوزيشن ماڻي ورتي",
+   "t": 1796275947
   }
  ],
  "last_errors": {
-  "time": "2026-12-03 10:20",
+  "time": "2026-12-03 10:32",
   "steps": []
  },
  "roundup_am": "2026-12-03",
@@ -8372,7 +8378,7 @@
   "text": 20,
   "story": 17
  },
- "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-03",
   "models": [
@@ -8386,12 +8392,12 @@
  },
  "img_diag": {
   "date": "2026-12-03",
-  "tried": 12,
+  "tried": 13,
   "gemini": 0,
-  "pollinations": 8,
+  "pollinations": 9,
   "skip": 1,
-  "fail": 5,
-  "last_note": "UN Charter document",
+  "fail": 6,
+  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1036,
   "unverified": 4
  },
@@ -8414,7 +8420,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-03",
-   "ok": 62,
+   "ok": 63,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8422,7 +8428,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-03",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8430,7 +8436,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-03",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8438,7 +8444,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8446,7 +8452,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8454,14 +8460,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 59,
+   "ok": 60,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8469,7 +8475,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-03",
-   "ok": 57,
+   "ok": 58,
    "fail": 6,
    "items": 15,
    "fail_streak": 0,
@@ -8742,13 +8748,13 @@
  "region_posts": {
   "date": "2026-12-03",
   "district": 0,
-  "sindh": 4,
+  "sindh": 5,
   "pakistan": 8
  },
  "report_acc": {
-  "posted": 1,
-  "found": 4,
-  "old": 4,
+  "posted": 2,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8814,9 +8820,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-03",
-  "count": 3,
-  "last": 1796274660.957306,
-  "city_i": 10,
+  "count": 4,
+  "last": 1796275871.8504167,
+  "city_i": 14,
   "dry": 1796272278.3285217
  },
  "gemini_day_dead": {
@@ -9488,6 +9494,14 @@
    "t": 1796274785,
    "s": true,
    "r": 0
+  },
+  {
+   "k": "03c92c8b2e3d2529",
+   "h": "بدين جي شاگردياڻي ملالا شيخ پاڪستان ميٿس ڪانٽيسٽ ۾ پهرين پوزيشن ماڻي",
+   "x": "بدين (رپورٽر) ضلعي بدين جي گورنمينٽ بوائز پرائمري اسڪول پير عاليشاھ ڪوٽ جي ذھين شاگردياڻي ملالا شيخ لاهور جي سندر اسٽيم اسڪول پاران منعقد ڪيل قومي سطح جي ”پاڪستان ميٿس ڪانٽيسٽ 2026“ ۾ شاندار ڪارڪردگي ڏيکاريندي پوري حيدرآباد ڊويزن ۾ پهرين پوزيشن حاصل ڪري ورتي آهي. سندس هن غير معمولي ڪاميابيءَ تي علائقي واسين، استادن ۽ تعليمي حلقن ۾ خوشيءَ جي لهر ڇانئجي وئي آهي. رياضي ۽ منطقي سوچ جي هن قومي مقابلي ۾ حيدرآباد ڊويزن جي هزارين سرڪاري توڙي خانگي اسڪولن جي شاگردن حصو ورتو هو.",
+   "t": 1796275947,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9504,13 +9518,6 @@
   "last": 1796220095.546694
  },
  "tg_debug": [
-  {
-   "t": "12-03 03:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-03 04:00",
    "ok": true,
@@ -9779,6 +9786,13 @@
   },
   {
    "t": "12-03 10:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-03 10:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14325,6 +14339,62 @@
     "گهرجي",
     "گهرجي،"
    ]
+  },
+  {
+   "t": 1796275947,
+   "h": "بدين جي شاگردياڻي ملالا شيخ پاڪستان ميٿس ڪانٽيسٽ ۾ پهرين پوزيشن ماڻي",
+   "b": "بدين (رپورٽر) ضلعي بدين جي گورنمينٽ بوائز پرائمري اسڪول پير عاليشاھ ڪوٽ جي ذھين شاگردياڻي ملالا شيخ لاهور جي",
+   "tt": [
+    "بدين",
+    "شاگردياڻي",
+    "شيخ",
+    "ماڻي",
+    "ملالا",
+    "ميٿس",
+    "پاڪستان",
+    "پهرين",
+    "پوزيشن",
+    "ڪانٽيسٽ"
+   ],
+   "bt": [
+    "اسٽيم",
+    "اسڪول",
+    "اهي",
+    "بدين",
+    "بوائز",
+    "حاصل",
+    "حيدراباد",
+    "ذهين",
+    "رپورٽر",
+    "سطح",
+    "سندر",
+    "شاندار",
+    "شاگردياڻي",
+    "شيخ",
+    "ضلعي",
+    "عاليشاه",
+    "قومي",
+    "لاهور",
+    "ماڻي",
+    "ملالا",
+    "منعقد",
+    "ميٿس",
+    "ورتي",
+    "پاران",
+    "پاڪستان",
+    "پرائمري",
+    "پهرين",
+    "پوري",
+    "پوزيشن",
+    "پير",
+    "ڊويزن",
+    "ڏيڪاريندي",
+    "ڪارڪردگي",
+    "ڪانٽيسٽ",
+    "ڪوٽ",
+    "ڪيل",
+    "گورنمينٽ"
+   ]
   }
  ],
  "repeat_log": [
@@ -14492,7 +14562,7 @@
  },
  "quality": {
   "date": "2026-12-03",
-  "editor_fixed": 7,
+  "editor_fixed": 8,
   "editor_rejected": 5,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
