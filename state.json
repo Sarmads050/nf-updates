@@ -1611,7 +1611,12 @@
   "db03a683c93e8580": 1796265083.3390915,
   "2ca0753f5e8e528d": 1796265083.339092,
   "42ed3effd69dec5d": 1796265083.3390927,
-  "305fa66e554775d0": 1796265083.339319
+  "305fa66e554775d0": 1796265083.339319,
+  "71ba90dd65ba6ca2": 1796266268.839148,
+  "92c0df49d11da85a": 1796266268.8391507,
+  "55f54195c810c071": 1796266268.839152,
+  "ea774bbb73d02723": 1796266268.8391528,
+  "78e71b3489c9f420": 1796266268.839319
  },
  "pending": {},
  "queue": [],
@@ -1792,20 +1797,8 @@
    "071c122c4ef992cb"
   ]
  },
- "last_post_id": "1444130002106066_122126502549503839",
+ "last_post_id": "1444130002106066_122126506977503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122126310003503839",
-   "title": "ڪراچي صدين کان سنڌ جو حصو رهيو آهي",
-   "t": 1796199172.4334185,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122126310003503839"
-  },
   {
    "id": "1444130002106066_122126313705503839",
    "title": "پاڪستان جي عورتن جي ڪرڪيٽ ٽيم ويسٽ انڊيز خلاف سيريز لاءِ رواني ٿي وئي آهي، جتي هو مختلف",
@@ -2123,6 +2116,15 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126502549503839"
+  },
+  {
+   "id": "1444130002106066_122126506977503839",
+   "title": "ملڪ ۾ صنعتن لاءِ بجلي جي اگهن ۾ ٽي رپيا يونٽ واڌ جي تجويز خلاف صنعتڪارن سخت ردعمل ظاهر",
+   "t": 1796266404.2831883,
+   "tags": [
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126506977503839"
   }
  ],
  "share_sent": {
@@ -2453,12 +2455,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-03 07:40",
+  "time": "2026-12-03 07:53",
   "items": 20,
   "sample": [
-   "New South Wales 133/2 * v Western Australia",
-   "Victoria 86 * v Queensland",
-   "South Australia 55/3 * v Tasmania"
+   "New South Wales 142/2 * v Western Australia",
+   "Victoria 96 * v Queensland",
+   "South Australia 59/3 * v Tasmania"
   ]
  },
  "agri_news": {
@@ -2468,17 +2470,11 @@
  },
  "all_posts": {
   "date": "2026-12-03",
-  "count": 7,
-  "last": 1796265105.4984272
+  "count": 8,
+  "last": 1796266399.7428482
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122123359737503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795285292
-   },
    {
     "id": "1444130002106066_122123374881503839",
     "sec": "cricket_news",
@@ -4872,13 +4868,19 @@
     "sec": "public_news",
     "cat": "fuel",
     "t": 1796265111
+   },
+   {
+    "id": "1444130002106066_122126506977503839",
+    "sec": "public_news",
+    "cat": "electricity_gas",
+    "t": 1796266404
    }
   ]
  },
  "public_news": {
   "date": "2026-12-03",
-  "count": 4,
-  "last": 1796265111.3365872
+  "count": 5,
+  "last": 1796266404.2831697
  },
  "trends": {
   "last": 1796257857.8686182,
@@ -7952,15 +7954,11 @@
  },
  "ai_usage": {
   "date": "2026-12-03",
-  "ok": 96,
-  "fail": 87,
-  "limit": 174
+  "ok": 107,
+  "fail": 95,
+  "limit": 190
  },
  "posted_heads": [
-  {
-   "h": "گل پلازا سانحي جو چالان منظور: ڪيس ايڊيشنل سيشن جج جي عدالت ۾ منتقل",
-   "t": 1796068896
-  },
   {
    "h": "Petrol Prices get Cheaper by 22pc for December amid drop in global oil prices",
    "t": 1796072535
@@ -8276,10 +8274,14 @@
   {
    "h": "New petrol, diesel prices announced in Pakistan",
    "t": 1796265111
+  },
+  {
+   "h": "Industry slams proposed Rs3-per-unit tariff hike",
+   "t": 1796266404
   }
  ],
  "last_errors": {
-  "time": "2026-12-03 07:40",
+  "time": "2026-12-03 07:53",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8382,12 +8384,12 @@
  },
  "article_diag": {
   "date": "2026-12-03",
-  "tried": 16,
-  "decoded": 14,
-  "text": 14,
+  "tried": 17,
+  "decoded": 15,
+  "text": 15,
   "story": 12
  },
- "ai_last_error": "07:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "07:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-03",
   "models": [
@@ -8401,13 +8403,13 @@
  },
  "img_diag": {
   "date": "2026-12-03",
-  "tried": 7,
+  "tried": 8,
   "gemini": 0,
-  "pollinations": 6,
+  "pollinations": 7,
   "skip": 0,
   "fail": 3,
-  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
-  "mismatch": 1029,
+  "last_note": "electricity meter and bill",
+  "mismatch": 1031,
   "unverified": 4
  },
  "gemini_img": {
@@ -8429,7 +8431,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-03",
-   "ok": 46,
+   "ok": 47,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8437,7 +8439,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-03",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8445,7 +8447,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-03",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8453,7 +8455,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8461,7 +8463,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8469,14 +8471,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 43,
+   "ok": 44,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8484,7 +8486,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-03",
-   "ok": 41,
+   "ok": 42,
    "fail": 6,
    "items": 15,
    "fail_streak": 0,
@@ -8758,12 +8760,12 @@
   "date": "2026-12-03",
   "district": 0,
   "sindh": 1,
-  "pakistan": 5
+  "pakistan": 6
  },
  "report_acc": {
-  "posted": 1,
-  "found": 8,
-  "old": 8,
+  "posted": 2,
+  "found": 10,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8831,8 +8833,8 @@
   "date": "2026-12-03",
   "count": 1,
   "last": 1796238090.639773,
-  "city_i": 10,
-  "dry": 1796265077.3731399
+  "city_i": 14,
+  "dry": 1796266262.7933204
  },
  "gemini_day_dead": {
   "day": "2026-12-02",
@@ -9495,6 +9497,14 @@
    "t": 1796265111,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "d66940a3cc6bf4c8",
+   "h": "صائبي ۽ صنعتي بجلي مهانگي ڪرڻ خلاف ردعمل",
+   "x": "ملڪ ۾ صنعتن لاءِ بجلي جي اگهن ۾ ٽي رپيا يونٽ واڌ جي تجويز خلاف صنعتڪارن سخت ردعمل ظاهر ڪيو آهي!",
+   "t": 1796266404,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9508,13 +9518,6 @@
   "last": 1796220095.546694
  },
  "tg_debug": [
-  {
-   "t": "12-03 01:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-03 01:20",
    "ok": true,
@@ -9783,6 +9786,13 @@
   },
   {
    "t": "12-03 07:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-03 07:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14379,6 +14389,40 @@
     "ڊيزل",
     "ڪان"
    ]
+  },
+  {
+   "t": 1796266404,
+   "h": "صائبي ۽ صنعتي بجلي مهانگي ڪرڻ خلاف ردعمل",
+   "b": "ملڪ ۾ صنعتن لاءِ بجلي جي اگهن ۾ ٽي رپيا يونٽ واڌ جي تجويز خلاف صنعتڪارن سخت ردعمل ظاهر ڪيو آهي!",
+   "tt": [
+    "بجلي",
+    "خلاف",
+    "ردعمل",
+    "صائبي",
+    "صنعتي",
+    "مهانگي",
+    "ڪرڻ"
+   ],
+   "bt": [
+    "اهي",
+    "اگهن",
+    "بجلي",
+    "تجويز",
+    "خلاف",
+    "ردعمل",
+    "رپيا",
+    "سخت",
+    "صائبي",
+    "صنعتن",
+    "صنعتي",
+    "صنعتڪارن",
+    "ظاهر",
+    "ملڪ",
+    "مهانگي",
+    "واڌ",
+    "يونٽ",
+    "ڪرڻ"
+   ]
   }
  ],
  "repeat_log": [
@@ -14546,7 +14590,7 @@
  },
  "quality": {
   "date": "2026-12-03",
-  "editor_fixed": 2,
+  "editor_fixed": 3,
   "editor_rejected": 4,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
