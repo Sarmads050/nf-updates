@@ -1610,7 +1610,14 @@
   "8aa3147a6bb49422": 1796281886.1595545,
   "3aca5d943e550f76": 1796281892.6991127,
   "5dbcf53f7db8c54b": 1796281892.6993475,
-  "9fdaf9613f3960c8": 1796283090.4796102
+  "9fdaf9613f3960c8": 1796283090.4796102,
+  "7ea9f1e7185dc4e7": 1796284262.9843514,
+  "f56e2c7ba71e49bb": 1796284262.9843535,
+  "481ef70ba37c284f": 1796284262.9843545,
+  "c865ef122d04d152": 1796284268.0651824,
+  "44156bd5d6df94ba": 1796284281.7958882,
+  "890f554dafc78205": 1796284281.795891,
+  "7c1c8e5910ebca57": 1796284281.7958927
  },
  "pending": {},
  "queue": [],
@@ -1628,7 +1635,7 @@
   "last_week": "",
   "last_check": "2026-12-03"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.1-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2456,7 +2463,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-03 12:40",
+  "time": "2026-12-03 12:51",
   "items": 20,
   "sample": [
    "New South Wales 362/8 * v Western Australia",
@@ -7955,9 +7962,9 @@
  },
  "ai_usage": {
   "date": "2026-12-03",
-  "ok": 197,
-  "fail": 173,
-  "limit": 346
+  "ok": 202,
+  "fail": 178,
+  "limit": 358
  },
  "posted_heads": [
   {
@@ -8282,7 +8289,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-03 12:40",
+  "time": "2026-12-03 12:51",
   "steps": []
  },
  "roundup_am": "2026-12-03",
@@ -8385,12 +8392,12 @@
  },
  "article_diag": {
   "date": "2026-12-03",
-  "tried": 24,
-  "decoded": 22,
-  "text": 22,
-  "story": 19
+  "tried": 25,
+  "decoded": 23,
+  "text": 23,
+  "story": 20
  },
- "ai_last_error": "12:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-03",
   "models": [
@@ -8432,7 +8439,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-03",
-   "ok": 76,
+   "ok": 77,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8440,7 +8447,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-03",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8448,7 +8455,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-03",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8456,7 +8463,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8464,7 +8471,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8472,14 +8479,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 73,
+   "ok": 74,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8487,7 +8494,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-03",
-   "ok": 71,
+   "ok": 72,
    "fail": 6,
    "items": 15,
    "fail_streak": 0,
@@ -8765,8 +8772,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 8,
-  "old": 8,
+  "found": 10,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8833,9 +8840,9 @@
  "sindh_stream": {
   "date": "2026-12-03",
   "count": 8,
-  "last": 1796283088.0050418,
-  "city_i": 16,
-  "dry": 1796281866.8453782
+  "last": 1796284261.8810947,
+  "city_i": 20,
+  "dry": 1796284262.9843566
  },
  "gemini_day_dead": {
   "day": "2026-12-02",
@@ -8844,7 +8851,9 @@
    "gemini-3.8-flash",
    "gemini-flash-latest",
    "gemini-3.6-flash",
-   "gemini-3.5-flash"
+   "gemini-3.5-flash",
+   "gemini-flash-lite-latest",
+   "gemini-3.5-flash-lite"
   ]
  },
  "tg_done": [
@@ -9541,13 +9550,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-03 06:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-03 06:20",
    "ok": true,
    "n": 0,
@@ -9815,6 +9817,13 @@
   },
   {
    "t": "12-03 12:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-03 12:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14425,11 +14434,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-01 19:11",
-   "new": "سنڌ | محکمہ موسمیات کی دسمبر میں بارشوں کی پیشگوئی",
-   "old": "ملڪ ۾ برساتن جو نئون سلسلو داخل، سنڌ ۾ برسات جو امڪان"
-  },
-  {
    "t": "12-01 19:21",
    "new": "مسلم ليگ (ن) نون صوبن جي حامي آهي: خواجا آصف",
    "old": "پاڪستان ۾ ڪڻڪ ۽ اٽي جا اگھه"
@@ -14573,6 +14577,11 @@
    "t": "12-03 12:11",
    "new": "پيٽروليم شين جون قيمتون تبديل",
    "old": "پاڪستان ۾ پيٽرول ۽ ڊيزل اگهن جو اعلان"
+  },
+  {
+   "t": "12-03 12:51",
+   "new": "پيٽرول اگهه ۾ واڌ",
+   "old": "پاڪستان ۾ پيٽرول ۽ ڊيزل اگهن جو اعلان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14593,6 +14602,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 11
- }
+  "repeat": 12
+ },
+ "_dup": true
 }
