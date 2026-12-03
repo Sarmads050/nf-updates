@@ -1605,7 +1605,8 @@
   "243a027ea8a70ed3": 1796256100.198168,
   "6550169c321ba851": 1796256670.6163242,
   "ba8b2bb2bf97fd59": 1796256681.6281013,
-  "e5bdbc3ac707adbe": 1796257270.8304965
+  "e5bdbc3ac707adbe": 1796257270.8304965,
+  "3e77dd7d9755ae13": 1796257879.1094267
  },
  "pending": {},
  "queue": [],
@@ -2449,12 +2450,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-03 05:21",
+  "time": "2026-12-03 05:31",
   "items": 20,
   "sample": [
-   "New South Wales 46/1 * v Western Australia",
-   "Victoria 24 * v Queensland",
-   "South Australia 5/2 * v Tasmania"
+   "New South Wales 59/1 * v Western Australia",
+   "Victoria 27 * v Queensland",
+   "South Australia 7/2 * v Tasmania"
   ]
  },
  "agri_news": {
@@ -4877,32 +4878,8 @@
   "last": 1796250145.4517436
  },
  "trends": {
-  "last": 1796246454.5324452,
+  "last": 1796257857.8686182,
   "terms": [
-   {
-    "term": "thanks giving day",
-    "traffic": 100,
-    "news": "Thanksgiving weather live updates: Travel disruption expected as storms and flooding forecast",
-    "t": 1795647663,
-    "cat": "weather_disaster",
-    "sindh": false
-   },
-   {
-    "term": "champions league standings",
-    "traffic": 500,
-    "news": "Real Madrid vs PSV Eindhoven - Highlights",
-    "t": 1795647663,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "sabah fk vs fc barcelona standings",
-    "traffic": 5000,
-    "news": "Anthony Gordon starts in Baku as Barça make five changes",
-    "t": 1795647663,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "netflix",
     "traffic": 100,
@@ -7894,15 +7871,87 @@
     "t": 1796246454,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "fc barcelona vs atlético madrid standings",
+    "traffic": 5000,
+    "news": "Licensable picture: LaLiga - FC Barcelona v Atletico Madrid",
+    "t": 1796257858,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "brentford f.c. vs arsenal f.c. standings",
+    "traffic": 2000,
+    "news": "Team news: Saliba back in as one of five changes",
+    "t": 1796257858,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "chelsea f.c. vs crystal palace f.c. standings",
+    "traffic": 200,
+    "news": "Can he get Crystal Palace back on track? T. Frank has won 3 of 4 visits to Stamford Bridge",
+    "t": 1796257858,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "vivo v80 fe",
+    "traffic": 200,
+    "news": "Vivo V80 FE Launched With 50MP ZEISS Cameras, 7,000mAh Battery: Price, Features",
+    "t": 1796257858,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "liverpool f.c. vs sunderland a.f.c. standings",
+    "traffic": 2000,
+    "news": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
+    "t": 1796257858,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "california storm",
+    "traffic": 200,
+    "news": "GALLERY: Massive storm brings extreme rainfall, mudslides and harsh winds to California",
+    "t": 1796257858,
+    "cat": "weather_disaster",
+    "sindh": false
+   },
+   {
+    "term": "como vs cremonese",
+    "traffic": 200,
+    "news": "Como: Addai and Diao start in Coppa Italia after months out",
+    "t": 1796257858,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "eintracht frankfurt vs dortmund",
+    "traffic": 200,
+    "news": "Alle Teams aus NRW sind im DFB-Pokal-Achtelfinale ausgeschieden",
+    "t": 1796257858,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "apple",
+    "traffic": 200,
+    "news": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks",
+    "t": 1796257858,
+    "cat": "technology",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-03",
-  "ok": 72,
-  "fail": 66,
-  "limit": 132
+  "ok": 74,
+  "fail": 68,
+  "limit": 136
  },
  "posted_heads": [
   {
@@ -8227,7 +8276,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-03 05:21",
+  "time": "2026-12-03 05:31",
   "steps": []
  },
  "roundup_am": "2026-12-02",
@@ -8335,7 +8384,7 @@
   "text": 12,
   "story": 10
  },
- "ai_last_error": "05:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-03",
   "models": [
@@ -8377,7 +8426,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-03",
-   "ok": 32,
+   "ok": 33,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8385,7 +8434,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-03",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8393,7 +8442,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-03",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8401,7 +8450,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8409,7 +8458,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8417,14 +8466,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 29,
+   "ok": 30,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8432,7 +8481,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-03",
-   "ok": 27,
+   "ok": 28,
    "fail": 6,
    "items": 15,
    "fail_streak": 0,
@@ -8710,8 +8759,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 6,
-  "old": 6,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8779,8 +8828,8 @@
   "date": "2026-12-03",
   "count": 1,
   "last": 1796238090.639773,
-  "city_i": 18,
-  "dry": 1796257262.095316
+  "city_i": 22,
+  "dry": 1796257868.4379838
  },
  "gemini_day_dead": {
   "day": "2026-12-02",
@@ -9481,13 +9530,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-02 23:01",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-02 23:10",
    "ok": true,
    "n": 0,
@@ -9755,6 +9797,13 @@
   },
   {
    "t": "12-03 05:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-03 05:30",
    "ok": true,
    "n": 0,
    "ids": [],
