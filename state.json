@@ -1605,7 +1605,10 @@
   "a7f95ea7295c1b8d": 1796268068.087147,
   "8a6b44ddd09bc275": 1796269270.8087275,
   "76bb6f2a5bc04617": 1796269270.808856,
-  "15ef87c998d33610": 1796270484.7448218
+  "15ef87c998d33610": 1796270484.7448218,
+  "986546924f19fa0e": 1796271068.4430106,
+  "465f894da2137558": 1796271068.4430127,
+  "b3f8b327f44b8a38": 1796271068.4431221
  },
  "pending": {},
  "queue": [],
@@ -2444,12 +2447,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-03 09:01",
+  "time": "2026-12-03 09:11",
   "items": 20,
   "sample": [
-   "New South Wales 204/4 * v Western Australia",
-   "Victoria 139/2 * v Queensland",
-   "South Australia 104/5 * v Tasmania"
+   "New South Wales 210/4 * v Western Australia",
+   "Victoria 144/2 * v Queensland",
+   "South Australia 114/5 * v Tasmania"
   ]
  },
  "agri_news": {
@@ -7935,9 +7938,9 @@
  },
  "ai_usage": {
   "date": "2026-12-03",
-  "ok": 127,
-  "fail": 114,
-  "limit": 228
+  "ok": 129,
+  "fail": 116,
+  "limit": 232
  },
  "posted_heads": [
   {
@@ -8262,7 +8265,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-03 09:01",
+  "time": "2026-12-03 09:11",
   "steps": []
  },
  "roundup_am": "2026-12-03",
@@ -8365,12 +8368,12 @@
  },
  "article_diag": {
   "date": "2026-12-03",
-  "tried": 19,
-  "decoded": 17,
-  "text": 17,
-  "story": 14
+  "tried": 20,
+  "decoded": 18,
+  "text": 18,
+  "story": 15
  },
- "ai_last_error": "09:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-03",
   "models": [
@@ -8412,7 +8415,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-03",
-   "ok": 54,
+   "ok": 55,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8423,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-03",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8428,7 +8431,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-03",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8436,7 +8439,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8444,7 +8447,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8452,14 +8455,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-03",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-03",
-   "ok": 51,
+   "ok": 52,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8467,7 +8470,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-03",
-   "ok": 49,
+   "ok": 50,
    "fail": 6,
    "items": 15,
    "fail_streak": 0,
@@ -8745,8 +8748,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8814,8 +8817,8 @@
   "date": "2026-12-03",
   "count": 1,
   "last": 1796238090.639773,
-  "city_i": 12,
-  "dry": 1796270476.525443
+  "city_i": 16,
+  "dry": 1796271063.8937066
  },
  "gemini_day_dead": {
   "day": "2026-12-02",
@@ -9502,13 +9505,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-03 02:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-03 02:40",
    "ok": true,
    "n": 0,
@@ -9776,6 +9772,13 @@
   },
   {
    "t": "12-03 09:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-03 09:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14349,11 +14352,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-01 11:01",
-   "new": "پئٽرول ۽ ڊيزل جي اگھن ۾ گهٽتائي جو نوٽيفڪيشن جاري",
-   "old": "صبح جون سنڌ جون اهم خبرون"
-  },
-  {
    "t": "12-01 15:43",
    "new": "نون صوبين ۽ ٻروچ وفاتي سياسي قوتن جا تقاضا",
    "old": "سنڌ جا ٽڪرا ڪرڻ جون ڳالهيون وفاق سان خطرناڪ راند آهي"
@@ -14497,6 +14495,11 @@
    "t": "12-03 08:21",
    "new": "پاڪستان ۾ سون جي اگهن ۾ تبديلي",
    "old": "مهانگائي سبب پاڪستان ۾ ڪاروباري اعتماد گهٽجي ويو"
+  },
+  {
+   "t": "12-03 09:11",
+   "new": "پاڪستان ۾ سون جي اگهن ۾ تبديلي",
+   "old": "مهانگائي سبب پاڪستان ۾ ڪاروباري اعتماد گهٽجي ويو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14517,6 +14520,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
- }
+  "repeat": 9
+ },
+ "_dup": true
 }
