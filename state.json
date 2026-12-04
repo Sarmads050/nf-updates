@@ -1598,7 +1598,17 @@
   "f4d2069dc336bbf9": 1796426468.2940807,
   "eefb989db14ae521": 1796426468.2940812,
   "ecdbc674e7b500a6": 1796426468.2940817,
-  "f7864c21dde4b765": 1796426468.2943015
+  "f7864c21dde4b765": 1796426468.2943015,
+  "3b8e82383d345ff7": 1796427668.8138783,
+  "0bf4d80632dd5f97": 1796427668.813881,
+  "ab896574ecc8ad0b": 1796427668.8138819,
+  "80aa1c3590f46e9c": 1796427668.8138828,
+  "72f11042d2eb1671": 1796427668.8138843,
+  "f5c26d498a26b06f": 1796427668.8138852,
+  "3fa07322c1f70c44": 1796427668.8138862,
+  "546e5aa26a22c3b4": 1796427668.8138876,
+  "3e4a0a488691692c": 1796427668.8138885,
+  "27892fb995223a3d": 1796427668.814006
  },
  "pending": {
   "culture2026-12-04": {
@@ -2469,10 +2479,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-05 04:31",
+  "time": "2026-12-05 04:41",
   "items": 17,
   "sample": [
-   "New South Wales 405/10 v Western Australia 240/4 *",
+   "New South Wales 405/10 v Western Australia 242/4 *",
    "Victoria 379/10 v Queensland 98/6 *",
    "South Australia 281/10 v Tasmania 192/6 *"
   ]
@@ -7896,9 +7906,9 @@
  },
  "ai_usage": {
   "date": "2026-12-05",
-  "ok": 46,
-  "fail": 41,
-  "limit": 82
+  "ok": 49,
+  "fail": 44,
+  "limit": 88
  },
  "posted_heads": [
   {
@@ -8223,7 +8233,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-05 04:31",
+  "time": "2026-12-05 04:41",
   "steps": []
  },
  "roundup_am": "2026-12-04",
@@ -8326,12 +8336,12 @@
  },
  "article_diag": {
   "date": "2026-12-05",
-  "tried": 6,
-  "decoded": 6,
-  "text": 6,
-  "story": 4
+  "tried": 7,
+  "decoded": 7,
+  "text": 7,
+  "story": 5
  },
- "ai_last_error": "04:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "04:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-05",
   "models": [
@@ -8373,7 +8383,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-05",
-   "ok": 29,
+   "ok": 30,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8391,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-05",
-   "ok": 29,
+   "ok": 30,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8399,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-05",
-   "ok": 29,
+   "ok": 30,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8407,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 29,
+   "ok": 30,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8415,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 29,
+   "ok": 30,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8413,14 +8423,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 29,
+   "ok": 30,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 29,
+   "ok": 30,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8428,7 +8438,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-05",
-   "ok": 29,
+   "ok": 30,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8680,8 +8690,8 @@
   "date": "2026-12-05",
   "count": 1,
   "last": 1796413865.0649505,
-  "city_i": 4,
-  "dry": 1796427073.8473585
+  "city_i": 8,
+  "dry": 1796427659.7889452
  },
  "gemini_day_dead": {
   "day": "2026-12-04",
@@ -9382,13 +9392,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-04 22:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-04 22:20",
    "ok": true,
    "n": 0,
@@ -9656,6 +9659,13 @@
   },
   {
    "t": "12-05 04:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-05 04:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14163,11 +14173,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-03 01:02",
-   "new": "گهوٽڪي ۾ ڪڻڪ جو اسڪينڊل، ٻه فوڊ آفيسر گرفتار",
-   "old": "گهوٽڪي: ڊپٽي ڪمشنر جو فلور مل تي ڇاپو، ڪڻڪ جون ٻوريون گم"
-  },
-  {
    "t": "12-03 01:11",
    "new": "پيٽرل جي قيمت ۾ واڌ",
    "old": "ڊيزل جي قيمت ۾ هڪ رپيو گهٽتائي"
@@ -14311,6 +14316,11 @@
    "t": "12-05 04:21",
    "new": "پيٽرول اگهن ۾ واڌ، ڊيزل سستو",
    "old": "پيٽرول اگهن ۾ واڌ ۽ ڊيزل سستو"
+  },
+  {
+   "t": "12-05 04:41",
+   "new": "پاڪستان ۾ سون جي اگهه ۾ گهٽتائي",
+   "old": "ملڪ ۾ سون اگهن ۾ وڏي لاٿ، تولو 4100 رپيا سستو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14331,7 +14341,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
+  "repeat": 3
  },
  "_dup": true
 }
