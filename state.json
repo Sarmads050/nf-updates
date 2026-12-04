@@ -1635,7 +1635,9 @@
   "27dd592239165519": 1796362868.987951,
   "c909d87b0d75b78d": 1796364086.581743,
   "acca4a91cee1c30d": 1796364086.5817451,
-  "a92233e07feb98a2": 1796364086.5817475
+  "a92233e07feb98a2": 1796364086.5817475,
+  "d450f32327299e7d": 1796365267.1907907,
+  "0395830aba81a902": 1796365267.1909647
  },
  "pending": {
   "culture2026-12-04": {
@@ -2494,12 +2496,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-04 11:10",
+  "time": "2026-12-04 11:21",
   "items": 25,
   "sample": [
-   "New South Wales 405/10 v Western Australia 184/1 *",
-   "Victoria 379/10 v Queensland 76/4 *",
-   "South Australia 281/10 v Tasmania 158/4 *"
+   "New South Wales 405/10 v Western Australia 188/2 *",
+   "Victoria 379/10 v Queensland 80/4 *",
+   "South Australia 281/10 v Tasmania 165/4 *"
   ]
  },
  "agri_news": {
@@ -7913,9 +7915,9 @@
  },
  "ai_usage": {
   "date": "2026-12-04",
-  "ok": 166,
-  "fail": 146,
-  "limit": 286
+  "ok": 168,
+  "fail": 148,
+  "limit": 290
  },
  "posted_heads": [
   {
@@ -8240,7 +8242,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-04 11:10",
+  "time": "2026-12-04 11:21",
   "steps": []
  },
  "roundup_am": "2026-12-04",
@@ -8343,12 +8345,12 @@
  },
  "article_diag": {
   "date": "2026-12-04",
-  "tried": 20,
-  "decoded": 17,
-  "text": 16,
-  "story": 11
+  "tried": 21,
+  "decoded": 18,
+  "text": 17,
+  "story": 12
  },
- "ai_last_error": "11:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-04",
   "models": [
@@ -8390,7 +8392,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-04",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8398,7 +8400,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-04",
-   "ok": 68,
+   "ok": 69,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8406,7 +8408,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-04",
-   "ok": 68,
+   "ok": 69,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8414,7 +8416,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8422,7 +8424,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8430,14 +8432,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8445,7 +8447,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-04",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8721,8 +8723,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 2,
-  "old": 2,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8791,8 +8793,8 @@
   "date": "2026-12-04",
   "count": 4,
   "last": 1796364077.4331791,
-  "city_i": 12,
-  "dry": 1796361660.4301896
+  "city_i": 16,
+  "dry": 1796365263.1296155
  },
  "gemini_day_dead": {
   "day": "2026-12-03",
@@ -9553,13 +9555,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-04 04:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-04 04:50",
    "ok": true,
    "n": 0,
@@ -9827,6 +9822,13 @@
   },
   {
    "t": "12-04 11:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-04 11:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14667,11 +14669,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-02 13:34",
-   "new": "پيس ڪيبل جي مرمت جو ڪم ڏھين දෙසمبر تائين جاري رھندو",
-   "old": "پيس سب ميرين ڪيبل جي مرمت دوران انٽرنيٽ جاري رهندو"
-  },
-  {
    "t": "12-02 15:11",
    "new": "آءِ ايم ايف ٽريف پاليسي تي واپاري اڳواڻن جا سوال",
    "old": "آءِ ايم ايف ۽ صنعتڪارن ۾ ٽيرف تي اختلاف"
@@ -14815,6 +14812,11 @@
    "t": "12-04 09:51",
    "new": "سنڌ ۾ ڪڻڪ جي کوٽ روڪڻ جوڳ جوڳ جو فېصلو",
    "old": "سنڌ ۾ ڪڻڪ جي درآمد جي منظوري"
+  },
+  {
+   "t": "12-04 11:21",
+   "new": "آءِ ايم ايف قرض لاءِ ناڻي وزير جي اهم ملاقات",
+   "old": "آءِ ايم ايف قرض لاءِ ناڻي وزير جي آمريڪي هم منصب سان ملاقات"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14835,6 +14837,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 1,
-  "repeat": 8
- }
+  "repeat": 9
+ },
+ "_dup": true
 }
