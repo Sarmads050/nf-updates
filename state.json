@@ -1,6 +1,5 @@
 {
  "seen": {
-  "18945463beef96f8": 1795749674.002148,
   "7cb6fd1c23b17823": 1795750290.9921863,
   "764887facaaef7f4": 1795750290.9921887,
   "16051dfa607f718b": 1795750883.6843116,
@@ -1638,7 +1637,13 @@
   "1d77732cde893d60": 1796352650.4658759,
   "4961b2e0ce846b5f": 1796353360.0231946,
   "e20c423943945ccc": 1796353360.0233295,
-  "4ffa5ee05bb709e9": 1796354496.1714199
+  "4ffa5ee05bb709e9": 1796354496.1714199,
+  "9e7749cc19400e53": 1796355075.98249,
+  "5875d1ac718cc91e": 1796355104.0217147,
+  "5a4946e3fc533070": 1796355114.197905,
+  "7d3c2ac38eb44d8d": 1796355114.1979072,
+  "7e0aaca156632410": 1796355114.1979082,
+  "6ae1d1614359291e": 1796355114.1979094
  },
  "pending": {},
  "queue": [],
@@ -2534,12 +2539,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-04 08:21",
+  "time": "2026-12-04 08:31",
   "items": 25,
   "sample": [
-   "New South Wales 405/10 v Western Australia 116 *",
-   "Victoria 379/10 * v Queensland",
-   "South Australia 281/10 v Tasmania 79/4 *"
+   "New South Wales 405/10 v Western Australia 122 *",
+   "Victoria 379/10 v Queensland 5 *",
+   "South Australia 281/10 v Tasmania 81/4 *"
   ]
  },
  "agri_news": {
@@ -7961,9 +7966,9 @@
  },
  "ai_usage": {
   "date": "2026-12-04",
-  "ok": 109,
-  "fail": 97,
-  "limit": 188
+  "ok": 114,
+  "fail": 102,
+  "limit": 198
  },
  "posted_heads": [
   {
@@ -8288,7 +8293,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-04 08:21",
+  "time": "2026-12-04 08:31",
   "steps": []
  },
  "roundup_am": "2026-12-04",
@@ -8391,12 +8396,12 @@
  },
  "article_diag": {
   "date": "2026-12-04",
-  "tried": 14,
-  "decoded": 11,
-  "text": 10,
-  "story": 7
+  "tried": 15,
+  "decoded": 12,
+  "text": 11,
+  "story": 8
  },
- "ai_last_error": "08:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-04",
   "models": [
@@ -8438,7 +8443,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-04",
-   "ok": 52,
+   "ok": 53,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8446,7 +8451,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-04",
-   "ok": 51,
+   "ok": 52,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8454,7 +8459,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-04",
-   "ok": 51,
+   "ok": 52,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8462,7 +8467,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 52,
+   "ok": 53,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8470,7 +8475,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 52,
+   "ok": 53,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8478,14 +8483,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 52,
+   "ok": 53,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 52,
+   "ok": 53,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8493,7 +8498,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-04",
-   "ok": 52,
+   "ok": 53,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8769,8 +8774,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8839,8 +8844,8 @@
   "date": "2026-12-04",
   "count": 2,
   "last": 1796337677.3129704,
-  "city_i": 12,
-  "dry": 1796354469.0985067
+  "city_i": 16,
+  "dry": 1796355070.7539713
  },
  "gemini_day_dead": {
   "day": "2026-12-03",
@@ -9591,13 +9596,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-04 01:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-04 02:00",
    "ok": true,
    "n": 0,
@@ -9865,6 +9863,13 @@
   },
   {
    "t": "12-04 08:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-04 08:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14775,11 +14780,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-02 09:51",
-   "new": "مولانا راشد محمود سومرو 30 ڏينهن لاءِ نظربند",
-   "old": "مولانا راشد محمود سومرو جي گرفتاري خلاف عدالت جو نوٽيس"
-  },
-  {
    "t": "12-02 10:21",
    "new": "پاڪستان ۾ سونا اگھه جاري",
    "old": "پاڪستان ۾ اڄ چانديءَ جو اگهه جاري"
@@ -14923,6 +14923,11 @@
    "t": "12-04 08:21",
    "new": "سنڌ | پيٽروليم مصنوعات جون نيون قيمتون جاري",
    "old": "صبح جون خبرون | خميس، 3 ڊسمبر 2026"
+  },
+  {
+   "t": "12-04 08:31",
+   "new": "پيٽرول اگهه ۾ مامولي گهٽتائي، ڊيزل مهانگو",
+   "old": "صبح جون خبرون | خميس، 3 ڊسمبر 2026"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14943,7 +14948,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
+  "repeat": 6
  },
  "_dup": true
 }
