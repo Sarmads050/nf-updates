@@ -2530,12 +2530,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-04 06:10",
+  "time": "2026-12-04 06:21",
   "items": 25,
   "sample": [
-   "New South Wales 405/10 v Western Australia 52 *",
-   "Victoria 299/5 * v Queensland",
-   "South Australia 281/10 v Tasmania 29/1 *"
+   "New South Wales 405/10 v Western Australia 56 *",
+   "Victoria 312/6 * v Queensland",
+   "South Australia 281/10 v Tasmania 31/1 *"
   ]
  },
  "agri_news": {
@@ -4958,24 +4958,8 @@
   "last": 1796346300.2274537
  },
  "trends": {
-  "last": 1796335855.563631,
+  "last": 1796347258.3392732,
   "terms": [
-   {
-    "term": "ring",
-    "traffic": 100,
-    "news": "At least 31 killed in fuel tanker fire near Cairo, Egyptian authorities say",
-    "t": 1795736455,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "new zealand national cricket team vs india national cricket team match scorecard",
-    "traffic": 20000,
-    "news": "Gambhir, Gill chase their defining SENA win in Christchurch",
-    "t": 1795736455,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "rachin ravindra",
     "traffic": 100,
@@ -7959,15 +7943,23 @@
     "t": 1796335856,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "alice huang",
+    "traffic": 100,
+    "news": "Nvidia’s Conciliatory Shift Follows Year of Megaspeed Deflection",
+    "t": 1796347258,
+    "cat": "technology",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-04",
-  "ok": 76,
-  "fail": 68,
-  "limit": 132
+  "ok": 77,
+  "fail": 69,
+  "limit": 134
  },
  "posted_heads": [
   {
@@ -8292,7 +8284,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-04 06:10",
+  "time": "2026-12-04 06:21",
   "steps": []
  },
  "roundup_am": "2026-12-03",
@@ -8400,7 +8392,7 @@
   "text": 7,
   "story": 5
  },
- "ai_last_error": "06:05 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:20 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-04",
   "models": [
@@ -8442,7 +8434,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-04",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8450,7 +8442,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-04",
-   "ok": 38,
+   "ok": 39,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8458,7 +8450,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-04",
-   "ok": 38,
+   "ok": 39,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8466,7 +8458,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8474,7 +8466,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8482,14 +8474,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8497,7 +8489,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-04",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8773,8 +8765,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 1,
-  "old": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9585,13 +9577,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-03 23:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-04 00:01",
    "ok": true,
    "n": 0,
@@ -9859,6 +9844,13 @@
   },
   {
    "t": "12-04 06:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-04 06:20",
    "ok": true,
    "n": 0,
    "ids": [],
