@@ -1640,7 +1640,9 @@
   "d9f5e4851ae0bab7": 1796370064.6721022,
   "d148b439f9a3b2fe": 1796371954.5455716,
   "593b96b51ceea8b2": 1796371954.5455744,
-  "7560ae179125d037": 1796371954.5455768
+  "7560ae179125d037": 1796371954.5455768,
+  "156fb6baba7bbf0f": 1796373849.396679,
+  "89c066395ef07082": 1796373966.5035443
  },
  "pending": {
   "culture2026-12-04": {
@@ -1680,7 +1682,7 @@
   "last_week": "",
   "last_check": "2026-12-04"
  },
- "gemini_model": "gemini-flash-latest",
+ "gemini_model": "gemini-3.6-flash",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1734,8 +1736,8 @@
  "last_question": "2026-12-02",
  "sindh_single": {
   "date": "2026-12-04",
-  "count": 0,
-  "last": 1796362281.898157,
+  "count": 1,
+  "last": 1796373861.3350856,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1844,21 +1846,12 @@
    "071c122c4ef992cb",
    "c3dab94a36b34ef4",
    "529eaba1dfc7c962",
-   "4ffa5ee05bb709e9"
+   "4ffa5ee05bb709e9",
+   "89c066395ef07082"
   ]
  },
- "last_post_id": "1444130002106066_122126783445503839",
+ "last_post_id": "1444130002106066_122126789145503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122126619423503839",
-   "title": "سنڌ حڪومت پاران نجی اسکولن کي اضافي فيس وصول ڪرڻ کان روڪيو ويو محکمہ تعليم سنڌ نجی اسکولن",
-   "t": 1796304792.0107253,
-   "tags": [
-    "general",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122126619423503839"
-  },
   {
    "id": "1444130002106066_122126622741503839",
    "title": "سنڌين سان سياست ۽ اتحاد جي سڏ",
@@ -2161,6 +2154,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126783445503839"
+  },
+  {
+   "id": "1444130002106066_122126789145503839",
+   "title": "ملڪ جي مختلف ايئرپورٽن تي سخت ڌنڌ سبب هوائي آپريشن متاثر، مسافرن لاءِ اهم هدايتون جاري",
+   "t": 1796374059.9409592,
+   "tags": [
+    "general",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126789145503839"
   }
  ],
  "share_sent": {
@@ -2491,7 +2494,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-04 13:30",
+  "time": "2026-12-04 13:47",
   "items": 25,
   "sample": [
    "New South Wales 405/10 v Western Australia 228/4 *",
@@ -2506,17 +2509,11 @@
  },
  "all_posts": {
   "date": "2026-12-04",
-  "count": 20,
-  "last": 1796372145.924887
+  "count": 21,
+  "last": 1796374052.232718
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122123968437503839",
-    "sec": "public_news",
-    "cat": "health",
-    "t": 1795449212
-   },
    {
     "id": "1444130002106066_122123977269503839",
     "sec": "sindh_stream",
@@ -4910,6 +4907,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1796372150
+   },
+   {
+    "id": "1444130002106066_122126789145503839",
+    "sec": "sindh_single",
+    "cat": "sindh",
+    "t": 1796374052
    }
   ]
  },
@@ -7918,9 +7921,9 @@
  },
  "ai_usage": {
   "date": "2026-12-04",
-  "ok": 200,
-  "fail": 178,
-  "limit": 343
+  "ok": 206,
+  "fail": 180,
+  "limit": 346
  },
  "posted_heads": [
   {
@@ -8245,7 +8248,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-04 13:30",
+  "time": "2026-12-04 13:47",
   "steps": []
  },
  "roundup_am": "2026-12-04",
@@ -8353,7 +8356,7 @@
   "text": 20,
   "story": 15
  },
- "ai_last_error": "13:14 gemini-flash-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "13:46 gemini-3.7-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-04",
   "models": [
@@ -8367,12 +8370,12 @@
  },
  "img_diag": {
   "date": "2026-12-04",
-  "tried": 21,
+  "tried": 22,
   "gemini": 0,
-  "pollinations": 13,
+  "pollinations": 14,
   "skip": 3,
-  "fail": 7,
-  "last_note": "Pakistani currency notes and calculator",
+  "fail": 8,
+  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1062,
   "unverified": 4
  },
@@ -8395,7 +8398,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-04",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8403,7 +8406,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-04",
-   "ok": 82,
+   "ok": 83,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8411,7 +8414,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-04",
-   "ok": 82,
+   "ok": 83,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8419,7 +8422,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8427,7 +8430,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8435,14 +8438,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8450,7 +8453,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-04",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8721,13 +8724,13 @@
  "region_posts": {
   "date": "2026-12-04",
   "district": 1,
-  "sindh": 5,
+  "sindh": 6,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
-  "found": 3,
-  "old": 3,
+  "posted": 2,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8795,13 +8798,17 @@
  "sindh_stream": {
   "date": "2026-12-04",
   "count": 5,
-  "last": 1796371861.3190296,
-  "city_i": 14,
-  "dry": 1796368269.3045788
+  "last": 1796373657.7747607,
+  "city_i": 18,
+  "dry": 1796373849.3966815
  },
  "gemini_day_dead": {
   "day": "2026-12-04",
-  "models": []
+  "models": [
+   "gemini-flash-latest",
+   "gemini-3.8-flash",
+   "gemini-3.7-flash"
+  ]
  },
  "tg_done": [
   92058696,
@@ -9545,13 +9552,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-04 07:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-04 07:10",
    "ok": true,
    "n": 0,
@@ -9823,64 +9823,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-04 13:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-04",
  "recent_posts": [
-  {
-   "t": 1796200523,
-   "h": "پاڪستان عورتن جي ڪرڪيٽ ٽيم ويسٽ انڊيز رواني",
-   "b": "پاڪستان جي عورتن جي ڪرڪيٽ ٽيم اربع ڏينهن ڪراچيءَ مان ويسٽ انڊيز جي دوري لاءِ رواني ٿي وئي. فاطمہ ثنا جي",
-   "tt": [
-    "انڊيز",
-    "رواني",
-    "عورتن",
-    "ويسٽ",
-    "ٽيم",
-    "پاڪستان",
-    "ڪرڪيٽ"
-   ],
-   "bt": [
-    "#15",
-    "#23",
-    "اربع",
-    "انڊيز",
-    "اهي،",
-    "اٺن",
-    "اڳواڻيء",
-    "ثنا",
-    "دبئي",
-    "دستو",
-    "دستي",
-    "دوري",
-    "دومينڪا",
-    "راندگرن",
-    "رستي",
-    "رواني",
-    "رڪني",
-    "سفر",
-    "شامل",
-    "شين",
-    "عملدارن",
-    "عورتن",
-    "فاطمه",
-    "لنڊن",
-    "مان",
-    "مشتمل",
-    "هيء",
-    "هيڊ",
-    "ويسٽ",
-    "ٽيم",
-    "پاڪستان",
-    "پاڪستاني",
-    "ڊيٽز",
-    "ڏينهن",
-    "ڪراچيء",
-    "ڪرڪيٽ",
-    "ڪندي",
-    "ڪوچ"
-   ]
-  },
   {
    "t": 1796201497,
    "h": "خيبرپختونخوا ۾ ايمرجنسي جاري رهندي: طارق فضل ٻڌائي ڇڏيو",
@@ -14534,6 +14487,70 @@
     "گذريل",
     "گلوڪار"
    ]
+  },
+  {
+   "t": 1796374052,
+   "h": "سنڌ | ملڪ جي مختلف ايئرپورٽن تي سخت ڌنڌ سبب هوائي آپريشن متاثر، مسافرن لاءِ اهم ",
+   "b": "ملڪ جي مختلف شهرن ۾ سخت ڌنڌ ۽ نظر جي حد گهٽجڻ سبب هوائي آپريشن سخت متاثر ٿيو آهي. لاهور، ڪراچي، اسلام آباد ۽",
+   "tt": [
+    "اهم",
+    "ايئرپورٽن",
+    "اپريشن",
+    "سبب",
+    "سخت",
+    "سنڌ",
+    "متاثر،",
+    "مختلف",
+    "مسافرن",
+    "ملڪ",
+    "هدايتون",
+    "هوائي",
+    "ڌنڌ"
+   ],
+   "bt": [
+    "اباد",
+    "اسلام",
+    "اندرون",
+    "اهم",
+    "اهن",
+    "اهي",
+    "ايئرپورٽن",
+    "ايندڙ",
+    "اپريشن",
+    "تان",
+    "تبديلي",
+    "توڙي",
+    "دير",
+    "رهيو",
+    "رهيون",
+    "سبب",
+    "سخت",
+    "سنڌ",
+    "شهرن",
+    "شيڊول",
+    "شڪار",
+    "لاهور،",
+    "متاثر",
+    "متاثر،",
+    "مختلف",
+    "مسافرن",
+    "مشڪلاتن",
+    "ملڪ",
+    "منهن",
+    "نظر",
+    "هدايتون",
+    "هوائي",
+    "ويندڙ",
+    "ٻاهرين",
+    "پئجي",
+    "پروازن",
+    "پروازون",
+    "پشاور",
+    "ڌنڌ",
+    "ڏسڻو",
+    "ڪراچي،",
+    "گهٽجڻ"
+   ]
   }
  ],
  "repeat_log": [
@@ -14701,7 +14718,7 @@
  },
  "quality": {
   "date": "2026-12-04",
-  "editor_fixed": 15,
+  "editor_fixed": 16,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
