@@ -1608,7 +1608,8 @@
   "1c0a0762dc2cb05a": 1796397069.4641142,
   "691f5d2766435164": 1796398293.39694,
   "2d99c591445bb759": 1796398293.396943,
-  "0194565ec3a6d6dc": 1796398293.3969452
+  "0194565ec3a6d6dc": 1796398293.3969452,
+  "7321ee4f6e7d3462": 1796399450.401954
  },
  "pending": {
   "culture2026-12-04": {
@@ -1648,7 +1649,7 @@
   "last_week": "",
   "last_check": "2026-12-04"
  },
- "gemini_model": "gemini-3.5-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1703,7 +1704,7 @@
  "sindh_single": {
   "date": "2026-12-04",
   "count": 1,
-  "last": 1796391081.8881426,
+  "last": 1796399477.6614895,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2477,7 +2478,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-04 20:40",
+  "time": "2026-12-04 20:51",
   "items": 26,
   "sample": [
    "New South Wales 405/10 v Western Australia 228/4 *",
@@ -7920,9 +7921,9 @@
  },
  "ai_usage": {
   "date": "2026-12-04",
-  "ok": 304,
-  "fail": 259,
-  "limit": 473
+  "ok": 305,
+  "fail": 260,
+  "limit": 475
  },
  "posted_heads": [
   {
@@ -8247,7 +8248,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-04 20:40",
+  "time": "2026-12-04 20:51",
   "steps": []
  },
  "roundup_am": "2026-12-04",
@@ -8355,7 +8356,7 @@
   "text": 21,
   "story": 16
  },
- "ai_last_error": "20:32 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "20:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-04",
   "models": [
@@ -8397,7 +8398,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-04",
-   "ok": 127,
+   "ok": 128,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8406,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-04",
-   "ok": 126,
+   "ok": 127,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8413,7 +8414,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-04",
-   "ok": 126,
+   "ok": 127,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8421,7 +8422,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 125,
+   "ok": 126,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8429,7 +8430,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 127,
+   "ok": 128,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8437,14 +8438,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 127,
+   "ok": 128,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 127,
+   "ok": 128,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8452,7 +8453,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-04",
-   "ok": 127,
+   "ok": 128,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8703,8 +8704,8 @@
   "date": "2026-12-04",
   "count": 18,
   "last": 1796398275.014216,
-  "city_i": 14,
-  "dry": 1796395263.364216
+  "city_i": 18,
+  "dry": 1796399458.6249266
  },
  "gemini_day_dead": {
   "day": "2026-12-04",
@@ -9423,13 +9424,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-04 14:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-04 14:30",
    "ok": true,
    "n": 0,
@@ -9697,6 +9691,13 @@
   },
   {
    "t": "12-04 20:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-04 20:50",
    "ok": true,
    "n": 0,
    "ids": [],
