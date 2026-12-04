@@ -1636,7 +1636,9 @@
   "b3ab473886d9e439": 1796352075.9337108,
   "95a524849b1fb8f8": 1796352075.933714,
   "dd1a9e216a783245": 1796352075.9338887,
-  "1d77732cde893d60": 1796352650.4658759
+  "1d77732cde893d60": 1796352650.4658759,
+  "4961b2e0ce846b5f": 1796353360.0231946,
+  "e20c423943945ccc": 1796353360.0233295
  },
  "pending": {},
  "queue": [],
@@ -1874,17 +1876,8 @@
    "529eaba1dfc7c962"
   ]
  },
- "last_post_id": "1444130002106066_122126737437503839",
+ "last_post_id": "1444130002106066_122126739489503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122126577609503839",
-   "title": "پاڪستان ريلويز گرين لائين، ڪراچي ايڪسپريس سميت مختلف τرين جي ڪ୍لاسز، اڪثريتي اگهن ۽",
-   "t": 1796291548.517859,
-   "tags": [
-    "general"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122126577609503839"
-  },
   {
    "id": "1444130002106066_122126583135503839",
    "title": "م-2 ٿوڪر کان ڪوٽ مومن تائين کليل آهي، جڏهن ته ڌند سبب ٻيا رستا بند آهن",
@@ -2201,6 +2194,15 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126737437503839"
+  },
+  {
+   "id": "1444130002106066_122126739489503839",
+   "title": "جي ايس پي پلس جو درجو ملڻ سبب پاڪستان مان گاڏين جا پارٽس ٻاهرين ملڪن ڏانهن موڪلڻ جا نوان",
+   "t": 1796353425.9917283,
+   "tags": [
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126739489503839"
   }
  ],
  "share_sent": {
@@ -2531,10 +2533,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-04 07:50",
-  "items": 1,
+  "time": "2026-12-04 08:03",
+  "items": 25,
   "sample": [
-   "No Match in progress.."
+   "New South Wales 405/10 v Western Australia 103 *",
+   "Victoria 372/9 * v Queensland",
+   "South Australia 281/10 v Tasmania 66/3 *"
   ]
  },
  "agri_news": {
@@ -2544,17 +2548,11 @@
  },
  "all_posts": {
   "date": "2026-12-04",
-  "count": 10,
-  "last": 1796352145.3719726
+  "count": 11,
+  "last": 1796353419.4545977
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122123906199503839",
-    "sec": "sindh_single",
-    "cat": "sindh",
-    "t": 1795432448
-   },
    {
     "id": "1444130002106066_122123909517503839",
     "sec": "sindh_stream",
@@ -4948,13 +4946,19 @@
     "sec": "public_news",
     "cat": "dollar_gold_business",
     "t": 1796352153
+   },
+   {
+    "id": "1444130002106066_122126739489503839",
+    "sec": "public_news",
+    "cat": "transport_trade",
+    "t": 1796353425
    }
   ]
  },
  "public_news": {
   "date": "2026-12-04",
-  "count": 4,
-  "last": 1796352153.4502504
+  "count": 5,
+  "last": 1796353425.9917128
  },
  "trends": {
   "last": 1796347258.3392732,
@@ -7956,15 +7960,11 @@
  },
  "ai_usage": {
   "date": "2026-12-04",
-  "ok": 95,
-  "fail": 83,
-  "limit": 162
+  "ok": 107,
+  "fail": 95,
+  "limit": 184
  },
  "posted_heads": [
-  {
-   "h": "High prices, water shortages threaten Pakistan’s 2027 food security outlook",
-   "t": 1796183506
-  },
   {
    "h": "Silver price in Pakistan for today, December 02, 2026",
    "t": 1796184792
@@ -8280,13 +8280,17 @@
   {
    "h": "Pakistan New Currency Notes | Polymer Rs1000 Note | Rs10 & Rs20 Coins - Aaj News",
    "t": 1796352153
+  },
+  {
+   "h": "GSP+ opens route for auto parts",
+   "t": 1796353426
   }
  ],
  "last_errors": {
-  "time": "2026-12-04 07:50",
+  "time": "2026-12-04 08:03",
   "steps": []
  },
- "roundup_am": "2026-12-03",
+ "roundup_am": "2026-12-04",
  "group_shares": {
   "1": {
    "date": "2026-12-03",
@@ -8386,12 +8390,12 @@
  },
  "article_diag": {
   "date": "2026-12-04",
-  "tried": 13,
-  "decoded": 10,
-  "text": 9,
+  "tried": 14,
+  "decoded": 11,
+  "text": 10,
   "story": 7
  },
- "ai_last_error": "07:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:03 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-04",
   "models": [
@@ -8405,9 +8409,9 @@
  },
  "img_diag": {
   "date": "2026-12-04",
-  "tried": 11,
+  "tried": 12,
   "gemini": 0,
-  "pollinations": 7,
+  "pollinations": 8,
   "skip": 1,
   "fail": 5,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
@@ -8433,7 +8437,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-04",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8441,7 +8445,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-04",
-   "ok": 48,
+   "ok": 49,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8449,7 +8453,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-04",
-   "ok": 48,
+   "ok": 49,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8457,7 +8461,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8465,7 +8469,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8473,14 +8477,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8488,7 +8492,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-04",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8759,18 +8763,18 @@
  "region_posts": {
   "date": "2026-12-04",
   "district": 1,
-  "sindh": 1,
-  "pakistan": 8
+  "sindh": 2,
+  "pakistan": 9
  },
  "report_acc": {
-  "posted": 2,
-  "found": 5,
-  "old": 5,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-04 07",
+ "report_hour": "2026-12-04 08",
  "kawish_upload_times": {
   "_date": "2026-12-04",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8834,8 +8838,8 @@
   "date": "2026-12-04",
   "count": 2,
   "last": 1796337677.3129704,
-  "city_i": 4,
-  "dry": 1796352067.0100272
+  "city_i": 8,
+  "dry": 1796353354.263002
  },
  "gemini_day_dead": {
   "day": "2026-12-03",
@@ -9562,11 +9566,21 @@
    "t": 1796352153,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "5e1e9b0d99593313",
+   "h": "جي ايس پي پلس ذريعي گاڏين جا پارٽس موڪلڻ جو رستو کلي ويو",
+   "x": "جي ايس پي پلس جو درجو ملڻ سبب پاڪستان مان گاڏين جا پارٽس ٻاهرين ملڪن ڏانهن موڪلڻ جا نوان رستا کلي ويا آهن.",
+   "t": 1796353425,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
   "date": "2026-12-04",
-  "done": []
+  "done": [
+   "08:00"
+  ]
  },
  "kawish_queue": [],
  "kawish_post": {
@@ -9575,13 +9589,6 @@
   "last": 1796305880.937124
  },
  "tg_debug": [
-  {
-   "t": "12-04 01:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-04 01:30",
    "ok": true,
@@ -9854,57 +9861,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-04 08:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-04",
  "recent_posts": [
-  {
-   "t": 1796180504,
-   "h": "صبح جون سنڌ جون اهم خبرون",
-   "b": "2 ڊسمبر 2026 1️⃣ سنڌ حڪومت پاران عمارت گرڻ جي واقعي جي لواحقين لاءِ امداد جو اعلان سنڌ حڪومت ڪراچيءَ جي ايڊمن",
-   "tt": [
-    "اهم",
-    "خبرون",
-    "سنڌ",
-    "صبح"
-   ],
-   "bt": [
-    "اعلان",
-    "امداد",
-    "اهم",
-    "اهي",
-    "ايڊمن",
-    "اپريشن",
-    "بحق",
-    "بلديات",
-    "تعميرات",
-    "جاري",
-    "جاں",
-    "حڪومت",
-    "خبرون",
-    "خلاف",
-    "روپيه",
-    "سنڌ",
-    "سوسائٽي",
-    "سڄي",
-    "صبح",
-    "صوبائي",
-    "عمارت",
-    "غيرقانوني",
-    "لواحقين",
-    "معاوضو",
-    "واقعي",
-    "وزير",
-    "وقت",
-    "پاران",
-    "ٿيندڙن",
-    "ڊسمبر",
-    "ڏيڻ",
-    "ڪراچيء",
-    "ڪروڙ",
-    "گرڻ"
-   ]
-  },
   {
    "t": 1796180922,
    "h": "صبح جون خبرون | اربع، 2 ڊسمبر 2026",
@@ -14767,6 +14734,41 @@
     "ڊسمبر",
     "ڏهن",
     "ڪرنسي"
+   ]
+  },
+  {
+   "t": 1796353425,
+   "h": "جي ايس پي پلس ذريعي گاڏين جا پارٽس موڪلڻ جو رستو کلي ويو",
+   "b": "جي ايس پي پلس جو درجو ملڻ سبب پاڪستان مان گاڏين جا پارٽس ٻاهرين ملڪن ڏانهن موڪلڻ جا نوان رستا کلي ويا آهن.",
+   "tt": [
+    "ايس",
+    "ذريعي",
+    "رستو",
+    "موڪلڻ",
+    "پارٽس",
+    "پلس",
+    "ڪلي",
+    "گاڏين"
+   ],
+   "bt": [
+    "اهن",
+    "ايس",
+    "درجو",
+    "ذريعي",
+    "رستا",
+    "رستو",
+    "سبب",
+    "مان",
+    "ملڪن",
+    "ملڻ",
+    "موڪلڻ",
+    "نوان",
+    "ٻاهرين",
+    "پارٽس",
+    "پاڪستان",
+    "پلس",
+    "ڪلي",
+    "گاڏين"
    ]
   }
  ],
