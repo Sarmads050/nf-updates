@@ -1,15 +1,5 @@
 {
  "seen": {
-  "d0dbf3f38f4af42b": 1795747284.5564694,
-  "1dc7aeaedfc3b515": 1795747284.5564728,
-  "2070e11daa81ad96": 1795747284.5564742,
-  "5d75c2e3855fc4d6": 1795747284.556475,
-  "51a1aefce05b7b9e": 1795747284.5564759,
-  "057b3406e043de40": 1795747284.5564766,
-  "5b72432cd65aa985": 1795747284.556478,
-  "a21b74265ed0f6b5": 1795747284.5564787,
-  "f0c1a60145eb499c": 1795747284.5564795,
-  "4b56149aed715a35": 1795747284.556722,
   "672bf4e4d02b62ac": 1795749077.3288126,
   "18945463beef96f8": 1795749674.002148,
   "7cb6fd1c23b17823": 1795750290.9921863,
@@ -1645,7 +1635,8 @@
   "fe7a4cecf6a910d2": 1796350889.7425528,
   "b3ab473886d9e439": 1796352075.9337108,
   "95a524849b1fb8f8": 1796352075.933714,
-  "dd1a9e216a783245": 1796352075.9338887
+  "dd1a9e216a783245": 1796352075.9338887,
+  "1d77732cde893d60": 1796352650.4658759
  },
  "pending": {},
  "queue": [],
@@ -1693,6 +1684,15 @@
    "domain": "brecorder.com",
    "source": "Business Recorder",
    "ts": 1796341869,
+   "local": false
+  },
+  {
+   "key": "1d77732cde893d60",
+   "title": "Prolonged ad hoc jobs undermine civil service: SC",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQWZMbmlQRVNhTHl3djB2MXlwQUFsT1RxM3BWTlhTWFRDWlZHNVJWeGgtWWthMUtVeEhnTm01WDhmWFg5d3lHbURXZmRVODJvUDlyX2g4ZTUxTzRGaEJQbjYzRFRiUUtoNXZGUUJid0prMWhrNDNEZDNoandaNWZXT1JrblNtTlNka3c?oc=5",
+   "domain": "dawn.com",
+   "source": "Dawn",
+   "ts": 1796351045,
    "local": false
   }
  ],
@@ -2531,12 +2531,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-04 07:42",
-  "items": 25,
+  "time": "2026-12-04 07:50",
+  "items": 1,
   "sample": [
-   "New South Wales 405/10 v Western Australia 85 *",
-   "Victoria 355/7 * v Queensland",
-   "South Australia 281/10 v Tasmania 57/3 *"
+   "No Match in progress.."
   ]
  },
  "agri_news": {
@@ -8285,7 +8283,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-04 07:42",
+  "time": "2026-12-04 07:50",
   "steps": []
  },
  "roundup_am": "2026-12-03",
@@ -8435,7 +8433,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-04",
-   "ok": 48,
+   "ok": 49,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8443,7 +8441,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-04",
-   "ok": 47,
+   "ok": 48,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8451,7 +8449,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-04",
-   "ok": 47,
+   "ok": 48,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8459,7 +8457,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 48,
+   "ok": 49,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8467,7 +8465,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 48,
+   "ok": 49,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8475,14 +8473,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 48,
+   "ok": 49,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 48,
+   "ok": 49,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8490,7 +8488,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-04",
-   "ok": 48,
+   "ok": 49,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8766,8 +8764,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9578,13 +9576,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-04 01:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-04 01:20",
    "ok": true,
    "n": 0,
@@ -9852,6 +9843,13 @@
   },
   {
    "t": "12-04 07:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-04 07:50",
    "ok": true,
    "n": 0,
    "ids": [],
