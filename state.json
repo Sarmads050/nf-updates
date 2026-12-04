@@ -1626,7 +1626,8 @@
   "1c5daa16a38607d8": 1796341280.0500329,
   "70f3d65e1abd09fb": 1796341280.0500338,
   "06b0de1a0e5fcb0a": 1796341280.0500352,
-  "703050a68f0d2e5d": 1796341280.050216
+  "703050a68f0d2e5d": 1796341280.050216,
+  "55ac5dbb6e3ff9fa": 1796343067.9023063
  },
  "pending": {},
  "queue": [],
@@ -1665,6 +1666,15 @@
    "domain": "urdupoint.com",
    "source": "UrduPoint",
    "ts": 1796294140,
+   "local": false
+  },
+  {
+   "key": "55ac5dbb6e3ff9fa",
+   "title": "Global labour market changes will create 217m jobs by 2032: WEF",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pGRE9xRkFXdnRSdUVkRkdpOGd1RmlteGZwOGZRd2dtV2RLSTMxaVFjZFNoWGxJbDBKTUFqNG55RXA1WUwzUGFSVEphTnN5ZGRiVHNzQkFkYURKTkJJUzZZaEJtdFpNazF2ZDBtWlhobDN1RDIyMmo4NWVSUm9IdTJ5Y2dxNXNoUVN3U2ZwTkVjWmg1UUZkTC1LWHhWeWR3c1prWdIBVkFVX3lxTE9adUI2MGxrUE05RmtnNlJhQzUxZ1lDVEVlU2laQjlZVmhkS1NwMmk5cjJKQ3NVMHk0b1NTWndaQkNNdnpKZ01QV3Q1VmE3bnRtLUxfTUt3?oc=5",
+   "domain": "brecorder.com",
+   "source": "Business Recorder",
+   "ts": 1796341869,
    "local": false
   }
  ],
@@ -2505,12 +2515,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-04 05:01",
+  "time": "2026-12-04 05:11",
   "items": 25,
   "sample": [
-   "New South Wales 398/9 * v Western Australia",
-   "Victoria 248/4 * v Queensland",
-   "South Australia 254/9 * v Tasmania"
+   "New South Wales 405/10 * v Western Australia",
+   "Victoria 250/4 * v Queensland",
+   "South Australia 258/9 * v Tasmania"
   ]
  },
  "agri_news": {
@@ -8267,7 +8277,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-04 05:01",
+  "time": "2026-12-04 05:11",
   "steps": []
  },
  "roundup_am": "2026-12-03",
@@ -8417,7 +8427,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-04",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8425,7 +8435,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-04",
-   "ok": 31,
+   "ok": 32,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8433,7 +8443,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-04",
-   "ok": 31,
+   "ok": 32,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8441,7 +8451,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8449,7 +8459,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8457,14 +8467,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-04",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-04",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8472,7 +8482,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-04",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8748,8 +8758,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 1,
+  "old": 1,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9560,13 +9570,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-03 22:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-03 22:50",
    "ok": true,
    "n": 0,
@@ -9834,6 +9837,13 @@
   },
   {
    "t": "12-04 05:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-04 05:10",
    "ok": true,
    "n": 0,
    "ids": [],
