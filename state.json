@@ -1,6 +1,5 @@
 {
  "seen": {
-  "51021c4999a1271f": 1795836072.7791042,
   "26468efdfdebc0ef": 1795837272.1442008,
   "d99373355f45c11e": 1795837272.1442018,
   "3210ac00f78ca5fa": 1795837272.144203,
@@ -1594,7 +1593,9 @@
   "fe47ce91afd5575c": 1796437298.7523646,
   "80a481208a4c17b7": 1796437298.7523656,
   "2c07b53dd99ec2d3": 1796437311.4628272,
-  "e280db7a3aefc684": 1796437311.4630542
+  "e280db7a3aefc684": 1796437311.4630542,
+  "2fe8d0dc9ea8b57d": 1796441472.2700133,
+  "a1e41329650fd08c": 1796441507.0898988
  },
  "pending": {
   "culture2026-12-04": {
@@ -1636,6 +1637,15 @@
    "domain": "english.aaj.tv",
    "source": "Aaj English TV",
    "ts": 1796411224,
+   "local": false
+  },
+  {
+   "key": "2fe8d0dc9ea8b57d",
+   "title": "Govt making all-out efforts to ensure implementation of 5pc job quota for minorities, PA told",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONVlnbF8zVWRNS21JYnRISC1lczExRmFnZzMyQV9pMTZ3TVAzZk5hVHY2d0tlWWdtVWhDX2c2eVJ0WE1uYk1kaUp4emxRdE9QaTFoZzBQdnpBV2prM0ViVE9senBlcUE0a2I1TmM4N29hY3NvblY3TW1ZNTBkbXNzZnFBNzZ2N0tRaW1SMXNha0lvUWFvd00tcnJRZWVWSEF1dDY4d3RSelZiQ3BFR2FURW1wQVZpdVpzSWNxLXNwdFB4bGJi?oc=5",
+   "domain": "dawn.com",
+   "source": "Dawn",
+   "ts": 1796430108,
    "local": false
   }
  ],
@@ -2483,12 +2493,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-05 08:21",
+  "time": "2026-12-05 08:31",
   "items": 16,
   "sample": [
-   "New South Wales 405/10 v Western Australia 373/7 *",
-   "Victoria 379/10 v Queensland 135/10 & 59/5 *",
-   "South Australia 281/10 & 75/1 * v Tasmania 221/10"
+   "New South Wales 405/10 v Western Australia 379/7 *",
+   "Victoria 379/10 v Queensland 135/10 & 69/5 *",
+   "South Australia 90/2 & 281/10 * v Tasmania 221/10"
   ]
  },
  "agri_news": {
@@ -7926,9 +7936,9 @@
  },
  "ai_usage": {
   "date": "2026-12-05",
-  "ok": 87,
-  "fail": 76,
-  "limit": 152
+  "ok": 88,
+  "fail": 77,
+  "limit": 154
  },
  "posted_heads": [
   {
@@ -8253,7 +8263,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-05 08:21",
+  "time": "2026-12-05 08:31",
   "steps": []
  },
  "roundup_am": "2026-12-05",
@@ -8361,7 +8371,7 @@
   "text": 10,
   "story": 6
  },
- "ai_last_error": "08:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-05",
   "models": [
@@ -8403,7 +8413,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-05",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8411,7 +8421,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-05",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8419,7 +8429,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-05",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8427,7 +8437,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8435,7 +8445,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8443,14 +8453,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8458,7 +8468,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-05",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8710,8 +8720,8 @@
   "date": "2026-12-05",
   "count": 1,
   "last": 1796413865.0649505,
-  "city_i": 4,
-  "dry": 1796440863.3550048
+  "city_i": 8,
+  "dry": 1796441484.4892209
  },
  "gemini_day_dead": {
   "day": "2026-12-04",
@@ -9430,13 +9440,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-05 02:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-05 02:10",
    "ok": true,
    "n": 0,
@@ -9704,6 +9707,13 @@
   },
   {
    "t": "12-05 08:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-05 08:30",
    "ok": true,
    "n": 0,
    "ids": [],
