@@ -1,7 +1,5 @@
 {
  "seen": {
-  "7d7943fbd890e788": 1795849868.107446,
-  "665e5d65f1c08d3f": 1795849868.107451,
   "eaf1eeaed3569a43": 1795851072.803771,
   "eb431640d6b9a3bb": 1795851072.8037734,
   "7509d97f07a60008": 1795851072.803775,
@@ -1593,7 +1591,8 @@
   "14323387b3937ebd": 1796454079.6164026,
   "91da0e280f3a7664": 1796454079.616405,
   "2460a8c7856c8552": 1796454079.6164062,
-  "850dae7566741d03": 1796454079.6164083
+  "850dae7566741d03": 1796454079.6164083,
+  "8a99db53740b76e7": 1796455271.7777767
  },
  "pending": {},
  "queue": [],
@@ -2447,12 +2446,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-05 12:10",
+  "time": "2026-12-05 12:21",
   "items": 16,
   "sample": [
    "New South Wales 405/10 & 64/4 * v Western Australia 451/10",
    "Victoria 379/10 v Queensland 126/10 & 135/10 *",
-   "South Australia 281/10 & 250/9 * v Tasmania 221/10"
+   "South Australia 256/10 & 281/10 * v Tasmania 221/10"
   ]
  },
  "agri_news": {
@@ -7906,9 +7905,9 @@
  },
  "ai_usage": {
   "date": "2026-12-05",
-  "ok": 141,
-  "fail": 120,
-  "limit": 240
+  "ok": 144,
+  "fail": 123,
+  "limit": 246
  },
  "posted_heads": [
   {
@@ -8233,7 +8232,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-05 12:10",
+  "time": "2026-12-05 12:21",
   "steps": []
  },
  "roundup_am": "2026-12-05",
@@ -8341,7 +8340,7 @@
   "text": 14,
   "story": 9
  },
- "ai_last_error": "12:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-05",
   "models": [
@@ -8383,7 +8382,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-05",
-   "ok": 75,
+   "ok": 76,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8391,7 +8390,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-05",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8399,7 +8398,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-05",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8407,7 +8406,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8415,7 +8414,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8423,14 +8422,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8438,7 +8437,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-05",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8689,8 +8688,8 @@
  "sindh_stream": {
   "date": "2026-12-05",
   "count": 5,
-  "last": 1796454077.085863,
-  "city_i": 16,
+  "last": 1796455261.8720376,
+  "city_i": 20,
   "dry": 1796446876.7452056
  },
  "gemini_day_dead": {
@@ -9380,13 +9379,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-05 05:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-05 06:00",
    "ok": true,
    "n": 0,
@@ -9654,6 +9646,13 @@
   },
   {
    "t": "12-05 12:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-05 12:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13982,11 +13981,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-03 05:11",
-   "new": "مہانگائي ۾ واڌ",
-   "old": "نومبر ۾ مهانگائي جي شرح 9.7 سيڪڙو رڪارڊ"
-  },
-  {
    "t": "12-03 05:41",
    "new": "پيٽرول اگهه ۾ واڌ",
    "old": "ڊيزل جي قيمت ۾ هڪ رپيو گهٽتائي"
@@ -14130,6 +14124,11 @@
    "t": "12-05 11:41",
    "new": "ڪراچي ۾ سياري جي پهرين برسات، موسم خوشگوار ٿي وئي",
    "old": "ڪراچي ۾ بوندا باندي کانپوءِ موسم خوشگوار ٿي وئي"
+  },
+  {
+   "t": "12-05 12:21",
+   "new": "ملڪ ۾ ڪڻڪ جي کوٽ ۽ حڪومت جي زرعي پاليسي",
+   "old": "سنڌ ۾ ڪڻڪ جي کوٽ، حڪومتي نااهليءَ جو تماشو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14150,6 +14149,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
- }
+  "repeat": 8
+ },
+ "_dup": true
 }
