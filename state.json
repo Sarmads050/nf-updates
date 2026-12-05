@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6a9bb839702ef500": 1795860174.6377747,
   "0c0815357bc3a871": 1795861266.424661,
   "3d26722c3df04493": 1795861274.2803202,
   "0b8b642d0ab26102": 1795861278.1417136,
@@ -1601,7 +1600,8 @@
   "761371c3ffe53047": 1796464939.6477163,
   "d1bb9ede0d40c321": 1796464939.6477215,
   "459dac2e07a7c6b3": 1796464939.6477227,
-  "2409b13d15bd1b51": 1796464939.648056
+  "2409b13d15bd1b51": 1796464939.648056,
+  "44e861a134415796": 1796465755.360754
  },
  "pending": {},
  "queue": [],
@@ -1788,20 +1788,8 @@
    "6379bba36c4df532"
   ]
  },
- "last_post_id": "1444130002106066_122127036711503839",
+ "last_post_id": "1444130002106066_122127039069503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122126843583503839",
-   "title": "سنڌ جا 4 تاريخي ماڳ يونيسڪو جي عالمي ورثي ۾ شامل",
-   "t": 1796385116.5532498,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122126843583503839"
-  },
   {
    "id": "1444130002106066_122126848071503839",
    "title": "ملڪ ۾ سون اگهن ۾ وڏي لاٿ، تولو 4100 رپيا سستو",
@@ -2120,6 +2108,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122127036711503839"
+  },
+  {
+   "id": "1444130002106066_122127039069503839",
+   "title": "اسلام آباد ۾ پي ٽي آءِ جي 25 ڪارڪنن جا گرفتاري وارنٽ جاري",
+   "t": 1796465778.5343382,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122127039069503839"
   }
  ],
  "share_sent": {
@@ -2450,11 +2450,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-05 15:03",
+  "time": "2026-12-05 15:16",
   "items": 16,
   "sample": [
    "New South Wales 64/4 & 405/10 * v Western Australia 451/10",
-   "Victoria 379/10 v Queensland 135/10 & 126/10 *",
+   "Victoria 379/10 v Queensland 126/10 & 135/10 *",
    "South Australia 256/10 & 281/10 v Tasmania 221/10 & 0/1 *"
   ]
  },
@@ -2465,17 +2465,11 @@
  },
  "all_posts": {
   "date": "2026-12-05",
-  "count": 23,
-  "last": 1796464996.1686187
+  "count": 24,
+  "last": 1796465771.205367
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122124235179503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795528375
-   },
    {
     "id": "1444130002106066_122124240969503839",
     "sec": "sindh_stream",
@@ -4869,6 +4863,12 @@
     "sec": "agri_news",
     "cat": "agri_news",
     "t": 1796465000
+   },
+   {
+    "id": "1444130002106066_122127039069503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796465778
    }
   ]
  },
@@ -7933,15 +7933,11 @@
  },
  "ai_usage": {
   "date": "2026-12-05",
-  "ok": 187,
-  "fail": 152,
-  "limit": 307
+  "ok": 190,
+  "fail": 155,
+  "limit": 313
  },
  "posted_heads": [
-  {
-   "h": "Balochistan secures 57,500 tonnes of wheat to address flour shortage",
-   "t": 1796281934
-  },
   {
    "h": "جيلن ۾ وڌو وڃي، تڏھن بہ سنڌ جي معاملي تي پوئتي نہ ھٽنداسين: نويد قمر",
    "t": 1796283218
@@ -8257,10 +8253,14 @@
   {
    "h": "Pakistan receives lowest bid of $333.33 per tonne in 1.5 million-tonne wheat import tender",
    "t": 1796465000
+  },
+  {
+   "h": "پي ٽي آءِ جي 25 ڪارڪنن جا گرفتاري وارنٽ جاري",
+   "t": 1796465778
   }
  ],
  "last_errors": {
-  "time": "2026-12-05 15:03",
+  "time": "2026-12-05 15:16",
   "steps": []
  },
  "roundup_am": "2026-12-05",
@@ -8368,7 +8368,7 @@
   "text": 17,
   "story": 10
  },
- "ai_last_error": "15:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:15 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-05",
   "models": [
@@ -8382,10 +8382,10 @@
  },
  "img_diag": {
   "date": "2026-12-05",
-  "tried": 21,
+  "tried": 22,
   "gemini": 0,
   "pollinations": 10,
-  "skip": 4,
+  "skip": 5,
   "fail": 14,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1078,
@@ -8410,7 +8410,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-05",
-   "ok": 91,
+   "ok": 92,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8418,7 +8418,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-05",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8426,7 +8426,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-05",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8434,7 +8434,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8442,7 +8442,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8450,14 +8450,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8465,7 +8465,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-05",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8641,11 +8641,11 @@
  "region_posts": {
   "date": "2026-12-05",
   "district": 0,
-  "sindh": 10,
+  "sindh": 11,
   "pakistan": 11
  },
  "report_acc": {
-  "posted": 0,
+  "posted": 1,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -8715,9 +8715,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-05",
-  "count": 9,
-  "last": 1796463663.0649855,
-  "city_i": 4,
+  "count": 10,
+  "last": 1796465751.1074836,
+  "city_i": 8,
   "dry": 1796464883.9228973
  },
  "gemini_day_dead": {
@@ -9381,6 +9381,14 @@
    "t": 1796465000,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "f51d4900b79cae7e",
+   "h": "اسلام آباد ۾ پي ٽي آءِ جي 25 ڪارڪنن جا گرفتاري وارنٽ جاري",
+   "x": "اسلام آباد (بيورو رپورٽ) ڊسٽرڪٽ اينڊ سيشن عدالت 4 آڪٽوبر واري احتجاج سان لاڳاپيل ڪيس ۾ پي ٽي آءِ جي 25 ڪارڪنن جا گرفتاري وارنٽ جاري ڪري ڇڏيا. جوڊيشل مئجسٽريٽ زنيرا ظفر ڪيس جي ٻڌڻي ڪئي، جنهن دوران پي ٽي آءِ جا 3 ڪارڪن عدالت ۾ پيش ٿيا. عدالت ڪيس جي وڌيڪ ٻڌڻي 4 مارچ تائين ملتوي ڪري ڇڏي. واضح رهي ته پي ٽي آءِ ڪارڪنن خلاف قلم 144 جي ڀڃڪڙي سميت ٻين قلمن تحت اسلام آباد جي رمنا ٿاڻي تي ڪيس داخل ٿيل آهي.",
+   "t": 1796465778,
+   "s": true,
+   "r": 0
   }
  ],
  "reels": {
@@ -9400,13 +9408,6 @@
   "last": 1796378938.5207682
  },
  "tg_debug": [
-  {
-   "t": "12-05 08:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-05 08:40",
    "ok": true,
@@ -9675,6 +9676,13 @@
   },
   {
    "t": "12-05 15:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-05 15:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13867,6 +13875,55 @@
     "ڪڻڪ",
     "گهٽ"
    ]
+  },
+  {
+   "t": 1796465778,
+   "h": "اسلام آباد ۾ پي ٽي آءِ جي 25 ڪارڪنن جا گرفتاري وارنٽ جاري",
+   "b": "اسلام آباد (بيورو رپورٽ) ڊسٽرڪٽ اينڊ سيشن عدالت 4 آڪٽوبر واري احتجاج سان لاڳاپيل ڪيس ۾ پي ٽي آءِ جي 25 ڪارڪنن",
+   "tt": [
+    "#25",
+    "اباد",
+    "اسلام",
+    "جاري",
+    "وارنٽ",
+    "ڪارڪنن",
+    "گرفتاري"
+   ],
+   "bt": [
+    "#25",
+    "اباد",
+    "احتجاج",
+    "اسلام",
+    "اينڊ",
+    "اڪٽوبر",
+    "بيورو",
+    "تائين",
+    "جاري",
+    "جوڊيشل",
+    "دوران",
+    "رپورٽ",
+    "زنيرا",
+    "سيشن",
+    "ظفر",
+    "عدالت",
+    "لاڳاپيل",
+    "مئجسٽريٽ",
+    "مارچ",
+    "ملتوي",
+    "وارنٽ",
+    "وڌيڪ",
+    "ٻڌڻي",
+    "پيش",
+    "ٿيا",
+    "ڇڏي",
+    "ڇڏيا",
+    "ڊسٽرڪٽ",
+    "ڪئي،",
+    "ڪارڪن",
+    "ڪارڪنن",
+    "ڪيس",
+    "گرفتاري"
+   ]
   }
  ],
  "repeat_log": [
@@ -14034,7 +14091,7 @@
  },
  "quality": {
   "date": "2026-12-05",
-  "editor_fixed": 17,
+  "editor_fixed": 18,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
