@@ -1,6 +1,5 @@
 {
  "seen": {
-  "37aa4aac891ffb59": 1795831858.3414521,
   "17cceb6940d5ad8b": 1795832474.2040625,
   "9671efe616b9ee5a": 1795832477.7795599,
   "f1d6cc912a7513c1": 1795833703.2317367,
@@ -1595,7 +1594,13 @@
   "c72bbca9d589a833": 1796434298.7657137,
   "eb242abf808436c7": 1796434298.7657144,
   "62fde9cd9ff9cecd": 1796434298.7658498,
-  "71218de216a0c2e0": 1796436655.2414439
+  "71218de216a0c2e0": 1796436655.2414439,
+  "c6eae46b586bac68": 1796437286.8226492,
+  "659933cef684636f": 1796437298.752361,
+  "fe47ce91afd5575c": 1796437298.7523646,
+  "80a481208a4c17b7": 1796437298.7523656,
+  "2c07b53dd99ec2d3": 1796437311.4628272,
+  "e280db7a3aefc684": 1796437311.4630542
  },
  "pending": {
   "culture2026-12-04": {
@@ -2484,12 +2489,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-05 07:10",
+  "time": "2026-12-05 07:22",
   "items": 16,
   "sample": [
-   "New South Wales 405/10 v Western Australia 311/6 *",
-   "Victoria 379/10 v Queensland 16/1 & 135/10 *",
-   "South Australia 35 & 281/10 * v Tasmania 221/10"
+   "New South Wales 405/10 v Western Australia 317/6 *",
+   "Victoria 379/10 v Queensland 17/1 & 135/10 *",
+   "South Australia 281/10 & 35 * v Tasmania 221/10"
   ]
  },
  "agri_news": {
@@ -7927,9 +7932,9 @@
  },
  "ai_usage": {
   "date": "2026-12-05",
-  "ok": 78,
-  "fail": 67,
-  "limit": 134
+  "ok": 85,
+  "fail": 74,
+  "limit": 148
  },
  "posted_heads": [
   {
@@ -8254,7 +8259,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-05 07:10",
+  "time": "2026-12-05 07:22",
   "steps": []
  },
  "roundup_am": "2026-12-04",
@@ -8357,12 +8362,12 @@
  },
  "article_diag": {
   "date": "2026-12-05",
-  "tried": 10,
-  "decoded": 9,
-  "text": 9,
+  "tried": 11,
+  "decoded": 10,
+  "text": 10,
   "story": 6
  },
- "ai_last_error": "07:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "07:22 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-05",
   "models": [
@@ -8404,7 +8409,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-05",
-   "ok": 46,
+   "ok": 47,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8412,7 +8417,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-05",
-   "ok": 46,
+   "ok": 47,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8425,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-05",
-   "ok": 46,
+   "ok": 47,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8428,7 +8433,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 46,
+   "ok": 47,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8436,7 +8441,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 46,
+   "ok": 47,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8444,14 +8449,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 46,
+   "ok": 47,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 46,
+   "ok": 47,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8459,7 +8464,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-05",
-   "ok": 46,
+   "ok": 47,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8711,8 +8716,8 @@
   "date": "2026-12-05",
   "count": 1,
   "last": 1796413865.0649505,
-  "city_i": 6,
-  "dry": 1796434292.7740922
+  "city_i": 10,
+  "dry": 1796437266.578919
  },
  "gemini_day_dead": {
   "day": "2026-12-04",
@@ -9429,13 +9434,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-05 00:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-05 01:00",
    "ok": true,
    "n": 0,
@@ -9703,6 +9701,13 @@
   },
   {
    "t": "12-05 07:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-05 07:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14279,11 +14284,6 @@
  "repeat_log": [
   {
    "t": "12-03 01:11",
-   "new": "پيٽرل جي قيمت ۾ واڌ",
-   "old": "ڊيزل جي قيمت ۾ هڪ رپيو گهٽتائي"
-  },
-  {
-   "t": "12-03 01:11",
    "new": "پنجاب ۾ ڪڻڪ جو اگهه ڪنٽرول ڪرڻ لاءِ امدادي قدم",
    "old": "پنجاب ۾ ڪڻڪ جو اگهه گھٽائڻ لاءِ سپلائي وڌائي وئي"
   },
@@ -14426,6 +14426,11 @@
    "t": "12-05 04:41",
    "new": "پاڪستان ۾ سون جي اگهه ۾ گهٽتائي",
    "old": "ملڪ ۾ سون اگهن ۾ وڏي لاٿ، تولو 4100 رپيا سستو"
+  },
+  {
+   "t": "12-05 07:22",
+   "new": "ڪڻڪ جي درآمد ۾ دير، اٽي جي بحران جو خدشو",
+   "old": "ڪي پي ۾ اٽي جو بحران، ڪڻڪ جو ڪوٽا ٻيڻو ڪرڻ جو مطالبو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14446,6 +14451,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
