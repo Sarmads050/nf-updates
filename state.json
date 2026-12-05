@@ -1582,7 +1582,10 @@
   "f138ca834c2440f0": 1796446884.4636714,
   "b4f2dd705662784a": 1796446908.4351723,
   "c1eb2bd9b68e842e": 1796447459.483847,
-  "64c8ae21ccc4e67b": 1796447459.4840925
+  "64c8ae21ccc4e67b": 1796447459.4840925,
+  "70294bc0eecc8e47": 1796448672.983715,
+  "8d16ed7ebf7ada8b": 1796448672.9837172,
+  "8937bd4d7dfe3bd4": 1796448672.9837193
  },
  "pending": {},
  "queue": [],
@@ -1769,17 +1772,8 @@
    "6379bba36c4df532"
   ]
  },
- "last_post_id": "1444130002106066_122126994699503839",
+ "last_post_id": "1444130002106066_122126996553503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122126772051503839",
-   "title": "پي ٽي اي موبائل ٽريف ۾ 236 تبديليون منظور ڪري ورتيون آهن، جن تحت مختلف پيڪيجز جا اگهه 29",
-   "t": 1796366522.6120222,
-   "tags": [
-    "general"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122126772051503839"
-  },
   {
    "id": "1444130002106066_122126775621503839",
    "title": "مالي سال جي پهرين چئن مهينن دوران پاڪستان جي خدمتن جون برآمدات 23 سيڪڙو وڌي 3 ارب 72 ڪروڙ",
@@ -2099,6 +2093,18 @@
     "jobs"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122126994699503839"
+  },
+  {
+   "id": "1444130002106066_122126996553503839",
+   "title": "ڪراچي ۾ بوندا باندي کانپوءِ موسم خوشگوار ٿي وئي",
+   "t": 1796448702.0344958,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122126996553503839"
   }
  ],
  "share_sent": {
@@ -2429,12 +2435,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-05 10:20",
+  "time": "2026-12-05 10:31",
   "items": 16,
   "sample": [
-   "New South Wales 405/10 v Western Australia 440/9 *",
-   "Victoria 379/10 v Queensland 135/10 & 121/7 *",
-   "South Australia 141/3 & 281/10 * v Tasmania 221/10"
+   "New South Wales 405/10 v Western Australia 446/9 *",
+   "Victoria 379/10 v Queensland 135/10 & 125/8 *",
+   "South Australia 281/10 & 151/3 * v Tasmania 221/10"
   ]
  },
  "agri_news": {
@@ -2444,17 +2450,11 @@
  },
  "all_posts": {
   "date": "2026-12-05",
-  "count": 12,
-  "last": 1796447608.310911
+  "count": 13,
+  "last": 1796448696.82508
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122124172137503839",
-    "sec": "public_news",
-    "cat": "dollar_gold_business",
-    "t": 1795511640
-   },
    {
     "id": "1444130002106066_122124176205503839",
     "sec": "sindh_stream",
@@ -4848,6 +4848,12 @@
     "sec": "public_news",
     "cat": "education_jobs",
     "t": 1796447612
+   },
+   {
+    "id": "1444130002106066_122126996553503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796448702
    }
   ]
  },
@@ -7888,15 +7894,11 @@
  },
  "ai_usage": {
   "date": "2026-12-05",
-  "ok": 107,
-  "fail": 95,
-  "limit": 190
+  "ok": 113,
+  "fail": 100,
+  "limit": 200
  },
  "posted_heads": [
-  {
-   "h": "Sugar sector deregulation and the future of cotton",
-   "t": 1796258623
-  },
   {
    "h": "New petrol, diesel prices announced in Pakistan",
    "t": 1796265111
@@ -8212,10 +8214,14 @@
   {
    "h": "Implementation of disability job quota stressed",
    "t": 1796447612
+  },
+  {
+   "h": "ڪراچي جي مختلف علائقن ۾ ڪڻ ڪڻ، موسم خوشگوار، لاهور ۾ به ٿڌ وڌي وئي",
+   "t": 1796448702
   }
  ],
  "last_errors": {
-  "time": "2026-12-05 10:20",
+  "time": "2026-12-05 10:31",
   "steps": []
  },
  "roundup_am": "2026-12-05",
@@ -8323,7 +8329,7 @@
   "text": 13,
   "story": 8
  },
- "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-05",
   "models": [
@@ -8337,9 +8343,9 @@
  },
  "img_diag": {
   "date": "2026-12-05",
-  "tried": 10,
+  "tried": 11,
   "gemini": 0,
-  "pollinations": 6,
+  "pollinations": 7,
   "skip": 2,
   "fail": 4,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
@@ -8365,7 +8371,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-05",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8379,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-05",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8387,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-05",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8395,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8403,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,14 +8411,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-05",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-05",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8426,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-05",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8596,11 +8602,11 @@
  "region_posts": {
   "date": "2026-12-05",
   "district": 0,
-  "sindh": 2,
+  "sindh": 3,
   "pakistan": 8
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -8670,9 +8676,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-05",
-  "count": 1,
-  "last": 1796446873.5586905,
-  "city_i": 18,
+  "count": 2,
+  "last": 1796448668.2824397,
+  "city_i": 22,
   "dry": 1796446876.7452056
  },
  "gemini_day_dead": {
@@ -9336,6 +9342,14 @@
    "t": 1796447612,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "55683c4c6f438b71",
+   "h": "ڪراچي ۾ بوندا باندي کانپوءِ موسم خوشگوار ٿي وئي",
+   "x": "ڪراچي جي مختلف علائقن جمشيد روڊ، لياقت آباد، ايم اي جناح روڊ، نمائش چورنگي، طارق روڊ، شاهراهه فيصل، ايئرپورٽ، ملير ۽ ڀرپاسي ۾ صبح سوير بوندا باندي ٿي، جنهن کانپوءِ موسم خوشگوار ۽ ٿڌي ٿي وئي آهي، جڏهن ته ڪجهه علائقن ۾ ڪوهيڙو به ڇانئجي ويو. موسميات کاتي موجب، ڪراچي ۾ اڄ ڇنڇر ڏينهن موسم جهڙالو رهندي ۽ وڌيڪ بوندا باندي جو امڪان آهي. شهر جو گهٽ ۾ گهٽ گرمي پد 16.5 ۽ وڌ ۾ وڌ 30 ڊگري سينٽي گريڊ تائين وڃڻ جي اڳڪٿي ڪئي وئي آهي. ٻئي طرف لاهور ۾ به موسم ٿڌي آهي، جتي گرمي پد 12 ڊگري رڪارڊ ڪيو ويو.",
+   "t": 1796448702,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9352,13 +9366,6 @@
   "last": 1796378938.5207682
  },
  "tg_debug": [
-  {
-   "t": "12-05 04:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-05 04:10",
    "ok": true,
@@ -9627,6 +9634,13 @@
   },
   {
    "t": "12-05 10:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-05 10:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13939,6 +13953,51 @@
     "ڪرڻ",
     "ڪوٽا"
    ]
+  },
+  {
+   "t": 1796448702,
+   "h": "ڪراچي ۾ بوندا باندي کانپوءِ موسم خوشگوار ٿي وئي",
+   "b": "ڪراچي جي مختلف علائقن جمشيد روڊ، لياقت آباد، ايم اي جناح روڊ، نمائش چورنگي، طارق روڊ، شاهراهه فيصل، ايئرپورٽ،",
+   "tt": [
+    "باندي",
+    "بوندا",
+    "خوشگوار",
+    "موسم",
+    "ڪانپوء",
+    "ڪراچي"
+   ],
+   "bt": [
+    "اباد،",
+    "اهي،",
+    "ايئرپورٽ،",
+    "ايم",
+    "باندي",
+    "بوندا",
+    "جمشيد",
+    "جناح",
+    "خوشگوار",
+    "روڊ،",
+    "سوير",
+    "شاهراهه",
+    "صبح",
+    "طارق",
+    "علائقن",
+    "فيصل،",
+    "لياقت",
+    "مختلف",
+    "ملير",
+    "موسم",
+    "نمائش",
+    "ٿي،",
+    "ٿڌي",
+    "ڀرپاسي",
+    "چورنگي،",
+    "ڇانئجي",
+    "ڪانپوء",
+    "ڪجهه",
+    "ڪراچي",
+    "ڪوهيڙو"
+   ]
   }
  ],
  "repeat_log": [
@@ -14106,7 +14165,7 @@
  },
  "quality": {
   "date": "2026-12-05",
-  "editor_fixed": 8,
+  "editor_fixed": 9,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
