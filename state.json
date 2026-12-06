@@ -1622,7 +1622,8 @@
   "ec5ee08d482faf00": 1796563252.233213,
   "67e0ae2a61c38171": 1796563262.399042,
   "3f643b8c07b97ce9": 1796565677.027525,
-  "e20d0184d9052f36": 1796566867.4388208
+  "e20d0184d9052f36": 1796566867.4388208,
+  "bbdcdb5f52d87dfa": 1796567479.7806647
  },
  "pending": {},
  "queue": [],
@@ -1758,8 +1759,8 @@
  "last_question": "2026-12-04",
  "sindh_single": {
   "date": "2026-12-06",
-  "count": 0,
-  "last": 1796559080.3474476,
+  "count": 1,
+  "last": 1796567478.0549889,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1871,23 +1872,12 @@
    "4ffa5ee05bb709e9",
    "89c066395ef07082",
    "6379bba36c4df532",
-   "a89e48f6925e8397"
+   "a89e48f6925e8397",
+   "bbdcdb5f52d87dfa"
   ]
  },
- "last_post_id": "1444130002106066_122127329655503839",
+ "last_post_id": "1444130002106066_122127331353503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122127101925503839",
-   "title": "پوليس جو هٿياربندن سان مقابلو",
-   "t": 1796482902.7154257,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122127101925503839"
-  },
   {
    "id": "1444130002106066_122127104133503839",
    "title": "ڊرامي ”ديرِ نجات“ تي پابندي جو مطالبو ٻٽو معيار آهي: زينب قريشي",
@@ -2187,6 +2177,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122127329655503839"
+  },
+  {
+   "id": "1444130002106066_122127331353503839",
+   "title": "گندم ۽ اٽي جي قيمتن بابت اهمداهدائتون جاري وزيراعظم شهباز شريف وفاقي ۽ صوبائي حڪومتن کي",
+   "t": 1796567511.1002448,
+   "tags": [
+    "general",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122127331353503839"
   }
  ],
  "share_sent": {
@@ -2517,10 +2517,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-06 19:21",
+  "time": "2026-12-06 19:31",
   "items": 18,
   "sample": [
-   "Burgher Recreation Club 278/10 v Police Sports Club 196/10 & 175/3 *",
+   "Burgher Recreation Club 278/10 v Police Sports Club 175/3 & 196/10 *",
    "Kurunegala Youth Cricket Club 178/9 & 264/10 * v Nondescripts Cricket Club 233/10 & 335/8",
    "Bloomfield Cricket and Athletic Club 462/10 v Colombo Cricket Club 304/5 *"
   ]
@@ -2532,17 +2532,11 @@
  },
  "all_posts": {
   "date": "2026-12-06",
-  "count": 26,
-  "last": 1796566899.632959
+  "count": 27,
+  "last": 1796567504.9627488
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122124618843503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795633909
-   },
    {
     "id": "1444130002106066_122124631761503839",
     "sec": "public_news",
@@ -4936,6 +4930,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1796566906
+   },
+   {
+    "id": "1444130002106066_122127331353503839",
+    "sec": "sindh_single",
+    "cat": "sindh",
+    "t": 1796567504
    }
   ]
  },
@@ -7904,9 +7904,9 @@
  },
  "ai_usage": {
   "date": "2026-12-06",
-  "ok": 240,
-  "fail": 176,
-  "limit": 349
+  "ok": 245,
+  "fail": 180,
+  "limit": 357
  },
  "posted_heads": [
   {
@@ -8231,7 +8231,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-06 19:21",
+  "time": "2026-12-06 19:31",
   "steps": []
  },
  "roundup_am": "2026-12-06",
@@ -8339,7 +8339,7 @@
   "text": 17,
   "story": 15
  },
- "ai_last_error": "19:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "19:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-06",
   "models": [
@@ -8353,9 +8353,9 @@
  },
  "img_diag": {
   "date": "2026-12-06",
-  "tried": 24,
+  "tried": 25,
   "gemini": 0,
-  "pollinations": 16,
+  "pollinations": 17,
   "skip": 2,
   "fail": 13,
   "last_note": "Sindhi topi and ajrak",
@@ -8381,7 +8381,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-06",
-   "ok": 115,
+   "ok": 116,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8389,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-06",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8397,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-06",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8405,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8413,7 +8413,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8421,14 +8421,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8436,7 +8436,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-06",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8684,11 +8684,11 @@
  "region_posts": {
   "date": "2026-12-06",
   "district": 0,
-  "sindh": 10,
+  "sindh": 11,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -9425,13 +9425,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-06 13:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-06 13:08",
    "ok": true,
    "n": 0,
@@ -9699,6 +9692,13 @@
   },
   {
    "t": "12-06 19:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-06 19:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13657,6 +13657,61 @@
     "ڪڻندي",
     "ڳالهائيندي"
    ]
+  },
+  {
+   "t": 1796567504,
+   "h": "سنڌ | گندم ۽ اٽي جي قيمتن بابت اهم هدايتون جاري",
+   "b": "وزيراعظم شهباز شريف وفاقي ۽ صوبائي حڪومتن کي گندم ۽ اٽي جي قيمتن ۾ استحڪام لاءِ قريبي رابطو رکڻ جي هدايت ڪئي",
+   "tt": [
+    "اهم",
+    "اٽي",
+    "بابت",
+    "جاري",
+    "سنڌ",
+    "قيمتن",
+    "هدايتون",
+    "گندم"
+   ],
+   "bt": [
+    "استحڪام",
+    "اندوزن",
+    "اهم",
+    "اهن",
+    "اهي",
+    "اٽي",
+    "بابت",
+    "بڻائڻ",
+    "ترجيح",
+    "جاري",
+    "حڪم",
+    "حڪومت",
+    "حڪومتن",
+    "خلاف",
+    "دستيابي",
+    "ذخيره",
+    "رابطو",
+    "رڪڻ",
+    "سخت",
+    "سنڌ",
+    "شريف",
+    "شهباز",
+    "صوبائي",
+    "عوام",
+    "فراهمي",
+    "قريبي",
+    "قيمت",
+    "قيمتن",
+    "مناسب",
+    "هدايت",
+    "هدايتون",
+    "وافر",
+    "وزيراعظم",
+    "وفاقي",
+    "يقيني",
+    "پهرين",
+    "ڪاروائي",
+    "گندم"
+   ]
   }
  ],
  "repeat_log": [
@@ -13824,7 +13879,7 @@
  },
  "quality": {
   "date": "2026-12-06",
-  "editor_fixed": 20,
+  "editor_fixed": 21,
   "editor_rejected": 3,
   "kawish_rejected": 14,
   "kawish_crosschecked": 5,
