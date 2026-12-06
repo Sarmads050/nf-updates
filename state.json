@@ -1616,7 +1616,10 @@
   "46aa8d0baf516c41": 1796537477.4664822,
   "339d9b97d0f03e46": 1796538105.3260882,
   "e6f754814800632f": 1796539264.1774843,
-  "bb89dc2cbd0ca1b0": 1796539264.1774871
+  "bb89dc2cbd0ca1b0": 1796539264.1774871,
+  "17a40918736290d6": 1796540471.4467676,
+  "a132ab620820d35c": 1796540477.1685276,
+  "93ae4e881ad94d1c": 1796540477.168657
  },
  "pending": {},
  "queue": [],
@@ -1803,20 +1806,8 @@
    "6379bba36c4df532"
   ]
  },
- "last_post_id": "1444130002106066_122127248283503839",
+ "last_post_id": "1444130002106066_122127249717503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122127066171503839",
-   "title": "موجوده حڪومت تي تنقيد",
-   "t": 1796473285.8541265,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122127066171503839"
-  },
   {
    "id": "1444130002106066_122127067995503839",
    "title": "اين ايف سي ايوارڊ جا فنڊ مڪاني حڪومتن کي ملن: اسد عمر",
@@ -2127,6 +2118,15 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122127248283503839"
+  },
+  {
+   "id": "1444130002106066_122127249717503839",
+   "title": "آءِ ايم ايف آٽو پاليسي روڊ ميپ ۽ برآمداتي منصوبي جو مطالبو ڪري ڇڏيو آهي",
+   "t": 1796540514.4424348,
+   "tags": [
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122127249717503839"
   }
  ],
  "share_sent": {
@@ -2457,12 +2457,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-06 11:50",
+  "time": "2026-12-06 12:01",
   "items": 20,
   "sample": [
-   "New South Wales 405/10 & 136/10 v Western Australia 451/10 & 91/1 *",
-   "South Australia 256/10 & 277/10 v Tasmania 221/10 & 173/10 *",
-   "Burgher Recreation Club 278/10 v Police Sports Club 71 & 196/10 *"
+   "New South Wales 136/10 & 405/10 v Western Australia 451/10 & 91/1 *",
+   "South Australia 277/10 & 256/10 v Tasmania 221/10 & 173/10 *",
+   "Burgher Recreation Club 278/10 v Police Sports Club 196/10 & 71 *"
   ]
  },
  "agri_news": {
@@ -2472,17 +2472,11 @@
  },
  "all_posts": {
   "date": "2026-12-06",
-  "count": 16,
-  "last": 1796539381.6827936
+  "count": 17,
+  "last": 1796540511.3202515
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122124548847503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795614700
-   },
    {
     "id": "1444130002106066_122124557841503839",
     "sec": "kawish",
@@ -4876,13 +4870,19 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1796539387
+   },
+   {
+    "id": "1444130002106066_122127249717503839",
+    "sec": "public_news",
+    "cat": "budget_tax_imf",
+    "t": 1796540514
    }
   ]
  },
  "public_news": {
   "date": "2026-12-06",
-  "count": 7,
-  "last": 1796535723.6839254
+  "count": 8,
+  "last": 1796540514.4424193
  },
  "trends": {
   "last": 1796536862.881991,
@@ -7876,15 +7876,11 @@
  },
  "ai_usage": {
   "date": "2026-12-06",
-  "ok": 130,
-  "fail": 107,
-  "limit": 214
+  "ok": 141,
+  "fail": 117,
+  "limit": 234
  },
  "posted_heads": [
-  {
-   "h": "Senate panel seeks explanation over Rs3.9tr audit findings",
-   "t": 1796357548
-  },
   {
    "h": "KP millers ask govt to double wheat quota amid flour crisis",
    "t": 1796360545
@@ -8200,10 +8196,14 @@
   {
    "h": "سنڌي ثقافتي ڏهاڙو: ڪراچي ۾ سيڪيورٽي پلان فائنل، 1500 کان وڌيڪ پوليس اهلڪار مقرر",
    "t": 1796539387
+  },
+  {
+   "h": "IMF Demands Auto Policy Roadmap & Export Plan",
+   "t": 1796540514
   }
  ],
  "last_errors": {
-  "time": "2026-12-06 11:50",
+  "time": "2026-12-06 12:01",
   "steps": []
  },
  "roundup_am": "2026-12-06",
@@ -8306,12 +8306,12 @@
  },
  "article_diag": {
   "date": "2026-12-06",
-  "tried": 14,
-  "decoded": 14,
-  "text": 13,
+  "tried": 15,
+  "decoded": 15,
+  "text": 14,
   "story": 12
  },
- "ai_last_error": "11:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-06",
   "models": [
@@ -8325,9 +8325,9 @@
  },
  "img_diag": {
   "date": "2026-12-06",
-  "tried": 15,
+  "tried": 16,
   "gemini": 0,
-  "pollinations": 12,
+  "pollinations": 13,
   "skip": 0,
   "fail": 9,
   "last_note": "Sindhi cap and ajrak",
@@ -8353,7 +8353,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-06",
-   "ok": 72,
+   "ok": 73,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8361,7 +8361,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-06",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8369,7 +8369,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-06",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8377,7 +8377,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8385,7 +8385,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8393,14 +8393,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8408,7 +8408,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-06",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8756,17 +8756,17 @@
   "date": "2026-12-06",
   "district": 0,
   "sindh": 4,
-  "pakistan": 11
+  "pakistan": 12
  },
  "report_acc": {
-  "posted": 2,
+  "posted": 0,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-06 11",
+ "report_hour": "2026-12-06 12",
  "kawish_upload_times": {
   "_date": "2026-12-06",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8831,8 +8831,8 @@
  "sindh_stream": {
   "date": "2026-12-06",
   "count": 3,
-  "last": 1796539261.9244614,
-  "city_i": 16,
+  "last": 1796540469.5234077,
+  "city_i": 20,
   "dry": 1796538093.26804
  },
  "gemini_day_dead": {
@@ -9513,6 +9513,14 @@
    "t": 1796539387,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "2746860d05eb4269",
+   "h": "آءِ ايم ايف جو آٽو پاليسي تي زور",
+   "x": "آءِ ايم ايف آٽو پاليسي روڊ ميپ ۽ برآمداتي منصوبي جو مطالبو ڪري ڇڏيو آهي!",
+   "t": 1796540514,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9530,13 +9538,6 @@
   "last": 1796482902.7153866
  },
  "tg_debug": [
-  {
-   "t": "12-06 05:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-06 05:34",
    "ok": true,
@@ -9805,6 +9806,13 @@
   },
   {
    "t": "12-06 11:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-06 12:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14214,14 +14222,35 @@
     "ڪان",
     "ڪراچي"
    ]
+  },
+  {
+   "t": 1796540514,
+   "h": "آءِ ايم ايف جو آٽو پاليسي تي زور",
+   "b": "آءِ ايم ايف آٽو پاليسي روڊ ميپ ۽ برآمداتي منصوبي جو مطالبو ڪري ڇڏيو آهي!",
+   "tt": [
+    "ايف",
+    "ايم",
+    "اٽو",
+    "زور",
+    "پاليسي"
+   ],
+   "bt": [
+    "اهي",
+    "ايف",
+    "ايم",
+    "اٽو",
+    "برامداتي",
+    "روڊ",
+    "زور",
+    "مطالبو",
+    "منصوبي",
+    "ميپ",
+    "پاليسي",
+    "ڇڏيو"
+   ]
   }
  ],
  "repeat_log": [
-  {
-   "t": "12-03 12:51",
-   "new": "پيٽرول اگهه ۾ واڌ",
-   "old": "پاڪستان ۾ پيٽرول ۽ ڊيزل اگهن جو اعلان"
-  },
   {
    "t": "12-03 16:13",
    "new": "پاڪستان ۽ روس وچ ۾ اهم معاهدن تي اتفاق، واپار وڌائڻ جو اعلان",
@@ -14366,6 +14395,11 @@
    "t": "12-05 21:31",
    "new": "پاڪستان ۾ ڊيزل مهانگو ڇو آهي؟",
    "old": "پيٽرول اگهن ۾ واڌ ۽ ڊيزل سستو"
+  },
+  {
+   "t": "12-06 12:01",
+   "new": "سنڌ سميت سڄي دنيا ۾ سنڌي ثقافت جو ڏهاڙو",
+   "old": "ثقافتي ڏهاڙي تي نفرت جي سياست رد ڪريو: بلاول ڀٽو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14386,6 +14420,6 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 0
+  "repeat": 1
  }
 }
