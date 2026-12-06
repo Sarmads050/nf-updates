@@ -1,0 +1,72 @@
+name: Sindh video
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "sindh/queue/<id>.json ka naam (bina .json)"
+        required: true
+      mode:
+        description: "render = banao + Telegram par bhejo | post = Facebook par lagao | reject"
+        default: "render"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sindh-video
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        if: ${{ github.event.inputs.mode == 'render' }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --quiet -r requirements.txt numpy scipy pillow
+      - name: Install (post)
+        if: ${{ github.event.inputs.mode != 'render' }}
+        run: pip install --quiet -r requirements.txt numpy scipy pillow
+      - name: Video branch se lao (post ke liye)
+        if: ${{ github.event.inputs.mode == 'post' }}
+        run: |
+          mkdir -p sindh/out
+          git fetch --depth=1 origin sv-${{ github.event.inputs.id }}
+          git --work-tree=sindh/out checkout FETCH_HEAD -- .
+          git reset -q
+      - name: Run
+        run: python voice/sindh_video.py
+        env:
+          TZ: Asia/Karachi
+          SV_MODE: ${{ github.event.inputs.mode }}
+          SV_ID: ${{ github.event.inputs.id }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Status save (video file git mein nahi jati)
+        if: ${{ always() }}
+        run: |
+          git config user.name "nf-updates-bot"; git config user.email "nf-updates-bot@users.noreply.github.com"
+          git add sindh/status.json 2>/dev/null || true
+          git commit -m "sindh status [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull --rebase origin main && git push && break; sleep 7; done
+      - name: Video ko branch par rakho (post ke waqt chahiye)
+        if: ${{ github.event.inputs.mode == 'render' && success() }}
+        run: |
+          mkdir -p /tmp/sv && cp sindh/out/${{ github.event.inputs.id }}.* /tmp/sv/
+          export GIT_INDEX_FILE=/tmp/svidx
+          git --work-tree=/tmp/sv add -A
+          c=$(git commit-tree $(git write-tree) -m "sindh video ${{ github.event.inputs.id }}")
+          git push -f origin $c:refs/heads/sv-${{ github.event.inputs.id }}

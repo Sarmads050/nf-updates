@@ -267,6 +267,22 @@ def check_bot_identity():
               "Kisi aur service se ye bot hatayein.")
 
 
+def sindh_video_click(cq, msg, action, vid):
+    """Sindh video ka ✅/❌: sindh-video.yml chalao (post ya reject). Do jagah se (listener + bot) aa sakta hai; workflow khud dohrai se bachta hai."""
+    ok = action == "svok"
+    tg("answerCallbackQuery", callback_query_id=cq["id"],
+       text="✅ Mil gaya! 2-3 minute mein page par post hogi." if ok else "❌ Reject ho gayi.")
+    tg("editMessageReplyMarkup", chat_id=TG_CHAT, message_id=msg.get("message_id"),
+       reply_markup={"inline_keyboard": [[{"text": "⏳ Post ho rahi hai…" if ok else "❌ Reject", "callback_data": "noop"}]]})
+    try:
+        r = requests.post(f"https://api.github.com/repos/{os.environ.get('GITHUB_REPOSITORY', '')}/actions/workflows/sindh-video.yml/dispatches",
+                          headers={"Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", ""), "Accept": "application/vnd.github+json"},
+                          json={"ref": "main", "inputs": {"id": vid, "mode": "post" if ok else "reject"}}, timeout=30)
+        log("sindh video click", vid, action, r.status_code)
+    except Exception as e:
+        log("sindh video click error", e)
+
+
 def process_telegram():
     """Review buttons (✅/❌) aur /status command parhna."""
     if not (TG_TOKEN and TG_CHAT):
@@ -299,6 +315,9 @@ def process_telegram():
             if str(msg.get("chat", {}).get("id")) != TG_CHAT:
                 continue
             action, _, pid = cq.get("data", "").partition(":")
+            if action in ("svok", "svno"):  # Sindh video ke buttons: alag workflow sambhalta hai (review_action nahi)
+                sindh_video_click(cq, msg, action, pid)
+                continue
             res_ = review_action(pid, action == "ok")
             p = res_ is not None
             answer = res_ or "Ye khabar pehle hi handle ho chuki hai (ya 24 ghante purani ho kar hat gayi)"

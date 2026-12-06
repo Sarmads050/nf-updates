@@ -59,7 +59,19 @@ def handle(u):
         msg = cq.get("message") or {}
         if str(msg.get("chat", {}).get("id")) != CHAT:
             return
-        action = cq.get("data", "").split(":")[0]
+        action, _, vid = cq.get("data", "").partition(":")
+        if action in ("svok", "svno"):  # Sindh video: foran jawab + sindh-video workflow
+            ok = action == "svok"
+            tg("answerCallbackQuery", callback_query_id=cq["id"],
+               text="✅ Mil gaya! 2-3 minute mein page par post hogi." if ok else "❌ Reject ho gayi.")
+            tg("editMessageReplyMarkup", chat_id=CHAT, message_id=msg.get("message_id"),
+               reply_markup={"inline_keyboard": [[{"text": "⏳ Post ho rahi hai…" if ok else "❌ Reject",
+                                                   "callback_data": "noop"}]]})
+            r = requests.post(f"https://api.github.com/repos/{REPO}/actions/workflows/sindh-video.yml/dispatches",
+                              headers={"Authorization": f"Bearer {GH}", "Accept": "application/vnd.github+json"},
+                              json={"ref": "main", "inputs": {"id": vid, "mode": "post" if ok else "reject"}}, timeout=30)
+            note("dispatch sindh-video", vid, action, r.status_code)
+            return
         if action not in ("ok", "no"):
             tg("answerCallbackQuery", callback_query_id=cq["id"])
             return
