@@ -1626,7 +1626,8 @@
   "a8286d691dc1005e": 1796548037.770941,
   "cda48e31c811f89e": 1796548037.7711601,
   "1694ea9666dc31bd": 1796548299.1921403,
-  "cd6536eefb411894": 1796548299.1936612
+  "cd6536eefb411894": 1796548299.1936612,
+  "a912e34e3dd28076": 1796548855.8390026
  },
  "pending": {},
  "queue": [],
@@ -1662,6 +1663,15 @@
    "key": "1694ea9666dc31bd",
    "title": "NAB Seeks 15 Years of KP Government Hiring Records",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFhfalJmMWJpYjV4ZGJsZG1vWWw3dEs3T0twSGpDZkd0ZU4tVDZQcWRUUmRlU0Z5Q24yUkRRRXdZdHZSU1VRa3d6X0lEbGlzbTg2ZXdreksxeHpmUUVRTUI2aW9HOFJqdXFvVmRGOEJYdnduMmtqSUFCY1hibW9aZk9R?oc=5",
+   "domain": "arynews.tv",
+   "source": "ARYnews.tv",
+   "ts": 1796547653,
+   "local": false
+  },
+  {
+   "key": "a912e34e3dd28076",
+   "title": "NAB launches probe into 15 years of KP government hiring",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3BndjI4Ul92a3NZcy1WTUVrQjNKT3VINFRneG5uaEozcFgzaUJuaDNodGZ5X21yZk1iTWNMUEFaV05zTlBBbk55ZjlkTFdlYjU1TmN5Zjk2bUsyLWRhbHlnY0tfUlRNQWU2SnJramNjVWJUY29iakw3THByRVVJMw?oc=5",
    "domain": "arynews.tv",
    "source": "ARYnews.tv",
    "ts": 1796547653,
@@ -2499,12 +2509,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-06 14:11",
+  "time": "2026-12-06 14:20",
   "items": 20,
   "sample": [
-   "New South Wales 405/10 & 136/10 v Western Australia 91/1 & 451/10 *",
-   "South Australia 256/10 & 277/10 v Tasmania 173/10 & 221/10 *",
-   "Burgher Recreation Club 278/10 v Police Sports Club 196/10 & 175/3 *"
+   "New South Wales 405/10 & 136/10 v Western Australia 451/10 & 91/1 *",
+   "South Australia 277/10 & 256/10 v Tasmania 173/10 & 221/10 *",
+   "Burgher Recreation Club 278/10 v Police Sports Club 175/3 & 196/10 *"
   ]
  },
  "agri_news": {
@@ -8237,7 +8247,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-06 14:11",
+  "time": "2026-12-06 14:20",
   "steps": []
  },
  "roundup_am": "2026-12-06",
@@ -8388,14 +8398,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-06",
    "ok": 87,
-   "fail": 2,
+   "fail": 3,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-06",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8403,7 +8413,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-06",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8411,7 +8421,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8419,7 +8429,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8427,14 +8437,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8442,7 +8452,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-06",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9557,13 +9567,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-06 07:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-06 08:00",
    "ok": true,
    "n": 0,
@@ -9831,6 +9834,13 @@
   },
   {
    "t": "12-06 14:11",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-06 14:20",
    "ok": true,
    "n": 0,
    "ids": [],
