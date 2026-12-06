@@ -1,7 +1,5 @@
 {
  "seen": {
-  "2de74ef8490f0bce": 1795938064.3064873,
-  "7854429ee9c6ccb0": 1795938064.3064904,
   "3c6ec81d78f7b42e": 1795938666.773721,
   "af0d16c533bffa03": 1795940342.5233805,
   "e099ed542cd63faa": 1795940342.5233831,
@@ -1621,7 +1619,11 @@
   "be50d8e76d03f7ca": 1796541049.557889,
   "db0a6f1e578fd017": 1796541674.6610076,
   "90d42d6c0e0d3cbb": 1796542263.755629,
-  "d12de68f5a209ac2": 1796542278.2853708
+  "d12de68f5a209ac2": 1796542278.2853708,
+  "96281a9266c37eee": 1796543450.2562666,
+  "9b5269ca253d0d3b": 1796543460.5355675,
+  "4181982e7d633327": 1796543460.5355704,
+  "02fabc39b7d3b037": 1796543464.087845
  },
  "pending": {},
  "queue": [],
@@ -1633,6 +1635,15 @@
    "domain": "geo.tv",
    "source": "Geo News",
    "ts": 1796541960,
+   "local": false
+  },
+  {
+   "key": "96281a9266c37eee",
+   "title": "Dollar drops after jobs report",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xc3hETWRlUWYtbmNBQ2FtUTFETWswejBBd0N0VklOM05Kaks1Rk5sNWxUTWc0aV9EbkpCdWJVU0UwQjc3QUtual9UZGxfRENP0gFWQVVfeXFMTktuSWt2Z2Y3RkVfcExRRmRkblBGUDhCcXJIdVdDUmFRXzVwekV2TWIxUDVmX3NiVnZWcXVKWUFmYnBMc1NCSjc2ZlkyZTJMaVlxUWVxN1E?oc=5",
+   "domain": "brecorder.com",
+   "source": "Business Recorder",
+   "ts": 1796433172,
    "local": false
   }
  ],
@@ -2469,12 +2480,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-06 12:41",
+  "time": "2026-12-06 12:51",
   "items": 20,
   "sample": [
    "New South Wales 405/10 & 136/10 v Western Australia 451/10 & 91/1 *",
-   "South Australia 277/10 & 256/10 v Tasmania 221/10 & 173/10 *",
-   "Burgher Recreation Club 278/10 v Police Sports Club 196/10 & 105 *"
+   "South Australia 277/10 & 256/10 v Tasmania 173/10 & 221/10 *",
+   "Burgher Recreation Club 278/10 v Police Sports Club 116 & 196/10 *"
   ]
  },
  "agri_news": {
@@ -7888,9 +7899,9 @@
  },
  "ai_usage": {
   "date": "2026-12-06",
-  "ok": 145,
-  "fail": 121,
-  "limit": 242
+  "ok": 148,
+  "fail": 124,
+  "limit": 248
  },
  "posted_heads": [
   {
@@ -8215,7 +8226,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-06 12:41",
+  "time": "2026-12-06 12:51",
   "steps": []
  },
  "roundup_am": "2026-12-06",
@@ -8323,7 +8334,7 @@
   "text": 14,
   "story": 12
  },
- "ai_last_error": "12:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-06",
   "models": [
@@ -8365,7 +8376,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-06",
-   "ok": 77,
+   "ok": 78,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8384,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-06",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8392,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-06",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8400,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8408,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,14 +8416,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8431,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-06",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8843,8 +8854,8 @@
  "sindh_stream": {
   "date": "2026-12-06",
   "count": 3,
-  "last": 1796542276.089844,
-  "city_i": 6,
+  "last": 1796543458.746473,
+  "city_i": 10,
   "dry": 1796541665.5290868
  },
  "gemini_day_dead": {
@@ -9552,13 +9563,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-06 06:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-06 06:20",
    "ok": true,
    "n": 0,
@@ -9826,6 +9830,13 @@
   },
   {
    "t": "12-06 12:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-06 12:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14265,11 +14276,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-03 18:31",
-   "new": "نون صوبن واري معاملي تي ن ليگ سنڌ جي قيادت خاموش ڇو؟",
-   "old": "نئون صوبو نه ٿا ٺاهي سگهون، سنڌ جي مخالفت ڪنداسين، جيس وڃي ڳالهائي، وف"
-  },
-  {
    "t": "12-03 20:11",
    "new": "پاڪستان ۾ سون جي قيمت ۾ وڏو واڌارو",
    "old": "ملڪ ۾ سون جي قيمت ۾ وڏو واڌارو"
@@ -14413,6 +14419,11 @@
    "t": "12-06 12:31",
    "new": "سنڌ ۾ ثقافتي ڏهاڙو جوش ۽ جذبي سان მالي رهيو آهي",
    "old": "ثقافتي ڏهاڙي تي نفرت جي سياست رد ڪريو: بلاول ڀٽو"
+  },
+  {
+   "t": "12-06 12:51",
+   "new": "سنڌي ثقافت جو ڏهاڙو، سنڌ جي وحدت جو ڏينهن",
+   "old": "ثقافتي ڏهاڙي تي نفرت جي سياست رد ڪريو: بلاول ڀٽو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14433,7 +14444,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
+  "repeat": 3
  },
  "_dup": true
 }
