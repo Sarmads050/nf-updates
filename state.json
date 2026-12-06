@@ -1,6 +1,5 @@
 {
  "seen": {
-  "3c6ec81d78f7b42e": 1795938666.773721,
   "af0d16c533bffa03": 1795940342.5233805,
   "e099ed542cd63faa": 1795940342.5233831,
   "99c248443c9b5ebb": 1795940374.469736,
@@ -1623,7 +1622,8 @@
   "96281a9266c37eee": 1796543450.2562666,
   "9b5269ca253d0d3b": 1796543460.5355675,
   "4181982e7d633327": 1796543460.5355704,
-  "02fabc39b7d3b037": 1796543464.087845
+  "02fabc39b7d3b037": 1796543464.087845,
+  "61e18fef1a4affa7": 1796544067.2813377
  },
  "pending": {},
  "queue": [],
@@ -1644,6 +1644,15 @@
    "domain": "brecorder.com",
    "source": "Business Recorder",
    "ts": 1796433172,
+   "local": false
+  },
+  {
+   "key": "61e18fef1a4affa7",
+   "title": "If You Don’t Want to Do the Job, Do Something Else: Mohsin Naqvi Rebukes Police Officers Refusing to Go to Balochistan",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2pFVUpJSDE0azVMaGlqZFVIVGc5RV9xM05UZ1RUZUJJMFJZNnZjN2tYc3M3T2RreDVPZWFPUS1jQUxsem5hUUtsOVlKRlNEc0ozTHY5T2F1OUJlVXozMUtfMDVMWHh2SHpmcWJHNWQzamNuV3J0QkhLWjJOZDZScHJjTHNNT2pnb2NiUWh4VTBMWTh0bkw0VXh2bV9FOTI0eVE?oc=5",
+   "domain": "urdupoint.com",
+   "source": "UrduPoint",
+   "ts": 1796538628,
    "local": false
   }
  ],
@@ -2480,12 +2489,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-06 12:51",
+  "time": "2026-12-06 13:01",
   "items": 20,
   "sample": [
-   "New South Wales 405/10 & 136/10 v Western Australia 451/10 & 91/1 *",
-   "South Australia 277/10 & 256/10 v Tasmania 173/10 & 221/10 *",
-   "Burgher Recreation Club 278/10 v Police Sports Club 116 & 196/10 *"
+   "New South Wales 136/10 & 405/10 v Western Australia 451/10 & 91/1 *",
+   "South Australia 256/10 & 277/10 v Tasmania 221/10 & 173/10 *",
+   "Burgher Recreation Club 278/10 v Police Sports Club 126 & 196/10 *"
   ]
  },
  "agri_news": {
@@ -8226,7 +8235,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-06 12:51",
+  "time": "2026-12-06 13:01",
   "steps": []
  },
  "roundup_am": "2026-12-06",
@@ -8376,7 +8385,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-06",
-   "ok": 78,
+   "ok": 79,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8384,7 +8393,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-06",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8392,7 +8401,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-06",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8400,7 +8409,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8408,7 +8417,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8416,14 +8425,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8431,7 +8440,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-06",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8789,7 +8798,7 @@
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-06 12",
+ "report_hour": "2026-12-06 13",
  "kawish_upload_times": {
   "_date": "2026-12-06",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9563,13 +9572,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-06 06:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-06 06:30",
    "ok": true,
    "n": 0,
@@ -9837,6 +9839,13 @@
   },
   {
    "t": "12-06 12:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-06 13:00",
    "ok": true,
    "n": 0,
    "ids": [],
