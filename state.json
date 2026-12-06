@@ -1612,7 +1612,9 @@
   "ff09636ca0a23848": 1796581272.5445414,
   "7c0437703ee5c846": 1796583680.726445,
   "ec29a2258f24cba0": 1796583680.7264476,
-  "698bcff2db66b841": 1796583680.7266326
+  "698bcff2db66b841": 1796583680.7266326,
+  "12280501ff7b40ba": 1796586666.235661,
+  "b9fa5359c435c009": 1796586666.235664
  },
  "pending": {},
  "queue": [],
@@ -2504,7 +2506,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 00:40",
+  "time": "2026-12-07 00:51",
   "items": 12,
   "sample": [
    "MI Emirates 169/4 * v Sharjah Warriorz 168/7",
@@ -7883,9 +7885,9 @@
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 6,
-  "fail": 5,
-  "limit": 10
+  "ok": 8,
+  "fail": 7,
+  "limit": 14
  },
  "posted_heads": [
   {
@@ -8210,7 +8212,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 00:40",
+  "time": "2026-12-07 00:51",
   "steps": []
  },
  "roundup_am": "2026-12-06",
@@ -8318,7 +8320,7 @@
   "text": 1,
   "story": 1
  },
- "ai_last_error": "00:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "00:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8360,7 +8362,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8368,7 +8370,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8376,7 +8378,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8384,7 +8386,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8392,7 +8394,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8400,14 +8402,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8415,7 +8417,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8740,8 +8742,8 @@
  "sindh_stream": {
   "date": "2026-12-07",
   "count": 0,
-  "last": 1796581271.301027,
-  "city_i": 10,
+  "last": 1796586664.2898326,
+  "city_i": 14,
   "dry": 1796583064.8834186
  },
  "gemini_day_dead": {
@@ -9380,13 +9382,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-06 18:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-06 18:30",
    "ok": true,
    "n": 0,
@@ -9654,6 +9649,13 @@
   },
   {
    "t": "12-07 00:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 00:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13777,11 +13779,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-04 02:51",
-   "new": "پيٽرول ۽ ڊيزل اگهن ۾ تبديلي",
-   "old": "پاڪستان ۾ پيٽرول ۽ ڊيزل اگهن جو اعلان"
-  },
-  {
    "t": "12-04 05:31",
    "new": "پيٽرول اگهه ۾ مامولي گهٽ، ڊيزل مهانگو",
    "old": "پاڪستان ۾ پيٽرول ۽ ڊيزل اگهن جو اعلان"
@@ -13925,6 +13922,11 @@
    "t": "12-06 16:31",
    "new": "تندو محمد خان جي اسڪولن ۾ هڪتا جو جشن، گيتن تي جهومر",
    "old": "مٽياري ۾ سنڌ ثقافتي ڏهاڙو ۽ ايڪتا جو پُرپرش استقبال، هزارين ماڻهن جو ج"
+  },
+  {
+   "t": "12-07 00:51",
+   "new": "سنڌ ۾ ايڪتا عيد جو جوش وخروش، ريليون ۽ تقريبون",
+   "old": "سنڌ ايڪتا ڏهاڙو: ڪراچي کان ڪشمور تائين تقريبون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13945,6 +13947,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 0
- }
+  "repeat": 1
+ },
+ "_dup": true
 }
