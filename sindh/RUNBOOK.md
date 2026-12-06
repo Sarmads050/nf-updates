@@ -1,7 +1,7 @@
 # Sindh video runbook (hafte mein 3 video: Tue / Thu / Sat)
 
 Maqsad: "Naushahro Feroze Updates" page ke liye Sindh ki tareekh (Pro-Sindh, musbat) aur Sindh par jo research hui
-(Jan 2026 ke baad, kisi bhi shobe mein) us par 60-75 second ki Sindhi Reel. Video khud banti hai, **Telegram par owner ko jati hai,
+(Jan 2026 ke baad, kisi bhi shobe mein) us par **kam az kam 2 minute (120-200 second)** ki Sindhi kahani-numa video (naram story-telling music, anchor wali news music nahi). Video khud banti hai, **Telegram par owner ko jati hai,
 owner ✅ dabaye tab hi Facebook par lagti hai.** Claude kabhi seedha Facebook par post nahi karta.
 
 ## Kaam ka tareeqa (har run)
@@ -21,16 +21,18 @@ owner ✅ dabaye tab hi Facebook par lagti hai.** Claude kabhi seedha Facebook p
    zinda mashhoor logon ke naam sirf research authors/officials ke taur par agar zaroori ho.
 5. Queue file banao: `sindh/queue/<YYYY-MM-DD>-<slug>.json` (misaal: `2026-12-06-mohenjo-daro.json` — format wahi rakho):
    - `kind`, `title` (Sindhi), `intro` (1 jumla Sindhi salam + mauzu), `source_text` (Angrezi mein sources ke naam/link, chhota),
-   - `items`: 3 (kabhi 4) hisse. Har hissa: `head` (<=7 lafz Sindhi), `line` (<=18 lafz, sab se aham fact), `say` (30-42 lafz Sindhi, anchor ke bolne ke liye,
-     saal/number ke liye lafz bhi theek hain), `img_title` aur `img` (Angrezi mein tasveer ka bayan; koi insaani chehra/mazhabi shakhsiyat nahi).
+   - `items`: **5 ya 6 hisse** (ek kahani ki tarah: shuruaat/hook -> darmiyan ke waqiat -> ikhtitam/paigham). Har hissa: `head` (<=7 lafz Sindhi),
+     `line` (<=18 lafz, sab se aham fact), `say` (**45-55 lafz** Sindhi, narrator ke bolne ke liye; saal/number lafzon mein likho), `img_title` aur `img`
+     (Angrezi mein tasveer ka bayan; koi insaani chehra/mazhabi shakhsiyat nahi). Kul lafz (intro + items + outro) takreeban **280-340** hon
+     (~2.3 lafz/second); render 120 second se kam ya 200 se zyada ho to error deta hai.
    - Likhawat **Sindhi (Arabic script)** mein, sahi Sindhi huroof (ڪ ڳ ڃ ڻ ڙ ڏ ڊ ٻ ڀ ٿ ٽ ڦ ڄ ڇ ڌ ڍ وغيره). Urdu ke huroof (ہ ے ک ں) ya Urdu alfaz mat milao.
 6. Commit + push `main`, phir render chalao:
    `gh api -X POST repos/Sarmads050/nf-updates/actions/workflows/sindh-video.yml/dispatches -f ref=main -f 'inputs[id]=<id>' -f 'inputs[mode]=render'`
-   run poora hone tak dekho (~7-10 minute). Fail ho to log parho, thik karke ek baar dobara.
+   run poora hone tak dekho (~10-15 minute). Fail ho to log parho, thik karke ek baar dobara.
 7. Telegram par video, "✅ Post karo / ❌ Reject" buttons ke saath, apne aap jati hai. Tumhara aakhri jawab: Roman Urdu mein 3-4 line:
    mauzu, sources (naam), "Telegram par bhej di, aap ✅ dabayen".
 
 ## Baaki system
-- `voice/sindh_video.py`: render/post/reject. Post par caption mein "AI tasveer" ka note khud lagta hai.
+- `voice/sindh_video.py`: render/post/reject. Post par caption mein "AI tasveer" ka note khud lagta hai. 90 second tak ho to Reel, us se lambi ho to normal Page video (Reel ki had 90s).
 - `.github/workflows/sindh-video.yml`: dispatch (id, mode). Buttons `svok:`/`svno:` ko `tools/tg_listener.py` aur `bot.py` sambhalte hain.
 - `sindh/status.json`: har video ka haal (pending / posted / rejected).
