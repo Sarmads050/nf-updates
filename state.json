@@ -1622,7 +1622,12 @@
   "f4ac21f659bd0213": 1796515872.0431437,
   "6ef17380ac7a1781": 1796516464.3366334,
   "c60bd16cb63c569b": 1796516464.3366346,
-  "f86c20434ceea75b": 1796516464.3367813
+  "f86c20434ceea75b": 1796516464.3367813,
+  "d35ccc0b671a1e46": 1796518871.39171,
+  "3824808fe4a73b8c": 1796518871.391712,
+  "24e6943436605402": 1796518878.7531054,
+  "4c16e68e40b2f298": 1796518887.0138485,
+  "0c6f4c9375f99fc3": 1796518887.0139709
  },
  "pending": {},
  "queue": [],
@@ -1809,18 +1814,8 @@
    "6379bba36c4df532"
   ]
  },
- "last_post_id": "1444130002106066_122127200613503839",
+ "last_post_id": "1444130002106066_122127205689503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122127036711503839",
-   "title": "پاڪستان لاءِ ڪڻڪ جي درآمدي ٽينڊر ۾ 333.33 آمريڪي ڊالر في ٽନ جي سڀ کان گهٽ ٻولي سامهون آئي",
-   "t": 1796465000.5903358,
-   "tags": [
-    "agri",
-    "general"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122127036711503839"
-  },
   {
    "id": "1444130002106066_122127039069503839",
    "title": "اسلام آباد ۾ پي ٽي آءِ جي 25 ڪارڪنن جا گرفتاري وارنٽ جاري",
@@ -2147,6 +2142,16 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122127200613503839"
+  },
+  {
+   "id": "1444130002106066_122127205689503839",
+   "title": "ملڪ ۾ زرعي شعب جي حوالي سان نئين فصل جي پيداوار جو وڏو امڪان ظاهر ڪيو ويو آهي",
+   "t": 1796518979.8138745,
+   "tags": [
+    "agri",
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122127205689503839"
   }
  ],
  "share_sent": {
@@ -2477,32 +2482,26 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-06 05:50",
-  "items": 21,
+  "time": "2026-12-06 06:03",
+  "items": 20,
   "sample": [
-   "New South Wales 405/10 & 136/10 v Western Australia 23 & 451/10 *",
-   "South Australia 281/10 & 256/10 v Tasmania 221/10 & 22/1 *",
+   "New South Wales 136/10 & 405/10 v Western Australia 451/10 & 30 *",
+   "South Australia 281/10 & 256/10 v Tasmania 24/2 & 221/10 *",
    "Burgher Recreation Club 268/8 * v Police Sports Club 196/10"
   ]
  },
  "agri_news": {
   "date": "2026-12-06",
-  "count": 2,
-  "last": 1796511838.7644706
+  "count": 3,
+  "last": 1796518979.813861
  },
  "all_posts": {
   "date": "2026-12-06",
-  "count": 6,
-  "last": 1796516588.1854272
+  "count": 7,
+  "last": 1796518975.4828048
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122124498153503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795601485
-   },
    {
     "id": "1444130002106066_122124507543503839",
     "sec": "sindh_stream",
@@ -4896,6 +4895,12 @@
     "sec": "public_news",
     "cat": "fuel",
     "t": 1796516594
+   },
+   {
+    "id": "1444130002106066_122127205689503839",
+    "sec": "agri_news",
+    "cat": "agri_news",
+    "t": 1796518979
    }
   ]
  },
@@ -7936,15 +7941,11 @@
  },
  "ai_usage": {
   "date": "2026-12-06",
-  "ok": 57,
-  "fail": 46,
-  "limit": 92
+  "ok": 65,
+  "fail": 53,
+  "limit": 106
  },
  "posted_heads": [
-  {
-   "h": "Nawabshah Jeep Accident | 2 Workers Lose Lives | 10 Injured - Aaj News - Aaj TV",
-   "t": 1796337738
-  },
   {
    "h": "Sindh approves additional 150,000 tonnes of wheat imports",
    "t": 1796341362
@@ -8260,10 +8261,14 @@
   {
    "h": "Petroleum dealers propose weekly fuel price revisions",
    "t": 1796516594
+  },
+  {
+   "h": "A bumper crop of potential",
+   "t": 1796518979
   }
  ],
  "last_errors": {
-  "time": "2026-12-06 05:50",
+  "time": "2026-12-06 06:03",
   "steps": []
  },
  "roundup_am": "2026-12-05",
@@ -8366,12 +8371,12 @@
  },
  "article_diag": {
   "date": "2026-12-06",
-  "tried": 6,
-  "decoded": 6,
-  "text": 6,
-  "story": 5
+  "tried": 7,
+  "decoded": 7,
+  "text": 7,
+  "story": 6
  },
- "ai_last_error": "05:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-06",
   "models": [
@@ -8385,11 +8390,11 @@
  },
  "img_diag": {
   "date": "2026-12-06",
-  "tried": 6,
+  "tried": 7,
   "gemini": 0,
-  "pollinations": 4,
+  "pollinations": 5,
   "skip": 0,
-  "fail": 5,
+  "fail": 6,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1090,
   "unverified": 4
@@ -8413,7 +8418,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-06",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8421,7 +8426,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-06",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8429,7 +8434,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-06",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8437,7 +8442,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8445,7 +8450,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8453,14 +8458,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8468,7 +8473,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-06",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8816,17 +8821,17 @@
   "date": "2026-12-06",
   "district": 0,
   "sindh": 2,
-  "pakistan": 4
+  "pakistan": 5
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 0,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-06 05",
+ "report_hour": "2026-12-06 06",
  "kawish_upload_times": {
   "_date": "2026-12-06",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8892,8 +8897,8 @@
   "date": "2026-12-06",
   "count": 2,
   "last": 1796507473.425688,
-  "city_i": 12,
-  "dry": 1796516460.668372
+  "city_i": 16,
+  "dry": 1796518867.5013578
  },
  "gemini_day_dead": {
   "day": "2026-12-05",
@@ -9597,6 +9602,14 @@
    "t": 1796516594,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "22f81964ee88378d",
+   "h": "زرعي فصلن جي پيداوار ۽ برآمدي امڪان",
+   "x": "ايڊيٽوريل موجب پاڪستان ۾ زرعي زمين، ٻه مکيه فصلن جا موسم ۽ 2014ع کان يورپي يونين تائين ترجيحي رسائي باوجود زرعي برآمدي صلاحيت بابت ڳالهيون تمام گهڻي وقت کان پيون هلن. يورپي ڪميشن جي انگن اکرن مطابق 2025ع ۾ يورپي يونين جون پاڪستان کان زرعي کاڌي جون درآمدات 675 ملين يورو هيون، جن ۾ اناج جو حصو 263 ملين يورو هو. يورپي يونين پاڪستان جي ڪل برآمدات جو تقريبن 30 سيڪڙو وصول ڪري ٿو، پر پڪل کاڌي، ميون، سبزين ۽ ٻين زرعي شين جي وڪري جو گنجائش اڃا تائين ڪافي آهي. ترجيحي رسائي در کولي ٿي، پر ان کي پار ڪرڻ لاءِ مسلسل معيار، کاڌي جي حفاظت، ٽريس ايبلٽي ۽ قابل اعتماد پهچائڻ جي ضرورت آهي. آر بي ايس اي پي جي اڳوڻي چيئرمين شهزاد علي ملڪ هائبرڊ ٻج جي ڪري غير باسمتي پيداوار تقريبن 50 کان 60 مڻ في ايڪڙ کان وڌائي 120 تائين پهچائڻ جي ساراهه ڪئي آهي. حڪومت کي زراعت کاتن، واپاري ادارن ۽ خانگي ڪاروبار ۾ هم آهنگي آڻڻي پوندي ته جيئن ٽيڪنالاجي، تربيت ۽ مستحڪم ضابطا فراهم ڪري سگهجن.",
+   "t": 1796518979,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9610,13 +9623,6 @@
   "last": 1796482902.7153866
  },
  "tg_debug": [
-  {
-   "t": "12-05 23:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-05 23:50",
    "ok": true,
@@ -9887,6 +9893,13 @@
   },
   {
    "t": "12-06 05:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-06 06:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14416,6 +14429,48 @@
     "گهر",
     "گهريلو"
    ]
+  },
+  {
+   "t": 1796518979,
+   "h": "زرعي فصلن جي پيداوار ۽ برآمدي امڪان",
+   "b": "ايڊيٽوريل موجب پاڪستان ۾ زرعي زمين، ٻه مکيه فصلن جا موسم ۽ 2014ع کان يورپي يونين تائين ترجيحي رسائي باوجود",
+   "tt": [
+    "امڪان",
+    "برامدي",
+    "زرعي",
+    "فصلن",
+    "پيداوار"
+   ],
+   "bt": [
+    "#2014",
+    "2014ع",
+    "امڪان",
+    "ايڊيٽوريل",
+    "بابت",
+    "باوجود",
+    "برامدي",
+    "تائين",
+    "ترجيحي",
+    "تمام",
+    "رسائي",
+    "زرعي",
+    "زمين،",
+    "صلاحيت",
+    "فصلن",
+    "موجب",
+    "موسم",
+    "مڪيه",
+    "هلن",
+    "وقت",
+    "يورپي",
+    "يونين",
+    "پاڪستان",
+    "پيداوار",
+    "پيون",
+    "ڪان",
+    "گهڻي",
+    "ڳالهيون"
+   ]
   }
  ],
  "repeat_log": [
@@ -14583,7 +14638,7 @@
  },
  "quality": {
   "date": "2026-12-06",
-  "editor_fixed": 6,
+  "editor_fixed": 7,
   "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
