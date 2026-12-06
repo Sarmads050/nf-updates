@@ -139,7 +139,8 @@ def post():
         return
     final = os.path.join(FILES, SID + ".mp4")
     meta = json.load(open(os.path.join(FILES, SID + ".json"), encoding="utf-8"))
-    vid, s = R.fb_reel(final, meta["caption"])
+    cap = meta["caption"] + "\n\n🖼️ تصويرون AI سان ٺهيل نمائندگي آهن."
+    vid, s = R.fb_reel(final, cap)
     link = s.get("permalink_url") or ""
     if link.startswith("/"):
         link = "https://www.facebook.com" + link
