@@ -1,14 +1,5 @@
 {
  "seen": {
-  "2c5af2a52629db22": 1795950085.4354634,
-  "3ffecbaa9f66aafc": 1795950090.0652726,
-  "61b75082a76b5c6f": 1795950090.065275,
-  "6d2ec13d22870dd4": 1795950090.0652766,
-  "9d2c058de684f835": 1795950090.065278,
-  "a7c7d03fdc85f8e8": 1795950090.065279,
-  "f27606ca11b34d59": 1795950090.06528,
-  "988adb7826d205d6": 1795950090.0652807,
-  "8a77b5d977163fee": 1795950090.0654104,
   "843844c47312b741": 1795950680.6036496,
   "012625ef7c1da32b": 1795950705.474879,
   "46e0c6cbda005b74": 1795950705.476862,
@@ -1641,7 +1632,9 @@
   "f58969cb5e1cd3cd": 1796553280.4126236,
   "7340dffbe856199e": 1796553654.6697984,
   "065187277fc0debd": 1796554889.627128,
-  "cc64f6e10d3051e0": 1796554889.6271305
+  "cc64f6e10d3051e0": 1796554889.6271305,
+  "64acc0b6331dd1eb": 1796555451.28704,
+  "fa0430fdf3c766d0": 1796555451.2872488
  },
  "pending": {},
  "queue": [],
@@ -2527,12 +2520,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-06 16:01",
+  "time": "2026-12-06 16:10",
   "items": 20,
   "sample": [
    "New South Wales 136/10 & 405/10 v Western Australia 91/1 & 451/10 *",
-   "South Australia 256/10 & 277/10 v Tasmania 173/10 & 221/10 *",
-   "Burgher Recreation Club 278/10 v Police Sports Club 196/10 & 175/3 *"
+   "South Australia 277/10 & 256/10 v Tasmania 173/10 & 221/10 *",
+   "Burgher Recreation Club 278/10 v Police Sports Club 175/3 & 196/10 *"
   ]
  },
  "agri_news": {
@@ -7938,9 +7931,9 @@
  },
  "ai_usage": {
   "date": "2026-12-06",
-  "ok": 217,
-  "fail": 157,
-  "limit": 310
+  "ok": 219,
+  "fail": 159,
+  "limit": 314
  },
  "posted_heads": [
   {
@@ -8265,7 +8258,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-06 16:01",
+  "time": "2026-12-06 16:10",
   "steps": []
  },
  "roundup_am": "2026-12-06",
@@ -8373,7 +8366,7 @@
   "text": 17,
   "story": 15
  },
- "ai_last_error": "16:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:10 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-06",
   "models": [
@@ -8415,7 +8408,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-06",
-   "ok": 97,
+   "ok": 98,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8423,7 +8416,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-06",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8431,7 +8424,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-06",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8439,7 +8432,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8447,7 +8440,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8455,14 +8448,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8470,7 +8463,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-06",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9491,27 +9484,6 @@
  },
  "kawish_queue": [
   {
-   "key": "d6b05a3fc20ca33f",
-   "page": 8,
-   "head": "ميرپورخاص ۾ ثقافتي ڏينهن تي شاندار تقريبون، ريليون، پيئڻ جو قلم 144 لاڳو",
-   "summary": "ميرپورخاص شهر ۾ ثقافتي ڏينهن جي موقعي تي شاندار تقريبون ۽ ريليون منعقد ڪيون ويون. شهر جي مختلف روڊن تان شاگردن ۽ شهرين پاران ريليون ڪڍيون ويون. تقريبن ۾ سنڌي ثقافتي لباس، اجرڪ ۽ ٽوپي پاتل هئي. شرڪت ڪندڙن قومي گيتن تي رقص ڪيو ۽ سنڌي ثقافت کي زنده رکڻ جو عزم ڏيکاريو. ان سلسلي ۾ امن امان يا انتظامي حوالي سان قلم 144 لاڳو ڪيو ويو.",
-   "card": "ميرپورخاص ۾ ثقافتي ڏينهن تي شاندار تقريبون ۽ ريليون منعقد ڪيون ويون، جن ۾ شاگردن ۽ شهرين جو وڏو تعداد شرڪت ڪيو. تقريب دوران شرڪت ڪندڙن سنڌي ثقافتي لباس، اجرڪ ۽ ٽوپيون پاتل هيون. شهر ۾ ثقافتي ڏهاڙي جي مناسبت سان قلم 144 لاڳو ڪيو ويو.",
-   "printed": "ميرپورخاص ۾ ثقافتي ڏينهن تي شاندار تقريبون، ريليون، پيئڻ جو قلم 144 لاڳو ميرپورخاص (رپورٽ)",
-   "search_en": "Mirpurkhas cultural day rally",
-   "search_ur": "میرپورخاص ثقافتی دن ریلی",
-   "district": false,
-   "sensitive": false,
-   "confidence": "high",
-   "link": "https://www.thekawish.com/beta/index.php?date=2026-12-06&pageno=8",
-   "message": "📰 ميرپورخاص ۾ ثقافتي ڏينهن تي شاندار تقريبون، ريليون، پيئڻ جو قلم 144 لاڳو\n\nميرپورخاص شهر ۾ ثقافتي ڏينهن جي موقعي تي شاندار تقريبون ۽ ريليون منعقد ڪيون ويون. شهر جي مختلف روڊن تان شاگردن ۽ شهرين پاران ريليون ڪڍيون ويون. تقريبن ۾ سنڌي ثقافتي لباس، اجرڪ ۽ ٽوپي پاتل هئي. شرڪت ڪندڙن قومي گيتن تي رقص ڪيو ۽ سنڌي ثقافت کي زنده رکڻ جو عزم ڏيکاريو. ان سلسلي ۾ امن امان يا انتظامي حوالي سان قلم 144 لاڳو ڪيو ويو!\n\n📌 ذريعو: روزاني ڪاوش (صفحو 8) + Awami Awaz\n\n📲 Naushahro Feroze Updates | نوشهروفيروز جون تازيون خبرون سڀ کان پهرين ڏسڻ لاءِ پيج کي Follow ڪريو ۽ دوستن سان Share ڪريو!\n\n#NaushahroFerozeUpdates #NaushahroFeroze #NausheroFeroz #Padidan #نوشهروفيروز #نوشہروفیروز #پڊعيدن",
-   "verify_problem": "Text mismatch with printed news item.",
-   "extra_sources": [
-    "Awami Awaz"
-   ],
-   "crosschecked": true,
-   "added_day": "2026-12-06"
-  },
-  {
    "key": "9d49699445bb63e3",
    "page": 8,
    "head": "مُني سميت هر هنڌ هڪتا جو جشن، ثقافتي تقريبون منعقد، اڄ پڻ ريليون ڪيون وينديون",
@@ -9562,13 +9534,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-06 09:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-06 09:50",
    "ok": true,
@@ -9837,6 +9802,13 @@
   },
   {
    "t": "12-06 16:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-06 16:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14214,7 +14186,7 @@
  "quality": {
   "date": "2026-12-06",
   "editor_fixed": 18,
-  "editor_rejected": 2,
+  "editor_rejected": 3,
   "kawish_rejected": 14,
   "kawish_crosschecked": 5,
   "wrong_place": 0,
