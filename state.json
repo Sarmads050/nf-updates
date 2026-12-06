@@ -1,6 +1,5 @@
 {
  "seen": {
-  "51715d9bd7f7aab2": 1795918869.9230888,
   "c72319815c028d9a": 1795919481.3108397,
   "d7b200f70751433a": 1795919481.3108423,
   "492d955b7ff14a33": 1795919481.310844,
@@ -1621,11 +1620,23 @@
   "14c27531fa08da6d": 1796520673.8781278,
   "6a247ce8a0c0c877": 1796520673.878129,
   "8b7b5e289caa6094": 1796520673.8783069,
-  "5ec71dd14afa67e2": 1796523674.6690733
+  "5ec71dd14afa67e2": 1796523674.6690733,
+  "ac59b6ceb3c9a8a5": 1796524256.5209975,
+  "88aa61c996d25f47": 1796524256.521155
  },
  "pending": {},
  "queue": [],
- "jobs": [],
+ "jobs": [
+  {
+   "key": "88aa61c996d25f47",
+   "title": "Gold prices higher as weak US jobs data eases higher-rate worries",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lejRoRG1QSm1xOXdtTXhwaGwxb2dCUjk4dTE0TUJfc0ctVHY0Zy1GbGNuQXlXcVZlTHJNSHAwZTlValE3WGVwNlpaY3VXOVNs0gFWQVVfeXFMTmlBNThFNWhJQ045Mm94MXR1eTUxU2Q5OElraG15Zlk4M0pPeWg4elFwcFNJbHdkUjl4YnpXOW5HUWpsdmFxd3FMWThOR3ExSjc4ZzlUcEE?oc=5",
+   "domain": "brecorder.com",
+   "source": "Business Recorder",
+   "ts": 1796511495,
+   "local": false
+  }
+ ],
  "tg_offset": 92058805,
  "daily": {
   "date": "2026-12-05",
@@ -2473,10 +2484,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-06 07:21",
+  "time": "2026-12-06 07:31",
   "items": 20,
   "sample": [
-   "New South Wales 405/10 & 136/10 v Western Australia 451/10 & 56 *",
+   "New South Wales 405/10 & 136/10 v Western Australia 451/10 & 68/1 *",
    "South Australia 281/10 & 256/10 v Tasmania 66/4 & 221/10 *",
    "Burgher Recreation Club 268/8 * v Police Sports Club 196/10"
   ]
@@ -8259,7 +8270,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-06 07:21",
+  "time": "2026-12-06 07:31",
   "steps": []
  },
  "roundup_am": "2026-12-05",
@@ -8409,7 +8420,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-06",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8417,7 +8428,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-06",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8425,7 +8436,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-06",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8433,7 +8444,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8441,7 +8452,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8449,14 +8460,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-06",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-06",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8464,7 +8475,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-06",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8888,8 +8899,8 @@
   "date": "2026-12-06",
   "count": 2,
   "last": 1796507473.425688,
-  "city_i": 24,
-  "dry": 1796523663.9795885
+  "city_i": 6,
+  "dry": 1796524266.2331965
  },
  "gemini_day_dead": {
   "day": "2026-12-05",
@@ -9607,13 +9618,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-06 01:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-06 01:10",
    "ok": true,
    "n": 0,
@@ -9881,6 +9885,13 @@
   },
   {
    "t": "12-06 07:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-06 07:30",
    "ok": true,
    "n": 0,
    "ids": [],
