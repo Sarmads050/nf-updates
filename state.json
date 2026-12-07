@@ -1,22 +1,5 @@
 {
  "seen": {
-  "f2c62e2f59caf6ce": 1796030477.8711038,
-  "faa532cfbb3eef50": 1796030477.8711073,
-  "b2a821abe0dd7755": 1796030477.8711083,
-  "0cc40b7295635f33": 1796030477.8711095,
-  "7d03219de7738faf": 1796030477.8711102,
-  "bdae96839f3300fc": 1796030477.8711112,
-  "183388f0c0f71fce": 1796030477.8711119,
-  "cfea4f2d9f241639": 1796030477.8711123,
-  "e91c54f66056c71c": 1796030477.8711133,
-  "f3ccae6886e26847": 1796030501.6492522,
-  "18ac88710cffbc4d": 1796030501.649254,
-  "88bbe190ac02113e": 1796030501.6492548,
-  "2cb03baf4c296d91": 1796030501.649257,
-  "fd3f0640037552e1": 1796030501.6492581,
-  "a1f1ebc118a6df29": 1796030501.649259,
-  "37b07f9efe503f60": 1796030501.6492598,
-  "2c35bcb61200b323": 1796030501.6494896,
   "ba614fc7c9d6a90a": 1796031675.617948,
   "578b6ac22fb8b482": 1796031675.6179516,
   "caa47d3d075ec596": 1796032899.7889194,
@@ -2503,11 +2486,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 14:21",
+  "time": "2026-12-07 14:31",
   "items": 12,
   "sample": [
-   "Kuwait 175/7 v Jersey 171/5 *",
-   "Canada 117/5 * v United Arab Emirates 219/10",
+   "Kuwait 175/7 v Jersey 178/6 *",
+   "Canada 120/5 * v United Arab Emirates 219/10",
    "Sudur Paschim Province Under-19s 81/10 * v Bagmati Province Under-19s 92/10"
   ]
  },
@@ -8193,7 +8176,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 14:21",
+  "time": "2026-12-07 14:31",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8343,7 +8326,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 88,
+   "ok": 89,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8351,7 +8334,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8359,7 +8342,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8367,7 +8350,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 88,
+   "ok": 89,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8375,7 +8358,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8383,7 +8366,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
@@ -8391,14 +8374,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
    "ok": 89,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
-   "last_status": 502
+   "fail_streak": 1,
+   "last_status": 0
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8651,8 +8634,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9401,13 +9384,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 08:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 08:10",
    "ok": true,
    "n": 0,
@@ -9675,6 +9651,13 @@
   },
   {
    "t": "12-07 14:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 14:30",
    "ok": true,
    "n": 0,
    "ids": [],
