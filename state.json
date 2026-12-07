@@ -2539,12 +2539,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 08:32",
+  "time": "2026-12-07 08:40",
   "items": 11,
   "sample": [
-   "Kuwait 20/1 * v Jersey",
-   "Canada v United Arab Emirates 8 *",
-   "Sudur Paschim Province Under-19s v Bagmati Province Under-19s 2 *"
+   "Kuwait 23/2 * v Jersey",
+   "Canada v United Arab Emirates 17 *",
+   "Sudur Paschim Province Under-19s v Bagmati Province Under-19s 2/1 *"
   ]
  },
  "agri_news": {
@@ -4967,40 +4967,8 @@
   "last": 1796614325.4417908
  },
  "trends": {
-  "last": 1796603474.2076063,
+  "last": 1796614852.4910464,
   "terms": [
-   {
-    "term": "china",
-    "traffic": 2000,
-    "news": "‘Beacon of light’: PM Shehbaz, CDF Munir speak with astronaut Zeeshan Ali aboard China’s space station",
-    "t": 1796002259,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "fuel",
-    "traffic": 500,
-    "news": "Power consumers face proposed Rs2.88 per unit increase in electricity tariff",
-    "t": 1796002259,
-    "cat": "electricity_gas",
-    "sindh": false
-   },
-   {
-    "term": "spain elections results",
-    "traffic": 500,
-    "news": "Spain’s far right hasn’t governed since Franco. Immigration fears could change that",
-    "t": 1796002259,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "como 1907 vs juventus fc standings",
-    "traffic": 200,
-    "news": "Kolo Muani loses his head: punches Alex Valle and sent off after just 4 minutes",
-    "t": 1796002259,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "daily jang",
     "traffic": 100,
@@ -7888,15 +7856,31 @@
     "t": 1796603474,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "gold",
+    "traffic": 1000,
+    "news": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+    "t": 1796614852,
+    "cat": "dollar_gold_business",
+    "sindh": false
+   },
+   {
+    "term": "گندم",
+    "traffic": 100,
+    "news": "",
+    "t": 1796614852,
+    "cat": "agriculture",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 104,
-  "fail": 84,
-  "limit": 168
+  "ok": 105,
+  "fail": 85,
+  "limit": 170
  },
  "posted_heads": [
   {
@@ -8221,7 +8205,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 08:32",
+  "time": "2026-12-07 08:40",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8329,7 +8313,7 @@
   "text": 11,
   "story": 9
  },
- "ai_last_error": "08:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:40 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8371,7 +8355,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 52,
+   "ok": 53,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8379,7 +8363,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8387,7 +8371,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8395,7 +8379,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8403,7 +8387,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8411,14 +8395,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8426,7 +8410,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 53,
+   "ok": 54,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8679,8 +8663,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9409,13 +9393,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 02:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 02:20",
    "ok": true,
    "n": 0,
@@ -9683,6 +9660,13 @@
   },
   {
    "t": "12-07 08:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 08:40",
    "ok": true,
    "n": 0,
    "ids": [],
