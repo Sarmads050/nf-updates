@@ -1646,7 +1646,8 @@
   "c10895d61bd9095d": 1796634198.4497688,
   "31c584f067563666": 1796635276.65771,
   "e810c99482a436fc": 1796635276.6577125,
-  "b2410350953569e8": 1796635276.6577148
+  "b2410350953569e8": 1796635276.6577148,
+  "fbae7b7f45c29fa3": 1796636495.7121818
  },
  "pending": {},
  "queue": [],
@@ -1719,7 +1720,7 @@
  "sindh_single": {
   "date": "2026-12-07",
   "count": 0,
-  "last": 1796628716.1430457,
+  "last": 1796636508.9855978,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2486,11 +2487,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 14:31",
+  "time": "2026-12-07 14:41",
   "items": 12,
   "sample": [
    "Kuwait 175/7 v Jersey 178/6 *",
-   "Canada 120/5 * v United Arab Emirates 219/10",
+   "Canada 129/5 * v United Arab Emirates 219/10",
    "Sudur Paschim Province Under-19s 81/10 * v Bagmati Province Under-19s 92/10"
   ]
  },
@@ -7849,9 +7850,9 @@
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 204,
-  "fail": 164,
-  "limit": 323
+  "ok": 206,
+  "fail": 166,
+  "limit": 327
  },
  "posted_heads": [
   {
@@ -8176,7 +8177,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 14:31",
+  "time": "2026-12-07 14:41",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8284,7 +8285,7 @@
   "text": 18,
   "story": 15
  },
- "ai_last_error": "14:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8326,7 +8327,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 89,
+   "ok": 90,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8334,7 +8335,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 90,
+   "ok": 91,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8342,7 +8343,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 90,
+   "ok": 91,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8350,7 +8351,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 89,
+   "ok": 90,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8358,7 +8359,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 90,
+   "ok": 91,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8366,7 +8367,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 90,
+   "ok": 91,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
@@ -8374,14 +8375,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
    "ok": 89,
-   "fail": 1,
+   "fail": 2,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_status": 0
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 90,
+   "ok": 91,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8634,8 +8635,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8706,8 +8707,8 @@
  "sindh_stream": {
   "date": "2026-12-07",
   "count": 8,
-  "last": 1796635272.4101706,
-  "city_i": 10,
+  "last": 1796636493.8021033,
+  "city_i": 14,
   "dry": 1796632980.1845171
  },
  "gemini_day_dead": {
@@ -9384,13 +9385,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 08:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 08:20",
    "ok": true,
    "n": 0,
@@ -9658,6 +9652,13 @@
   },
   {
    "t": "12-07 14:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 14:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13637,11 +13638,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-04 09:51",
-   "new": "سنڌ ۾ ڪڻڪ جي کوٽ روڪڻ جوڳ جوڳ جو فېصلو",
-   "old": "سنڌ ۾ ڪڻڪ جي درآمد جي منظوري"
-  },
-  {
    "t": "12-04 11:21",
    "new": "آءِ ايم ايف قرض لاءِ ناڻي وزير جي اهم ملاقات",
    "old": "آءِ ايم ايف قرض لاءِ ناڻي وزير جي آمريڪي هم منصب سان ملاقات"
@@ -13785,6 +13781,11 @@
    "t": "12-07 12:31",
    "new": "نوابشاهه جي مهرام هاءِ وي تي ٽرڪ ۽ ڪار ۾ ٽکر، ٽيڀائرز فوت",
    "old": "نوابشاهه ۽ سرگودھا ۾ روڊ حادثا، پنج ڄڻا فوت"
+  },
+  {
+   "t": "12-07 14:41",
+   "new": "ڪراچي ۾ اسڪول جي ڇت جو پلستر ڪرڻ سبب 4 شاگرد زخمي",
+   "old": "ڪراچي: اسڪول جي ڇت جو پلستر ڪرڻ سبب 4 ٻار زخمي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13805,6 +13806,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
- }
+  "repeat": 6
+ },
+ "_dup": true
 }
