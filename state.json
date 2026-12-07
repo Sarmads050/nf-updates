@@ -1643,7 +1643,8 @@
   "b2410350953569e8": 1796635276.6577148,
   "fbae7b7f45c29fa3": 1796636495.7121818,
   "f50177b29e5c0db7": 1796638261.3080244,
-  "5d94cd1c1571f39d": 1796639771.035237
+  "5d94cd1c1571f39d": 1796639771.035237,
+  "0ac079a701fdd682": 1796640687.6523528
  },
  "pending": {},
  "queue": [],
@@ -2483,11 +2484,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 15:40",
+  "time": "2026-12-07 15:51",
   "items": 12,
   "sample": [
    "Kuwait 175/7 v Jersey 178/6 *",
-   "Canada 195/8 * v United Arab Emirates 219/10",
+   "Canada 206/8 * v United Arab Emirates 219/10",
    "Sudur Paschim Province Under-19s 81/10 * v Bagmati Province Under-19s 92/10"
   ]
  },
@@ -7878,9 +7879,9 @@
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 214,
-  "fail": 171,
-  "limit": 337
+  "ok": 216,
+  "fail": 175,
+  "limit": 341
  },
  "posted_heads": [
   {
@@ -8205,7 +8206,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 15:40",
+  "time": "2026-12-07 15:51",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8313,7 +8314,7 @@
   "text": 18,
   "story": 15
  },
- "ai_last_error": "15:36 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8355,7 +8356,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 95,
+   "ok": 96,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8363,7 +8364,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8371,7 +8372,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8379,7 +8380,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 96,
+   "ok": 97,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8387,7 +8388,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8395,14 +8396,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 95,
+   "ok": 96,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8410,7 +8411,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8663,8 +8664,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8735,8 +8736,8 @@
  "sindh_stream": {
   "date": "2026-12-07",
   "count": 9,
-  "last": 1796639767.5978386,
-  "city_i": 8,
+  "last": 1796640666.4126804,
+  "city_i": 12,
   "dry": 1796638869.2381265
  },
  "gemini_day_dead": {
@@ -9390,13 +9391,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 09:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 09:23",
    "ok": true,
    "n": 0,
@@ -9664,6 +9658,13 @@
   },
   {
    "t": "12-07 15:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 15:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13496,11 +13497,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-04 11:21",
-   "new": "آءِ ايم ايف قرض لاءِ ناڻي وزير جي اهم ملاقات",
-   "old": "آءِ ايم ايف قرض لاءِ ناڻي وزير جي آمريڪي هم منصب سان ملاقات"
-  },
-  {
    "t": "12-04 12:40",
    "new": "نون صوبن جي مخالفت تي پ پ ۽ قومپرستن جو اتحاد",
    "old": "نئون صوبو نه ٿا ٺاهي سگهون، سنڌ جي مخالفت ڪنداسين، جيس وڃي ڳالهائي، وف"
@@ -13644,6 +13640,11 @@
    "t": "12-07 14:41",
    "new": "ڪراچي ۾ اسڪول جي ڇت جو پلستر ڪرڻ سبب 4 شاگرد زخمي",
    "old": "ڪراچي: اسڪول جي ڇت جو پلستر ڪرڻ سبب 4 ٻار زخمي"
+  },
+  {
+   "t": "12-07 15:51",
+   "new": "ريڪوڊڪ حملي ۾ زخمي ڊرائيورن جا ڀوائتي احوال سامهون",
+   "old": "ريڪوڊڪ منصوبو: ٽامي ۽ سون جي اهم کاڻ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13664,6 +13665,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
- }
+  "repeat": 7
+ },
+ "_dup": true
 }
