@@ -1609,7 +1609,8 @@
   "c9087ff30fc6bb7e": 1796602283.7061791,
   "3877be9d03e1e716": 1796602283.7061803,
   "5da5186cd7a99a08": 1796602283.706181,
-  "51f71e034d611331": 1796602283.7063262
+  "51f71e034d611331": 1796602283.7063262,
+  "517ee9cdc6baca8a": 1796603465.4595313
  },
  "pending": {},
  "queue": [],
@@ -2501,7 +2502,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 05:20",
+  "time": "2026-12-07 05:31",
   "items": 11,
   "sample": [
    "Kuwait v Jersey",
@@ -4929,48 +4930,8 @@
   "last": 1796599217.7200227
  },
  "trends": {
-  "last": 1796592668.6978083,
+  "last": 1796603474.2076063,
   "terms": [
-   {
-    "term": "sheheryar munawar",
-    "traffic": 2000,
-    "news": "‘Beacon of light’: PM Shehbaz, CDF Munir speak with astronaut Zeeshan Ali aboard China’s space station",
-    "t": 1795990869,
-    "cat": "technology",
-    "sindh": false
-   },
-   {
-    "term": "spain election results",
-    "traffic": 200,
-    "news": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-    "t": 1795990869,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "serie a",
-    "traffic": 100,
-    "news": "\"Ko le Muani ciao ciao\", \"Forse non ha spento Gta\": Juve ko e il web si scatena",
-    "t": 1795990869,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "spain elections",
-    "traffic": 200,
-    "news": "Licensable picture: LaLiga - Deportivo de A Coruna v FC Barcelona",
-    "t": 1795990869,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "arsenal f.c. vs man city standings",
-    "traffic": 2000,
-    "news": "Team news: Raya back, Rice out for Man City game",
-    "t": 1795990869,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "china",
     "traffic": 2000,
@@ -7866,15 +7827,39 @@
     "t": 1796592668,
     "cat": "cricket",
     "sindh": false
+   },
+   {
+    "term": "atlético madrid vs real betis standings",
+    "traffic": 2000,
+    "news": "Licensable picture: Atletico De Madrid V Real Betis Balompie - LaLiga EA Sports 2026/27",
+    "t": 1796603474,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "josh tongue",
+    "traffic": 500,
+    "news": "England seamer ruled out of South Africa Test tour",
+    "t": 1796603474,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "tottenham vs arsenal f.c. standings",
+    "traffic": 5000,
+    "news": "Team news: Rice, Havertz and Eze start the derby",
+    "t": 1796603474,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 48,
-  "fail": 40,
-  "limit": 80
+  "ok": 50,
+  "fail": 41,
+  "limit": 82
  },
  "posted_heads": [
   {
@@ -8199,7 +8184,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 05:20",
+  "time": "2026-12-07 05:31",
   "steps": []
  },
  "roundup_am": "2026-12-06",
@@ -8307,7 +8292,7 @@
   "text": 5,
   "story": 4
  },
- "ai_last_error": "05:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8350,14 +8335,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
    "ok": 34,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8365,7 +8350,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8358,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8366,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,14 +8374,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8404,7 +8389,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8657,9 +8642,9 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 0,
+  "found": 1,
   "old": 0,
-  "irrelevant": 0,
+  "irrelevant": 1,
   "blocked": 0,
   "errors": []
  },
@@ -9361,13 +9346,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-06 23:00",
-   "ok": false,
-   "n": 0,
-   "ids": [],
-   "err": "{}"
-  },
-  {
    "t": "12-06 23:10",
    "ok": true,
    "n": 0,
@@ -9635,6 +9613,13 @@
   },
   {
    "t": "12-07 05:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 05:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13849,7 +13834,7 @@
  "approve_next": 1792771906.5617883,
  "approve_last": 1792771860.5720606,
  "groq_disc": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "model": "openai/gpt-oss-120b"
  },
  "quality": {
