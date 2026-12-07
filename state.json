@@ -1616,7 +1616,8 @@
   "2fab9f7dacbd07e5": 1796679665.901176,
   "6e89384bcbe71af0": 1796679665.901177,
   "4504b7399b93bdd8": 1796679665.9011776,
-  "f7f9b99d58ecb2f3": 1796679665.901308
+  "f7f9b99d58ecb2f3": 1796679665.901308,
+  "0ec85e69894c66df": 1796680249.6470428
  },
  "pending": {},
  "queue": [],
@@ -2465,7 +2466,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 02:43",
+  "time": "2026-12-08 02:51",
   "items": 8,
   "sample": [
    "South Africa 274/7 * v Bangladesh 271/9",
@@ -7852,7 +7853,7 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 32,
+  "ok": 33,
   "fail": 26,
   "limit": 48
  },
@@ -8179,7 +8180,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 02:43",
+  "time": "2026-12-08 02:51",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8329,7 +8330,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 15,
+   "ok": 16,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8337,7 +8338,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 16,
+   "ok": 17,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8345,7 +8346,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 16,
+   "ok": 17,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8353,7 +8354,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 16,
+   "ok": 17,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8361,7 +8362,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 16,
+   "ok": 17,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8369,14 +8370,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 16,
+   "ok": 17,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 16,
+   "ok": 17,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8384,7 +8385,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 15,
+   "ok": 16,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8637,9 +8638,9 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 4,
-  "old": 4,
-  "irrelevant": 0,
+  "found": 6,
+  "old": 5,
+  "irrelevant": 1,
   "blocked": 0,
   "errors": []
  },
@@ -9262,13 +9263,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 20:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 20:20",
    "ok": true,
    "n": 0,
@@ -9536,6 +9530,13 @@
   },
   {
    "t": "12-08 02:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 02:50",
    "ok": true,
    "n": 0,
    "ids": [],
