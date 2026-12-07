@@ -1664,7 +1664,8 @@
   "07a46192c9c46b61": 1796631217.366586,
   "236de046426ce6d4": 1796631217.3665864,
   "4c5a7208b9f86f93": 1796631217.3667958,
-  "28c49f2e19fe58e5": 1796631656.0364203
+  "28c49f2e19fe58e5": 1796631656.0364203,
+  "c4c8f1f3eccebab5": 1796632980.1845145
  },
  "pending": {},
  "queue": [],
@@ -2498,11 +2499,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 13:31",
+  "time": "2026-12-07 13:43",
   "items": 12,
   "sample": [
-   "Kuwait 175/7 v Jersey 97/5 *",
-   "Canada 49/2 * v United Arab Emirates 219/10",
+   "Kuwait 175/7 v Jersey 110/5 *",
+   "Canada 61/4 * v United Arab Emirates 219/10",
    "Sudur Paschim Province Under-19s 81/10 * v Bagmati Province Under-19s 92/10"
   ]
  },
@@ -7861,9 +7862,9 @@
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 192,
+  "ok": 193,
   "fail": 158,
-  "limit": 307
+  "limit": 308
  },
  "posted_heads": [
   {
@@ -8188,7 +8189,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 13:31",
+  "time": "2026-12-07 13:43",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8296,7 +8297,7 @@
   "text": 18,
   "story": 15
  },
- "ai_last_error": "13:16 gemini-3.7-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "13:42 gemini-3.8-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8338,7 +8339,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 83,
+   "ok": 84,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8346,7 +8347,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8354,7 +8355,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8362,7 +8363,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 83,
+   "ok": 84,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8370,7 +8371,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8378,14 +8379,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8393,7 +8394,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8646,8 +8647,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8718,14 +8719,15 @@
  "sindh_stream": {
   "date": "2026-12-07",
   "count": 6,
-  "last": 1796631057.1031404,
-  "city_i": 20,
-  "dry": 1796632270.5358078
+  "last": 1796632874.741119,
+  "city_i": 24,
+  "dry": 1796632980.1845171
  },
  "gemini_day_dead": {
   "day": "2026-12-07",
   "models": [
-   "gemini-3.7-flash"
+   "gemini-3.7-flash",
+   "gemini-3.8-flash"
   ]
  },
  "tg_done": [
@@ -9399,13 +9401,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 07:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 07:20",
    "ok": true,
    "n": 0,
@@ -9673,6 +9668,13 @@
   },
   {
    "t": "12-07 13:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 13:40",
    "ok": true,
    "n": 0,
    "ids": [],
