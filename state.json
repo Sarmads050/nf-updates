@@ -1,11 +1,5 @@
 {
  "seen": {
-  "0a6cbd140f4c58f3": 1796038878.19683,
-  "1558c3496c3e790a": 1796038878.1968317,
-  "af0707ef27f92235": 1796038878.1968338,
-  "d755842cfd86fdf2": 1796038897.1152153,
-  "27e1291d1824845b": 1796038897.1152174,
-  "6c9ccada42b0e4a1": 1796038897.1153579,
   "8a62d8733a911452": 1796040085.3675368,
   "b549a7819cd75f9c": 1796040085.36754,
   "7025f4f6c13f959c": 1796040085.3675413,
@@ -1633,7 +1627,10 @@
   "0ac079a701fdd682": 1796640687.6523528,
   "e2d8dbfcca56daba": 1796641863.0223107,
   "d0ebbe90a4a7c49f": 1796643067.7483015,
-  "899e35741d949490": 1796643086.807032
+  "899e35741d949490": 1796643086.807032,
+  "e6d02e4b548e9bee": 1796644278.7078514,
+  "37e61d5ba6ab20e5": 1796644278.7078547,
+  "6fb0424d2a2c7047": 1796644299.564176
  },
  "pending": {},
  "queue": [],
@@ -1706,7 +1703,7 @@
  "sindh_single": {
   "date": "2026-12-07",
   "count": 0,
-  "last": 1796636508.9855978,
+  "last": 1796644296.6123543,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1819,7 +1816,8 @@
    "89c066395ef07082",
    "6379bba36c4df532",
    "a89e48f6925e8397",
-   "bbdcdb5f52d87dfa"
+   "bbdcdb5f52d87dfa",
+   "6fb0424d2a2c7047"
   ]
  },
  "last_post_id": "1444130002106066_122127510177503839",
@@ -2473,7 +2471,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 16:41",
+  "time": "2026-12-07 16:51",
   "items": 12,
   "sample": [
    "Jersey 178/6 * v Kuwait 175/7",
@@ -7868,9 +7866,9 @@
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 227,
-  "fail": 183,
-  "limit": 357
+  "ok": 232,
+  "fail": 189,
+  "limit": 367
  },
  "posted_heads": [
   {
@@ -8195,7 +8193,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 16:41",
+  "time": "2026-12-07 16:51",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8303,7 +8301,7 @@
   "text": 18,
   "story": 15
  },
- "ai_last_error": "16:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8345,7 +8343,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 101,
+   "ok": 102,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8353,7 +8351,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8361,7 +8359,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8369,7 +8367,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 102,
+   "ok": 103,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8377,7 +8375,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8385,14 +8383,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 101,
+   "ok": 102,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8400,7 +8398,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8653,8 +8651,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8725,8 +8723,8 @@
  "sindh_stream": {
   "date": "2026-12-07",
   "count": 11,
-  "last": 1796643084.8890195,
-  "city_i": 20,
+  "last": 1796644264.643071,
+  "city_i": 24,
   "dry": 1796638869.2381265
  },
  "gemini_day_dead": {
@@ -9372,13 +9370,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 10:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 10:20",
    "ok": true,
    "n": 0,
@@ -9646,6 +9637,13 @@
   },
   {
    "t": "12-07 16:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 16:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13430,16 +13428,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-04 12:40",
-   "new": "نون صوبن جي مخالفت تي پ پ ۽ قومپرستن جو اتحاد",
-   "old": "نئون صوبو نه ٿا ٺاهي سگهون، سنڌ جي مخالفت ڪنداسين، جيس وڃي ڳالهائي، وف"
-  },
-  {
-   "t": "12-04 15:07",
-   "new": "نارا ڪينال تي ريليف ڪيمپ قائم، 66 لک ماڻهن متاثر ٿيڻ جو خدشو، سنڌ سرڪا",
-   "old": "واپڊا جو زهريلو پاڻي نارا ڪئنال ۾ ڇوڙ ڪرڻ جو خط"
-  },
-  {
    "t": "12-04 16:21",
    "new": "سنڌ | سنڌ ۾ سياري جي موڪلن جو اعلان",
    "old": "سنڌ جي تعليمي ادارن ۾ سياري جي موڪلن جو اعلان"
@@ -13578,6 +13566,16 @@
    "t": "12-07 15:51",
    "new": "ريڪوڊڪ حملي ۾ زخمي ڊرائيورن جا ڀوائتي احوال سامهون",
    "old": "ريڪوڊڪ منصوبو: ٽامي ۽ سون جي اهم کاڻ"
+  },
+  {
+   "t": "12-07 16:51",
+   "new": "ملڪ ۾ سون جي اگهه ۾ وڏي گهٽتائي",
+   "old": "پاڪستان ۾ سون جي اگهن ۾ واڌ ۽ گهٽتائي جو سلسلو جاري"
+  },
+  {
+   "t": "12-07 16:51",
+   "new": "سنڌ | بجلي جي قيمت ۾ گهٽ»،",
+   "old": "بجلي اڃا سستي ڪنداسين: اويس لغاري"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13598,6 +13596,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
- }
+  "repeat": 9
+ },
+ "_dup": true
 }
