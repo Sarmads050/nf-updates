@@ -1611,7 +1611,8 @@
   "4ee421303caa9ebe": 1796653892.477074,
   "128653f73d8b5969": 1796655082.2877305,
   "e658b5f83f3e31fb": 1796656264.6626887,
-  "913419320bf1818f": 1796656264.6626914
+  "913419320bf1818f": 1796656264.6626914,
+  "6ad638fa3004c3db": 1796657510.523831
  },
  "pending": {},
  "queue": [],
@@ -2456,7 +2457,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 20:20",
+  "time": "2026-12-07 20:31",
   "items": 12,
   "sample": [
    "Jersey 178/6 * v Kuwait 175/7",
@@ -7827,9 +7828,9 @@
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 265,
-  "fail": 227,
-  "limit": 423
+  "ok": 267,
+  "fail": 229,
+  "limit": 427
  },
  "posted_heads": [
   {
@@ -8154,7 +8155,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 20:20",
+  "time": "2026-12-07 20:31",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8262,7 +8263,7 @@
   "text": 19,
   "story": 15
  },
- "ai_last_error": "19:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "20:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8304,7 +8305,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 123,
+   "ok": 124,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8312,7 +8313,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 124,
+   "ok": 125,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8320,7 +8321,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 125,
+   "ok": 126,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8328,7 +8329,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 124,
+   "ok": 125,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8336,7 +8337,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 125,
+   "ok": 126,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8344,7 +8345,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 125,
+   "ok": 126,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
@@ -8352,14 +8353,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
    "ok": 120,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 0,
-   "last_status": 502
+   "fail_streak": 1,
+   "last_status": 0
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 125,
+   "ok": 126,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8581,8 +8582,8 @@
    "05-12-2026",
    "06-12-2026"
   ],
-  "last_try": 1796655059.254907,
-  "last_try_note": "19:51 abhi nahi mila",
+  "last_try": 1796657486.5645392,
+  "last_try_note": "20:31 abhi nahi mila",
   "paper": {
    "date": "06-12-2026",
    "read": [
@@ -8612,8 +8613,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8684,8 +8685,8 @@
  "sindh_stream": {
   "date": "2026-12-07",
   "count": 16,
-  "last": 1796656261.5128946,
-  "city_i": 20,
+  "last": 1796657500.659982,
+  "city_i": 24,
   "dry": 1796656264.662693
  },
  "gemini_day_dead": {
@@ -9286,13 +9287,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 13:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 14:00",
    "ok": true,
    "n": 0,
@@ -9560,6 +9554,13 @@
   },
   {
    "t": "12-07 20:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 20:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13071,11 +13072,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-04 19:01",
-   "new": "غربت جي شرح ۾ پاڪستان دنيا جي بدترين ملڪن ۾ شامل",
-   "old": "پاڪستان ۾ غربت جي شرح 23 سيڪڙو تائين پهچي وئي"
-  },
-  {
    "t": "12-05 03:31",
    "new": "پيٽرول اگهه ۾ واڌ، ڊيزل سستو",
    "old": "پيٽرول اگهن ۾ واڌ ۽ ڊيزل سستو"
@@ -13219,6 +13215,11 @@
    "t": "12-07 18:21",
    "new": "ڪراچي ۾ صحافت جي آڙ ۾ بليڪ ميلنگ ڪندڙ جوابدار گرفتار",
    "old": "شام جون سنڌ جون اهم خبرون"
+  },
+  {
+   "t": "12-07 20:31",
+   "new": "ريڪوڊڪ واقعي ۾ ڀارت جي ملوث هجڻ جا واضح ثبوت آهن: محسن نقوي",
+   "old": "ريڪوڊڪ حملي بعد اسٽاڪ مارڪيٽ ۾ 5 هزار پوائنٽس گهٽتائي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13239,6 +13240,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 10
- }
+  "repeat": 11
+ },
+ "_dup": true
 }
