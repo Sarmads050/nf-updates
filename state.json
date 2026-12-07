@@ -1633,7 +1633,18 @@
   "fbcb175a1316f046": 1796611878.3137176,
   "6c4986250b60a5ab": 1796611878.3137183,
   "f76e16fab370fcac": 1796611878.3138468,
-  "47c19b86b548e121": 1796612497.426291
+  "47c19b86b548e121": 1796612497.426291,
+  "3395eafe7e5d987b": 1796613681.8207486,
+  "5171fdf7a6d38bc3": 1796613690.5268438,
+  "38987b5160388c7d": 1796613690.5268466,
+  "f918397f61b07379": 1796613690.5268483,
+  "106b402129e981c8": 1796613690.5268497,
+  "f274f13b62d52b27": 1796613690.5268505,
+  "567d2be252d84859": 1796613690.5268514,
+  "4c2d485427b6d488": 1796613690.526852,
+  "733a62d8a9a957d6": 1796613690.5268526,
+  "6e644ab6eacc77a8": 1796613690.526853,
+  "03a053679e716883": 1796613690.527114
  },
  "pending": {},
  "queue": [],
@@ -1779,7 +1790,7 @@
  "sindh_single": {
   "date": "2026-12-07",
   "count": 0,
-  "last": 1796575084.2969105,
+  "last": 1796613672.4170837,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2527,11 +2538,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 08:10",
+  "time": "2026-12-07 08:21",
   "items": 11,
   "sample": [
-   "Kuwait v Jersey",
-   "Canada v United Arab Emirates",
+   "Kuwait 8/1 * v Jersey",
+   "Canada v United Arab Emirates 1 *",
    "Sudur Paschim Province Under-19s v Bagmati Province Under-19s"
   ]
  },
@@ -7882,9 +7893,9 @@
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 91,
-  "fail": 72,
-  "limit": 144
+  "ok": 95,
+  "fail": 76,
+  "limit": 152
  },
  "posted_heads": [
   {
@@ -8209,7 +8220,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 08:10",
+  "time": "2026-12-07 08:21",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8312,12 +8323,12 @@
  },
  "article_diag": {
   "date": "2026-12-07",
-  "tried": 11,
+  "tried": 12,
   "decoded": 11,
   "text": 10,
   "story": 8
  },
- "ai_last_error": "08:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8359,7 +8370,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 50,
+   "ok": 51,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8367,7 +8378,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8375,7 +8386,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8383,7 +8394,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8391,7 +8402,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8399,14 +8410,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8414,7 +8425,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8667,8 +8678,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 1,
-  "old": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8740,8 +8751,8 @@
   "date": "2026-12-07",
   "count": 0,
   "last": 1796586664.2898326,
-  "city_i": 14,
-  "dry": 1796612493.6161911
+  "city_i": 18,
+  "dry": 1796613659.5934336
  },
  "gemini_day_dead": {
   "day": "2026-12-06",
@@ -9389,13 +9400,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 01:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 02:00",
    "ok": true,
    "n": 0,
@@ -9663,6 +9667,13 @@
   },
   {
    "t": "12-07 08:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 08:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13769,11 +13780,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-04 08:21",
-   "new": "سنڌ | پيٽروليم مصنوعات جون نيون قيمتون جاري",
-   "old": "صبح جون خبرون | خميس، 3 ڊسمبر 2026"
-  },
-  {
    "t": "12-04 08:31",
    "new": "پيٽرول اگهه ۾ مامولي گهٽتائي، ڊيزل مهانگو",
    "old": "صبح جون خبرون | خميس، 3 ڊسمبر 2026"
@@ -13917,6 +13923,11 @@
    "t": "12-07 07:51",
    "new": "گندم جي هارج خلاف ڪريڪ ڊائون جو حڪم",
    "old": "سنڌ | گندم ۽ اٽي جي قيمتن بابت اهم هدايتون جاري"
+  },
+  {
+   "t": "12-07 08:21",
+   "new": "ڪڻڪ جي لِکائي خلاف سخت ڪارروائي جو حڪم",
+   "old": "سنڌ | گندم ۽ اٽي جي قيمتن بابت اهم هدايتون جاري"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13937,6 +13948,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
