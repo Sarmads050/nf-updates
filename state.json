@@ -1654,7 +1654,15 @@
   "1873dd192a315121": 1796626278.5033128,
   "065f7314aca32df4": 1796627460.2926605,
   "0f3f6d40c00dadc3": 1796627474.2834876,
-  "dcd3c653fd031c84": 1796627474.283491
+  "dcd3c653fd031c84": 1796627474.283491,
+  "6ad8b8b372e864b3": 1796628665.1202455,
+  "4c56895729793a00": 1796628691.855127,
+  "981ecb00d8700b88": 1796628691.8551288,
+  "5a11e245a8feb1a5": 1796628691.8551302,
+  "251dedc82bad747e": 1796628691.8551311,
+  "a023943a96e76b9a": 1796628691.855132,
+  "5757cdbc10a4c1ef": 1796628691.8551333,
+  "3418bd9238ee92b3": 1796628691.8551352
  },
  "pending": {},
  "queue": [],
@@ -1727,7 +1735,7 @@
  "sindh_single": {
   "date": "2026-12-07",
   "count": 0,
-  "last": 1796620906.564834,
+  "last": 1796628716.1430457,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2486,12 +2494,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-07 12:21",
+  "time": "2026-12-07 12:31",
   "items": 12,
   "sample": [
-   "Kuwait 175/7 v Jersey 23/1 *",
-   "Canada 6 * v United Arab Emirates 219/10",
-   "Sudur Paschim Province Under-19s 80/9 * v Bagmati Province Under-19s 92/10"
+   "Kuwait 175/7 v Jersey 41/2 *",
+   "Canada 11 * v United Arab Emirates 219/10",
+   "Sudur Paschim Province Under-19s 81/10 * v Bagmati Province Under-19s 92/10"
   ]
  },
  "agri_news": {
@@ -7849,9 +7857,9 @@
  },
  "ai_usage": {
   "date": "2026-12-07",
-  "ok": 175,
-  "fail": 144,
-  "limit": 288
+  "ok": 179,
+  "fail": 148,
+  "limit": 296
  },
  "posted_heads": [
   {
@@ -8176,7 +8184,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-07 12:21",
+  "time": "2026-12-07 12:31",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8279,12 +8287,12 @@
  },
  "article_diag": {
   "date": "2026-12-07",
-  "tried": 18,
-  "decoded": 17,
-  "text": 16,
-  "story": 13
+  "tried": 19,
+  "decoded": 18,
+  "text": 17,
+  "story": 14
  },
- "ai_last_error": "12:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-07",
   "models": [
@@ -8326,7 +8334,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-07",
-   "ok": 76,
+   "ok": 77,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8334,7 +8342,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-07",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8342,7 +8350,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-07",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8350,15 +8358,15 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 76,
+   "ok": 77,
    "fail": 1,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8366,14 +8374,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-07",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-07",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8389,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-07",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8634,8 +8642,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8706,8 +8714,8 @@
  "sindh_stream": {
   "date": "2026-12-07",
   "count": 5,
-  "last": 1796627472.4061842,
-  "city_i": 4,
+  "last": 1796628689.6101065,
+  "city_i": 8,
   "dry": 1796623293.9651198
  },
  "gemini_day_dead": {
@@ -9371,7 +9379,8 @@
   "done": [
    "08:00",
    "09:30",
-   "11:00"
+   "11:00",
+   "12:30"
   ]
  },
  "kawish_queue": [],
@@ -9381,13 +9390,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-07 06:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-07 06:10",
    "ok": true,
@@ -9656,6 +9658,13 @@
   },
   {
    "t": "12-07 12:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-07 12:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13740,11 +13749,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-04 09:32",
-   "new": "پاڪستان ۾ ڪپهه جي جنس ۾ واڌ",
-   "old": "ڪپهه جي پيداوار ۾ 6 سيڪڙو واڌ"
-  },
-  {
    "t": "12-04 09:51",
    "new": "سنڌ ۾ ڪڻڪ جي کوٽ روڪڻ جوڳ جوڳ جو فېصلو",
    "old": "سنڌ ۾ ڪڻڪ جي درآمد جي منظوري"
@@ -13888,6 +13892,11 @@
    "t": "12-07 10:21",
    "new": "سنڌي ثقافتي ڏھاڙو سڄي دنيا ۾ جوش سان ملهايو ويو",
    "old": "شام جون سنڌ جون اهم خبرون"
+  },
+  {
+   "t": "12-07 12:31",
+   "new": "نوابشاهه جي مهرام هاءِ وي تي ٽرڪ ۽ ڪار ۾ ٽکر، ٽيڀائرز فوت",
+   "old": "نوابشاهه ۽ سرگودھا ۾ روڊ حادثا، پنج ڄڻا فوت"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13908,6 +13917,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
