@@ -1637,7 +1637,8 @@
   "3fe912dc94834296": 1796698248.1004715,
   "977b2836907628f8": 1796698279.0868526,
   "83e1d09da0601d7a": 1796698279.0868556,
-  "eed939eac8ca6dd9": 1796698279.087035
+  "eed939eac8ca6dd9": 1796698279.087035,
+  "8b30459d1c7973e3": 1796698864.2837756
  },
  "pending": {},
  "queue": [],
@@ -1645,7 +1646,7 @@
  "tg_offset": 92058805,
  "daily": {
   "date": "2026-12-07",
-  "count": 3
+  "count": 4
  },
  "last_digest": "2026-12-07",
  "alert_day": "2026-10-20",
@@ -1655,7 +1656,7 @@
   "last_week": "",
   "last_check": "2026-12-08"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1827,7 +1828,7 @@
    "6fb0424d2a2c7047"
   ]
  },
- "last_post_id": "1444130002106066_122127659919503839",
+ "last_post_id": "1444130002106066_122127661221503839",
  "shareable": [
   {
    "id": "1444130002106066_122127447063503839",
@@ -2484,7 +2485,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 07:51",
+  "time": "2026-12-08 08:02",
   "items": 6,
   "sample": [
    "Bagmati Province Under-19s v Gandaki Province Under-19s",
@@ -2499,8 +2500,8 @@
  },
  "all_posts": {
   "date": "2026-12-08",
-  "count": 12,
-  "last": 1796698308.7960389
+  "count": 13,
+  "last": 1796698920.0402932
  },
  "perf": {
   "posts": [
@@ -7791,9 +7792,9 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 100,
-  "fail": 80,
-  "limit": 152
+  "ok": 102,
+  "fail": 82,
+  "limit": 154
  },
  "posted_heads": [
   {
@@ -8118,10 +8119,10 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 07:51",
+  "time": "2026-12-08 08:02",
   "steps": []
  },
- "roundup_am": "2026-12-07",
+ "roundup_am": "2026-12-08",
  "group_shares": {
   "1": {
    "date": "2026-12-07",
@@ -8226,7 +8227,7 @@
   "text": 10,
   "story": 7
  },
- "ai_last_error": "07:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:01 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8268,7 +8269,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 46,
+   "ok": 47,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8276,7 +8277,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8284,7 +8285,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8292,7 +8293,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8300,7 +8301,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8308,14 +8309,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8323,7 +8324,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 46,
+   "ok": 47,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8571,18 +8572,18 @@
  "region_posts": {
   "date": "2026-12-08",
   "district": 0,
-  "sindh": 1,
+  "sindh": 2,
   "pakistan": 10
  },
  "report_acc": {
-  "posted": 2,
-  "found": 11,
-  "old": 10,
-  "irrelevant": 1,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
+  "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-08 07",
+ "report_hour": "2026-12-08 08",
  "kawish_upload_times": {
   "_date": "2026-12-08",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9199,7 +9200,9 @@
  ],
  "reels": {
   "date": "2026-12-08",
-  "done": []
+  "done": [
+   "08:00"
+  ]
  },
  "kawish_queue": [],
  "kawish_post": {
@@ -9208,13 +9211,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-08 01:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-08 01:30",
    "ok": true,
@@ -9487,49 +9483,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-08 08:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-08",
  "recent_posts": [
-  {
-   "t": 1796526096,
-   "h": "صبح جون سنڌ جون اهم خبرون",
-   "b": "6 ڊسمبر 2026 1️⃣ عمرڪوٽ ۾ مفت درسي ڪتاب ڪٻاڙي وٽ ملڻ جو نوٽيس ورتو ويو عمرڪوٽ ۾ پهرين کان پنجين درجي جا مفت",
-   "tt": [
-    "اهم",
-    "خبرون",
-    "سنڌ",
-    "صبح"
-   ],
-   "bt": [
-    "انڪشاف",
-    "اهم",
-    "اهي،",
-    "تحويل",
-    "خبرون",
-    "درجي",
-    "درسي",
-    "دڪان",
-    "سنڌ",
-    "صبح",
-    "عمرڪوٽ",
-    "مفت",
-    "ملڻ",
-    "نوٽيس",
-    "ورتو",
-    "وڪرو",
-    "پنجين",
-    "پنهنجي",
-    "پهرين",
-    "پهچي",
-    "پوليس",
-    "ٿيڻ",
-    "ڊسمبر",
-    "ڪان",
-    "ڪتاب",
-    "ڪٻاڙي"
-   ]
-  },
   {
    "t": 1796526564,
    "h": "صبح جون خبرون | آچر، 6 ڊسمبر 2026",
@@ -13060,6 +13024,58 @@
     "ڪوبه",
     "گهٽائڻ",
     "گهٽجڻ"
+   ]
+  },
+  {
+   "t": 1796698920,
+   "h": "صبح جون سنڌ جون اهم خبرون",
+   "b": "8 ڊسمبر 2026 1️⃣ سکر ۽ ٻين علائقن ۾ بجلي جي معطل جو شيڊول جاري سکر اليڪٽرڪ پاور ڪمپني پاران ضروري مرمت جي",
+   "tt": [
+    "اهم",
+    "خبرون",
+    "سنڌ",
+    "صبح"
+   ],
+   "bt": [
+    "#16",
+    "اسٽيشنن",
+    "اعلان",
+    "اليڪٽرڪ",
+    "اهم",
+    "اهي،",
+    "بجلي",
+    "بجي",
+    "بند",
+    "تائين",
+    "تحت",
+    "جاري",
+    "خبرون",
+    "رهندي",
+    "رڪڻ",
+    "سلسلي",
+    "سنڌ",
+    "سڪر",
+    "شيڊول",
+    "صبح",
+    "ضروري",
+    "علائقن",
+    "فراهمي",
+    "فيڊرز",
+    "مختلف",
+    "مرمت",
+    "معطل",
+    "مقرر",
+    "وقتن",
+    "وڌيڪ",
+    "ٻين",
+    "پاران",
+    "پاور",
+    "ڊسمبر",
+    "ڏينهن",
+    "ڪان",
+    "ڪمپني",
+    "ڪيل",
+    "گرڊ"
    ]
   }
  ],
