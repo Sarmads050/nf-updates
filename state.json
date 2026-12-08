@@ -1,12 +1,5 @@
 {
  "seen": {
-  "e20b476eeb835dfb": 1796115190.5932255,
-  "6ec526c8e08299eb": 1796115190.5932286,
-  "63d5d1fb419bc3c0": 1796115190.5932295,
-  "767fc620c91398ca": 1796115190.5932305,
-  "aa3c2bf832785bd0": 1796115190.5932317,
-  "7a7a94536ab56e79": 1796115190.5932324,
-  "a4121425e5cfaa66": 1796115190.5934124,
   "cfcc4fd0753bab00": 1796116272.189955,
   "7b0a51d54449b353": 1796116272.1899576,
   "218ba95391c581f0": 1796116272.189959,
@@ -1639,7 +1632,10 @@
   "85ae849643e83970": 1796717128.4507184,
   "8179fd594f72cfe2": 1796719091.8085647,
   "1b80e6fc9ec2f547": 1796719091.8085673,
-  "c08a5da0ef7b9540": 1796719091.8085694
+  "c08a5da0ef7b9540": 1796719091.8085694,
+  "77fc664693be65ff": 1796720481.6112063,
+  "95723242ac312d7f": 1796720481.6112082,
+  "f19a03ff144a7730": 1796720481.6112092
  },
  "pending": {},
  "queue": [],
@@ -2493,12 +2489,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 13:50",
+  "time": "2026-12-08 14:01",
   "items": 7,
   "sample": [
    "Bagmati Province Under-19s 74/7 * v Gandaki Province Under-19s 71/10",
    "Koshi Province Under-19s 120/10 v Madhesh Province Under-19s 124/4 *",
-   "India A Women 97/6 * v England A Women 260/10"
+   "India A Women 107/6 * v England A Women 260/10"
   ]
  },
  "agri_news": {
@@ -7824,9 +7820,9 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 192,
-  "fail": 170,
-  "limit": 303
+  "ok": 193,
+  "fail": 171,
+  "limit": 305
  },
  "posted_heads": [
   {
@@ -8151,7 +8147,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 13:50",
+  "time": "2026-12-08 14:01",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8259,7 +8255,7 @@
   "text": 17,
   "story": 13
  },
- "ai_last_error": "13:42 gemini-3.5-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "14:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8301,7 +8297,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 81,
+   "ok": 82,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8309,7 +8305,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 83,
+   "ok": 84,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8317,7 +8313,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 83,
+   "ok": 84,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8325,7 +8321,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8333,7 +8329,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8341,14 +8337,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 83,
+   "ok": 84,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8356,7 +8352,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 83,
+   "ok": 84,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8608,14 +8604,14 @@
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
-  "found": 16,
-  "old": 16,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-08 13",
+ "report_hour": "2026-12-08 14",
  "kawish_upload_times": {
   "_date": "2026-12-08",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8682,9 +8678,9 @@
  "sindh_stream": {
   "date": "2026-12-08",
   "count": 8,
-  "last": 1796718940.338134,
-  "city_i": 18,
-  "dry": 1796716989.5834937
+  "last": 1796720480.0618913,
+  "city_i": 22,
+  "dry": 1796720481.6112106
  },
  "gemini_day_dead": {
   "day": "2026-12-08",
@@ -9284,7 +9280,8 @@
    "08:00",
    "09:30",
    "11:00",
-   "12:30"
+   "12:30",
+   "14:00"
   ]
  },
  "kawish_queue": [],
@@ -9294,13 +9291,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-08 07:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-08 07:40",
    "ok": true,
@@ -9569,6 +9559,13 @@
   },
   {
    "t": "12-08 13:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 14:00",
    "ok": true,
    "n": 0,
    "ids": [],
