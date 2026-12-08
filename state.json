@@ -1,8 +1,5 @@
 {
  "seen": {
-  "dd58b9c82739136e": 1796131268.4697847,
-  "e6f3a7bb4f68f64b": 1796131268.469787,
-  "4ee46cb67b6b8967": 1796131268.4697893,
   "00275ff8d62dda59": 1796134280.140172,
   "01c9f38e297b2755": 1796134853.4173696,
   "12e2e5532ce30fb5": 1796134873.7969134,
@@ -1623,7 +1620,10 @@
   "72b4730ed4b748df": 1796731888.198447,
   "aa3edc78c00a64d6": 1796731888.198449,
   "4c916ef908464763": 1796731888.198451,
-  "1c58fb5e56ae3c47": 1796733686.574331
+  "1c58fb5e56ae3c47": 1796733686.574331,
+  "682e63ddcf43f532": 1796736718.0807743,
+  "3a28b2c75f2a011c": 1796736718.0807767,
+  "72f440b07d0de877": 1796736718.080779
  },
  "pending": {},
  "queue": [],
@@ -1641,7 +1641,7 @@
   "last_week": "",
   "last_check": "2026-12-08"
  },
- "gemini_model": "gemini-3.5-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1815,20 +1815,8 @@
    "51296c21eeb5d28e"
   ]
  },
- "last_post_id": "1444130002106066_122127751383503839",
+ "last_post_id": "1444130002106066_122127756453503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122127546021503839",
-   "title": "قاضي احمد ۾ جوابدارن هٿان نوجوان قتل، وارثن جو قومي شاهراهه تي احتجاج",
-   "t": 1796653936.8314435,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122127546021503839"
-  },
   {
    "id": "1444130002106066_122127551349503839",
    "title": "شاهين آفريدي جو قومي ۽ علائقائي ڪرڪيٽ کيڏڻ جو اعلان",
@@ -2137,6 +2125,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122127742281503839"
+  },
+  {
+   "id": "1444130002106066_122127756453503839",
+   "title": "پي سي بي اسان کي اسٽار نه بڻايو: شعيب اختر",
+   "t": 1796736757.0460618,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122127756453503839"
   }
  ],
  "share_sent": {
@@ -2476,7 +2476,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 18:21",
+  "time": "2026-12-08 18:32",
   "items": 7,
   "sample": [
    "Bagmati Province Under-19s 74/7 * v Gandaki Province Under-19s 71/10",
@@ -2491,17 +2491,11 @@
  },
  "all_posts": {
   "date": "2026-12-08",
-  "count": 30,
-  "last": 1796735019.3606844
+  "count": 31,
+  "last": 1796736746.501088
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122125020411503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795760597
-   },
    {
     "id": "1444130002106066_122125030737503839",
     "sec": "sindh_stream",
@@ -4895,6 +4889,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1796731938
+   },
+   {
+    "id": "1444130002106066_122127756453503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796736757
    }
   ]
  },
@@ -4904,88 +4904,8 @@
   "last": 1796717729.5223558
  },
  "trends": {
-  "last": 1796725866.5204241,
+  "last": 1796736689.25184,
   "terms": [
-   {
-    "term": "submarine communications cable",
-    "traffic": 100,
-    "news": "SEA-ME-WE 5 connectivity to Pakistan restored after latest failure",
-    "t": 1796124660,
-    "cat": "technology",
-    "sindh": false
-   },
-   {
-    "term": "bangladesh",
-    "traffic": 100,
-    "news": "DW News. . Two people have died and dozens have been injured after members of the Bangladesh's banned political party, the Awami League, held protests in support of ousted Prime Minister Sheikh Hasina. Police report the two people were killed in clashe",
-    "t": 1796124660,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "mohammad irfan",
-    "traffic": 100,
-    "news": "Pakistani cricketer Mohammad Irfan Jr. obtains Australian citizenship",
-    "t": 1796124660,
-    "cat": "cricket",
-    "sindh": false
-   },
-   {
-    "term": "privatisation commission amendment bill 2026",
-    "traffic": 200,
-    "news": "NA panel defers Privatisation Commission amendment bill amid lawmakers’ reservations",
-    "t": 1796124660,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "gold prices pakistan",
-    "traffic": 1000,
-    "news": "Gold gains Rs1,000 as investors await US data",
-    "t": 1796124660,
-    "cat": "dollar_gold_business",
-    "sindh": false
-   },
-   {
-    "term": "priyanka chopra",
-    "traffic": 100,
-    "news": "Priyanka Chopra shares BTS moments from ‘Bluefly’ sets with Russell Crowe; Nick Jonas cheers her on, ‘You",
-    "t": 1796124660,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "mustafizur rahman",
-    "traffic": 500,
-    "news": "Mustafizur faces big responsibility in Bangladesh's South Africa ODIs",
-    "t": 1796124660,
-    "cat": "cricket",
-    "sindh": false
-   },
-   {
-    "term": "pakistan stock exchange",
-    "traffic": 500,
-    "news": "PSX gains over 800 points as buying returns across key sectors",
-    "t": 1796124660,
-    "cat": "dollar_gold_business",
-    "sindh": false
-   },
-   {
-    "term": "petrol relief",
-    "traffic": 200,
-    "news": "USDA Announces per-Acre Rates for Its $8 Billion Harvest Fuel Relief Program",
-    "t": 1796124660,
-    "cat": "fuel",
-    "sindh": false
-   },
-   {
-    "term": "lungi ngidi",
-    "traffic": 500,
-    "news": "ODI series ripe for Bangladesh to end losing streak",
-    "t": 1796124660,
-    "cat": "cricket",
-    "sindh": false
-   },
    {
     "term": "pakistan–russia relations",
     "traffic": 200,
@@ -7825,21 +7745,89 @@
     "t": 1796725866,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "barca vs man city",
+    "traffic": 100,
+    "news": "How to Watch Manchester United vs RB Leipzig Match: UEFA Champions League TV Channels, LiveStream & Odds",
+    "t": 1796736689,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "amit shah",
+    "traffic": 200,
+    "news": "Amit Shah Sets June 2028 Deadline For 100 Pc Processing Of Delhi's Garbage",
+    "t": 1796736689,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "newjeans",
+    "traffic": 100,
+    "news": "NewJeans to Return as Duo of Haerin and Hyein as Minji Turns to Acting, Hanni Goes Solo",
+    "t": 1796736689,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "افغانستان",
+    "traffic": 200,
+    "news": "محمود اچکزی يدعو إلى حوار مباشر بين باكستان وإدارة طالبان بشأن الجماعات المسلحة – وكالة أطلس للأنباء",
+    "t": 1796736689,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "sheheryar munawar",
+    "traffic": 1000,
+    "news": "Dar-e-Nijaat: Sheheryar wasn’t supposed to play Abu Bakr, why?",
+    "t": 1796736689,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "سونے کی قیمت",
+    "traffic": 200,
+    "news": "پاکستان میں آج، منگل 8 دسمبر کو سونے کا نرخ: 400,536 روپے فی تولہ",
+    "t": 1796736689,
+    "cat": "dollar_gold_business",
+    "sindh": false
+   },
+   {
+    "term": "pat cummins",
+    "traffic": 200,
+    "news": "Can Sandpapergate make Australia even more dangerous?",
+    "t": 1796736689,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "pakistan afghanistan",
+    "traffic": 500,
+    "news": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
+    "t": 1796736689,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "mesut özil",
+    "traffic": 200,
+    "news": "Mesut Özil ve Cristiano Ronaldo yıllar sonra Doha'da buluştu!",
+    "t": 1796736689,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 225,
-  "fail": 205,
-  "limit": 363
+  "ok": 231,
+  "fail": 211,
+  "limit": 373
  },
  "posted_heads": [
-  {
-   "h": "Punjab Announces Rs193 Billion Financing Programme for Agricultural Processing and Exports",
-   "t": 1796504007
-  },
   {
    "h": "NDF Marks International Day of Persons with Disabilities in Nawabshah - UrduPoint",
    "t": 1796507617
@@ -8155,10 +8143,14 @@
   {
    "h": "پاڪستان ۾ سون هڪ ڏينهن لاٿ کانپوءِ ٻئي ڏينهن وري مهانگو",
    "t": 1796731938
+  },
+  {
+   "h": "پي سي بي مون کي اسٽار نه بڻايو، اسان دروازو ٽوڙي پنهنجو رستو ٺاهيو هو: شعيب اختر",
+   "t": 1796736757
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 18:21",
+  "time": "2026-12-08 18:32",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8266,7 +8258,7 @@
   "text": 17,
   "story": 13
  },
- "ai_last_error": "18:03 gemini-3.1-flash-lite 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "18:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8280,9 +8272,9 @@
  },
  "img_diag": {
   "date": "2026-12-08",
-  "tried": 28,
+  "tried": 29,
   "gemini": 0,
-  "pollinations": 17,
+  "pollinations": 18,
   "skip": 3,
   "fail": 8,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
@@ -8308,7 +8300,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 106,
+   "ok": 107,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8316,7 +8308,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 110,
+   "ok": 111,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8324,7 +8316,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 110,
+   "ok": 111,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8332,15 +8324,15 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 109,
+   "ok": 110,
    "fail": 2,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 111,
+   "ok": 112,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8348,7 +8340,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 111,
+   "ok": 112,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
@@ -8356,14 +8348,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
    "ok": 110,
-   "fail": 1,
+   "fail": 2,
    "items": 10,
-   "fail_streak": 0,
-   "last_status": 502
+   "fail_streak": 1,
+   "last_status": 0
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 110,
+   "ok": 111,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8611,13 +8603,13 @@
  "region_posts": {
   "date": "2026-12-08",
   "district": 0,
-  "sindh": 14,
+  "sindh": 15,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 0,
-  "found": 10,
-  "old": 10,
+  "posted": 1,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8688,9 +8680,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-08",
-  "count": 11,
-  "last": 1796733674.7074652,
-  "city_i": 8,
+  "count": 12,
+  "last": 1796736709.3670912,
+  "city_i": 12,
   "dry": 1796736102.6454113
  },
  "gemini_day_dead": {
@@ -9251,6 +9243,14 @@
    "t": 1796731938,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "58db9367324c5afc",
+   "h": "پي سي بي اسان کي اسٽار نه بڻايو: شعيب اختر",
+   "x": "لاهور ۾ ڳالهائيندي پاڪستان جي اڳوڻي فاسٽ بالر شعيب اختر چيو آهي ته پاڪستان ڪرڪيٽ بورڊ کيس اسٽار نه بڻايو، پر هنن در ڀڃي پنهنجو رستو ٺاهيو هو. هن پاڪستاني ڪرڪيٽ ۾ ٽئلينٽ کي هٿي وٺرائڻ لاءِ مقامي ڪلبن، ڪوچن ۽ رضاڪارن جي ڪردار کي اهم قرار ڏيندي چيو ته وقت سان گڏ اهو نظام ڪمزور ٿي ويو آهي. سرڪاري ٽي وي چئنل جي پروگرام ۾ ڳالهائيندي شعيب اختر وڌيڪ چيو ته ماضيءَ ۾ به پاڪستان ۾ ڪرڪيٽ جون سهولتون محدود هييون، پر اهڙا ماڻهو موجود هئا، جيڪي پنهنجي مدد پاڻ تحت ٻارن لاءِ ڪلب هلائيندا هئا، نيٽ لڳرائيندا هئا ۽ پچون تيار ڪندا هئا. بيان: شعيب اختر (اڳوڻو فاسٽ بالر)",
+   "t": 1796736757,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9262,7 +9262,8 @@
    "12:30",
    "14:00",
    "15:30",
-   "17:00"
+   "17:00",
+   "18:30"
   ]
  },
  "kawish_queue": [],
@@ -9272,13 +9273,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-08 11:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-08 12:01",
    "ok": true,
@@ -9547,6 +9541,13 @@
   },
   {
    "t": "12-08 18:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 18:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13061,6 +13062,56 @@
     "ڊسمبر",
     "گرام"
    ]
+  },
+  {
+   "t": 1796736757,
+   "h": "پي سي بي اسان کي اسٽار نه بڻايو: شعيب اختر",
+   "b": "لاهور ۾ ڳالهائيندي پاڪستان جي اڳوڻي فاسٽ بالر شعيب اختر چيو آهي ته پاڪستان ڪرڪيٽ بورڊ کيس اسٽار نه بڻايو، پر",
+   "tt": [
+    "اختر",
+    "اسان",
+    "اسٽار",
+    "بڻايو",
+    "شعيب"
+   ],
+   "bt": [
+    "اختر",
+    "اسان",
+    "اسٽار",
+    "اهم",
+    "اهي",
+    "اڳوڻي",
+    "بالر",
+    "بورڊ",
+    "بڻايو",
+    "بڻايو،",
+    "رستو",
+    "رضاڪارن",
+    "شعيب",
+    "فاسٽ",
+    "قرار",
+    "لاهور",
+    "مقامي",
+    "نظام",
+    "هنن",
+    "هٿي",
+    "وقت",
+    "وٺرائڻ",
+    "ٺاهيو",
+    "ٽئلينٽ",
+    "پاڪستان",
+    "پاڪستاني",
+    "پنهنجو",
+    "ڀڃي",
+    "ڏيندي",
+    "ڪردار",
+    "ڪرڪيٽ",
+    "ڪلبن،",
+    "ڪمزور",
+    "ڪوچن",
+    "ڪيس",
+    "ڳالهائيندي"
+   ]
   }
  ],
  "repeat_log": [
@@ -13228,7 +13279,7 @@
  },
  "quality": {
   "date": "2026-12-08",
-  "editor_fixed": 23,
+  "editor_fixed": 24,
   "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
