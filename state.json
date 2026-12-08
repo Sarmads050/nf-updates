@@ -1647,7 +1647,10 @@
   "bfdcc0c290aadd37": 1796716989.583491,
   "355cb5df9533180b": 1796717128.45058,
   "2d55825e79ab0c0b": 1796717128.4505827,
-  "85ae849643e83970": 1796717128.4507184
+  "85ae849643e83970": 1796717128.4507184,
+  "8179fd594f72cfe2": 1796719091.8085647,
+  "1b80e6fc9ec2f547": 1796719091.8085673,
+  "c08a5da0ef7b9540": 1796719091.8085694
  },
  "pending": {},
  "queue": [],
@@ -1838,20 +1841,8 @@
    "414588e40dc78aa7"
   ]
  },
- "last_post_id": "1444130002106066_122127698259503839",
+ "last_post_id": "1444130002106066_122127702351503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122127506853503839",
-   "title": "وفاقي ڪابينا جو اجلاس سڀاڻي طلب",
-   "t": 1796641887.7609417,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122127506853503839"
-  },
   {
    "id": "1444130002106066_122127510177503839",
    "title": "بجلي اڃا سستي ڪنداسين: اويس لغاري",
@@ -2162,6 +2153,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122127698259503839"
+  },
+  {
+   "id": "1444130002106066_122127702351503839",
+   "title": "شرجيل ميمڻ جو سنڌو ديش جي نعري ۽ فتنه الطاف بابت انڪشاف",
+   "t": 1796719451.839257,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122127702351503839"
   }
  ],
  "share_sent": {
@@ -2501,12 +2504,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 13:21",
+  "time": "2026-12-08 13:44",
   "items": 7,
   "sample": [
    "Bagmati Province Under-19s 74/7 * v Gandaki Province Under-19s 71/10",
    "Koshi Province Under-19s 120/10 v Madhesh Province Under-19s 124/4 *",
-   "India A Women 49/5 * v England A Women 260/10"
+   "India A Women 79/6 * v England A Women 260/10"
   ]
  },
  "agri_news": {
@@ -2516,17 +2519,11 @@
  },
  "all_posts": {
   "date": "2026-12-08",
-  "count": 24,
-  "last": 1796717724.6204407
+  "count": 25,
+  "last": 1796719446.6996403
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122125000485503839",
-    "sec": "public_news",
-    "cat": "transport_trade",
-    "t": 1795755094
-   },
    {
     "id": "1444130002106066_122125003863503839",
     "sec": "sindh_stream",
@@ -4920,6 +4917,12 @@
     "sec": "public_news",
     "cat": "electricity_gas",
     "t": 1796717729
+   },
+   {
+    "id": "1444130002106066_122127702351503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796719451
    }
   ]
  },
@@ -7832,15 +7835,11 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 185,
-  "fail": 169,
-  "limit": 300
+  "ok": 192,
+  "fail": 170,
+  "limit": 303
  },
  "posted_heads": [
-  {
-   "h": "Nawabshah Press Club marks Sindhi Culture Day with traditional ceremony - UrduPoint",
-   "t": 1796492010
-  },
   {
    "h": "SBP decides to maintain 12% policy rate despite inflationary pressures",
    "t": 1796493225
@@ -8156,10 +8155,14 @@
   {
    "h": "What OGRA's Prescribed Gas Price Is, and Why Sui Southern's Request for a 22% Rise Would Not Go Straight Onto Your Bill",
    "t": 1796717729
+  },
+  {
+   "h": "سنڌو ديش جا نعرا، فتنہ الطاف سان رابطا! شرجيل ميمڻ جو وڏو انڪشاف",
+   "t": 1796719452
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 13:21",
+  "time": "2026-12-08 13:44",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8267,7 +8270,7 @@
   "text": 17,
   "story": 13
  },
- "ai_last_error": "13:15 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:42 gemini-3.5-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8281,13 +8284,13 @@
  },
  "img_diag": {
   "date": "2026-12-08",
-  "tried": 23,
+  "tried": 24,
   "gemini": 0,
   "pollinations": 13,
   "skip": 3,
   "fail": 5,
-  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
-  "mismatch": 1152,
+  "last_note": "pink scooters parked",
+  "mismatch": 1155,
   "unverified": 4
  },
  "gemini_img": {
@@ -8309,7 +8312,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 78,
+   "ok": 79,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8317,7 +8320,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 80,
+   "ok": 81,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8325,7 +8328,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 80,
+   "ok": 81,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8333,7 +8336,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8341,7 +8344,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8349,14 +8352,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 80,
+   "ok": 81,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8364,7 +8367,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 80,
+   "ok": 81,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8612,11 +8615,11 @@
  "region_posts": {
   "date": "2026-12-08",
   "district": 0,
-  "sindh": 8,
+  "sindh": 9,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 0,
+  "posted": 1,
   "found": 8,
   "old": 8,
   "irrelevant": 0,
@@ -8689,16 +8692,19 @@
  },
  "sindh_stream": {
   "date": "2026-12-08",
-  "count": 7,
-  "last": 1796716874.7291896,
-  "city_i": 14,
+  "count": 8,
+  "last": 1796718940.338134,
+  "city_i": 18,
   "dry": 1796716989.5834937
  },
  "gemini_day_dead": {
   "day": "2026-12-08",
   "models": [
    "gemini-3.7-flash",
-   "gemini-3.8-flash"
+   "gemini-3.8-flash",
+   "gemini-flash-latest",
+   "gemini-3.6-flash",
+   "gemini-3.5-flash"
   ]
  },
  "tg_done": [
@@ -9273,6 +9279,14 @@
    "t": 1796717729,
    "s": true,
    "r": 0
+  },
+  {
+   "k": "f73c42348f938cf0",
+   "h": "شرجيل ميمڻ جو سنڌو ديش جي نعري ۽ فتنه الطاف بابت انڪشاف",
+   "x": "ڪراچي پريس ڪلب ۾ عورت صحافين ۾ پنڪ اسڪوٽيز ورهائڻ واري تقريب کي خطاب ڪندي سنڌ جي سينيئر صوبائي وزير شرجيل انعام ميمڻ چيو آهي ته سنڌو ديش جو نعرو هڻندڙن جا فتنه الطاف سان لاڳاپن جا ثبوت موجود آهن. هن چيو ته فاروق ستار ۽ انيس قائم خاني حيدر منزل تي سنڌو ديش جي حامين سان گڏ ويٺل هئا. شرجيل ميمڻ چيو ته کين فتنه الطاف ۽ ان جي باقيات کان حب الوطني جا سرٽيفڪيٽ وٺڻ جي ضرورت ناهي. هن جو وڌيڪ چوڻ هو ته پيپلز پارٽي جي جدوجهد سبب سنڌو ديش جو نعرو هڻندڙ اسيمبلين تائين نه پهچي سگهيا. بيان: سنڌ جو سينيئر صوبائي وزير شرجيل انعام ميمڻ",
+   "t": 1796719451,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9291,13 +9305,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-08 07:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-08 07:10",
    "ok": true,
@@ -9566,6 +9573,13 @@
   },
   {
    "t": "12-08 13:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 13:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13262,6 +13276,66 @@
     "ڪمپني",
     "گئس",
     "گهر"
+   ]
+  },
+  {
+   "t": 1796719451,
+   "h": "شرجيل ميمڻ جو سنڌو ديش جي نعري ۽ فتنه الطاف بابت انڪشاف",
+   "b": "ڪراچي پريس ڪلب ۾ عورت صحافين ۾ پنڪ اسڪوٽيز ورهائڻ واري تقريب کي خطاب ڪندي سنڌ جي سينيئر صوبائي وزير شرجيل",
+   "tt": [
+    "الطاف",
+    "انڪشاف",
+    "بابت",
+    "ديش",
+    "سنڌو",
+    "شرجيل",
+    "فتنه",
+    "ميمڻ",
+    "نعري"
+   ],
+   "bt": [
+    "اسڪوٽيز",
+    "الطاف",
+    "انعام",
+    "انيس",
+    "انڪشاف",
+    "اهن",
+    "اهي",
+    "بابت",
+    "تقريب",
+    "ثبوت",
+    "حامين",
+    "حيدر",
+    "خاني",
+    "خطاب",
+    "ديش",
+    "ستار",
+    "سنڌ",
+    "سنڌو",
+    "سينيئر",
+    "شرجيل",
+    "صحافين",
+    "صوبائي",
+    "عورت",
+    "فاروق",
+    "فتنه",
+    "قائم",
+    "لاڳاپن",
+    "منزل",
+    "موجود",
+    "ميمڻ",
+    "نعرو",
+    "نعري",
+    "هئا",
+    "هڻندڙن",
+    "ورهائڻ",
+    "وزير",
+    "ويٺل",
+    "پريس",
+    "پنڪ",
+    "ڪراچي",
+    "ڪلب",
+    "ڪندي"
    ]
   }
  ],
