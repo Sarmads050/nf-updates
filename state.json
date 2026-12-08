@@ -1632,7 +1632,9 @@
   "841e76252637ecdb": 1796722299.2976637,
   "b69e587e2a34d0a9": 1796723450.8132803,
   "51296c21eeb5d28e": 1796723487.264224,
-  "99259b45fa9725b2": 1796724663.9512959
+  "99259b45fa9725b2": 1796724663.9512959,
+  "63c27bebd9d8ddab": 1796725907.7481234,
+  "1ecb9e282e991400": 1796725907.748125
  },
  "pending": {},
  "queue": [],
@@ -2485,12 +2487,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 15:21",
+  "time": "2026-12-08 15:31",
   "items": 7,
   "sample": [
    "Bagmati Province Under-19s 74/7 * v Gandaki Province Under-19s 71/10",
    "Koshi Province Under-19s 120/10 v Madhesh Province Under-19s 124/4 *",
-   "India A Women 192/8 * v England A Women 260/10"
+   "India A Women 211/8 * v England A Women 260/10"
   ]
  },
  "agri_news": {
@@ -4913,48 +4915,8 @@
   "last": 1796717729.5223558
  },
  "trends": {
-  "last": 1796715065.5077646,
+  "last": 1796725866.5204241,
   "terms": [
-   {
-    "term": "bangladesh vs south africa",
-    "traffic": 20000,
-    "news": "Missing pieces mismatch World Cup blueprint",
-    "t": 1796113474,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "cristiano ronaldo jr",
-    "traffic": 100,
-    "news": "¡Bicho y Bichito por fin juntos! Cristiano Ronaldo Jr se entrenó con el primer plantel del Al Nassr (VIDEO)",
-    "t": 1796113474,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "wtc points table",
-    "traffic": 200,
-    "news": "Rain puts dampener on WTC27 Final hopes for New Zealand, India",
-    "t": 1796113474,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "december 2026 calendar",
-    "traffic": 100,
-    "news": "December 2026 calendar: What day is Christmas? Friday, December 25, plus every key date",
-    "t": 1796113474,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "پنجاب",
-    "traffic": 500,
-    "news": "",
-    "t": 1796113474,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "submarine communications cable",
     "traffic": 100,
@@ -7810,15 +7772,79 @@
     "t": 1796715065,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "ناسا",
+    "traffic": 100,
+    "news": "ناسا تكشف الصور الأولى لتلسكوب \"رومان\" الفضائي",
+    "t": 1796725866,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "barcelona vs man city",
+    "traffic": 100,
+    "news": "Five of the best European fixtures to watch this midweek",
+    "t": 1796725866,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "jack clayton",
+    "traffic": 100,
+    "news": "2 debutants named in Australian XI",
+    "t": 1796725866,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "karachi weather",
+    "traffic": 2000,
+    "news": "Westerly weather system to bring rain, colder conditions from Wednesday",
+    "t": 1796725866,
+    "cat": "weather_disaster",
+    "sindh": true
+   },
+   {
+    "term": "petrol price",
+    "traffic": 200,
+    "news": "Petrol, Diesel Prices remain unchanged in Pakistan today",
+    "t": 1796725866,
+    "cat": "fuel",
+    "sindh": false
+   },
+   {
+    "term": "bond",
+    "traffic": 100,
+    "news": "Pakistan Economy: Pakistan to Issue First PKR-Denominated, USD-Settled Eurobond",
+    "t": 1796725866,
+    "cat": "dollar_gold_business",
+    "sindh": false
+   },
+   {
+    "term": "vivo s70",
+    "traffic": 500,
+    "news": "Vivo S70 series to launch in China on December 14: Launch date revealed; camera flash accessory teased",
+    "t": 1796725866,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "سعودی عرب",
+    "traffic": 100,
+    "news": "",
+    "t": 1796725866,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 202,
-  "fail": 180,
-  "limit": 321
+  "ok": 204,
+  "fail": 182,
+  "limit": 325
  },
  "posted_heads": [
   {
@@ -8143,7 +8169,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 15:21",
+  "time": "2026-12-08 15:31",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8251,7 +8277,7 @@
   "text": 17,
   "story": 13
  },
- "ai_last_error": "15:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8293,15 +8319,15 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 89,
+   "ok": 90,
    "fail": 4,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 92,
+   "ok": 93,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8309,7 +8335,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 92,
+   "ok": 93,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8317,7 +8343,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8325,7 +8351,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8333,14 +8359,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 92,
+   "ok": 93,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8348,7 +8374,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 92,
+   "ok": 93,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8601,8 +8627,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 10,
-  "old": 10,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8674,9 +8700,9 @@
  "sindh_stream": {
   "date": "2026-12-08",
   "count": 8,
-  "last": 1796724662.8616912,
-  "city_i": 16,
-  "dry": 1796724663.9512985
+  "last": 1796725890.906916,
+  "city_i": 20,
+  "dry": 1796725907.7481272
  },
  "gemini_day_dead": {
   "day": "2026-12-08",
@@ -9277,7 +9303,8 @@
    "09:30",
    "11:00",
    "12:30",
-   "14:00"
+   "14:00",
+   "15:30"
   ]
  },
  "kawish_queue": [],
@@ -9287,13 +9314,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-08 09:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-08 09:10",
    "ok": true,
@@ -9562,6 +9582,13 @@
   },
   {
    "t": "12-08 15:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 15:30",
    "ok": true,
    "n": 0,
    "ids": [],
