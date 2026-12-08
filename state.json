@@ -1,8 +1,5 @@
 {
  "seen": {
-  "b589956a2968ad38": 1796122880.757642,
-  "791108ecd9c68dc8": 1796122880.7576442,
-  "a8e17278c6398691": 1796122880.7576463,
   "06d0ad4e3056e932": 1796124076.8249955,
   "6ba7f35640876042": 1796124659.931523,
   "84ee516e9e297d51": 1796125267.5978065,
@@ -1627,7 +1624,8 @@
   "99259b45fa9725b2": 1796724663.9512959,
   "63c27bebd9d8ddab": 1796725907.7481234,
   "1ecb9e282e991400": 1796725907.748125,
-  "2e60f51e43018a9f": 1796727066.1584728
+  "2e60f51e43018a9f": 1796727066.1584728,
+  "bc82271bd940e0be": 1796728289.7253997
  },
  "pending": {},
  "queue": [],
@@ -2480,7 +2478,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 16:01",
+  "time": "2026-12-08 16:11",
   "items": 7,
   "sample": [
    "Bagmati Province Under-19s 74/7 * v Gandaki Province Under-19s 71/10",
@@ -7835,9 +7833,9 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 205,
-  "fail": 183,
-  "limit": 327
+  "ok": 207,
+  "fail": 185,
+  "limit": 331
  },
  "posted_heads": [
   {
@@ -8162,7 +8160,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 16:01",
+  "time": "2026-12-08 16:11",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8270,7 +8268,7 @@
   "text": 17,
   "story": 13
  },
- "ai_last_error": "15:50 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8312,7 +8310,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 93,
+   "ok": 94,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8320,7 +8318,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 96,
+   "ok": 97,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8328,7 +8326,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 96,
+   "ok": 97,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8336,7 +8334,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8344,7 +8342,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8352,14 +8350,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 96,
+   "ok": 97,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8367,7 +8365,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 96,
+   "ok": 97,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8589,8 +8587,8 @@
    "05-12-2026",
    "06-12-2026"
   ],
-  "last_try": 1796726451.5871994,
-  "last_try_note": "15:40 abhi nahi mila",
+  "last_try": 1796728271.2279074,
+  "last_try_note": "16:11 abhi nahi mila",
   "paper": {
    "date": "06-12-2026",
    "read": [
@@ -8620,8 +8618,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8693,8 +8691,8 @@
  "sindh_stream": {
   "date": "2026-12-08",
   "count": 8,
-  "last": 1796727059.5055501,
-  "city_i": 24,
+  "last": 1796728287.808883,
+  "city_i": 6,
   "dry": 1796727066.1584756
  },
  "gemini_day_dead": {
@@ -9308,13 +9306,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-08 09:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-08 09:50",
    "ok": true,
    "n": 0,
@@ -9582,6 +9573,13 @@
   },
   {
    "t": "12-08 16:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 16:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13302,11 +13300,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-05 10:01",
-   "new": "پاڪستان ۾ اڄ سونا اگهه جاري",
-   "old": "ملڪ ۾ سون اگهن ۾ وڏي لاٿ، تولو 4100 رپيا سستو"
-  },
-  {
    "t": "12-05 11:41",
    "new": "ڪراچي ۾ سياري جي پهرين برسات، موسم خوشگوار ٿي وئي",
    "old": "ڪراچي ۾ بوندا باندي کانپوءِ موسم خوشگوار ٿي وئي"
@@ -13450,6 +13443,11 @@
    "t": "12-08 10:41",
    "new": "ٽي ڊليو ون ڪيبل جي مرمت، انٽرنيٽ سلو ٿيڻ جو خدشو",
    "old": "پاڪستان ۾ انٽرنيٽ سست ٿيڻ جو خدشو"
+  },
+  {
+   "t": "12-08 16:11",
+   "new": "بلاول ڀٽو گورنر راڄ کي غلط قرار ناهي ڏنو: اسحاق ڊار",
+   "old": "گورنر راڄ تي پيپلز پارٽي حڪومت جو ساٿ ڏيندي: راڻا ثناءُ الله"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13470,6 +13468,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
