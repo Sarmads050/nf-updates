@@ -1,10 +1,5 @@
 {
  "seen": {
-  "14208035591a68bf": 1796103071.0154786,
-  "630f3c094176c4e7": 1796103071.0154817,
-  "545a26ac9e2860ae": 1796103071.0154831,
-  "f999201ac8d00fb6": 1796103104.5757456,
-  "e65c3a4a5146a640": 1796103104.5757492,
   "f5030f7b76b756fa": 1796103664.623087,
   "2e60f5649e6ccc3c": 1796103664.6233041,
   "4f98c9ffec44d7f8": 1796104882.1179695,
@@ -1651,7 +1646,13 @@
   "93b020834423038a": 1796705492.132552,
   "9ba7d8cd39ce0e23": 1796706673.685898,
   "9a7e7e2efb9a3a35": 1796707889.808515,
-  "4c43c06f4483c64f": 1796707889.808518
+  "4c43c06f4483c64f": 1796707889.808518,
+  "ba3676a19c59c7cc": 1796708469.006368,
+  "b02214e850466eb4": 1796708469.006371,
+  "00f9e10d3e3206c5": 1796708469.0063722,
+  "800487aaee3c9b7c": 1796708469.0063734,
+  "5b1ea98d6c133e36": 1796708469.0063741,
+  "e4d9f2388113708e": 1796708469.0066757
  },
  "pending": {},
  "queue": [],
@@ -1724,7 +1725,7 @@
  "sindh_single": {
   "date": "2026-12-08",
   "count": 0,
-  "last": 1796701283.236798,
+  "last": 1796708508.923467,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2505,12 +2506,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 10:31",
+  "time": "2026-12-08 10:41",
   "items": 7,
   "sample": [
-   "Bagmati Province Under-19s 7/1 * v Gandaki Province Under-19s 71/10",
-   "Koshi Province Under-19s 101/8 * v Madhesh Province Under-19s",
-   "India A Women v England A Women 121/2 *"
+   "Bagmati Province Under-19s 20/2 * v Gandaki Province Under-19s 71/10",
+   "Koshi Province Under-19s 107/9 * v Madhesh Province Under-19s",
+   "India A Women v England A Women 137/2 *"
   ]
  },
  "agri_news": {
@@ -7812,9 +7813,9 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 142,
-  "fail": 122,
-  "limit": 226
+  "ok": 146,
+  "fail": 126,
+  "limit": 234
  },
  "posted_heads": [
   {
@@ -8139,7 +8140,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 10:32",
+  "time": "2026-12-08 10:41",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8242,12 +8243,12 @@
  },
  "article_diag": {
   "date": "2026-12-08",
-  "tried": 16,
-  "decoded": 16,
-  "text": 15,
-  "story": 11
+  "tried": 17,
+  "decoded": 17,
+  "text": 16,
+  "story": 12
  },
- "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8289,7 +8290,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 61,
+   "ok": 62,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8297,7 +8298,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 63,
+   "ok": 64,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8305,7 +8306,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 63,
+   "ok": 64,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8313,7 +8314,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8321,7 +8322,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8329,14 +8330,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8344,7 +8345,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 63,
+   "ok": 64,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8597,8 +8598,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 9,
-  "old": 9,
+  "found": 12,
+  "old": 12,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9265,13 +9266,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-08 04:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-08 04:20",
    "ok": true,
    "n": 0,
@@ -9539,6 +9533,13 @@
   },
   {
    "t": "12-08 10:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 10:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13228,11 +13229,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-05 09:11",
-   "new": "پيٽرول اگهن ۾ واڌ ۽ ڊيزل سستو",
-   "old": "پيٽرول اگهن ۾ واڌ ۽ ڊيزل سستو"
-  },
-  {
    "t": "12-05 10:01",
    "new": "پاڪستان ۾ اڄ سونا اگهه جاري",
    "old": "ملڪ ۾ سون اگهن ۾ وڏي لاٿ، تولو 4100 رپيا سستو"
@@ -13376,6 +13372,11 @@
    "t": "12-08 09:41",
    "new": "پاڪستان ۾ سون جي اگهن ۾ تبديلي",
    "old": "پاڪستان ۾ سون جي اگهن ۾ گهٽتائي"
+  },
+  {
+   "t": "12-08 10:41",
+   "new": "ٽي ڊليو ون ڪيبل جي مرمت، انٽرنيٽ سلو ٿيڻ جو خدشو",
+   "old": "پاڪستان ۾ انٽرنيٽ سست ٿيڻ جو خدشو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13396,6 +13397,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
