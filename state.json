@@ -2502,12 +2502,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 09:13",
+  "time": "2026-12-08 09:22",
   "items": 7,
   "sample": [
-   "Bagmati Province Under-19s v Gandaki Province Under-19s 33/4 *",
-   "Koshi Province Under-19s 26/3 * v Madhesh Province Under-19s",
-   "India A Women v England A Women 36 *"
+   "Bagmati Province Under-19s v Gandaki Province Under-19s 34/5 *",
+   "Koshi Province Under-19s 33/3 * v Madhesh Province Under-19s",
+   "India A Women v England A Women 39/1 *"
   ]
  },
  "agri_news": {
@@ -4930,48 +4930,8 @@
   "last": 1796703205.5282767
  },
  "trends": {
-  "last": 1796692861.5741553,
+  "last": 1796703724.5099866,
   "terms": [
-   {
-    "term": "weather lahore",
-    "traffic": 100,
-    "news": "Comprehensive urban air quality policy needed to control smog in Lahore: experts-INP",
-    "t": 1796090508,
-    "cat": "weather_disaster",
-    "sindh": false
-   },
-   {
-    "term": "ind vs nz live score",
-    "traffic": 20000,
-    "news": "NZ vs IND, 2nd Test: Rahul, Padikkal resolute after NZ set India 418-run target",
-    "t": 1796090508,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "honor x90 pro max",
-    "traffic": 500,
-    "news": "Leak: Honor will be launching mid-range smartphone with massive 13,500 mAh battery soon",
-    "t": 1796090508,
-    "cat": "technology",
-    "sindh": false
-   },
-   {
-    "term": "hafiz uddin ahmad",
-    "traffic": 100,
-    "news": "Governor meets Bangladeshi parliamentary delegation",
-    "t": 1796090508,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "petrol price in pakistan today",
-    "traffic": 5000,
-    "news": "Notification Issued for Reduction in Petroleum Product Prices",
-    "t": 1796090508,
-    "cat": "fuel",
-    "sindh": false
-   },
    {
     "term": "طیارہ",
     "traffic": 100,
@@ -7803,15 +7763,55 @@
     "t": 1796692861,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "search",
+    "traffic": 100,
+    "news": "With Kalen DeBoer out of Michigan picture, here's where that leaves UW's Jedd Fisch",
+    "t": 1796703724,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "skip",
+    "traffic": 100,
+    "news": "Mike McDaniel's struggles with QB Justin Herbert doomed his stint as Chargers offensive coordinator",
+    "t": 1796703724,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "economy",
+    "traffic": 200,
+    "news": "Stability on paper, but struggle on the ground",
+    "t": 1796703724,
+    "cat": "inflation",
+    "sindh": false
+   },
+   {
+    "term": "پٹرولیم",
+    "traffic": 200,
+    "news": "Petrol Price Increase | New Petrol Rate 315 Rupees | Diesel Price 341 Rupees | Aaj News",
+    "t": 1796703724,
+    "cat": "fuel",
+    "sindh": false
+   },
+   {
+    "term": "pta tw1 undersea cable maintenance",
+    "traffic": 500,
+    "news": "Internet Users in Pakistan Alerted as Submarine Cable Repairs May Disrupt Services for 10 Days",
+    "t": 1796703724,
+    "cat": "technology",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 124,
-  "fail": 105,
-  "limit": 192
+  "ok": 125,
+  "fail": 106,
+  "limit": 194
  },
  "posted_heads": [
   {
@@ -8136,7 +8136,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 09:13",
+  "time": "2026-12-08 09:22",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8244,7 +8244,7 @@
   "text": 13,
   "story": 9
  },
- "ai_last_error": "09:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:22 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8287,30 +8287,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
    "ok": 53,
-   "fail": 2,
+   "fail": 3,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
    "ok": 55,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
-   "last_status": 500
+   "fail_streak": 1,
+   "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
    "ok": 55,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
-   "last_status": 403
+   "fail_streak": 1,
+   "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8318,7 +8318,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8326,14 +8326,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8341,7 +8341,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 54,
+   "ok": 55,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8594,8 +8594,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9245,13 +9245,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-08 02:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-08 02:50",
    "ok": true,
    "n": 0,
@@ -9519,6 +9512,13 @@
   },
   {
    "t": "12-08 09:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 09:20",
    "ok": true,
    "n": 0,
    "ids": [],
