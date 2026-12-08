@@ -2476,7 +2476,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 06:10",
+  "time": "2026-12-08 06:21",
   "items": 6,
   "sample": [
    "Bagmati Province Under-19s v Gandaki Province Under-19s",
@@ -4904,32 +4904,8 @@
   "last": 1796688811.6561959
  },
  "trends": {
-  "last": 1796682052.2167678,
+  "last": 1796692861.5741553,
   "terms": [
-   {
-    "term": "gold price in pakistan 30 november 2026",
-    "traffic": 500,
-    "news": "Gold and silver prices increase in local Markets",
-    "t": 1796079666,
-    "cat": "dollar_gold_business",
-    "sindh": false
-   },
-   {
-    "term": "economy",
-    "traffic": 100,
-    "news": "Global economic power is shifting: Emerging markets set to overtake developed economies by 2034",
-    "t": 1796079666,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "cagliari vs milan",
-    "traffic": 500,
-    "news": "Goalkeeping error helps AC Milan beat Cagliari and Atalanta edges Cagliari",
-    "t": 1796079666,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "weather lahore",
     "traffic": 100,
@@ -7793,15 +7769,23 @@
     "t": 1796682052,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "sevilla vs málaga",
+    "traffic": 100,
+    "news": "Luis García Plaza: “Lo que más me gusta es el hambre que tenemos”",
+    "t": 1796692861,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 71,
-  "fail": 60,
-  "limit": 112
+  "ok": 72,
+  "fail": 61,
+  "limit": 114
  },
  "posted_heads": [
   {
@@ -8126,7 +8110,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 06:10",
+  "time": "2026-12-08 06:21",
   "steps": []
  },
  "roundup_am": "2026-12-07",
@@ -8234,7 +8218,7 @@
   "text": 7,
   "story": 4
  },
- "ai_last_error": "06:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8276,7 +8260,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 36,
+   "ok": 37,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8284,7 +8268,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8292,7 +8276,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8300,7 +8284,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8308,7 +8292,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8316,14 +8300,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8331,7 +8315,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 36,
+   "ok": 37,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8584,8 +8568,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 2,
-  "old": 2,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9217,13 +9201,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-07 23:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-07 23:40",
    "ok": true,
    "n": 0,
@@ -9491,6 +9468,13 @@
   },
   {
    "t": "12-08 06:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 06:20",
    "ok": true,
    "n": 0,
    "ids": [],
