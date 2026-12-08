@@ -1,6 +1,5 @@
 {
  "seen": {
-  "cb6b85e36b7e01b7": 1796101285.0002284,
   "bb5d1d359a6264ea": 1796101875.038197,
   "554572b848400cbb": 1796101875.0382013,
   "14208035591a68bf": 1796103071.0154786,
@@ -1651,7 +1650,8 @@
   "85b44cccf5f78512": 1796705492.132305,
   "8e939d1796d224e0": 1796705492.1323059,
   "8b614d5c00be5e7d": 1796705492.1323073,
-  "93b020834423038a": 1796705492.132552
+  "93b020834423038a": 1796705492.132552,
+  "9ba7d8cd39ce0e23": 1796706673.685898
  },
  "pending": {},
  "queue": [],
@@ -1842,20 +1842,8 @@
    "414588e40dc78aa7"
   ]
  },
- "last_post_id": "1444130002106066_122127675357503839",
+ "last_post_id": "1444130002106066_122127677919503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122127463569503839",
-   "title": "ڪراچي: اسڪول جي ڇت جو پلستر ڪرڻ سبب 4 ٻار زخمي",
-   "t": 1796626312.6161914,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122127463569503839"
-  },
   {
    "id": "1444130002106066_122127466617503839",
    "title": "مداح جي محبت جي اظهار تي درفشان جو دلچسپ جواب",
@@ -2166,6 +2154,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122127675357503839"
+  },
+  {
+   "id": "1444130002106066_122127677919503839",
+   "title": "ملير پوليس ڳجهارت بڻيل ڪيس حل ڪري ورتو",
+   "t": 1796706711.6496842,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122127677919503839"
   }
  ],
  "share_sent": {
@@ -2505,12 +2505,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 10:01",
+  "time": "2026-12-08 10:11",
   "items": 7,
   "sample": [
-   "Bagmati Province Under-19s v Gandaki Province Under-19s 60/9 *",
-   "Koshi Province Under-19s 74/6 * v Madhesh Province Under-19s",
-   "India A Women v England A Women 76/2 *"
+   "Bagmati Province Under-19s v Gandaki Province Under-19s 71/9 *",
+   "Koshi Province Under-19s 80/7 * v Madhesh Province Under-19s",
+   "India A Women v England A Women 87/2 *"
   ]
  },
  "agri_news": {
@@ -2520,17 +2520,11 @@
  },
  "all_posts": {
   "date": "2026-12-08",
-  "count": 17,
-  "last": 1796705523.4466083
+  "count": 18,
+  "last": 1796706706.442073
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122124937113503839",
-    "sec": "agri_news",
-    "cat": "agri_news",
-    "t": 1795732959
-   },
    {
     "id": "1444130002106066_122124953589503839",
     "sec": "public_news",
@@ -4924,6 +4918,12 @@
     "sec": "agri_news",
     "cat": "agri_news",
     "t": 1796705529
+   },
+   {
+    "id": "1444130002106066_122127677919503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796706711
    }
   ]
  },
@@ -7812,15 +7812,11 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 136,
-  "fail": 116,
-  "limit": 214
+  "ok": 139,
+  "fail": 119,
+  "limit": 220
  },
  "posted_heads": [
-  {
-   "h": "مختلف شهرن ۾ احتجاجي مظاهرا",
-   "t": 1796480472
-  },
   {
    "h": "ڪراچي ۾ پوليس ڪارروائي ۽ گرفتاريون",
    "t": 1796481667
@@ -8136,10 +8132,14 @@
   {
    "h": "PM Shehbaz Orders Crackdown As Wheat Prices Cross Rs. 6,000",
    "t": 1796705529
+  },
+  {
+   "h": "ملير پوليس ڳجهارت بڻيل ڪيس حل ڪري ورتو، گهربل جوابدار گرفتار",
+   "t": 1796706711
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 10:01",
+  "time": "2026-12-08 10:11",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8247,7 +8247,7 @@
   "text": 15,
   "story": 11
  },
- "ai_last_error": "09:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8261,10 +8261,10 @@
  },
  "img_diag": {
   "date": "2026-12-08",
-  "tried": 16,
+  "tried": 17,
   "gemini": 0,
   "pollinations": 9,
-  "skip": 0,
+  "skip": 1,
   "fail": 4,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1152,
@@ -8289,7 +8289,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 58,
+   "ok": 59,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8297,7 +8297,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 60,
+   "ok": 61,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8305,7 +8305,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 60,
+   "ok": 61,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8313,7 +8313,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8321,7 +8321,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8329,14 +8329,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8344,7 +8344,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 60,
+   "ok": 61,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8592,13 +8592,13 @@
  "region_posts": {
   "date": "2026-12-08",
   "district": 0,
-  "sindh": 2,
+  "sindh": 3,
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 0,
-  "found": 0,
-  "old": 0,
+  "posted": 1,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8669,9 +8669,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-08",
-  "count": 1,
-  "last": 1796673065.9881575,
-  "city_i": 18,
+  "count": 2,
+  "last": 1796706665.1803381,
+  "city_i": 22,
   "dry": 1796706076.6581466
  },
  "gemini_day_dead": {
@@ -9232,6 +9232,14 @@
    "t": 1796705529,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "53351ff112c235c5",
+   "h": "ملير پوليس ڳجهارت بڻيل ڪيس حل ڪري ورتو",
+   "x": "ڪراچي جي ملير پوليس جديد ٽيڪنيڪل ذريعن ۽ سي سي ٽي وي فوٽيجز جي مدد سان قتل جي واردات جو ڪيس حل ڪندي گهربل جوابدار کي گرفتار ڪرڻ جي دعويٰ ڪئي آهي. ايس ايس پي ملير ڊاڪٽر عبدالخالق پيرزادي واقعي جو نوٽيس وٺندي جوابدار جي گرفتاري لاءِ ٽيڪنيڪل ٽيم ۽ گڏاپ سٽي ٿاڻي جي پوليس تي ٻڌل خاص ٽيمون جوڙيون هيون، جن مختلف هنڌن تي ڪارروايون ڪيون. پوليس موجب، گڏيل جاچ ۽ سي سي ٽي وي فوٽيجز جي جائزي بعد جوابدار سلمان ولد علي غلام کي گرفتار ڪيو ويو، جيڪو گبول ڳوٺ ۾ بشير احمد گبول جي قتل ۾ ملوث ڄاڻايو ويو. بيان: ڊاڪٽر عبدالخالق پيرزادي",
+   "t": 1796706711,
+   "s": true,
+   "r": 0
   }
  ],
  "reels": {
@@ -9248,13 +9256,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-08 03:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-08 03:50",
    "ok": true,
@@ -9523,6 +9524,13 @@
   },
   {
    "t": "12-08 10:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 10:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13117,6 +13125,42 @@
     "گهرج،",
     "گڏجڻي"
    ]
+  },
+  {
+   "t": 1796706711,
+   "h": "ملير پوليس ڳجهارت بڻيل ڪيس حل ڪري ورتو",
+   "b": "ڪراچي جي ملير پوليس جديد ٽيڪنيڪل ذريعن ۽ سي سي ٽي وي فوٽيجز جي مدد سان قتل جي واردات جو ڪيس حل ڪندي گهربل",
+   "tt": [
+    "بڻيل",
+    "ملير",
+    "ورتو",
+    "پوليس",
+    "ڪيس",
+    "ڳجهارت"
+   ],
+   "bt": [
+    "اهي",
+    "بڻيل",
+    "جديد",
+    "جوابدار",
+    "دعوي",
+    "ذريعن",
+    "فوٽيجز",
+    "قتل",
+    "مدد",
+    "ملير",
+    "واردات",
+    "ورتو",
+    "ٽيڪنيڪل",
+    "پوليس",
+    "ڪراچي",
+    "ڪرڻ",
+    "ڪندي",
+    "ڪيس",
+    "گرفتار",
+    "گهربل",
+    "ڳجهارت"
+   ]
   }
  ],
  "repeat_log": [
@@ -13284,7 +13328,7 @@
  },
  "quality": {
   "date": "2026-12-08",
-  "editor_fixed": 12,
+  "editor_fixed": 13,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
