@@ -1649,7 +1649,9 @@
   "8e939d1796d224e0": 1796705492.1323059,
   "8b614d5c00be5e7d": 1796705492.1323073,
   "93b020834423038a": 1796705492.132552,
-  "9ba7d8cd39ce0e23": 1796706673.685898
+  "9ba7d8cd39ce0e23": 1796706673.685898,
+  "9a7e7e2efb9a3a35": 1796707889.808515,
+  "4c43c06f4483c64f": 1796707889.808518
  },
  "pending": {},
  "queue": [],
@@ -1840,20 +1842,8 @@
    "414588e40dc78aa7"
   ]
  },
- "last_post_id": "1444130002106066_122127677919503839",
+ "last_post_id": "1444130002106066_122127680031503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122127466617503839",
-   "title": "مداح جي محبت جي اظهار تي درفشان جو دلچسپ جواب",
-   "t": 1796627596.5667934,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122127466617503839"
-  },
   {
    "id": "1444130002106066_122127470733503839",
    "title": "ريڪوڊڪ منصوبو: ٽامي ۽ سون جي اهم کاڻ",
@@ -2164,6 +2154,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122127677919503839"
+  },
+  {
+   "id": "1444130002106066_122127680031503839",
+   "title": "ڪشمور: ڪلوڙ محلي ۾ نوجوان جو آپگهات، گهر ۾ ڪهرام",
+   "t": 1796707918.861658,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122127680031503839"
   }
  ],
  "share_sent": {
@@ -2503,12 +2505,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 10:21",
+  "time": "2026-12-08 10:31",
   "items": 7,
   "sample": [
-   "Bagmati Province Under-19s v Gandaki Province Under-19s 71/10 *",
-   "Koshi Province Under-19s 94/8 * v Madhesh Province Under-19s",
-   "India A Women v England A Women 99/2 *"
+   "Bagmati Province Under-19s 7/1 * v Gandaki Province Under-19s 71/10",
+   "Koshi Province Under-19s 101/8 * v Madhesh Province Under-19s",
+   "India A Women v England A Women 121/2 *"
   ]
  },
  "agri_news": {
@@ -2518,17 +2520,11 @@
  },
  "all_posts": {
   "date": "2026-12-08",
-  "count": 18,
-  "last": 1796706706.442073
+  "count": 19,
+  "last": 1796707912.310701
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122124953589503839",
-    "sec": "public_news",
-    "cat": "inflation",
-    "t": 1795739600
-   },
    {
     "id": "1444130002106066_122124959733503839",
     "sec": "agri_news",
@@ -4922,6 +4918,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1796706711
+   },
+   {
+    "id": "1444130002106066_122127680031503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796707918
    }
   ]
  },
@@ -7810,15 +7812,11 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 139,
-  "fail": 119,
-  "limit": 220
+  "ok": 142,
+  "fail": 122,
+  "limit": 226
  },
  "posted_heads": [
-  {
-   "h": "ڪراچي ۾ پوليس ڪارروائي ۽ گرفتاريون",
-   "t": 1796481667
-  },
   {
    "h": "پوليس جو هٿياربندن سان مقابلو",
    "t": 1796482902
@@ -8134,10 +8132,14 @@
   {
    "h": "ملير پوليس ڳجهارت بڻيل ڪيس حل ڪري ورتو، گهربل جوابدار گرفتار",
    "t": 1796706711
+  },
+  {
+   "h": "ڪشمور: ڪلوڙ محلي ۾ نوجوان جو مبينا طور ڦاهو کائي آپگهات، گهر ۾ ڪهرام",
+   "t": 1796707918
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 10:21",
+  "time": "2026-12-08 10:32",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8245,7 +8247,7 @@
   "text": 15,
   "story": 11
  },
- "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8259,10 +8261,10 @@
  },
  "img_diag": {
   "date": "2026-12-08",
-  "tried": 17,
+  "tried": 18,
   "gemini": 0,
   "pollinations": 9,
-  "skip": 1,
+  "skip": 2,
   "fail": 4,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1152,
@@ -8287,7 +8289,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 60,
+   "ok": 61,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8295,7 +8297,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 62,
+   "ok": 63,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8303,7 +8305,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 62,
+   "ok": 63,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8311,7 +8313,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8319,7 +8321,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8327,14 +8329,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8342,7 +8344,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 62,
+   "ok": 63,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8590,13 +8592,13 @@
  "region_posts": {
   "date": "2026-12-08",
   "district": 0,
-  "sindh": 3,
+  "sindh": 4,
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 1,
-  "found": 6,
-  "old": 6,
+  "posted": 2,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8667,9 +8669,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-08",
-  "count": 2,
-  "last": 1796706665.1803381,
-  "city_i": 22,
+  "count": 3,
+  "last": 1796707880.5845575,
+  "city_i": 4,
   "dry": 1796706076.6581466
  },
  "gemini_day_dead": {
@@ -9238,6 +9240,14 @@
    "t": 1796706711,
    "s": true,
    "r": 0
+  },
+  {
+   "k": "d0f80ffa559df0e5",
+   "h": "ڪشمور: ڪلوڙ محلي ۾ نوجوان جو آپگهات، گهر ۾ ڪهرام",
+   "x": "ڪشمور جي ڪلوڙ محلي ۾ 30 ورهين جي نوجوان امجد علي پٽ گل ملڪ مبينا طور گهر اندر آپگهات ڪري ڇڏيو، جنهن واقعي بعد علائقي ۾ ڏک جي لهر ڇانئجي وئي. واقعي جي اطلاع ملڻ تي ڪشمور پوليس فوري طور تي پهچي نوجوان جو لاش کڻائي سول اسپتال منتقل ڪيو، جتي ضروري قانوني ڪارروائي بعد لاش وارثن حوالي ڪيو ويو. نوجوان جو لاش گهر پهچڻ تي وارثن ۾ ڪهرام مچي ويو. شروعاتي ڄاڻ موجب، نوجوان پاران ڪنهن معاملي تان انتهائي قدم کڻڻ جا چوٻول آهن، جڏهن ته واقعي بابت پوليس طرفان وڌيڪ جاچ ڪئي پئي وڃي.",
+   "t": 1796707918,
+   "s": true,
+   "r": 0
   }
  ],
  "reels": {
@@ -9254,13 +9264,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-08 04:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-08 04:10",
    "ok": true,
@@ -9529,6 +9532,13 @@
   },
   {
    "t": "12-08 10:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 10:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13159,6 +13169,61 @@
     "گهربل",
     "ڳجهارت"
    ]
+  },
+  {
+   "t": 1796707918,
+   "h": "ڪشمور: ڪلوڙ محلي ۾ نوجوان جو آپگهات، گهر ۾ ڪهرام",
+   "b": "ڪشمور جي ڪلوڙ محلي ۾ 30 ورهين جي نوجوان امجد علي پٽ گل ملڪ مبينا طور گهر اندر آپگهات ڪري ڇڏيو، جنهن واقعي بعد",
+   "tt": [
+    "اپگهات،",
+    "محلي",
+    "نوجوان",
+    "ڪشمور",
+    "ڪلوڙ",
+    "ڪهرام",
+    "گهر"
+   ],
+   "bt": [
+    "#30",
+    "اسپتال",
+    "اطلاع",
+    "امجد",
+    "اندر",
+    "اپگهات",
+    "اپگهات،",
+    "بعد",
+    "جتي",
+    "حوالي",
+    "سول",
+    "ضروري",
+    "طور",
+    "علائقي",
+    "علي",
+    "فوري",
+    "قانوني",
+    "لاش",
+    "لهر",
+    "مبينا",
+    "محلي",
+    "ملڪ",
+    "ملڻ",
+    "منتقل",
+    "نوجوان",
+    "وارثن",
+    "واقعي",
+    "ورهين",
+    "پهچي",
+    "پوليس",
+    "ڇانئجي",
+    "ڇڏيو،",
+    "ڪارروائي",
+    "ڪشمور",
+    "ڪلوڙ",
+    "ڪهرام",
+    "ڪيو،",
+    "ڪڻائي",
+    "گهر"
+   ]
   }
  ],
  "repeat_log": [
@@ -13326,7 +13391,7 @@
  },
  "quality": {
   "date": "2026-12-08",
-  "editor_fixed": 13,
+  "editor_fixed": 14,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
