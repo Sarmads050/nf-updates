@@ -1,6 +1,5 @@
 {
  "seen": {
-  "255f1cf7e423cf59": 1796137870.8652287,
   "307072ff80c8e93d": 1796139086.871912,
   "4a4dd195e0e0e798": 1796139086.8719149,
   "dd38c1933aa9e1f5": 1796140270.167711,
@@ -1626,7 +1625,9 @@
   "d97a29a389665bbc": 1796740914.3615267,
   "854205373be9741f": 1796742096.766662,
   "a894a6d0df790a06": 1796742158.4328482,
-  "9c6dd8b602384663": 1796742652.5537608
+  "9c6dd8b602384663": 1796742652.5537608,
+  "1bbde6fb04882c96": 1796743288.9368446,
+  "54be230f8cc70542": 1796743288.9368482
  },
  "pending": {},
  "queue": [],
@@ -1644,7 +1645,7 @@
   "last_week": "",
   "last_check": "2026-12-08"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2480,7 +2481,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 20:10",
+  "time": "2026-12-08 20:21",
   "items": 7,
   "sample": [
    "Bagmati Province Under-19s 74/7 * v Gandaki Province Under-19s 71/10",
@@ -7827,9 +7828,9 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 258,
-  "fail": 236,
-  "limit": 411
+  "ok": 259,
+  "fail": 238,
+  "limit": 413
  },
  "posted_heads": [
   {
@@ -8154,7 +8155,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 20:10",
+  "time": "2026-12-08 20:21",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8262,7 +8263,7 @@
   "text": 18,
   "story": 14
  },
- "ai_last_error": "20:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "20:21 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8304,7 +8305,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 117,
+   "ok": 118,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8312,7 +8313,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 121,
+   "ok": 122,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8320,7 +8321,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 121,
+   "ok": 122,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8328,7 +8329,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 120,
+   "ok": 121,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8336,7 +8337,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 122,
+   "ok": 123,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8344,14 +8345,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 122,
+   "ok": 123,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 117,
+   "ok": 118,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8359,7 +8360,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 121,
+   "ok": 122,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8612,8 +8613,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 5,
-  "old": 5,
+  "found": 10,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8685,9 +8686,9 @@
  "sindh_stream": {
   "date": "2026-12-08",
   "count": 15,
-  "last": 1796742090.5231493,
-  "city_i": 10,
-  "dry": 1796742096.7666647
+  "last": 1796743271.6251996,
+  "city_i": 14,
+  "dry": 1796743288.9368505
  },
  "gemini_day_dead": {
   "day": "2026-12-08",
@@ -9295,13 +9296,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-08 13:44",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-08 13:50",
    "ok": true,
    "n": 0,
@@ -9569,6 +9563,13 @@
   },
   {
    "t": "12-08 20:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 20:20",
    "ok": true,
    "n": 0,
    "ids": [],
