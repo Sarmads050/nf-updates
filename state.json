@@ -1,8 +1,5 @@
 {
  "seen": {
-  "31a45839b374eee8": 1796110284.3661304,
-  "4697056241284c91": 1796110284.366133,
-  "33016dbb63764020": 1796110284.3661358,
   "b69bd8b42b12ee7e": 1796110866.4215536,
   "2b0f608c49b910b3": 1796111467.1141634,
   "e2feb5621146986e": 1796111467.1141667,
@@ -1646,7 +1643,13 @@
   "0be6df700c5ecac7": 1796713387.0192235,
   "7b00bb8e9d017706": 1796714468.6942782,
   "659ff8fc252c7ad7": 1796714468.6942801,
-  "fc246773d332c971": 1796714468.6942823
+  "fc246773d332c971": 1796714468.6942823,
+  "6b1fdf598c89e436": 1796715722.4714937,
+  "2bb9c888e02533ca": 1796715722.471496,
+  "b2cf1f732334368e": 1796715722.4714975,
+  "a47bcdfbbe323d03": 1796715722.4714985,
+  "5390c95ef3be51a1": 1796715722.4714992,
+  "2f8239e1e688b5a6": 1796715722.471501
  },
  "pending": {},
  "queue": [],
@@ -1719,7 +1722,7 @@
  "sindh_single": {
   "date": "2026-12-08",
   "count": 0,
-  "last": 1796708508.923467,
+  "last": 1796715735.5368478,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2503,11 +2506,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-08 12:31",
+  "time": "2026-12-08 12:42",
   "items": 7,
   "sample": [
    "Bagmati Province Under-19s 74/7 * v Gandaki Province Under-19s 71/10",
-   "Koshi Province Under-19s 120/10 v Madhesh Province Under-19s 109/2 *",
+   "Koshi Province Under-19s 120/10 v Madhesh Province Under-19s 116/4 *",
    "India A Women v England A Women 260/10 *"
   ]
  },
@@ -7834,9 +7837,9 @@
  },
  "ai_usage": {
   "date": "2026-12-08",
-  "ok": 176,
-  "fail": 152,
-  "limit": 286
+  "ok": 180,
+  "fail": 156,
+  "limit": 294
  },
  "posted_heads": [
   {
@@ -8161,7 +8164,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-08 12:31",
+  "time": "2026-12-08 12:42",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8269,7 +8272,7 @@
   "text": 16,
   "story": 12
  },
- "ai_last_error": "12:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-08",
   "models": [
@@ -8311,7 +8314,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-08",
-   "ok": 73,
+   "ok": 74,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8319,7 +8322,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-08",
-   "ok": 75,
+   "ok": 76,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8327,7 +8330,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-08",
-   "ok": 75,
+   "ok": 76,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8335,7 +8338,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8343,7 +8346,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8351,14 +8354,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-08",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-08",
-   "ok": 75,
+   "ok": 76,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8366,7 +8369,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-08",
-   "ok": 75,
+   "ok": 76,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8619,8 +8622,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 12,
-  "old": 12,
+  "found": 16,
+  "old": 16,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8692,8 +8695,8 @@
  "sindh_stream": {
   "date": "2026-12-08",
   "count": 7,
-  "last": 1796714465.93816,
-  "city_i": 6,
+  "last": 1796715708.9357474,
+  "city_i": 10,
   "dry": 1796706076.6581466
  },
  "gemini_day_dead": {
@@ -9289,13 +9292,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-08 06:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-08 06:20",
    "ok": true,
    "n": 0,
@@ -9563,6 +9559,13 @@
   },
   {
    "t": "12-08 12:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-08 12:40",
    "ok": true,
    "n": 0,
    "ids": [],
