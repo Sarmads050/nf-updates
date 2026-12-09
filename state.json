@@ -1,7 +1,5 @@
 {
  "seen": {
-  "a2d0387be45e8a6a": 1796185862.0295012,
-  "82b17a40cfce3251": 1796185881.1632328,
   "3f3c36850dc12aa3": 1796186461.6039174,
   "14ce4f1893d07ae6": 1796187070.432828,
   "72f47fcf7e6534a2": 1796187070.43283,
@@ -1601,7 +1599,14 @@
   "c7cacf897af7affc": 1796788988.1661608,
   "3900ce8165812232": 1796788988.1663604,
   "697d2a6794c61f87": 1796790098.1645644,
-  "9c19646a4d8c2cb1": 1796790098.164681
+  "9c19646a4d8c2cb1": 1796790098.164681,
+  "fef0473fe24fe2ed": 1796791280.5119634,
+  "0b9e6ba5da052cd4": 1796791280.5119662,
+  "1aa8fdb2f47ca8fb": 1796791280.511968,
+  "8cb748e3baa45a09": 1796791280.5119693,
+  "81dcb689dd4f61c8": 1796791280.5119705,
+  "7ae8476eea45d198": 1796791280.511971,
+  "528b5d64ce0d22fd": 1796791280.512111
  },
  "pending": {},
  "queue": [],
@@ -2462,19 +2467,19 @@
    },
    "wicket_posts": 7,
    "break_done": true,
-   "last_edit": 1796791005.458223,
+   "last_edit": 1796791585.8483229,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-09 09:36",
+  "time": "2026-12-09 09:46",
   "items": 14,
   "sample": [
    "West Indies Women 136/4 * v Pakistan Women 135/7",
    "Australia 93/2 * v New Zealand",
-   "Canada 97/3 * v Italy"
+   "Canada 105/3 * v Italy"
   ]
  },
  "agri_news": {
@@ -7904,9 +7909,9 @@
  },
  "ai_usage": {
   "date": "2026-12-09",
-  "ok": 111,
-  "fail": 96,
-  "limit": 184
+  "ok": 113,
+  "fail": 98,
+  "limit": 188
  },
  "posted_heads": [
   {
@@ -8231,7 +8236,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-09 09:36",
+  "time": "2026-12-09 09:46",
   "steps": []
  },
  "roundup_am": "2026-12-09",
@@ -8334,12 +8339,12 @@
  },
  "article_diag": {
   "date": "2026-12-09",
-  "tried": 13,
-  "decoded": 12,
+  "tried": 14,
+  "decoded": 13,
   "text": 11,
   "story": 8
  },
- "ai_last_error": "09:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-09",
   "models": [
@@ -8381,7 +8386,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-09",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8394,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-09",
-   "ok": 58,
+   "ok": 59,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8402,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-09",
-   "ok": 58,
+   "ok": 59,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8410,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 57,
+   "ok": 58,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8413,7 +8418,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8421,22 +8426,22 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 52,
+   "ok": 53,
    "fail": 7,
    "items": 10,
-   "fail_streak": 5,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-09",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8689,8 +8694,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 12,
-  "old": 12,
+  "found": 16,
+  "old": 16,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8764,8 +8769,8 @@
   "date": "2026-12-09",
   "count": 2,
   "last": 1796787661.906475,
-  "city_i": 10,
-  "dry": 1796790086.2599335
+  "city_i": 14,
+  "dry": 1796791275.998268
  },
  "gemini_day_dead": {
   "day": "2026-12-08",
@@ -9366,20 +9371,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-09 06:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-09 06:37",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-09 06:40",
    "ok": true,
    "n": 0,
@@ -9640,6 +9631,20 @@
   },
   {
    "t": "12-09 09:36",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-09 09:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-09 09:46",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13726,11 +13731,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-05 20:32",
-   "new": "ڪڻڪ جي هئنڊلن خلاف ڪارروائي جو مطالبو",
-   "old": "سنڌ ۾ ڪڻڪ جي کوٽ، حڪومتي نااهليءَ جو تماشو"
-  },
-  {
    "t": "12-05 21:31",
    "new": "پاڪستان ۾ ڊيزل مهانگو ڇو آهي؟",
    "old": "پيٽرول اگهن ۾ واڌ ۽ ڊيزل سستو"
@@ -13874,6 +13874,11 @@
    "t": "12-09 09:02",
    "new": "پاڪستان ۾ سون جي اگهن ۾ واڌ",
    "old": "پاڪستان ۾ سون هڪ ڏينهن لسي کانپوءِ ٻئي ڏينهن وري مهانگو"
+  },
+  {
+   "t": "12-09 09:41",
+   "new": "حڪومت پاران ڊيزل جي قيمت ۾ گهٽات",
+   "old": "حڪومت طرفان ڊيزل جي قيمت ۾ گهٽتائي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13894,6 +13899,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
