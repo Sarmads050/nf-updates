@@ -1,7 +1,5 @@
 {
  "seen": {
-  "72a1e38f812655c5": 1796170269.6353464,
-  "56196ecf0db6d068": 1796170273.9335485,
   "c301633bc3861528": 1796170875.3972912,
   "d42225a935d431a8": 1796171487.6570113,
   "cb9b1b1286cc3289": 1796171487.6570134,
@@ -1788,7 +1786,7 @@
    "a894a6d0df790a06"
   ]
  },
- "last_post_id": "1444130002106066_122127847809503839",
+ "last_post_id": "1444130002106066_122127849273503839",
  "shareable": [
   {
    "id": "1444130002106066_122127656433503839",
@@ -2449,21 +2447,22 @@
   "httpwwwcricinfocomcienginematch1564608htmlcmpotcrss": {
    "post": "1444130002106066_122127839121503839",
    "wkts": {
-    "Pakistan Women|1": 7
+    "Pakistan Women|1": 7,
+    "West Indies Women|1": 10
    },
    "wicket_posts": 5,
-   "break_done": false,
-   "last_edit": 1796775360.3766022,
-   "batting": "Pakistan Women",
+   "break_done": true,
+   "last_edit": 1796775962.79142,
+   "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-09 05:15",
+  "time": "2026-12-09 05:26",
   "items": 14,
   "sample": [
-   "West Indies Women v Pakistan Women 135/7 *",
+   "West Indies Women 2 * v Pakistan Women 135/7",
    "Australia v New Zealand",
    "Canada v Italy"
   ]
@@ -2475,8 +2474,8 @@
  },
  "all_posts": {
   "date": "2026-12-09",
-  "count": 11,
-  "last": 1796774782.0000453
+  "count": 12,
+  "last": 1796776030.9282765
  },
  "perf": {
   "posts": [
@@ -7879,9 +7878,9 @@
  },
  "ai_usage": {
   "date": "2026-12-09",
-  "ok": 41,
-  "fail": 37,
-  "limit": 66
+  "ok": 44,
+  "fail": 38,
+  "limit": 68
  },
  "posted_heads": [
   {
@@ -8206,7 +8205,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-09 05:16",
+  "time": "2026-12-09 05:27",
   "steps": []
  },
  "roundup_am": "2026-12-08",
@@ -8314,7 +8313,7 @@
   "text": 3,
   "story": 2
  },
- "ai_last_error": "04:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:26 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-09",
   "models": [
@@ -8328,13 +8327,13 @@
  },
  "img_diag": {
   "date": "2026-12-09",
-  "tried": 5,
+  "tried": 6,
   "gemini": 0,
-  "pollinations": 5,
+  "pollinations": 6,
   "skip": 0,
   "fail": 1,
   "last_note": "cricket bat and ball",
-  "mismatch": 1165,
+  "mismatch": 1166,
   "unverified": 4
  },
  "gemini_img": {
@@ -8356,7 +8355,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-09",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8364,7 +8363,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-09",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8372,7 +8371,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-09",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8380,7 +8379,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8388,7 +8387,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8396,14 +8395,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 30,
+   "ok": 31,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8411,7 +8410,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-09",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8663,9 +8662,9 @@
   "pakistan": 4
  },
  "report_acc": {
-  "posted": 0,
-  "found": 5,
-  "old": 5,
+  "posted": 1,
+  "found": 10,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9362,20 +9361,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-09 00:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-09 00:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-09 00:40",
    "ok": true,
    "n": 0,
@@ -9640,37 +9625,24 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-09 05:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-09 05:26",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-09",
  "recent_posts": [
-  {
-   "t": 1796602318,
-   "h": "چين جي زرعي گروپ سان ٺاھ",
-   "b": "ڪلائوڊ اگري پاڪستان چين جي فارمنگ گروپ سان ٽرنڪي ڊيري فارم سوليوشنز لاءِ هٿ ملايو آهي!",
-   "tt": [
-    "زرعي",
-    "ٺاه",
-    "چين",
-    "گروپ"
-   ],
-   "bt": [
-    "اهي",
-    "اگري",
-    "زرعي",
-    "سوليوشنز",
-    "فارم",
-    "فارمنگ",
-    "ملايو",
-    "ٺاه",
-    "ٽرنڪي",
-    "پاڪستان",
-    "چين",
-    "ڊيري",
-    "ڪلائوڊ",
-    "گروپ"
-   ]
-  },
   {
    "t": 1796605420,
    "h": "شاهد آفريدي جي گيّانا جي رانديگرن سان مهمان نوازي",
@@ -13667,6 +13639,24 @@
     "وڪيٽون",
     "پاڪستان",
     "پيون"
+   ]
+  },
+  {
+   "t": 1796776030,
+   "h": "اننگز جو وقفو",
+   "b": "ويسٽ انڊيز وومين 2 🏏 پاڪستان وومين 135/7",
+   "tt": [
+    "اننگز",
+    "وقفو"
+   ],
+   "bt": [
+    "#135",
+    "اننگز",
+    "انڊيز",
+    "وقفو",
+    "وومين",
+    "ويسٽ",
+    "پاڪستان"
    ]
   }
  ],
