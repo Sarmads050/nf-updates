@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c124e862dfc1abda": 1796198686.6492815,
   "809fb92fd6268ed3": 1796200261.4136882,
   "177f54c0fe70d816": 1796200324.4646244,
   "90868d3844f5b03a": 1796200469.7650464,
@@ -1617,7 +1616,18 @@
   "8535663e412a0e79": 1796801525.1275687,
   "69edff758c2f385b": 1796801525.1275702,
   "24902501e4375ddd": 1796802664.1936505,
-  "97f34bffbd6b1771": 1796802664.1936526
+  "97f34bffbd6b1771": 1796802664.1936526,
+  "a5dd1a189040c7f6": 1796803859.2109332,
+  "da017b9a7857046f": 1796804246.0530527,
+  "0d6fbf527d3146dd": 1796804246.0530558,
+  "1a771587a4adcd79": 1796804246.0530581,
+  "b2c7f0891306150f": 1796804246.05306,
+  "1e927f8f62e9bc53": 1796804447.957113,
+  "b0e8ff4a01c75c28": 1796804447.9571166,
+  "1698e3510967db88": 1796804447.9571183,
+  "dc05865b11a6ec09": 1796804447.9571192,
+  "739bc9587f5c43a1": 1796804447.9571204,
+  "546748d174441cef": 1796804447.9571214
  },
  "pending": {},
  "queue": [],
@@ -1635,7 +1645,7 @@
   "last_week": "",
   "last_check": "2026-12-09"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.6-flash",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2480,12 +2490,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-09 13:01",
+  "time": "2026-12-09 13:20",
   "items": 15,
   "sample": [
-   "Australia 226/4 * v New Zealand",
-   "Canada 233/10 v Italy 71/2 *",
-   "Jersey 97/1 * v Uganda 291/8"
+   "Australia 235/5 * v New Zealand",
+   "Canada 233/10 v Italy 92/3 *",
+   "Jersey 124/1 * v Uganda 291/8"
   ]
  },
  "agri_news": {
@@ -4908,40 +4918,8 @@
   "last": 1796797956.0001283
  },
  "trends": {
-  "last": 1796792465.0713136,
+  "last": 1796803859.2110822,
   "terms": [
-   {
-    "term": "debt",
-    "traffic": 100,
-    "news": "Pakistan PM Shehbaz calls for political unity, ‘bitter decisions’ to rid Pakistan of loans",
-    "t": 1796190658,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "uae national day",
-    "traffic": 200,
-    "news": "Eid Al Etihad: Google Doodle marks 55th UAE National Day",
-    "t": 1796190658,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "weather today",
-    "traffic": 2000,
-    "news": "London Weather Today: Heavy rain and humidity expected with temperatures reaching up to 13°C",
-    "t": 1796190658,
-    "cat": "weather_disaster",
-    "sindh": false
-   },
-   {
-    "term": "آبوهوا",
-    "traffic": 100,
-    "news": "",
-    "t": 1796190658,
-    "cat": "weather_disaster",
-    "sindh": false
-   },
    {
     "term": "australia vs england",
     "traffic": 20000,
@@ -7941,14 +7919,62 @@
     "t": 1796792465,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "nano banana 3",
+    "traffic": 200,
+    "news": "Nano Banana 3 Powering Google Search, AI Mode & Google Lens",
+    "t": 1796803859,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "south africa women's national cricket team vs india women's national cricket team match scorecard",
+    "traffic": 1000,
+    "news": "IND-W vs SA-W Live Streaming Details: Where To Watch India vs South Africa One-Off Women's Test?",
+    "t": 1796803859,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "bodybuilding",
+    "traffic": 100,
+    "news": "Manipur Bodybuilders win three medals at WBPF World Championship in Laos",
+    "t": 1796803859,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "thailand vs bahrain",
+    "traffic": 200,
+    "news": "India A Women vs England A Women at Pune, 5 Dec 2026",
+    "t": 1796803859,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "ihc sets aside acquittal eobi",
+    "traffic": 1000,
+    "news": "EOBI challenges acquittal of former officials in IHC",
+    "t": 1796803859,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "box office",
+    "traffic": 500,
+    "news": "Shraddha Kapoor dismisses talks of Eetha-Maatrubhumi clash as ‘clickbait’, says India has enough screens and audiences for both films | Bollywood",
+    "t": 1796803859,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-09",
-  "ok": 175,
-  "fail": 153,
+  "ok": 178,
+  "fail": 154,
   "limit": 298
  },
  "posted_heads": [
@@ -8274,7 +8300,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-09 13:01",
+  "time": "2026-12-09 13:20",
   "steps": []
  },
  "roundup_am": "2026-12-09",
@@ -8382,7 +8408,7 @@
   "text": 14,
   "story": 10
  },
- "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:12 gemini-3.8-flash 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-09",
   "models": [
@@ -8424,7 +8450,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-09",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8432,7 +8458,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-09",
-   "ok": 77,
+   "ok": 78,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8440,7 +8466,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-09",
-   "ok": 78,
+   "ok": 79,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8448,7 +8474,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 78,
+   "ok": 79,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8456,7 +8482,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8464,14 +8490,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 73,
+   "ok": 74,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8479,7 +8505,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-09",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8732,8 +8758,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8806,19 +8832,13 @@
  "sindh_stream": {
   "date": "2026-12-09",
   "count": 8,
-  "last": 1796802662.4066951,
-  "city_i": 10,
-  "dry": 1796797266.3162153
+  "last": 1796804020.9273129,
+  "city_i": 14,
+  "dry": 1796804246.053062
  },
  "gemini_day_dead": {
-  "day": "2026-12-08",
-  "models": [
-   "gemini-3.7-flash",
-   "gemini-3.8-flash",
-   "gemini-flash-latest",
-   "gemini-3.6-flash",
-   "gemini-3.5-flash"
-  ]
+  "day": "2026-12-09",
+  "models": []
  },
  "tg_done": [
   92058696,
@@ -9435,13 +9455,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-09 09:16",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-09 09:20",
    "ok": true,
    "n": 0,
@@ -9709,6 +9722,13 @@
   },
   {
    "t": "12-09 13:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-09 13:10",
    "ok": true,
    "n": 0,
    "ids": [],
