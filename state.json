@@ -1622,7 +1622,8 @@
   "23d9f9a3333f3711": 1796804642.6366467,
   "afe12327bb21fcdb": 1796804642.6366487,
   "85ac48e56487a912": 1796804642.6368215,
-  "695c031e9a490457": 1796805675.4142423
+  "695c031e9a490457": 1796805675.4142423,
+  "be2cc53c64349441": 1796806271.9268818
  },
  "pending": {},
  "queue": [],
@@ -1640,7 +1641,7 @@
   "last_week": "",
   "last_check": "2026-12-09"
  },
- "gemini_model": "gemini-3.6-flash",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1815,20 +1816,8 @@
    "a894a6d0df790a06"
   ]
  },
- "last_post_id": "1444130002106066_122127910041503839",
+ "last_post_id": "1444130002106066_122127913461503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122127742281503839",
-   "title": "پاڪستان ۾ سون هڪ ڏينهن لاٿ کانپوءِ ٻئي ڏينهن وري مهانگو",
-   "t": 1796731938.3612185,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122127742281503839"
-  },
   {
    "id": "1444130002106066_122127756453503839",
    "title": "پي سي بي اسان کي اسٽار نه بڻايو: شعيب اختر",
@@ -2139,6 +2128,15 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122127910041503839"
+  },
+  {
+   "id": "1444130002106066_122127913461503839",
+   "title": "ڊرگ ريگوليٽري اٿارٽي آف پاڪستان (ڊريپ) محفوظ دوا سسٽم تحت 55 هزار 218 دوائن کي رجسٽرڊ ڪري",
+   "t": 1796806472.183892,
+   "tags": [
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122127913461503839"
   }
  ],
  "share_sent": {
@@ -2482,12 +2480,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-09 13:41",
+  "time": "2026-12-09 13:54",
   "items": 15,
   "sample": [
-   "Australia 250/6 * v New Zealand",
-   "Canada 233/10 v Italy 115/3 *",
-   "Jersey 138/2 * v Uganda 291/8"
+   "Australia 255/6 * v New Zealand",
+   "Canada 233/10 v Italy 134/3 *",
+   "Jersey 148/2 * v Uganda 291/8"
   ]
  },
  "agri_news": {
@@ -2497,17 +2495,11 @@
  },
  "all_posts": {
   "date": "2026-12-09",
-  "count": 34,
-  "last": 1796804701.053272
+  "count": 35,
+  "last": 1796806467.7502623
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122125255647503839",
-    "sec": "agri_news",
-    "cat": "agri_news",
-    "t": 1795837916
-   },
    {
     "id": "1444130002106066_122125260255503839",
     "sec": "public_news",
@@ -4901,13 +4893,19 @@
     "sec": "public_news",
     "cat": "transport_trade",
     "t": 1796804705
+   },
+   {
+    "id": "1444130002106066_122127913461503839",
+    "sec": "public_news",
+    "cat": "health",
+    "t": 1796806472
    }
   ]
  },
  "public_news": {
   "date": "2026-12-09",
-  "count": 8,
-  "last": 1796804706.0000098
+  "count": 9,
+  "last": 1796806472.1838684
  },
  "trends": {
   "last": 1796803859.2110822,
@@ -7965,15 +7963,11 @@
  },
  "ai_usage": {
   "date": "2026-12-09",
-  "ok": 186,
+  "ok": 192,
   "fail": 154,
-  "limit": 301
+  "limit": 303
  },
  "posted_heads": [
-  {
-   "h": "Shahid Afridi extends warm hospitality to Guyanese cricketers",
-   "t": 1796605420
-  },
   {
    "h": "Punjab Reports 5,142 Fertilizer Inspections in Two-Week Crackdown on Black Marketing",
    "t": 1796607122
@@ -8289,10 +8283,14 @@
   {
    "h": "Pakistan, UK launch JETCO to deepen trade cooperation",
    "t": 1796804706
+  },
+  {
+   "h": "DRAP registers 55,218 medicines under Mehfooz Dawa system: Kamal",
+   "t": 1796806472
   }
  ],
  "last_errors": {
-  "time": "2026-12-09 13:41",
+  "time": "2026-12-09 13:54",
   "steps": []
  },
  "roundup_am": "2026-12-09",
@@ -8395,12 +8393,12 @@
  },
  "article_diag": {
   "date": "2026-12-09",
-  "tried": 19,
-  "decoded": 17,
-  "text": 15,
-  "story": 11
+  "tried": 20,
+  "decoded": 18,
+  "text": 16,
+  "story": 12
  },
- "ai_last_error": "13:24 gemini-3.8-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "13:54 gemini-3.5-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-09",
   "models": [
@@ -8414,9 +8412,9 @@
  },
  "img_diag": {
   "date": "2026-12-09",
-  "tried": 24,
+  "tried": 25,
   "gemini": 0,
-  "pollinations": 19,
+  "pollinations": 20,
   "skip": 4,
   "fail": 3,
   "last_note": "medical syringes and packaging",
@@ -8442,7 +8440,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-09",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8450,7 +8448,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-09",
-   "ok": 81,
+   "ok": 82,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8458,7 +8456,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-09",
-   "ok": 82,
+   "ok": 83,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8466,7 +8464,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 82,
+   "ok": 83,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8474,7 +8472,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8482,14 +8480,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 77,
+   "ok": 78,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8497,7 +8495,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-09",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8746,12 +8744,12 @@
   "date": "2026-12-09",
   "district": 0,
   "sindh": 9,
-  "pakistan": 14
+  "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
-  "found": 16,
-  "old": 16,
+  "posted": 2,
+  "found": 20,
+  "old": 20,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8833,7 +8831,9 @@
   "models": [
    "gemini-3.7-flash",
    "gemini-flash-latest",
-   "gemini-3.8-flash"
+   "gemini-3.8-flash",
+   "gemini-3.6-flash",
+   "gemini-3.5-flash"
   ]
  },
  "tg_done": [
@@ -9424,6 +9424,14 @@
    "t": 1796804705,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "e6a3171f95c2609b",
+   "h": "محفوظ دوا سسٽم تحت 55 هزار دوائون رجسٽرڊ",
+   "x": "اسلام آباد ۾ وفاقي صحت واري وزير سيد مصطفيٰ ڪمال اربع ڏينهن اعلان ڪيو ته ڊرگ ريگيوليٽري اٿارٽي آف پاڪستان (ڊريپ) ملڪ ۾ محفوظ دوا سسٽم تحت 55,218 دوائون رجسٽرڊ ڪيون آهن. هن چيو ته قومي ڊرگ مانيٽرنگ سسٽم جو مقصد دوائن جي ريگيوليشن کي مضبوط ڪرڻ ۽ جعلي و غير معياري دوائن جي وڪري کي روڪڻ آهي. ڊريپ جي ترجمان موجب محفوظ دوا ايپ جي شروعات سان دوائن جي معيار ۽ عوامي اعتماد ۾ بهتري آئي آهي. مصطفيٰ ڪمال ٻڌايو ته ڊريپ جي مرڪزي ڊيش بورڊ تي 1,045 فارماسيٽيڪل ڪمپنيون رجسٽرڊ ٿيون آهن، جڏهن ته ٽريڪ ۽ ٽريس سسٽم ذريعي 14,515 دوائن جا بيچ رجسٽرڊ ڪيا ويا آهن، جن ۾ نگراني لاءِ 1.5 ارب يونڪ سيرايل نمبر شامل آهن. هن وڌيڪ ٻڌايو ته دوائن جي انسپيڪٽرن جي تربيت مڪمل ڪئي وئي آهي، ۽ دوائن جي کوٽ بابت 158 شڪايتون حل ڪيون ويون آهن. دوائن جي معيار بابت 379 شڪايتن مان ڊريپ 266 حل ڪيون جڏهن ته 113 صوبائي انتظاميا ڏانهن موڪليون ويون. ان کان علاوه، ڊريپ ڪراچي ۾ موجود سانوفي جي مقامي ڊسٽريبيوٽر هوسٽ پاڪستان لميٽيڊ جي اطلاع تي ٻارن جي هٽسڪسم (Hexaxim) ويڪسين جي بيچ نمبر X3H421VA واري جعلي وائل بابت الرٽ جاري ڪيو آهي. هيءَ ويڪسين پاڪستان ۾ صرف اڳواٽ ڀريل سرنجن واري صورت ۾ رجسٽرڊ آهي، جيڪا ڇهن موذي بيمارين خناق، ٽيٽنس، کلي کانس، هيپاٽائيٽس بي، پوليو ۽ هيموفيلس انفلوئنزا ٽائپ بي کان تحفظ فراهم ڪري ٿي.",
+   "t": 1796806472,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9442,13 +9450,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-09 09:36",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-09 09:40",
    "ok": true,
@@ -9717,6 +9718,13 @@
   },
   {
    "t": "12-09 13:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-09 13:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13752,6 +13760,63 @@
     "گهرو",
     "ڳالهين"
    ]
+  },
+  {
+   "t": 1796806472,
+   "h": "محفوظ دوا سسٽم تحت 55 هزار دوائون رجسٽرڊ",
+   "b": "اسلام آباد ۾ وفاقي صحت واري وزير سيد مصطفيٰ ڪمال اربع ڏينهن اعلان ڪيو ته ڊرگ ريگيوليٽري اٿارٽي آف پاڪستان",
+   "tt": [
+    "#55",
+    "تحت",
+    "دوا",
+    "دوائون",
+    "رجسٽرڊ",
+    "سسٽم",
+    "محفوظ",
+    "هزار"
+   ],
+   "bt": [
+    "#218",
+    "#55",
+    "اباد",
+    "اربع",
+    "اسلام",
+    "اعلان",
+    "اهن",
+    "اهي",
+    "اٿارٽي",
+    "تحت",
+    "جعلي",
+    "دوا",
+    "دوائن",
+    "دوائون",
+    "رجسٽرڊ",
+    "روڪڻ",
+    "ريگيوليشن",
+    "ريگيوليٽري",
+    "سسٽم",
+    "سيد",
+    "صحت",
+    "غير",
+    "قومي",
+    "مانيٽرنگ",
+    "محفوظ",
+    "مصطفي",
+    "مضبوط",
+    "معياري",
+    "مقصد",
+    "ملڪ",
+    "هزار",
+    "وزير",
+    "وفاقي",
+    "وڪري",
+    "پاڪستان",
+    "ڊريپ",
+    "ڊرگ",
+    "ڏينهن",
+    "ڪرڻ",
+    "ڪمال"
+   ]
   }
  ],
  "repeat_log": [
@@ -13919,7 +13984,7 @@
  },
  "quality": {
   "date": "2026-12-09",
-  "editor_fixed": 20,
+  "editor_fixed": 21,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
