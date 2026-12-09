@@ -1,6 +1,5 @@
 {
  "seen": {
-  "706f7788fedde616": 1796194248.0317461,
   "bc50be16d8e498b3": 1796194879.218031,
   "e78bc7d8f376bf8d": 1796196062.230025,
   "3899d69a5216d833": 1796196062.2300267,
@@ -1615,7 +1614,8 @@
   "9c8007fc67ce168e": 1796797266.316213,
   "338d5d12f298d620": 1796797274.9932027,
   "16ee1a5d731d6d8e": 1796797871.7835069,
-  "8a5cbcd79e946db6": 1796799075.3281822
+  "8a5cbcd79e946db6": 1796799075.3281822,
+  "945d67d49b1ce867": 1796799670.107378
  },
  "pending": {},
  "queue": [],
@@ -1808,7 +1808,7 @@
    "a894a6d0df790a06"
   ]
  },
- "last_post_id": "1444130002106066_122127898707503839",
+ "last_post_id": "1444130002106066_122127899901503839",
  "shareable": [
   {
    "id": "1444130002106066_122127702351503839",
@@ -2471,16 +2471,16 @@
    "break_done": true,
    "last_edit": 1796799412.213944,
    "batting": "West Indies Women",
-   "done": false,
+   "done": true,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-09 11:56",
+  "time": "2026-12-09 12:01",
   "items": 16,
   "sample": [
-   "West Indies Women 136/4 * v Pakistan Women 135/7",
-   "Australia 203/3 * v New Zealand",
+   "West Indies Women 136/4 v Pakistan Women 135/7",
+   "Australia 205/3 * v New Zealand",
    "Canada 233/10 * v Italy"
   ]
  },
@@ -2491,8 +2491,8 @@
  },
  "all_posts": {
   "date": "2026-12-09",
-  "count": 29,
-  "last": 1796799100.9118745
+  "count": 30,
+  "last": 1796799697.3369613
  },
  "perf": {
   "posts": [
@@ -7943,9 +7943,9 @@
  },
  "ai_usage": {
   "date": "2026-12-09",
-  "ok": 162,
-  "fail": 141,
-  "limit": 274
+  "ok": 163,
+  "fail": 142,
+  "limit": 276
  },
  "posted_heads": [
   {
@@ -8270,7 +8270,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-09 11:56",
+  "time": "2026-12-09 12:01",
   "steps": []
  },
  "roundup_am": "2026-12-09",
@@ -8378,7 +8378,7 @@
   "text": 14,
   "story": 10
  },
- "ai_last_error": "11:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-09",
   "models": [
@@ -8420,7 +8420,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-09",
-   "ok": 73,
+   "ok": 74,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8428,15 +8428,15 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-09",
-   "ok": 70,
+   "ok": 71,
    "fail": 3,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 403
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-09",
-   "ok": 71,
+   "ok": 72,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8444,7 +8444,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 71,
+   "ok": 72,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8452,7 +8452,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 73,
+   "ok": 74,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8460,14 +8460,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-09",
-   "ok": 73,
+   "ok": 74,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-09",
-   "ok": 66,
+   "ok": 67,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8475,7 +8475,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-09",
-   "ok": 73,
+   "ok": 74,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8727,14 +8727,14 @@
   "pakistan": 13
  },
  "report_acc": {
-  "posted": 3,
-  "found": 20,
-  "old": 20,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-09 11",
+ "report_hour": "2026-12-09 12",
  "kawish_upload_times": {
   "_date": "2026-12-09",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9422,13 +9422,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-09 08:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-09 08:47",
    "ok": true,
    "n": 0,
@@ -9700,60 +9693,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-09 12:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-09",
  "recent_posts": [
-  {
-   "t": 1796626312,
-   "h": "ڪراچي: اسڪول جي ڇت جو پلستر ڪرڻ سبب 4 ٻار زخمي",
-   "b": "ڪراچي جي جامع ڪلاٿ مارڪيٽ ويجهو هڪ خانگي اسڪول جي عمارت جي ڇت جو پلستر ڪرڻ سبب چار ٻار زخمي ٿي پيا. ريسڪيو",
-   "tt": [
-    "اسڪول",
-    "زخمي",
-    "سبب",
-    "ٻار",
-    "پلستر",
-    "ڪراچي",
-    "ڪرڻ"
-   ],
-   "bt": [
-    "اسپتال",
-    "اسڪول",
-    "امداد",
-    "اهن",
-    "جامع",
-    "خانگي",
-    "ذريعن",
-    "ريسڪيو",
-    "زخمي",
-    "زخمين",
-    "سالن",
-    "ساڍن",
-    "سبب",
-    "شامل",
-    "طبي",
-    "طور",
-    "عمارت",
-    "فوري",
-    "مارڪيٽ",
-    "منتقل",
-    "موجب",
-    "واقعي",
-    "ويجهو",
-    "ٻار",
-    "ٻار،",
-    "ٻيو",
-    "پلستر",
-    "پنجن",
-    "پيا",
-    "چار",
-    "ڪانپوء",
-    "ڪراچي",
-    "ڪرڻ",
-    "ڪلاٿ"
-   ]
-  },
   {
    "t": 1796627596,
    "h": "مداح جي محبت جي اظهار تي درفشان جو دلچسپ جواب",
@@ -13749,6 +13699,31 @@
     "ڪين",
     "گرفتار",
     "ڳجهي"
+   ]
+  },
+  {
+   "t": 1796799697,
+   "h": "مئچ ختم | ويسٽ انڊيز وومين بمقابلي پاڪستان وومين",
+   "b": "ويسٽ انڊيز وومين 136/4 پاڪستان وومين 135/7",
+   "tt": [
+    "انڊيز",
+    "بمقابلي",
+    "ختم",
+    "مئچ",
+    "وومين",
+    "ويسٽ",
+    "پاڪستان"
+   ],
+   "bt": [
+    "#135",
+    "#136",
+    "انڊيز",
+    "بمقابلي",
+    "ختم",
+    "مئچ",
+    "وومين",
+    "ويسٽ",
+    "پاڪستان"
    ]
   }
  ],
