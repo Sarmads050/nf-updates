@@ -1546,7 +1546,11 @@
   "1790a15b3a1f2479": 1796886665.948455,
   "9c66dfb298be64ae": 1796886665.9484582,
   "74969e00d52c2b3b": 1796886665.9484606,
-  "74eb2eed2232ae81": 1796887250.283134
+  "74eb2eed2232ae81": 1796887250.283134,
+  "2dabbc7a2428534a": 1796887884.072685,
+  "a69552087d6e54c3": 1796887884.0726871,
+  "fa3dd93b80aec005": 1796887884.0726883,
+  "7db85383ac5be6ca": 1796887884.0726902
  },
  "pending": {},
  "queue": [],
@@ -2422,10 +2426,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-10 12:20",
+  "time": "2026-12-10 12:31",
   "items": 17,
   "sample": [
-   "Australia 379/10 v New Zealand 79/1 *",
+   "Australia 379/10 v New Zealand 80/1 *",
    "Cricket South Africa Invitation XI 52/10 v England 232/6 *",
    "South Africa Women 276/10 * v India Women"
   ]
@@ -7865,9 +7869,9 @@
  },
  "ai_usage": {
   "date": "2026-12-10",
-  "ok": 170,
-  "fail": 140,
-  "limit": 281
+  "ok": 171,
+  "fail": 141,
+  "limit": 283
  },
  "posted_heads": [
   {
@@ -8192,7 +8196,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-10 12:20",
+  "time": "2026-12-10 12:31",
   "steps": []
  },
  "roundup_am": "2026-12-10",
@@ -8300,7 +8304,7 @@
   "text": 15,
   "story": 10
  },
- "ai_last_error": "12:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-10",
   "models": [
@@ -8342,7 +8346,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-10",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8350,7 +8354,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-10",
-   "ok": 75,
+   "ok": 76,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8358,7 +8362,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-10",
-   "ok": 75,
+   "ok": 76,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8366,7 +8370,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 75,
+   "ok": 76,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8374,7 +8378,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8382,14 +8386,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 69,
+   "ok": 70,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8401,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-10",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8650,8 +8654,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 10,
-  "old": 10,
+  "found": 14,
+  "old": 14,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8725,8 +8729,8 @@
  "sindh_stream": {
   "date": "2026-12-10",
   "count": 9,
-  "last": 1796886663.911344,
-  "city_i": 4,
+  "last": 1796887882.1175032,
+  "city_i": 8,
   "dry": 1796883064.3945045
  },
  "gemini_day_dead": {
@@ -9366,7 +9370,8 @@
   "done": [
    "08:00",
    "09:30",
-   "11:00"
+   "11:00",
+   "12:30"
   ]
  },
  "kawish_queue": [],
@@ -9376,13 +9381,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-10 06:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-10 06:10",
    "ok": true,
@@ -9651,6 +9649,13 @@
   },
   {
    "t": "12-10 12:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-10 12:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14053,11 +14058,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-06 12:51",
-   "new": "سنڌي ثقافت جو ڏهاڙو، سنڌ جي وحدت جو ڏينهن",
-   "old": "ثقافتي ڏهاڙي تي نفرت جي سياست رد ڪريو: بلاول ڀٽو"
-  },
-  {
    "t": "12-06 15:02",
    "new": "سنڌ | نيپرا پاران بجليءَ جي قيمت ۾ 1 رپيو 19 پئسا في يونٽ واڌ جي منظور",
    "old": "بجلي مهانگي ٿيڻ جو امڪان"
@@ -14201,6 +14201,11 @@
    "t": "12-10 10:51",
    "new": "اسلام آباد، پنجاب ۽ بلوچستان ۾ برسات، ٿڌ ۾ واڌ",
    "old": "لاهور سميت مختلف شهرن ۾ برسات"
+  },
+  {
+   "t": "12-10 12:31",
+   "new": "ڪراچي ۾ اسٽريٽ ڪرائيم بي قابو، ھڪ مھيني ۾ 4 هزار 229 وارداتون",
+   "old": "صبح جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14221,6 +14226,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
