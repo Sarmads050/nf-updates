@@ -1548,7 +1548,9 @@
   "27d1f228076813a0": 1796890405.1653981,
   "d03639b3917b9b49": 1796890405.165399,
   "ddab377216381f7c": 1796890405.1653998,
-  "d359f8914ae449a7": 1796890405.165577
+  "d359f8914ae449a7": 1796890405.165577,
+  "642360a6b6102da1": 1796891507.9882872,
+  "76074c4b63156a33": 1796891507.9882903
  },
  "pending": {},
  "queue": [],
@@ -1744,20 +1746,8 @@
    "318f4de3194dffd9"
   ]
  },
- "last_post_id": "1444130002106066_122128139067503839",
+ "last_post_id": "1444130002106066_122128141623503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122127959535503839",
-   "title": "سنڌو ديش ٺهي يا پاڪستان ٽٽي، حڪمرانن کي اقتدار کپي: فاروق ستار",
-   "t": 1796820093.2291405,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122127959535503839"
-  },
   {
    "id": "1444130002106066_122127966795503839",
    "title": "نون صوبن بابت سنڌ 6 ڊسمبر تي فيصلو ڏئي چڪو آهي: سهيل انور سيال",
@@ -2069,6 +2059,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122128139067503839"
+  },
+  {
+   "id": "1444130002106066_122128141623503839",
+   "title": "شاھد آفريدي قابل احترام آھي، ڪراچي جي بھتري جو فيصلو شھري ڪندا: مرتضيٰ وھاب",
+   "t": 1796891661.7027235,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122128141623503839"
   }
  ],
  "share_sent": {
@@ -2421,12 +2423,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-10 13:21",
+  "time": "2026-12-10 13:34",
   "items": 17,
   "sample": [
-   "Australia 379/10 v New Zealand 107/1 *",
+   "Australia 379/10 v New Zealand 115/1 *",
    "Cricket South Africa Invitation XI 52/10 v England 232/6 *",
-   "South Africa Women 276/10 v India Women 9/1 *"
+   "South Africa Women 276/10 v India Women 20/1 *"
   ]
  },
  "agri_news": {
@@ -2436,17 +2438,11 @@
  },
  "all_posts": {
   "date": "2026-12-10",
-  "count": 26,
-  "last": 1796890768.3230472
+  "count": 27,
+  "last": 1796891655.7903676
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122125563069503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1795945901
-   },
    {
     "id": "1444130002106066_122125579335503839",
     "sec": "kawish",
@@ -4840,6 +4836,12 @@
     "sec": "public_news",
     "cat": "technology",
     "t": 1796890774
+   },
+   {
+    "id": "1444130002106066_122128141623503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796891661
    }
   ]
  },
@@ -7864,15 +7866,11 @@
  },
  "ai_usage": {
   "date": "2026-12-10",
-  "ok": 185,
-  "fail": 153,
-  "limit": 294
+  "ok": 191,
+  "fail": 155,
+  "limit": 297
  },
  "posted_heads": [
-  {
-   "h": "BMP seeks export-led economic strategy as trade deficit widens 22.14pc",
-   "t": 1796700137
-  },
   {
    "h": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices",
    "t": 1796701465
@@ -8188,10 +8186,14 @@
   {
    "h": "PTA Survey Finds Gaps in Telecom Helplines and Emergency Numbers",
    "t": 1796890774
+  },
+  {
+   "h": "شاھد آفريدي عزت لائق آھي، ڪراچي جي بھتري جو فيصلو شھري ڪندا: مرتضيٰ وھاب",
+   "t": 1796891661
   }
  ],
  "last_errors": {
-  "time": "2026-12-10 13:21",
+  "time": "2026-12-10 13:34",
   "steps": []
  },
  "roundup_am": "2026-12-10",
@@ -8299,7 +8301,7 @@
   "text": 16,
   "story": 11
  },
- "ai_last_error": "13:17 gemini-3.7-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "13:31 gemini-flash-latest 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-10",
   "models": [
@@ -8313,13 +8315,13 @@
  },
  "img_diag": {
   "date": "2026-12-10",
-  "tried": 25,
+  "tried": 26,
   "gemini": 0,
   "pollinations": 14,
   "skip": 4,
-  "fail": 6,
-  "last_note": "smartphones and cell tower",
-  "mismatch": 1198,
+  "fail": 7,
+  "last_note": "Karachi city road",
+  "mismatch": 1200,
   "unverified": 4
  },
  "gemini_img": {
@@ -8341,7 +8343,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-10",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8349,7 +8351,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-10",
-   "ok": 81,
+   "ok": 82,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8357,7 +8359,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-10",
-   "ok": 81,
+   "ok": 82,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8365,7 +8367,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 81,
+   "ok": 82,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8375,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,14 +8383,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 75,
+   "ok": 76,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8396,7 +8398,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-10",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8644,13 +8646,13 @@
  "region_posts": {
   "date": "2026-12-10",
   "district": 1,
-  "sindh": 11,
+  "sindh": 12,
   "pakistan": 13
  },
  "report_acc": {
-  "posted": 1,
-  "found": 10,
-  "old": 10,
+  "posted": 2,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8723,14 +8725,18 @@
  },
  "sindh_stream": {
   "date": "2026-12-10",
-  "count": 10,
-  "last": 1796890268.839638,
-  "city_i": 16,
+  "count": 11,
+  "last": 1796891480.092753,
+  "city_i": 20,
   "dry": 1796890348.726847
  },
  "gemini_day_dead": {
   "day": "2026-12-10",
-  "models": []
+  "models": [
+   "gemini-3.8-flash",
+   "gemini-3.7-flash",
+   "gemini-flash-latest"
+  ]
  },
  "tg_done": [
   92058696,
@@ -9352,6 +9358,14 @@
    "t": 1796890774,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "96c5ec070d56e6d8",
+   "h": "شاهد آفريدي قابل احترام آهي، ڪراچي جي بهتري جو فيصلو شهري ڪندا: مرتضيٰ وهاب",
+   "x": "ڪراچي جي ميئر مرتضيٰ وهاب اڳوڻي ڪرڪيٽر شاهد خان آفريدي جي بيان تي ردعمل ڏيندي چيو آهي ته شاهد آفريدي سندس لاءِ قابل احترام شخصيت آهي. سنڌ هاءِ ڪورٽ ۾ غير رسمي ڳالهه ٻولهه ڪندي مرتضيٰ وهاب چيو ته هو پاڻ به ڪراچي جو رهواسي آهي، هتي ئي تعليم حاصل ڪئي ۽ سڄي زندگي ڪراچي ۾ ڪم ڪيو آهي. هن چيو ته ڪراچي ۾ ڪهڙي بهتري آئي آهي، ان بابت ڪراچي جا رهواسي ئي ٻڌائي سگهندا. ميئر مرتضيٰ وهاب وڌيڪ چيو ته ماضي ۾ ميئر چوندو هو ته وٽس اختيار ناهن ۽ هو ڪو مسئلو حل نٿو ڪري سگهي، پر اڄ شهر ۾ مڪاني نظام ڪم ڪري رهيو آهي! بيان: ڪراچي جو ميئر مرتضيٰ وهاب",
+   "t": 1796891661,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9370,13 +9384,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-10 07:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-10 07:10",
    "ok": true,
@@ -9645,6 +9652,13 @@
   },
   {
    "t": "12-10 13:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-10 13:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13997,6 +14011,64 @@
     "ڪوئٽا",
     "گلگت"
    ]
+  },
+  {
+   "t": 1796891661,
+   "h": "شاهد آفريدي قابل احترام آهي، ڪراچي جي بهتري جو فيصلو شهري ڪندا: مرتضيٰ وهاب",
+   "b": "ڪراچي جي ميئر مرتضيٰ وهاب اڳوڻي ڪرڪيٽر شاهد خان آفريدي جي بيان تي ردعمل ڏيندي چيو آهي ته شاهد آفريدي سندس",
+   "tt": [
+    "احترام",
+    "افريدي",
+    "اهي،",
+    "بهتري",
+    "شاهد",
+    "شهري",
+    "فيصلو",
+    "قابل",
+    "مرتضي",
+    "وهاب",
+    "ڪراچي",
+    "ڪندا"
+   ],
+   "bt": [
+    "احترام",
+    "افريدي",
+    "اهي",
+    "اهي،",
+    "اڳوڻي",
+    "بهتري",
+    "بيان",
+    "تعليم",
+    "حاصل",
+    "خان",
+    "ردعمل",
+    "رسمي",
+    "رهواسي",
+    "زندگي",
+    "سندس",
+    "سنڌ",
+    "سڄي",
+    "شاهد",
+    "شخصيت",
+    "شهري",
+    "غير",
+    "فيصلو",
+    "قابل",
+    "مرتضي",
+    "ميئر",
+    "هاء",
+    "هتي",
+    "وهاب",
+    "ٻولهه",
+    "پاڻ",
+    "ڏيندي",
+    "ڪراچي",
+    "ڪرڪيٽر",
+    "ڪندا",
+    "ڪندي",
+    "ڪورٽ",
+    "ڳالهه"
+   ]
   }
  ],
  "repeat_log": [
@@ -14164,7 +14236,7 @@
  },
  "quality": {
   "date": "2026-12-10",
-  "editor_fixed": 18,
+  "editor_fixed": 19,
   "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
