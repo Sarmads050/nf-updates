@@ -1484,7 +1484,12 @@
   "6a4fa627303ce071": 1796938899.0886676,
   "124f2ef523b513fd": 1796938899.0886686,
   "54b38bc7cc453915": 1796938899.0886698,
-  "1c91ad6059d6af1b": 1796938899.0889502
+  "1c91ad6059d6af1b": 1796938899.0889502,
+  "5c109f2bf5629225": 1796941867.5656106,
+  "6c21db3de665e268": 1796941867.5656133,
+  "1d13a4af70d00d8c": 1796941867.5656147,
+  "e7cea6718b317321": 1796941867.5657344,
+  "bdb88f74fb141290": 1796941881.4501793
  },
  "pending": {},
  "queue": [],
@@ -2367,11 +2372,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 03:20",
+  "time": "2026-12-11 03:31",
   "items": 14,
   "sample": [
    "Australia 379/10 v New Zealand 148/2 *",
-   "Cricket South Africa Invitation XI 60/3 & 52/10 * v England 369/10",
+   "Cricket South Africa Invitation XI 52/10 & 60/3 * v England 369/10",
    "South Africa Women 276/10 v India Women 388/6 *"
   ]
  },
@@ -7802,9 +7807,9 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 48,
-  "fail": 42,
-  "limit": 74
+  "ok": 56,
+  "fail": 50,
+  "limit": 90
  },
  "posted_heads": [
   {
@@ -8129,7 +8134,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 03:20",
+  "time": "2026-12-11 03:31",
   "steps": []
  },
  "roundup_am": "2026-12-10",
@@ -8232,12 +8237,12 @@
  },
  "article_diag": {
   "date": "2026-12-11",
-  "tried": 7,
-  "decoded": 6,
-  "text": 6,
-  "story": 5
+  "tried": 9,
+  "decoded": 8,
+  "text": 8,
+  "story": 7
  },
- "ai_last_error": "02:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "03:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8279,7 +8284,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8287,7 +8292,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8295,7 +8300,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8303,7 +8308,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8311,7 +8316,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8319,14 +8324,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8334,7 +8339,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8477,8 +8482,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 6,
-  "old": 6,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8554,8 +8559,8 @@
   "date": "2026-12-11",
   "count": 0,
   "last": 1796929287.3395112,
-  "city_i": 20,
-  "dry": 1796938862.094468
+  "city_i": 24,
+  "dry": 1796941863.8872025
  },
  "gemini_day_dead": {
   "day": "2026-12-10",
@@ -9233,13 +9238,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-10 21:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-10 21:10",
    "ok": true,
    "n": 0,
@@ -9507,6 +9505,13 @@
   },
   {
    "t": "12-11 03:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 03:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14067,11 +14072,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-07 10:21",
-   "new": "سنڌي ثقافتي ڏھاڙو سڄي دنيا ۾ جوش سان ملهايو ويو",
-   "old": "شام جون سنڌ جون اهم خبرون"
-  },
-  {
    "t": "12-07 12:31",
    "new": "نوابشاهه جي مهرام هاءِ وي تي ٽرڪ ۽ ڪار ۾ ٽکر، ٽيڀائرز فوت",
    "old": "نوابشاهه ۽ سرگودھا ۾ روڊ حادثا، پنج ڄڻا فوت"
@@ -14215,6 +14215,11 @@
    "t": "12-11 02:41",
    "new": "حڪومت پاران ڊيزل جي قيمت ۾ گهٽتائي",
    "old": "پيٽروليم شين جا اگهه، ڊيزل ٻه رپيا سستو"
+  },
+  {
+   "t": "12-11 03:31",
+   "new": "پي ٽي اي موبائل ڪمپنين کي 30 ڏهاڙا ڏئي ڇڏيا",
+   "old": "ايمرجنسي نمبرن ۽ هيلپ لائينز ۾ وڏيون خاميون ظاهر"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14231,10 +14236,11 @@
  "quality": {
   "date": "2026-12-11",
   "editor_fixed": 3,
-  "editor_rejected": 0,
+  "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
