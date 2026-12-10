@@ -1,13 +1,5 @@
 {
  "seen": {
-  "0d2b7f7e87ca2820": 1796298668.4928381,
-  "7f4a14957e9efae7": 1796298668.4928403,
-  "af3752fe290e5919": 1796298668.4928415,
-  "6398f1ea01240402": 1796298668.4928424,
-  "2a877be3541610c4": 1796298668.4928436,
-  "e4b3c05fef7e6c38": 1796298668.4928443,
-  "fdca6a20af64c29e": 1796298668.492845,
-  "1ba8ac465df12a6d": 1796298668.4928455,
   "a42109d04480e41a": 1796299856.7449439,
   "56f0ddb9caa61f5d": 1796299868.3487942,
   "f90ef0f89d3abc9d": 1796299868.3487973,
@@ -1542,7 +1534,10 @@
   "00fe7d36bba9bd4e": 1796901685.457443,
   "1659c40da9e7f116": 1796901726.2548778,
   "bd9f3c580445018b": 1796901726.2548816,
-  "144f1e09fcd41d8c": 1796902894.9670715
+  "144f1e09fcd41d8c": 1796902894.9670715,
+  "3227b2acffcbb5bb": 1796904101.4941874,
+  "07508ed55ea3c38e": 1796904128.9566936,
+  "a8e7e23df50e3c4c": 1796904128.9566965
  },
  "pending": {},
  "queue": [],
@@ -2064,14 +2059,10 @@
   "11": "2026-10-18",
   "16": "2026-10-18",
   "21": "2026-10-17",
-  "17": "2026-12-09",
+  "17": "2026-12-10",
   "10": "2026-12-10"
  },
  "share_done": [
-  "1444130002106066_122126270301503839",
-  "1444130002106066_122126267043503839",
-  "1444130002106066_122126257479503839",
-  "1444130002106066_122126252871503839",
   "1444130002106066_122126347209503839",
   "1444130002106066_122126345127503839",
   "1444130002106066_122126339121503839",
@@ -2167,7 +2158,11 @@
   "1444130002106066_122128110777503839",
   "1444130002106066_122128106763503839",
   "1444130002106066_122128102491503839",
-  "1444130002106066_122128099431503839"
+  "1444130002106066_122128099431503839",
+  "1444130002106066_122128170747503839",
+  "1444130002106066_122128166697503839",
+  "1444130002106066_122128163991503839",
+  "1444130002106066_122128151529503839"
  ],
  "group_index": 0,
  "token_check": {
@@ -2409,12 +2404,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-10 16:51",
+  "time": "2026-12-10 17:02",
   "items": 16,
   "sample": [
    "Australia 379/10 v New Zealand 148/2 *",
-   "Cricket South Africa Invitation XI 52/10 v England 341/6 *",
-   "South Africa Women 276/10 v India Women 157/3 *"
+   "Cricket South Africa Invitation XI 52/10 v England 358/6 *",
+   "South Africa Women 276/10 v India Women 173/3 *"
   ]
  },
  "agri_news": {
@@ -4837,48 +4832,8 @@
   "last": 1796894612.8334792
  },
  "trends": {
-  "last": 1796892667.656741,
+  "last": 1796904101.4944928,
   "terms": [
-   {
-    "term": "carlos tevez",
-    "traffic": 100,
-    "news": "Messi y Cristiano Ronaldo, cerca de jugar juntos en la Bombonera",
-    "t": 1796290860,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "perth scorchers vs brisbane heat",
-    "traffic": 500,
-    "news": "Women's Big Bash League on Sky Sports Cricket HD: full details and when it's on",
-    "t": 1796290860,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "bbl",
-    "traffic": 100,
-    "news": "Hurricanes officially on the market for private buyer",
-    "t": 1796290860,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "katrina kaif",
-    "traffic": 200,
-    "news": "Kota consumer panel issues notices to brand ambassadors over Priyagold row",
-    "t": 1796290860,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "ian machado garry",
-    "traffic": 200,
-    "news": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
-    "t": 1796290860,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "gadi eisenkot",
     "traffic": 100,
@@ -7830,15 +7785,71 @@
     "t": 1796892667,
     "cat": "inflation",
     "sindh": false
+   },
+   {
+    "term": "kajol",
+    "traffic": 100,
+    "news": "Live like Raichand",
+    "t": 1796904101,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "sara ali khan",
+    "traffic": 200,
+    "news": "Family before fraternity, Bollywood be damned: Sara stands up for Ibrahim on KWK",
+    "t": 1796904101,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "pak vs wi",
+    "traffic": 200,
+    "news": "Dottin and Claxton put West Indies 1-0 up after strolling past Pakistan",
+    "t": 1796904101,
+    "cat": "cricket",
+    "sindh": false
+   },
+   {
+    "term": "australia national cricket team vs new zealand national cricket team",
+    "traffic": 10000,
+    "news": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
+    "t": 1796904101,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "muhammad rizwan",
+    "traffic": 1000,
+    "news": "Muhammad Rizwan's phone still missing: Pakistan star alleges police officials illegally seized mobile during England tour",
+    "t": 1796904101,
+    "cat": "cricket",
+    "sindh": false
+   },
+   {
+    "term": "harmanpreet kaur",
+    "traffic": 200,
+    "news": "Mandhana embraces historic Test challenge in South Africa",
+    "t": 1796904101,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "yastika bhatia",
+    "traffic": 2000,
+    "news": "IND-W vs SA-W: Satghare says adapting to slow, low-bouncing pitch was key to four-wicket haul",
+    "t": 1796904101,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-10",
-  "ok": 236,
-  "fail": 192,
-  "limit": 369
+  "ok": 239,
+  "fail": 195,
+  "limit": 375
  },
  "posted_heads": [
   {
@@ -8163,7 +8174,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-10 16:51",
+  "time": "2026-12-10 17:02",
   "steps": []
  },
  "roundup_am": "2026-12-10",
@@ -8185,33 +8196,33 @@
   },
   "5": {
    "date": "2026-12-10",
-   "count": 1,
-   "last": 1796878868.1456826
+   "count": 3,
+   "last": 1796904137.843546
   },
   "10": {
    "date": "2026-12-10",
-   "count": 1,
-   "last": 1796878868.145687
+   "count": 3,
+   "last": 1796904137.8435488
   },
   "13": {
    "date": "2026-12-10",
-   "count": 1,
-   "last": 1796878868.145691
+   "count": 3,
+   "last": 1796904137.8435514
   },
   "4": {
-   "date": "2026-12-09",
-   "count": 3,
-   "last": 1796828493.1757245
+   "date": "2026-12-10",
+   "count": 2,
+   "last": 1796904137.8436484
   },
   "2": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "count": 2,
-   "last": 1796817833.2892494
+   "last": 1796904137.843651
   },
   "3": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "count": 2,
-   "last": 1796817833.2892532
+   "last": 1796904137.8436537
   },
   "6": {
    "date": "2026-12-09",
@@ -8271,7 +8282,7 @@
   "text": 18,
   "story": 12
  },
- "ai_last_error": "16:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-10",
   "models": [
@@ -8313,7 +8324,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-10",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8321,7 +8332,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-10",
-   "ok": 102,
+   "ok": 103,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8329,7 +8340,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-10",
-   "ok": 102,
+   "ok": 103,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8337,7 +8348,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 102,
+   "ok": 103,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8345,7 +8356,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8353,14 +8364,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 96,
+   "ok": 97,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8368,7 +8379,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-10",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8620,14 +8631,14 @@
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 2,
-  "found": 20,
-  "old": 20,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-10 16",
+ "report_hour": "2026-12-10 17",
  "kawish_upload_times": {
   "_date": "2026-12-10",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8696,8 +8707,8 @@
  "sindh_stream": {
   "date": "2026-12-10",
   "count": 15,
-  "last": 1796902892.9013638,
-  "city_i": 24,
+  "last": 1796904122.028411,
+  "city_i": 6,
   "dry": 1796899879.9932375
  },
  "gemini_day_dead": {
@@ -9380,7 +9391,8 @@
    "11:00",
    "12:30",
    "14:00",
-   "15:30"
+   "15:30",
+   "17:00"
   ]
  },
  "kawish_queue": [],
@@ -9390,13 +9402,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-10 10:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-10 10:30",
    "ok": true,
@@ -9665,6 +9670,13 @@
   },
   {
    "t": "12-10 16:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-10 17:01",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14194,11 +14206,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-06 15:02",
-   "new": "سنڌ | نيپرا پاران بجليءَ جي قيمت ۾ 1 رپيو 19 پئسا في يونٽ واڌ جي منظور",
-   "old": "بجلي مهانگي ٿيڻ جو امڪان"
-  },
-  {
    "t": "12-06 16:20",
    "new": "مُني سميت هر هنڌ هڪتا جو جشن، ثقافتي تقريبون منعقد، اڄ پڻ ريليون ڪيون ",
    "old": "سنڌ ايڪتا ڏهاڙو: ڪراچي کان ڪشمور تائين تقريبون"
@@ -14342,6 +14349,11 @@
    "t": "12-10 12:31",
    "new": "ڪراچي ۾ اسٽريٽ ڪرائيم بي قابو، ھڪ مھيني ۾ 4 هزار 229 وارداتون",
    "old": "صبح جون سنڌ جون اهم خبرون"
+  },
+  {
+   "t": "12-10 17:02",
+   "new": "پاڪستان ۾ سون جي اگهه ۾ وڏي واڌ",
+   "old": "پاڪستان ۾ اڄ سون جي اگهن ۾ صورتحال"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14362,6 +14374,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
