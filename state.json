@@ -1537,7 +1537,8 @@
   "a8e7e23df50e3c4c": 1796904128.9566965,
   "161d1948c9df37aa": 1796905274.850875,
   "67789eb9bd18ee91": 1796905274.8508773,
-  "b83de34385a25b58": 1796905274.8508794
+  "b83de34385a25b58": 1796905274.8508794,
+  "d7b5156b2681b0cb": 1796906879.2382169
  },
  "pending": {},
  "queue": [],
@@ -2407,12 +2408,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-10 17:31",
+  "time": "2026-12-10 17:48",
   "items": 16,
   "sample": [
    "Australia 379/10 v New Zealand 148/2 *",
-   "Cricket South Africa Invitation XI 52/10 v England 369/10 *",
-   "South Africa Women 276/10 v India Women 204/4 *"
+   "Cricket South Africa Invitation XI 52/10 & 4/1 * v England 369/10",
+   "South Africa Women 276/10 v India Women 219/5 *"
   ]
  },
  "agri_news": {
@@ -7850,9 +7851,9 @@
  },
  "ai_usage": {
   "date": "2026-12-10",
-  "ok": 242,
-  "fail": 198,
-  "limit": 381
+  "ok": 243,
+  "fail": 199,
+  "limit": 383
  },
  "posted_heads": [
   {
@@ -8177,7 +8178,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-10 17:31",
+  "time": "2026-12-10 17:48",
   "steps": []
  },
  "roundup_am": "2026-12-10",
@@ -8285,7 +8286,7 @@
   "text": 18,
   "story": 12
  },
- "ai_last_error": "17:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:47 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-10",
   "models": [
@@ -8328,30 +8329,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-10",
    "ok": 107,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-10",
    "ok": 106,
-   "fail": 1,
+   "fail": 2,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-10",
    "ok": 106,
-   "fail": 1,
+   "fail": 2,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 106,
+   "ok": 107,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8359,7 +8360,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8367,14 +8368,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 100,
+   "ok": 101,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8382,7 +8383,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-10",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8710,8 +8711,8 @@
  "sindh_stream": {
   "date": "2026-12-10",
   "count": 16,
-  "last": 1796905273.0178614,
-  "city_i": 10,
+  "last": 1796906876.266565,
+  "city_i": 14,
   "dry": 1796899879.9932375
  },
  "gemini_day_dead": {
@@ -9398,13 +9399,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-10 11:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-10 11:10",
    "ok": true,
    "n": 0,
@@ -9672,6 +9666,13 @@
   },
   {
    "t": "12-10 17:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-10 17:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14130,11 +14131,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-06 16:20",
-   "new": "مُني سميت هر هنڌ هڪتا جو جشن، ثقافتي تقريبون منعقد، اڄ پڻ ريليون ڪيون ",
-   "old": "سنڌ ايڪتا ڏهاڙو: ڪراچي کان ڪشمور تائين تقريبون"
-  },
-  {
    "t": "12-06 16:31",
    "new": "تندو محمد خان جي اسڪولن ۾ هڪتا جو جشن، گيتن تي جهومر",
    "old": "مٽياري ۾ سنڌ ثقافتي ڏهاڙو ۽ ايڪتا جو پُرپرش استقبال، هزارين ماڻهن جو ج"
@@ -14278,6 +14274,11 @@
    "t": "12-10 17:02",
    "new": "پاڪستان ۾ سون جي اگهه ۾ وڏي واڌ",
    "old": "پاڪستان ۾ اڄ سون جي اگهن ۾ صورتحال"
+  },
+  {
+   "t": "12-10 17:47",
+   "new": "عورتن تي تشدد جي خاتمي لاءِ قومي پاليسي جاري",
+   "old": "عورتن تي تشدد قبول ناهي: وزيراعظم قومي پاليسي جاري ڪري ڇڏي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14298,6 +14299,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
- }
+  "repeat": 6
+ },
+ "_dup": true
 }
