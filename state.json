@@ -1559,23 +1559,13 @@
  },
  "pending": {},
  "queue": [],
- "jobs": [
-  {
-   "key": "f39b3384a6da6893",
-   "title": "SHC orders scrutiny of appointments, promotions in Sindh Assembly secretariat",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93U2hZRGJQNXNqYUVyeWpEX1NYZldXemNDVm5ERVEtSmFWZy1XUDM3d1oxR1otQmwwcm44dWEtSzlPQk5FamE3bg?oc=5",
-   "domain": "dawn.com",
-   "source": "Dawn",
-   "ts": 1796781653,
-   "local": false
-  }
- ],
+ "jobs": [],
  "tg_offset": 92058805,
  "daily": {
-  "date": "2026-12-09",
-  "count": 4
+  "date": "2026-12-10",
+  "count": 0
  },
- "last_digest": "2026-12-09",
+ "last_digest": "2026-12-10",
  "alert_day": "2026-10-20",
  "followers": 125,
  "promo": {
@@ -1583,7 +1573,7 @@
   "last_week": "",
   "last_check": "2026-12-10"
  },
- "gemini_model": "gemini-3.5-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2426,13 +2416,22 @@
    "batting": "West Indies Women",
    "done": true,
    "seen_live": true
+  },
+  "httpwwwcricinfocomcienginematch1564609htmlcmpotcrss": {
+   "post": null,
+   "wkts": {},
+   "wicket_posts": 0,
+   "break_done": false,
+   "last_edit": 0,
+   "batting": null,
+   "done": false
   }
  },
  "cricket_feed": {
-  "time": "2026-12-10 08:50",
-  "items": 16,
+  "time": "2026-12-10 09:01",
+  "items": 17,
   "sample": [
-   "Australia 373/8 * v New Zealand",
+   "Australia 377/9 * v New Zealand",
    "Cricket South Africa Invitation XI 52/10 v England 232/6 *",
    "South Africa Women 276/10 * v India Women"
   ]
@@ -7888,9 +7887,9 @@
  },
  "ai_usage": {
   "date": "2026-12-10",
-  "ok": 117,
-  "fail": 97,
-  "limit": 195
+  "ok": 118,
+  "fail": 98,
+  "limit": 197
  },
  "posted_heads": [
   {
@@ -8215,7 +8214,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-10 08:50",
+  "time": "2026-12-10 09:01",
   "steps": []
  },
  "roundup_am": "2026-12-10",
@@ -8323,7 +8322,7 @@
   "text": 13,
   "story": 9
  },
- "ai_last_error": "08:41 gemini-flash-lite-latest 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "09:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-10",
   "models": [
@@ -8365,7 +8364,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-10",
-   "ok": 54,
+   "ok": 55,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8372,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-10",
-   "ok": 53,
+   "ok": 54,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8380,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-10",
-   "ok": 53,
+   "ok": 54,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8388,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 53,
+   "ok": 54,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8396,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 54,
+   "ok": 55,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,14 +8404,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-10",
-   "ok": 54,
+   "ok": 55,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-10",
-   "ok": 50,
+   "ok": 51,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8419,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-10",
-   "ok": 54,
+   "ok": 55,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8672,14 +8671,14 @@
   "pakistan": 10
  },
  "report_acc": {
-  "posted": 2,
-  "found": 30,
-  "old": 30,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-10 08",
+ "report_hour": "2026-12-10 09",
  "kawish_upload_times": {
   "_date": "2026-12-10",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8749,8 +8748,8 @@
   "date": "2026-12-10",
   "count": 3,
   "last": 1796856663.491609,
-  "city_i": 22,
-  "dry": 1796874061.6874554
+  "city_i": 4,
+  "dry": 1796875273.3864625
  },
  "gemini_day_dead": {
   "day": "2026-12-09",
@@ -9398,13 +9397,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-10 02:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-10 02:30",
    "ok": true,
    "n": 0,
@@ -9672,6 +9664,13 @@
   },
   {
    "t": "12-10 08:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-10 09:00",
    "ok": true,
    "n": 0,
    "ids": [],
