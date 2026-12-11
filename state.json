@@ -1492,7 +1492,10 @@
   "cf2683c7a4a5690b": 1796994881.3646753,
   "0d17eae0c489f224": 1796994881.366741,
   "0b859973e93961cf": 1796994881.368914,
-  "67cd9b7e014d4de2": 1796995270.609467
+  "67cd9b7e014d4de2": 1796995270.609467,
+  "0da6764c60e6b6f8": 1796996511.8752365,
+  "bd691fd3294e1200": 1796996511.875239,
+  "0d075aecbb45729e": 1796996511.875241
  },
  "pending": {
   "culture2026-12-11": {
@@ -2415,12 +2418,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 18:32",
+  "time": "2026-12-11 18:41",
   "items": 11,
   "sample": [
    "Australia 379/10 v New Zealand 383/7 *",
-   "South Africa Women 116 & 276/10 * v India Women 457/10",
-   "Mountaineers 372/8 v Matabeleland Tuskers 113/10 & 304/7 *"
+   "South Africa Women 120/1 & 276/10 * v India Women 457/10",
+   "Mountaineers 372/8 v Matabeleland Tuskers 310/7 & 113/10 *"
   ]
  },
  "agri_news": {
@@ -7882,9 +7885,9 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 273,
-  "fail": 217,
-  "limit": 406
+  "ok": 275,
+  "fail": 219,
+  "limit": 410
  },
  "posted_heads": [
   {
@@ -8217,7 +8220,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 18:32",
+  "time": "2026-12-11 18:41",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8325,7 +8328,7 @@
   "text": 22,
   "story": 19
  },
- "ai_last_error": "18:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "18:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8368,14 +8371,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
    "ok": 90,
-   "fail": 24,
+   "fail": 25,
    "items": 10,
-   "fail_streak": 22,
+   "fail_streak": 23,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 104,
+   "ok": 105,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8383,7 +8386,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 104,
+   "ok": 105,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8391,7 +8394,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 114,
+   "ok": 115,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8399,7 +8402,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 113,
+   "ok": 114,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8407,14 +8410,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 114,
+   "ok": 115,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 114,
+   "ok": 115,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8422,7 +8425,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 114,
+   "ok": 115,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8677,8 +8680,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 36,
-  "old": 36,
+  "found": 49,
+  "old": 49,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8753,8 +8756,8 @@
  "sindh_stream": {
   "date": "2026-12-11",
   "count": 14,
-  "last": 1796993512.1007674,
-  "city_i": 8,
+  "last": 1796996507.8525777,
+  "city_i": 12,
   "dry": 1796983276.774554
  },
  "gemini_day_dead": {
@@ -9490,13 +9493,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 12:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 12:20",
    "ok": true,
    "n": 0,
@@ -9764,6 +9760,13 @@
   },
   {
    "t": "12-11 18:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 18:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14013,11 +14016,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-08 09:41",
-   "new": "پاڪستان ۾ سون جي اگهن ۾ تبديلي",
-   "old": "پاڪستان ۾ سون جي اگهن ۾ گهٽتائي"
-  },
-  {
    "t": "12-08 10:41",
    "new": "ٽي ڊليو ون ڪيبل جي مرمت، انٽرنيٽ سلو ٿيڻ جو خدشو",
    "old": "پاڪستان ۾ انٽرنيٽ سست ٿيڻ جو خدشو"
@@ -14161,6 +14159,11 @@
    "t": "12-11 17:11",
    "new": "چين پاران پاڪستان جو هڪ ارب ڊالر قرض رول اوور",
    "old": "چين پاڪستان جو هڪ ارب ڊالر ڪمرشل قرض رول اوور ڪري ڇڏيو"
+  },
+  {
+   "t": "12-11 18:41",
+   "new": "خواجا آصف اهڙا ڪم نه ڪري جو کيس بليڪ ميل ڪري سگهجي: مراد علي شاهه",
+   "old": "پيپلزپارٽي بليڪ ميلنگ ڪئي، خواجا آصف جو انڪشاف"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14181,6 +14184,7 @@
   "kawish_rejected": 14,
   "kawish_crosschecked": 3,
   "wrong_place": 0,
-  "repeat": 14
- }
+  "repeat": 15
+ },
+ "_dup": true
 }
