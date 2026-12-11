@@ -1461,7 +1461,16 @@
   "18fb397c83bfa989": 1796981239.612227,
   "5a673b88faa440a2": 1796981239.6122293,
   "84bef4947a570afe": 1796981239.61223,
-  "9f1a58dfb81a94db": 1796981535.8888288
+  "9f1a58dfb81a94db": 1796981535.8888288,
+  "45260dd565b98af4": 1796983264.2185774,
+  "073068b141f3d336": 1796983289.2345567,
+  "acc5ffa29432e15b": 1796983289.2345598,
+  "22ec3e3f94e9c996": 1796983289.2345607,
+  "b1ecf11f0c87e163": 1796983289.2345614,
+  "07aaf05ecc12c9d8": 1796983289.2345624,
+  "ef703e34f59c61e9": 1796983289.234563,
+  "e4521282740d8962": 1796983289.2347474,
+  "d95c4db1b904f15e": 1796983307.0102422
  },
  "pending": {
   "culture2026-12-11": {
@@ -1477,7 +1486,17 @@
   }
  },
  "queue": [],
- "jobs": [],
+ "jobs": [
+  {
+   "key": "45260dd565b98af4",
+   "title": "SC stresses govt jobs must be based on merit, not connections",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdlJqd1doajN0NVZvQ2huVkRwaGFQTVlHWGhkM1cxMTc0Y2FWcTM4TEFRUUJicGs3S2tRVmZaQkw3WVk5bERjNTZMUG9OSi1VZmMzQ0dsTWV4ZVFPU0oyRWt5OHgxQVE1X3d2ZGtuMlhybFVkX1g3ZUp4LUpQRUtWaks2dUZNNlhUUGMzdVlIbnZXUzZGSm9F?oc=5",
+   "domain": "samaa.tv",
+   "source": "samaa tv",
+   "ts": 1796975962,
+   "local": false
+  }
+ ],
  "tg_offset": 92058805,
  "daily": {
   "date": "2026-12-11",
@@ -1546,7 +1565,7 @@
  "sindh_single": {
   "date": "2026-12-11",
   "count": 0,
-  "last": 1796975504.3774834,
+  "last": 1796983320.4482136,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2356,12 +2375,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 14:51",
+  "time": "2026-12-11 15:02",
   "items": 12,
   "sample": [
    "Australia 379/10 v New Zealand 383/7 *",
    "Cricket South Africa Invitation XI 52/10 & 149/4 * v England 369/10",
-   "South Africa Women 276/10 v India Women 457/10 *"
+   "South Africa Women 5 & 276/10 * v India Women 457/10"
   ]
  },
  "agri_news": {
@@ -7815,9 +7834,9 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 194,
-  "fail": 156,
-  "limit": 293
+  "ok": 201,
+  "fail": 164,
+  "limit": 307
  },
  "posted_heads": [
   {
@@ -8142,7 +8161,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 14:51",
+  "time": "2026-12-11 15:02",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8245,12 +8264,12 @@
  },
  "article_diag": {
   "date": "2026-12-11",
-  "tried": 23,
-  "decoded": 21,
-  "text": 21,
-  "story": 18
+  "tried": 24,
+  "decoded": 22,
+  "text": 22,
+  "story": 19
  },
- "ai_last_error": "14:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8292,7 +8311,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
-   "ok": 89,
+   "ok": 90,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8300,7 +8319,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 83,
+   "ok": 84,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8308,7 +8327,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 83,
+   "ok": 84,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8316,7 +8335,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8324,7 +8343,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 90,
+   "ok": 91,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8332,14 +8351,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8347,7 +8366,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8459,8 +8478,8 @@
    "06-12-2026",
    "10-12-2026"
   ],
-  "last_try": 1796917253.379972,
-  "last_try_note": "20:41 mila",
+  "last_try": 1796983264.220059,
+  "last_try_note": "15:01 abhi nahi mila",
   "paper": {
    "date": "10-12-2026",
    "read": [
@@ -8489,14 +8508,14 @@
   "pakistan": 11
  },
  "report_acc": {
-  "posted": 1,
-  "found": 59,
-  "old": 59,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-11 14",
+ "report_hour": "2026-12-11 15",
  "kawish_upload_times": {
   "_date": "2026-12-11",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8567,8 +8586,8 @@
   "date": "2026-12-11",
   "count": 7,
   "last": 1796981486.729634,
-  "city_i": 12,
-  "dry": 1796982667.613816
+  "city_i": 16,
+  "dry": 1796983276.774554
  },
  "gemini_day_dead": {
   "day": "2026-12-11",
@@ -9212,13 +9231,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 10:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 10:18",
    "ok": true,
    "n": 0,
@@ -9486,6 +9498,13 @@
   },
   {
    "t": "12-11 14:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 15:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13781,11 +13800,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-07 23:02",
-   "new": "نوابشاهه روڊ حادثي ۾ ٻن سڳن ڀائرن سميت ٽي ڄڻا فوت",
-   "old": "نوابشاهه ۽ سرگودھا ۾ روڊ حادثا، پنج ڄڻا فوت"
-  },
-  {
    "t": "12-08 07:21",
    "new": "ملڪ ۾ برسات ۽ برفباري جو نئون سلسلو متوقع",
    "old": "پنجاب ۽ ٻين علائقن ۾ برسات ۽ برفباري جو امڪان"
@@ -13929,6 +13943,11 @@
    "t": "12-11 13:32",
    "new": "بابر اعظم جو وقت اڃا ختم ناهي ٿيو: رميز راجا",
    "old": "بابراعظم ڪپتانيءَ جو بار سنڀالڻ بابت سوچي: رميز راجا"
+  },
+  {
+   "t": "12-11 15:01",
+   "new": "ڊيزل جي قيمت ۾ واڌ، پيٽرول برقرار",
+   "old": "شام جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13949,6 +13968,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 11
- }
+  "repeat": 12
+ },
+ "_dup": true
 }
