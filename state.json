@@ -1460,7 +1460,9 @@
   "33e0a4509d36d7f3": 1796953889.9006462,
   "71eae5ee5d5abd3c": 1796953889.9008737,
   "9a2d20649a499940": 1796954464.1809916,
-  "d987cdd53a1158cf": 1796955055.0180278
+  "d987cdd53a1158cf": 1796955055.0180278,
+  "18f2194dc1ee6752": 1796955677.4221115,
+  "905c4f6f61e009e1": 1796955697.3208158
  },
  "pending": {},
  "queue": [],
@@ -2336,21 +2338,21 @@
    "post": "1444130002106066_122128313823503839",
    "wkts": {
     "Pakistan Women|1": 8,
-    "West Indies Women|1": 8
+    "West Indies Women|1": 10
    },
    "wicket_posts": 12,
    "break_done": true,
-   "last_edit": 1796955359.9671493,
+   "last_edit": 1796956002.6476743,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 07:15",
+  "time": "2026-12-11 07:26",
   "items": 13,
   "sample": [
-   "Australia 379/10 v New Zealand 148/2 *",
+   "Australia 379/10 v New Zealand 153/2 *",
    "Cricket South Africa Invitation XI 52/10 & 60/3 * v England 369/10",
    "South Africa Women 276/10 v India Women 388/6 *"
   ]
@@ -7774,9 +7776,9 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 70,
-  "fail": 60,
-  "limit": 110
+  "ok": 74,
+  "fail": 65,
+  "limit": 118
  },
  "posted_heads": [
   {
@@ -8101,7 +8103,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 07:16",
+  "time": "2026-12-11 07:26",
   "steps": []
  },
  "roundup_am": "2026-12-10",
@@ -8204,12 +8206,12 @@
  },
  "article_diag": {
   "date": "2026-12-11",
-  "tried": 10,
-  "decoded": 9,
-  "text": 9,
-  "story": 8
+  "tried": 11,
+  "decoded": 10,
+  "text": 10,
+  "story": 9
  },
- "ai_last_error": "07:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "07:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8251,7 +8253,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
-   "ok": 45,
+   "ok": 46,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8259,7 +8261,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 44,
+   "ok": 45,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8267,7 +8269,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 44,
+   "ok": 45,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8275,7 +8277,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 45,
+   "ok": 46,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8283,7 +8285,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 45,
+   "ok": 46,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8291,14 +8293,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 45,
+   "ok": 46,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 45,
+   "ok": 46,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8306,7 +8308,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 45,
+   "ok": 46,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8449,8 +8451,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8526,8 +8528,8 @@
   "date": "2026-12-11",
   "count": 0,
   "last": 1796929287.3395112,
-  "city_i": 10,
-  "dry": 1796953863.2530727
+  "city_i": 14,
+  "dry": 1796955667.515822
  },
  "gemini_day_dead": {
   "day": "2026-12-10",
@@ -9197,20 +9199,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 04:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-11 04:06",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 04:10",
    "ok": true,
    "n": 0,
@@ -9471,6 +9459,20 @@
   },
   {
    "t": "12-11 07:15",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 07:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 07:26",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14185,11 +14187,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-07 12:31",
-   "new": "نوابشاهه جي مهرام هاءِ وي تي ٽرڪ ۽ ڪار ۾ ٽکر، ٽيڀائرز فوت",
-   "old": "نوابشاهه ۽ سرگودھا ۾ روڊ حادثا، پنج ڄڻا فوت"
-  },
-  {
    "t": "12-07 14:41",
    "new": "ڪراچي ۾ اسڪول جي ڇت جو پلستر ڪرڻ سبب 4 شاگرد زخمي",
    "old": "ڪراچي: اسڪول جي ڇت جو پلستر ڪرڻ سبب 4 ٻار زخمي"
@@ -14333,6 +14330,11 @@
    "t": "12-11 03:31",
    "new": "پي ٽي اي موبائل ڪمپنين کي 30 ڏهاڙا ڏئي ڇڏيا",
    "old": "ايمرجنسي نمبرن ۽ هيلپ لائينز ۾ وڏيون خاميون ظاهر"
+  },
+  {
+   "t": "12-11 07:21",
+   "new": "آءِ ايم ايف ٽيڪس نه ڏيندڙن خلاف گرفتاري جو حڪم",
+   "old": "قومي اسيمبلي ٽي ترميمي بل منظور ڪري ورتا"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14353,6 +14355,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
