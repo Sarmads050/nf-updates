@@ -1,7 +1,5 @@
 {
  "seen": {
-  "62c18974f808b833": 1796361660.430187,
-  "40b7ca3f6f806269": 1796361671.6507914,
   "991b2c70a0ced1ee": 1796362260.458888,
   "6985562b70d2e68f": 1796362846.4625332,
   "e8751a459eec3a48": 1796362868.9879465,
@@ -1460,7 +1458,10 @@
   "05e1fb7947ff115f": 1796965863.6391332,
   "5d1cf7bdfe8b0a55": 1796965863.6391351,
   "984c8a81be24b64a": 1796965863.6391377,
-  "a1c16e3f7f5dc12d": 1796966446.9138534
+  "a1c16e3f7f5dc12d": 1796966446.9138534,
+  "9f1c863c6276bdc1": 1796967070.9176474,
+  "d4970e2f1c9d53ad": 1796967070.91765,
+  "5030d48ea6c89508": 1796967070.9176528
  },
  "pending": {
   "culture2026-12-11": {
@@ -2341,17 +2342,17 @@
    },
    "wicket_posts": 12,
    "break_done": true,
-   "last_edit": 1796966788.0365176,
+   "last_edit": 1796967380.6947381,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 10:26",
+  "time": "2026-12-11 10:36",
   "items": 13,
   "sample": [
-   "Australia 379/10 v New Zealand 218/4 *",
+   "Australia 379/10 v New Zealand 222/4 *",
    "Cricket South Africa Invitation XI 52/10 & 60/3 * v England 369/10",
    "South Africa Women 276/10 v India Women 388/6 *"
   ]
@@ -7799,9 +7800,9 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 134,
-  "fail": 118,
-  "limit": 224
+  "ok": 137,
+  "fail": 121,
+  "limit": 230
  },
  "posted_heads": [
   {
@@ -8126,7 +8127,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 10:26",
+  "time": "2026-12-11 10:36",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8234,7 +8235,7 @@
   "text": 18,
   "story": 15
  },
- "ai_last_error": "10:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8276,7 +8277,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8284,7 +8285,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 62,
+   "ok": 63,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8292,7 +8293,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 62,
+   "ok": 63,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8300,7 +8301,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8308,7 +8309,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 63,
+   "ok": 64,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8316,14 +8317,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8331,7 +8332,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8474,8 +8475,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 5,
-  "old": 4,
+  "found": 8,
+  "old": 7,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8550,8 +8551,8 @@
  "sindh_stream": {
   "date": "2026-12-11",
   "count": 2,
-  "last": 1796965861.882223,
-  "city_i": 14,
+  "last": 1796967068.6174731,
+  "city_i": 18,
   "dry": 1796964056.040968
  },
  "gemini_day_dead": {
@@ -9233,20 +9234,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 07:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-11 07:15",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 07:20",
    "ok": true,
    "n": 0,
@@ -9507,6 +9494,20 @@
   },
   {
    "t": "12-11 10:26",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 10:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 10:36",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14354,7 +14355,7 @@
  "quality": {
   "date": "2026-12-11",
   "editor_fixed": 11,
-  "editor_rejected": 1,
+  "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
