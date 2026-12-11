@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6c3aa05d9ae3b91a": 1796359288.3841856,
   "b9e48130be37b93f": 1796359884.664817,
   "6e0924943667ae0a": 1796360485.4572818,
   "b4477528fddb348e": 1796360496.8775098,
@@ -1456,7 +1455,8 @@
   "3eee100ee6adefbb": 1796962867.6490455,
   "786776784650020a": 1796964048.0864131,
   "058e07a218938c65": 1796964061.1737723,
-  "a0e18f13412214e1": 1796964061.1739542
+  "a0e18f13412214e1": 1796964061.1739542,
+  "7ee028e6b3cbac4b": 1796964665.7902625
  },
  "pending": {
   "culture2026-12-11": {
@@ -1665,20 +1665,8 @@
    "1bd4ad91c61d2de4"
   ]
  },
- "last_post_id": "1444130002106066_122128355571503839",
+ "last_post_id": "1444130002106066_122128356525503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122128121091503839",
-   "title": "ايم ڪيو ايم جو قومي اسيمبلي اجلاس جي بائيڪاٽ جو اعلان",
-   "t": 1796884319.6370842,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122128121091503839"
-  },
   {
    "id": "1444130002106066_122128123179503839",
    "title": "هڪ لساني جماعت سنڌ حڪومت خلاف پروپيگنڊا ڪري رهي آهي: شرجيل ميمڻ",
@@ -1990,6 +1978,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122128355571503839"
+  },
+  {
+   "id": "1444130002106066_122128356525503839",
+   "title": "اسرائيل جو نئون وزيراعظم: گادي آئزنڪوٽ حلف کڻي ورتو",
+   "t": 1796964684.0400105,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122128356525503839"
   }
  ],
  "share_sent": {
@@ -2339,18 +2339,18 @@
    },
    "wicket_posts": 12,
    "break_done": true,
-   "last_edit": 1796964396.0653648,
+   "last_edit": 1796964989.7783704,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 09:46",
+  "time": "2026-12-11 09:56",
   "items": 13,
   "sample": [
    "Australia 379/10 v New Zealand 207/4 *",
-   "Cricket South Africa Invitation XI 60/3 & 52/10 * v England 369/10",
+   "Cricket South Africa Invitation XI 52/10 & 60/3 * v England 369/10",
    "South Africa Women 276/10 v India Women 388/6 *"
   ]
  },
@@ -2361,17 +2361,11 @@
  },
  "all_posts": {
   "date": "2026-12-11",
-  "count": 26,
-  "last": 1796964084.8858416
+  "count": 27,
+  "last": 1796964679.9113808
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122125811661503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1796025191
-   },
    {
     "id": "1444130002106066_122125815009503839",
     "sec": "public_news",
@@ -4765,6 +4759,12 @@
     "sec": "public_news",
     "cat": "electricity_gas",
     "t": 1796964090
+   },
+   {
+    "id": "1444130002106066_122128356525503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1796964684
    }
   ]
  },
@@ -7797,15 +7797,11 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 114,
-  "fail": 102,
-  "limit": 192
+  "ok": 117,
+  "fail": 105,
+  "limit": 198
  },
  "posted_heads": [
-  {
-   "h": "Fatima Sana-led Pakistan upbeat for T20I series challenge against West Indies women",
-   "t": 1796766152
-  },
   {
    "h": "Sindh allocates 250,000 tonnes of wheat for December, denies major shortage",
    "t": 1796769148
@@ -8121,10 +8117,14 @@
   {
    "h": "Senate clashes over Sindh power outages",
    "t": 1796964090
+  },
+  {
+   "h": "نيتن ياھو جو اقتدار ختم، گادي آئزنڪوٽ اسرائيل جو نئون وزيراعظم بڻجي ويو",
+   "t": 1796964684
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 09:46",
+  "time": "2026-12-11 09:56",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8232,7 +8232,7 @@
   "text": 16,
   "story": 14
  },
- "ai_last_error": "09:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8246,10 +8246,10 @@
  },
  "img_diag": {
   "date": "2026-12-11",
-  "tried": 12,
+  "tried": 13,
   "gemini": 0,
   "pollinations": 8,
-  "skip": 2,
+  "skip": 3,
   "fail": 6,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1222,
@@ -8274,7 +8274,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8282,7 +8282,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 59,
+   "ok": 60,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8290,7 +8290,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 59,
+   "ok": 60,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8298,7 +8298,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8306,7 +8306,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 59,
+   "ok": 60,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8314,14 +8314,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8329,7 +8329,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8467,13 +8467,13 @@
  "region_posts": {
   "date": "2026-12-11",
   "district": 0,
-  "sindh": 1,
+  "sindh": 2,
   "pakistan": 10
  },
  "report_acc": {
-  "posted": 1,
-  "found": 12,
-  "old": 12,
+  "posted": 2,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8547,9 +8547,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-11",
-  "count": 0,
-  "last": 1796929287.3395112,
-  "city_i": 6,
+  "count": 1,
+  "last": 1796964663.7015593,
+  "city_i": 10,
   "dry": 1796964056.040968
  },
  "gemini_day_dead": {
@@ -9206,6 +9206,14 @@
    "t": 1796964090,
    "s": true,
    "r": 0
+  },
+  {
+   "k": "6c33ae211a3698ff",
+   "h": "اسرائيل جو نئون وزيراعظم: گادي آئزنڪوٽ حلف کڻي ورتو",
+   "x": "گادي آئزنڪوٽ اسرائيل جي نئين وزيراعظم جي حيثيت سان عهدي جو حلف کڻي ورتو آهي، جنهن سان بنيامين نيتن ياهو جي حڪومت جو خاتمو اچي ويو آهي. گادي آئزنڪوٽ اسرائيلي پارليامينٽ ڪنيست ۾ نئين وزيراعظم طور حلف کنيو. حلف برداري کانپوءِ هن پارليامينٽ جي اسپيڪر سان هٿ ملايو، جڏهن ته ايوان ۾ موجود ميمبرن تاڙيون وڄائي سندس آجيان ڪئي. نئين وزيراعظم جي ڪاميابي جي تصديق ٿيندي ئي اڳوڻي وزيراعظم بنيامين نيتن ياهو جي حڪومت جا ميمبر احتجاج طور ايوان مان واڪ آئوٽ ڪري ويا. هي تبديلي عالمي سياسي منظرنامي ۾ اهم سمجهي پئي وڃي!",
+   "t": 1796964684,
+   "s": true,
+   "r": 0
   }
  ],
  "reels": {
@@ -9222,20 +9230,6 @@
   "last": 1796554265.1796346
  },
  "tg_debug": [
-  {
-   "t": "12-11 06:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-11 06:36",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-11 06:40",
    "ok": true,
@@ -9497,6 +9491,20 @@
   },
   {
    "t": "12-11 09:46",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 09:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 09:56",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14120,6 +14128,47 @@
     "لوڊشيڊنگ",
     "مسئلي",
     "ڏينهن"
+   ]
+  },
+  {
+   "t": 1796964684,
+   "h": "اسرائيل جو نئون وزيراعظم: گادي آئزنڪوٽ حلف کڻي ورتو",
+   "b": "گادي آئزنڪوٽ اسرائيل جي نئين وزيراعظم جي حيثيت سان عهدي جو حلف کڻي ورتو آهي، جنهن سان بنيامين نيتن ياهو جي",
+   "tt": [
+    "ائزنڪوٽ",
+    "اسرائيل",
+    "حلف",
+    "نئون",
+    "ورتو",
+    "وزيراعظم",
+    "ڪڻي",
+    "گادي"
+   ],
+   "bt": [
+    "ائزنڪوٽ",
+    "اسرائيل",
+    "اسرائيلي",
+    "اهي",
+    "اهي،",
+    "اچي",
+    "بنيامين",
+    "حلف",
+    "حيثيت",
+    "حڪومت",
+    "خاتمو",
+    "طور",
+    "عهدي",
+    "نئون",
+    "نئين",
+    "نيتن",
+    "ورتو",
+    "وزيراعظم",
+    "ياهو",
+    "پارليامينٽ",
+    "ڪنيست",
+    "ڪنيو",
+    "ڪڻي",
+    "گادي"
    ]
   }
  ],
