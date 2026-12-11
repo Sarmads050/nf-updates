@@ -1,7 +1,5 @@
 {
  "seen": {
-  "46264c3477e49e76": 1796391663.1338625,
-  "79a0ddf48128caa2": 1796391686.3702497,
   "fb0cb4c8d0a3511b": 1796392892.9179134,
   "3fec3b276fe69f63": 1796394069.2693279,
   "1bff1418e616c122": 1796395870.2559543,
@@ -1495,7 +1493,9 @@
   "67cd9b7e014d4de2": 1796995270.609467,
   "0da6764c60e6b6f8": 1796996511.8752365,
   "bd691fd3294e1200": 1796996511.875239,
-  "0d075aecbb45729e": 1796996511.875241
+  "0d075aecbb45729e": 1796996511.875241,
+  "4ab34be87b6aac60": 1796997077.4998262,
+  "15358448cb394c98": 1796997086.3714345
  },
  "pending": {
   "culture2026-12-11": {
@@ -2418,12 +2418,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 18:41",
+  "time": "2026-12-11 18:51",
   "items": 11,
   "sample": [
    "Australia 379/10 v New Zealand 383/7 *",
-   "South Africa Women 120/1 & 276/10 * v India Women 457/10",
-   "Mountaineers 372/8 v Matabeleland Tuskers 310/7 & 113/10 *"
+   "South Africa Women 122/1 & 276/10 * v India Women 457/10",
+   "Mountaineers 372/8 v Matabeleland Tuskers 113/10 & 317/7 *"
   ]
  },
  "agri_news": {
@@ -7885,9 +7885,9 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 275,
-  "fail": 219,
-  "limit": 410
+  "ok": 278,
+  "fail": 222,
+  "limit": 414
  },
  "posted_heads": [
   {
@@ -8220,7 +8220,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 18:41",
+  "time": "2026-12-11 18:51",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8328,7 +8328,7 @@
   "text": 22,
   "story": 19
  },
- "ai_last_error": "18:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "18:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8371,14 +8371,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
    "ok": 90,
-   "fail": 25,
+   "fail": 26,
    "items": 10,
-   "fail_streak": 23,
-   "last_status": 522
+   "fail_streak": 24,
+   "last_status": 0
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 105,
+   "ok": 106,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8386,7 +8386,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 105,
+   "ok": 106,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8394,7 +8394,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 115,
+   "ok": 116,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8402,7 +8402,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 114,
+   "ok": 115,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8410,14 +8410,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 115,
+   "ok": 116,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 115,
+   "ok": 116,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8425,7 +8425,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 115,
+   "ok": 116,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8680,9 +8680,9 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 49,
-  "old": 49,
-  "irrelevant": 0,
+  "found": 61,
+  "old": 60,
+  "irrelevant": 1,
   "blocked": 0,
   "errors": []
  },
@@ -9407,27 +9407,6 @@
  },
  "kawish_queue": [
   {
-   "key": "a9465167c9d343c3",
-   "page": 8,
-   "head": "مھام ڪورٽ پاران ٽرڪن جي رالفتي رپورٽ ۽ ترقياتي فنڊن جا تفصيل طلب ڪرڻ جو حڪم مٺي (رپورٽ)",
-   "summary": "ملڪاڻي شريف جي مين روڊ تان حددخلين خلاف ٻئي ڏينهن به آپريشن جاري رکيو ويو، جتي اسسٽنٽ ڪمشنر جي حڪم تي مختيارڪار ۽ روڊس کاتي جي عملدارن پوليس جي مدد سان ڪارروائي ڪئي. پنگريو ـ جهڏو روڊ تي مين بس اسٽاپ کي ويڪرو ڪرڻ ۽ رستي تان حددخليون ختم ڪرڻ لاءِ ڪيترائي دڪان، ڇپرا ۽ مانڊڻيون ڊاهي پٽ ڪيون ويون. انتظاميا جي ڪارروائي دوران پوليس پڻ موجود هئي، جڏهن ته روڊ کي حددخلين کان آجو ڪرائڻ جو سلسلو جاري رکيو ويو.",
-   "card": "ملڪاڻي شريف ۾ مين روڊ تان حددخليون هٽائڻ لاءِ ٻئي ڏينهن به آپريشن جاري رکيو ويو، جتي اسسٽنٽ ڪمشنر جي حڪم تي مختيارڪار ۽ روڊس کاتي جي عملدارن پوليس جي مدد سان پنگريو ـ جهڏو روڊ تي دڪان، ڇپرا ۽ مانڊڻيون ڊاهي پٽ ڪيون.",
-   "printed": "مھام ڪورٽ پاران ٽرڪن جي رالفتي رپورٽ ۽ ترقياتي فنڊن جا تفصيل طلب ڪرڻ جو حڪم مٺي (رپورٽ)",
-   "search_en": "Mithari court orders report on trucks and development funds",
-   "search_ur": "مٹھاری عدالت کا ٹرکوں کی رپورٹ اور ترقیاتی فنڈز طلب کرنے کا حکم",
-   "district": false,
-   "sensitive": false,
-   "confidence": "high",
-   "link": "https://www.thekawish.com/beta/index.php?date=2026-12-11&pageno=8",
-   "message": "📰 مھام ڪورٽ پاران ٽرڪن جي رالفتي رپورٽ ۽ ترقياتي فنڊن جا تفصيل طلب ڪرڻ جو حڪم مٺي (رپورٽ)\n\nملڪاڻي شريف جي مين روڊ تان حددخلين خلاف ٻئي ڏينهن به آپريشن جاري رکيو ويو، جتي اسسٽنٽ ڪمشنر جي حڪم تي مختيارڪار ۽ روڊس کاتي جي عملدارن پوليس جي مدد سان ڪارروائي ڪئي. پنگريو ـ جهڏو روڊ تي مين بس اسٽاپ کي ويڪرو ڪرڻ ۽ رستي تان حددخليون ختم ڪرڻ لاءِ ڪيترائي دڪان، ڇپرا ۽ مانڊڻيون ڊاهي پٽ ڪيون ويون. انتظاميا جي ڪارروائي دوران پوليس پڻ موجود هئي، جڏهن ته روڊ کي حددخلين کان آجو ڪرائڻ جو سلسلو جاري رکيو ويو!\n\n📌 ذريعو: روزاني ڪاوش (صفحو 8) + سنڌ وائيس\n\n📲 Naushahro Feroze Updates | نوشهروفيروز جون تازيون خبرون سڀ کان پهرين ڏسڻ لاءِ پيج کي Follow ڪريو ۽ دوستن سان Share ڪريو!\n\n#NaushahroFerozeUpdates #NaushahroFeroze #NausheroFeroz #Padidan #نوشهروفيروز #نوشہروفیروز #پڊعيدن",
-   "verify_problem": "Place name or details mismatch the printed text.",
-   "extra_sources": [
-    "سنڌ وائيس"
-   ],
-   "crosschecked": true,
-   "added_day": "2026-12-11"
-  },
-  {
    "key": "abd30ad749e7e2c6",
    "page": 8,
    "head": "ڏاڍيجي: ريچرز مزدا جو موٽرسائيڪل سان ٽڪر، 2 نوجوان فوت",
@@ -9492,13 +9471,6 @@
   "last": 1796995931.4460576
  },
  "tg_debug": [
-  {
-   "t": "12-11 12:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-11 12:30",
    "ok": true,
@@ -9767,6 +9739,13 @@
   },
   {
    "t": "12-11 18:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 18:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14180,7 +14159,7 @@
  "quality": {
   "date": "2026-12-11",
   "editor_fixed": 26,
-  "editor_rejected": 2,
+  "editor_rejected": 3,
   "kawish_rejected": 14,
   "kawish_crosschecked": 3,
   "wrong_place": 0,
