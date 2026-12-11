@@ -1456,7 +1456,12 @@
   "7226228bc1b24a99": 1796975468.1018841,
   "a79328a41b906589": 1796975489.4079742,
   "4f13b0f82b6eb4e0": 1796975489.4079764,
-  "2524289d474fc371": 1796975489.407979
+  "2524289d474fc371": 1796975489.407979,
+  "181d7d22b6341c1b": 1796976066.6276715,
+  "212c304b32929b2c": 1796976101.2494807,
+  "e0c18447599fa121": 1796976118.609674,
+  "47a0a87570c5316f": 1796976136.9860306,
+  "07efd752e5a93653": 1796976169.2845974
  },
  "pending": {
   "culture2026-12-11": {
@@ -1486,7 +1491,7 @@
   "last_week": "",
   "last_check": "2026-12-11"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-flash-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2348,12 +2353,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 12:51",
+  "time": "2026-12-11 13:05",
   "items": 12,
   "sample": [
-   "Australia 379/10 v New Zealand 307/6 *",
-   "Cricket South Africa Invitation XI 52/10 & 73/3 * v England 369/10",
-   "South Africa Women 276/10 v India Women 388/6 *"
+   "Australia 379/10 v New Zealand 311/6 *",
+   "Cricket South Africa Invitation XI 86/3 & 52/10 * v England 369/10",
+   "South Africa Women 276/10 v India Women 389/7 *"
   ]
  },
  "agri_news": {
@@ -7791,8 +7796,8 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 171,
-  "fail": 148,
+  "ok": 179,
+  "fail": 152,
   "limit": 282
  },
  "posted_heads": [
@@ -8118,7 +8123,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 12:51",
+  "time": "2026-12-11 13:05",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8221,12 +8226,12 @@
  },
  "article_diag": {
   "date": "2026-12-11",
-  "tried": 20,
-  "decoded": 18,
-  "text": 18,
-  "story": 15
+  "tried": 21,
+  "decoded": 19,
+  "text": 19,
+  "story": 16
  },
- "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:04 gemini-3.7-flash 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8240,10 +8245,10 @@
  },
  "img_diag": {
   "date": "2026-12-11",
-  "tried": 20,
+  "tried": 21,
   "gemini": 0,
   "pollinations": 10,
-  "skip": 6,
+  "skip": 7,
   "fail": 11,
   "last_note": "smartphone displaying travel app",
   "mismatch": 1226,
@@ -8268,7 +8273,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
-   "ok": 78,
+   "ok": 79,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8276,7 +8281,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 74,
+   "ok": 75,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8284,7 +8289,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 74,
+   "ok": 75,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8292,7 +8297,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8300,7 +8305,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 78,
+   "ok": 79,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8308,14 +8313,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8323,7 +8328,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8465,14 +8470,14 @@
   "pakistan": 11
  },
  "report_acc": {
-  "posted": 1,
-  "found": 25,
-  "old": 19,
-  "irrelevant": 5,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
+  "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-11 12",
+ "report_hour": "2026-12-11 13",
  "kawish_upload_times": {
   "_date": "2026-12-11",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8547,14 +8552,8 @@
   "dry": 1796970823.7792253
  },
  "gemini_day_dead": {
-  "day": "2026-12-10",
-  "models": [
-   "gemini-3.8-flash",
-   "gemini-3.7-flash",
-   "gemini-flash-latest",
-   "gemini-3.6-flash",
-   "gemini-3.5-flash"
-  ]
+  "day": "2026-12-11",
+  "models": []
  },
  "tg_done": [
   92058696,
@@ -9219,13 +9218,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 09:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 09:15",
    "ok": true,
    "n": 0,
@@ -9493,6 +9485,13 @@
   },
   {
    "t": "12-11 12:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 13:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14072,11 +14071,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-07 16:51",
-   "new": "سنڌ | بجلي جي قيمت ۾ گهٽ»،",
-   "old": "بجلي اڃا سستي ڪنداسين: اويس لغاري"
-  },
-  {
    "t": "12-07 18:21",
    "new": "ڪراچي ۾ صحافت جي آڙ ۾ بليڪ ميلنگ ڪندڙ جوابدار گرفتار",
    "old": "شام جون سنڌ جون اهم خبرون"
@@ -14220,6 +14214,11 @@
    "t": "12-11 12:51",
    "new": "ھالاڻي ويجھو مزدا ۽ ڪوچ ۾ ٽڪر، 3 ڄڻا فوت",
    "old": "نوشهروفيروز ۾ قومي شاهراهه تي ڪوچ ۽ مزدا ۾ ٽڪر جي نتيجي ۾ 3 ڄڻا فوت ۽ "
+  },
+  {
+   "t": "12-11 13:05",
+   "new": "نوشهرو فيروز ۾ بس ۽ مني ٽرڪ وچ ۾ ٽڪر جي نتيجي ۾ 3 ڄڻا فوت ۽ ڪيترائي زخ",
+   "old": "نوشهروفيروز ۾ قومي شاهراهه تي ڪوچ ۽ مزدا ۾ ٽڪر جي نتيجي ۾ 3 ڄڻا فوت ۽ "
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14235,12 +14234,11 @@
  },
  "quality": {
   "date": "2026-12-11",
-  "editor_fixed": 15,
+  "editor_fixed": 16,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
- },
- "_dup": true
+  "repeat": 9
+ }
 }
