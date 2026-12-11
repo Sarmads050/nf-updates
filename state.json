@@ -1459,7 +1459,12 @@
   "e0c18447599fa121": 1796976118.609674,
   "47a0a87570c5316f": 1796976136.9860306,
   "07efd752e5a93653": 1796976169.2845974,
-  "89507effaddc3b03": 1796976695.0572357
+  "89507effaddc3b03": 1796976695.0572357,
+  "610ddba9fdae7885": 1796977951.0577536,
+  "0b402bcc609faf07": 1796977951.057756,
+  "47e85035d751733f": 1796977951.0577576,
+  "d9e189660675bcc6": 1796977951.0577586,
+  "c9f73ade140431b3": 1796977951.0579274
  },
  "pending": {
   "culture2026-12-11": {
@@ -1489,7 +1494,7 @@
   "last_week": "",
   "last_check": "2026-12-11"
  },
- "gemini_model": "gemini-3.7-flash",
+ "gemini_model": "gemini-3.6-flash",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2351,12 +2356,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 13:20",
+  "time": "2026-12-11 13:32",
   "items": 12,
   "sample": [
-   "Australia 379/10 v New Zealand 321/6 *",
-   "Cricket South Africa Invitation XI 52/10 & 96/3 * v England 369/10",
-   "South Africa Women 276/10 v India Women 399/7 *"
+   "Australia 379/10 v New Zealand 332/6 *",
+   "Cricket South Africa Invitation XI 108/3 & 52/10 * v England 369/10",
+   "South Africa Women 276/10 v India Women 402/8 *"
   ]
  },
  "agri_news": {
@@ -7794,9 +7799,9 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 182,
+  "ok": 185,
   "fail": 152,
-  "limit": 284
+  "limit": 285
  },
  "posted_heads": [
   {
@@ -8121,7 +8126,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 13:20",
+  "time": "2026-12-11 13:32",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8224,12 +8229,12 @@
  },
  "article_diag": {
   "date": "2026-12-11",
-  "tried": 22,
-  "decoded": 20,
-  "text": 20,
-  "story": 17
+  "tried": 23,
+  "decoded": 21,
+  "text": 21,
+  "story": 18
  },
- "ai_last_error": "13:12 gemini-3.8-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "13:31 gemini-3.7-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8271,7 +8276,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
-   "ok": 81,
+   "ok": 82,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8279,7 +8284,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 77,
+   "ok": 78,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8287,7 +8292,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 77,
+   "ok": 78,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8295,7 +8300,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8303,7 +8308,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 81,
+   "ok": 82,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8311,14 +8316,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8326,7 +8331,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8469,8 +8474,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 24,
-  "old": 24,
+  "found": 36,
+  "old": 36,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8546,14 +8551,15 @@
   "date": "2026-12-11",
   "count": 6,
   "last": 1796976662.47119,
-  "city_i": 24,
-  "dry": 1796970823.7792253
+  "city_i": 6,
+  "dry": 1796977872.207763
  },
  "gemini_day_dead": {
   "day": "2026-12-11",
   "models": [
    "gemini-flash-latest",
-   "gemini-3.8-flash"
+   "gemini-3.8-flash",
+   "gemini-3.7-flash"
   ]
  },
  "tg_done": [
@@ -9219,13 +9225,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 09:26",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 09:30",
    "ok": true,
    "n": 0,
@@ -9493,6 +9492,13 @@
   },
   {
    "t": "12-11 13:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 13:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14072,11 +14078,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-07 20:31",
-   "new": "ريڪوڊڪ واقعي ۾ ڀارت جي ملوث هجڻ جا واضح ثبوت آهن: محسن نقوي",
-   "old": "ريڪوڊڪ حملي بعد اسٽاڪ مارڪيٽ ۾ 5 هزار پوائنٽس گهٽتائي"
-  },
-  {
    "t": "12-07 23:02",
    "new": "نوابشاهه روڊ حادثي ۾ ٻن سڳن ڀائرن سميت ٽي ڄڻا فوت",
    "old": "نوابشاهه ۽ سرگودھا ۾ روڊ حادثا، پنج ڄڻا فوت"
@@ -14220,6 +14221,11 @@
    "t": "12-11 13:12",
    "new": "نوشهرو فيروز: بس ۽ مني ٽرڪ ۾ ٽڪر، 3 ڄڻا فوت، ڪيترائي زخمي",
    "old": "نوشهروفيروز ۾ قومي شاهراهه تي ڪوچ ۽ مزدا ۾ ٽڪر جي نتيجي ۾ 3 ڄڻا فوت ۽ "
+  },
+  {
+   "t": "12-11 13:32",
+   "new": "بابر اعظم جو وقت اڃا ختم ناهي ٿيو: رميز راجا",
+   "old": "بابراعظم ڪپتانيءَ جو بار سنڀالڻ بابت سوچي: رميز راجا"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14240,7 +14246,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 10
+  "repeat": 11
  },
  "_dup": true
 }
