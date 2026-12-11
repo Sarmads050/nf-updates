@@ -1,18 +1,5 @@
 {
  "seen": {
-  "55ee011858253e21": 1796370058.1711314,
-  "8747e2bcd060d400": 1796370058.171134,
-  "cbf8cf8d629ff8d8": 1796370058.1711354,
-  "7a980a0093d519f0": 1796370058.1711361,
-  "b2dabd8920f6c582": 1796370058.171137,
-  "192a6107cf1be56b": 1796370058.1711388,
-  "6f0ec248fe230b2a": 1796370064.6718965,
-  "d58c780ba4232ac0": 1796370064.671899,
-  "ca139bf098473258": 1796370064.6719005,
-  "0a206d30f822daf4": 1796370064.6719017,
-  "00005666e1a00318": 1796370064.6719024,
-  "2abc40692a4b5ddf": 1796370064.6719038,
-  "d9f5e4851ae0bab7": 1796370064.6721022,
   "d148b439f9a3b2fe": 1796371954.5455716,
   "593b96b51ceea8b2": 1796371954.5455744,
   "7560ae179125d037": 1796371954.5455768,
@@ -1461,7 +1448,15 @@
   "cc37f698d0bc6c19": 1796973055.1551027,
   "e6b4fe8ce4a175c5": 1796973665.0483084,
   "276d082f30647693": 1796973665.0483103,
-  "ae6e0110e79d5dba": 1796973665.0483127
+  "ae6e0110e79d5dba": 1796973665.0483127,
+  "82bae3d2ecb67a68": 1796975449.2081082,
+  "2eb601a95e7414ac": 1796975453.9235897,
+  "adee6c9904e20da8": 1796975458.6993148,
+  "6f9818e86c08d711": 1796975463.5324,
+  "7226228bc1b24a99": 1796975468.1018841,
+  "a79328a41b906589": 1796975489.4079742,
+  "4f13b0f82b6eb4e0": 1796975489.4079764,
+  "2524289d474fc371": 1796975489.407979
  },
  "pending": {
   "culture2026-12-11": {
@@ -1546,7 +1541,7 @@
  "sindh_single": {
   "date": "2026-12-11",
   "count": 0,
-  "last": 1796967810.9658318,
+  "last": 1796975504.3774834,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2353,11 +2348,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-11 12:40",
+  "time": "2026-12-11 12:51",
   "items": 12,
   "sample": [
-   "Australia 379/10 v New Zealand 293/6 *",
-   "Cricket South Africa Invitation XI 71/3 & 52/10 * v England 369/10",
+   "Australia 379/10 v New Zealand 307/6 *",
+   "Cricket South Africa Invitation XI 52/10 & 73/3 * v England 369/10",
    "South Africa Women 276/10 v India Women 388/6 *"
   ]
  },
@@ -7796,9 +7791,9 @@
  },
  "ai_usage": {
   "date": "2026-12-11",
-  "ok": 162,
-  "fail": 144,
-  "limit": 274
+  "ok": 171,
+  "fail": 148,
+  "limit": 282
  },
  "posted_heads": [
   {
@@ -8123,7 +8118,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-11 12:40",
+  "time": "2026-12-11 12:51",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8231,7 +8226,7 @@
   "text": 18,
   "story": 15
  },
- "ai_last_error": "12:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-11",
   "models": [
@@ -8273,7 +8268,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-11",
-   "ok": 77,
+   "ok": 78,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8281,7 +8276,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-11",
-   "ok": 73,
+   "ok": 74,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8289,7 +8284,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-11",
-   "ok": 73,
+   "ok": 74,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8297,7 +8292,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8305,7 +8300,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 77,
+   "ok": 78,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8313,14 +8308,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-11",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-11",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8328,7 +8323,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-11",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8471,9 +8466,9 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 16,
-  "old": 15,
-  "irrelevant": 0,
+  "found": 25,
+  "old": 19,
+  "irrelevant": 5,
   "blocked": 0,
   "errors": []
  },
@@ -8547,8 +8542,8 @@
  "sindh_stream": {
   "date": "2026-12-11",
   "count": 6,
-  "last": 1796973663.2933185,
-  "city_i": 16,
+  "last": 1796975485.5762634,
+  "city_i": 20,
   "dry": 1796970823.7792253
  },
  "gemini_day_dead": {
@@ -9224,13 +9219,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 09:08",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 09:10",
    "ok": true,
    "n": 0,
@@ -9498,6 +9486,13 @@
   },
   {
    "t": "12-11 12:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-11 12:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14078,11 +14073,6 @@
  "repeat_log": [
   {
    "t": "12-07 16:51",
-   "new": "ملڪ ۾ سون جي اگهه ۾ وڏي گهٽتائي",
-   "old": "پاڪستان ۾ سون جي اگهن ۾ واڌ ۽ گهٽتائي جو سلسلو جاري"
-  },
-  {
-   "t": "12-07 16:51",
    "new": "سنڌ | بجلي جي قيمت ۾ گهٽ»،",
    "old": "بجلي اڃا سستي ڪنداسين: اويس لغاري"
   },
@@ -14225,6 +14215,11 @@
    "t": "12-11 10:03",
    "new": "پاڪستان ويسٽ انڊيز خلاف ٽي ٽوئنٽي سيريز برابر ڪري ورتي",
    "old": "پاڪستان ويس انڊيز کي شڪست ڏئي سيريز برابر ڪري ڇڏي"
+  },
+  {
+   "t": "12-11 12:51",
+   "new": "ھالاڻي ويجھو مزدا ۽ ڪوچ ۾ ٽڪر، 3 ڄڻا فوت",
+   "old": "نوشهروفيروز ۾ قومي شاهراهه تي ڪوچ ۽ مزدا ۾ ٽڪر جي نتيجي ۾ 3 ڄڻا فوت ۽ "
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14245,6 +14240,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
- }
+  "repeat": 8
+ },
+ "_dup": true
 }
