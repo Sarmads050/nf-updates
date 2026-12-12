@@ -1437,7 +1437,8 @@
   "13310182e5779fdf": 1797102836.483253,
   "e8f6bc3ed32be2c1": 1797103249.7267747,
   "d956635f3de096ab": 1797103754.3310516,
-  "02775b4664327126": 1797103754.332413
+  "02775b4664327126": 1797103754.332413,
+  "1b3cfbae64e57ed1": 1797106863.1376035
  },
  "pending": {},
  "queue": [],
@@ -2346,11 +2347,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-13 01:10",
+  "time": "2026-12-13 01:21",
   "items": 20,
   "sample": [
-   "Australia 185/4 & 379/10 * v New Zealand 480/10",
-   "South Africa Women 358/6 & 276/10 v India Women 457/10 & 103/6 *",
+   "Australia 379/10 & 185/4 * v New Zealand 480/10",
+   "South Africa Women 276/10 & 358/6 v India Women 103/6 & 457/10 *",
    "Bengaluru Strikers 85/6 v Falcon Risers Hyderabad 90/3 *"
   ]
  },
@@ -7805,9 +7806,9 @@
  },
  "ai_usage": {
   "date": "2026-12-13",
-  "ok": 4,
-  "fail": 4,
-  "limit": 8
+  "ok": 7,
+  "fail": 7,
+  "limit": 14
  },
  "posted_heads": [
   {
@@ -8132,7 +8133,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-13 01:10",
+  "time": "2026-12-13 01:21",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8234,13 +8235,13 @@
   }
  },
  "article_diag": {
-  "date": "2026-12-12",
-  "tried": 27,
-  "decoded": 27,
-  "text": 27,
-  "story": 21
+  "date": "2026-12-13",
+  "tried": 1,
+  "decoded": 1,
+  "text": 1,
+  "story": 1
  },
- "ai_last_error": "01:10 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "01:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-13",
   "models": [
@@ -8282,7 +8283,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-13",
-   "ok": 8,
+   "ok": 9,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8290,7 +8291,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-13",
-   "ok": 8,
+   "ok": 9,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8298,7 +8299,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-13",
-   "ok": 8,
+   "ok": 9,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8306,7 +8307,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-13",
-   "ok": 9,
+   "ok": 10,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8314,7 +8315,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 9,
+   "ok": 10,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8322,14 +8323,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-13",
-   "ok": 9,
+   "ok": 10,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 9,
+   "ok": 10,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8337,7 +8338,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-13",
-   "ok": 9,
+   "ok": 10,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8592,8 +8593,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 8,
-  "old": 8,
+  "found": 16,
+  "old": 16,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8670,8 +8671,8 @@
  "sindh_stream": {
   "date": "2026-12-13",
   "count": 1,
-  "last": 1797102834.6248174,
-  "city_i": 12,
+  "last": 1797106861.35099,
+  "city_i": 16,
   "dry": 1797102376.217268
  },
  "gemini_day_dead": {
@@ -9318,13 +9319,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-12 18:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-12 19:00",
    "ok": true,
    "n": 0,
@@ -9592,6 +9586,13 @@
   },
   {
    "t": "12-13 01:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-13 01:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14120,11 +14121,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-11 00:02",
-   "new": "پيٽروليم اگهن ۾ واڌ ويجھ، ڊيزل سستو",
-   "old": "پيٽروليم شين جا اگهه، ڊيزل ٻه رپيا سستو"
-  },
-  {
    "t": "12-11 00:05",
    "new": "محمد رضوان جو لنڊن ۾ موبائل فون کسجي وڃڻ جو الزام",
    "old": "مبينا طور رضوان جو فون ضبط ڪيو ويو"
@@ -14268,6 +14264,11 @@
    "t": "12-12 20:41",
    "new": "سنڌو ديش جو چوڻر پيپلز پارٽي جو نالو بدلاين: فاروق ستار",
    "old": "سنڌوديش نامنظور آهي، اسان پاڪستان کپي وارا آهيون: مراد علي شاهه"
+  },
+  {
+   "t": "12-13 01:21",
+   "new": "شعو ڪلپر مولانا پهلوان سانگهڙ انتقال ڪري ويو",
+   "old": "مولانا پهرون جو انتقال ٿي ويو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14288,6 +14289,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 0
- }
+  "repeat": 1
+ },
+ "_dup": true
 }
