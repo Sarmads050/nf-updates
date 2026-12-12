@@ -1,7 +1,5 @@
 {
  "seen": {
-  "07c27f7adc9c46a2": 1796430077.1006436,
-  "c064ad0e5d70a023": 1796430077.1021776,
   "257018eed1ba606d": 1796431868.2245529,
   "59d8361facc74e61": 1796431868.2245555,
   "ba5397954d4b8596": 1796431878.1846786,
@@ -1436,7 +1434,17 @@
   "4a46950763499bc3": 1797028923.0982974,
   "c6a961d3b061200d": 1797031918.5516875,
   "a1d62dc16bebacb1": 1797032517.1318629,
-  "d84fe14386776e62": 1797032517.1319983
+  "d84fe14386776e62": 1797032517.1319983,
+  "777f0d1be3b1320f": 1797035512.1465163,
+  "dff0a29b79c5d75f": 1797035512.1465187,
+  "c5322c8ecd97b8b3": 1797035512.1465201,
+  "7908ceee5c0a189f": 1797035512.1465213,
+  "49a3937438fd73b4": 1797035512.1465223,
+  "ebd4d28d68881232": 1797035512.146523,
+  "74ce2d030173e79e": 1797035512.1465235,
+  "8c0d3c94f95dc1a8": 1797035512.1465242,
+  "d8a6bd508e94ac69": 1797035512.1465251,
+  "bb61999f31c2ce4c": 1797035512.1467285
  },
  "pending": {
   "culture2026-12-11": {
@@ -2385,12 +2393,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 05:21",
+  "time": "2026-12-12 05:32",
   "items": 16,
   "sample": [
    "Australia 379/10 v New Zealand 383/7 *",
-   "South Africa Women 276/10 & 159/2 * v India Women 457/10",
-   "New Zealand Women 3 * v Bangladesh Women"
+   "South Africa Women 159/2 & 276/10 * v India Women 457/10",
+   "New Zealand Women 30 * v Bangladesh Women"
   ]
  },
  "agri_news": {
@@ -7852,9 +7860,9 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 42,
-  "fail": 35,
-  "limit": 71
+  "ok": 47,
+  "fail": 40,
+  "limit": 81
  },
  "posted_heads": [
   {
@@ -8179,7 +8187,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 05:21",
+  "time": "2026-12-12 05:32",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8282,12 +8290,12 @@
  },
  "article_diag": {
   "date": "2026-12-12",
-  "tried": 6,
-  "decoded": 6,
-  "text": 6,
+  "tried": 7,
+  "decoded": 7,
+  "text": 7,
   "story": 6
  },
- "ai_last_error": "04:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8330,14 +8338,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 33,
+   "fail": 34,
    "items": 10,
-   "fail_streak": 87,
+   "fail_streak": 88,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 26,
+   "ok": 27,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8345,7 +8353,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 26,
+   "ok": 27,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8353,7 +8361,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8361,7 +8369,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8369,14 +8377,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 32,
+   "ok": 33,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8384,7 +8392,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8639,8 +8647,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 14,
-  "old": 14,
+  "found": 22,
+  "old": 22,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8717,8 +8725,8 @@
   "date": "2026-12-12",
   "count": 1,
   "last": 1797022307.1266363,
-  "city_i": 4,
-  "dry": 1797032513.0335944
+  "city_i": 8,
+  "dry": 1797035508.0699039
  },
  "gemini_day_dead": {
   "day": "2026-12-11",
@@ -9364,13 +9372,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 22:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 23:00",
    "ok": true,
    "n": 0,
@@ -9638,6 +9639,13 @@
   },
   {
    "t": "12-12 05:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 05:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14110,11 +14118,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-08 17:42",
-   "new": "بلوچستان پوليس ۾ سنڌ جي آفيسرن جي مقرري تي آءِ جي جا اعتراض",
-   "old": "سنڌ پوليس جا آفيسر بلوچستان موڪلڻ کان انڪار"
-  },
-  {
    "t": "12-09 04:31",
    "new": "آمريڪي مرڪزي بئنڪ جي فيصلي کان پوءِ سون جي قيمت ۾ واڌ",
    "old": "پاڪستان ۾ سون هڪ ڏينهن لسي کانپوءِ ٻئي ڏينهن وري مهانگو"
@@ -14258,6 +14261,11 @@
    "t": "12-12 01:51",
    "new": "نون صوبن بابت ڪا مشاورت ناهي ٿي: بلاول ڀٽو",
    "old": "صوبن بابت مشاورت نه ٿي آهي: بلاول ڀٽو"
+  },
+  {
+   "t": "12-12 05:32",
+   "new": "جنوري ۾ پاڪستان ۽ روس وچ ۾ ڪارگو ٽرين سروس شروع ٿيندي",
+   "old": "پاڪستان ۽ روس وچ ۾ مال بردار ريلوي سروس جو اعلان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14278,6 +14286,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
