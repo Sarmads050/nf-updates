@@ -1460,7 +1460,15 @@
   "91e49a638ad4d8f1": 1797049324.6720638,
   "b626918d7a90848c": 1797049324.6720645,
   "29299e7581ce9d8b": 1797049324.6722307,
-  "4eea5831acc07e6a": 1797049922.195721
+  "4eea5831acc07e6a": 1797049922.195721,
+  "b4ff2fa936c94224": 1797051110.5547895,
+  "aede398983d68e1a": 1797051110.5547924,
+  "f84bd6a28a374ece": 1797051114.7274647,
+  "81c833c90e502f85": 1797051114.7274704,
+  "2766648c681b6f8a": 1797051114.7274716,
+  "91eea0745c3adf45": 1797051114.7274725,
+  "6be974abf6a61f1e": 1797051114.7274737,
+  "9db3bea8a3b1ecd4": 1797051114.7276683
  },
  "pending": {},
  "queue": [],
@@ -2352,11 +2360,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 09:41",
+  "time": "2026-12-12 09:52",
   "items": 17,
   "sample": [
    "Australia & 379/10 * v New Zealand 480/10",
-   "South Africa Women 276/10 & 159/2 * v India Women 457/10",
+   "South Africa Women 159/2 & 276/10 * v India Women 457/10",
    "New Zealand Women 169/3 v Bangladesh Women 104/7 *"
   ]
  },
@@ -7803,9 +7811,9 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 122,
-  "fail": 108,
-  "limit": 219
+  "ok": 126,
+  "fail": 112,
+  "limit": 227
  },
  "posted_heads": [
   {
@@ -8130,7 +8138,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 09:41",
+  "time": "2026-12-12 09:52",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8233,12 +8241,12 @@
  },
  "article_diag": {
   "date": "2026-12-12",
-  "tried": 18,
-  "decoded": 18,
-  "text": 18,
-  "story": 15
+  "tried": 19,
+  "decoded": 19,
+  "text": 19,
+  "story": 16
  },
- "ai_last_error": "09:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8281,14 +8289,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 60,
+   "fail": 61,
    "items": 10,
-   "fail_streak": 114,
+   "fail_streak": 115,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 51,
+   "ok": 52,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8296,7 +8304,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 52,
+   "ok": 53,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8304,7 +8312,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8312,7 +8320,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8320,14 +8328,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 59,
+   "ok": 60,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8335,7 +8343,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8590,8 +8598,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 28,
-  "old": 28,
+  "found": 35,
+  "old": 35,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8667,9 +8675,9 @@
  "sindh_stream": {
   "date": "2026-12-12",
   "count": 2,
-  "last": 1797049920.3355355,
-  "city_i": 20,
-  "dry": 1797049321.8990183
+  "last": 1797051109.502918,
+  "city_i": 24,
+  "dry": 1797051110.5547945
  },
  "gemini_day_dead": {
   "day": "2026-12-11",
@@ -9302,13 +9310,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-12 03:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-12 03:30",
    "ok": true,
    "n": 0,
@@ -9576,6 +9577,13 @@
   },
   {
    "t": "12-12 09:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 09:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13972,11 +13980,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-09 09:41",
-   "new": "حڪومت پاران ڊيزل جي قيمت ۾ گهٽات",
-   "old": "حڪومت طرفان ڊيزل جي قيمت ۾ گهٽتائي"
-  },
-  {
    "t": "12-10 02:02",
    "new": "حڪومت پاران ڊيزل جي قيمت ۾ گهٽتائي",
    "old": "حڪومت طرفان ڊيزل جي قيمت ۾ گهٽتائي"
@@ -14120,6 +14123,11 @@
    "t": "12-12 09:22",
    "new": "آءِ ايم ايف پاڪستان لاءِ 1.2 ارب ڊالر منظور ڪري ورتا",
    "old": "آءِ ايم ايف پاران پاڪستان لاءِ 1.2 ارب ڊالر منظور"
+  },
+  {
+   "t": "12-12 09:51",
+   "new": "اڄ پاڪستان ۾ سون جي قيمت سامهون اچي وئي",
+   "old": "سون جي اگهه ۾ وڏي گهٽتائي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14140,6 +14148,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
- }
+  "repeat": 8
+ },
+ "_dup": true
 }
