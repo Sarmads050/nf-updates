@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8a99db53740b76e7": 1796455271.7777767,
   "0e850eea15b4f0f1": 1796455854.073505,
   "ff1872920e0c744d": 1796456469.8452446,
   "8d393b1e0fef2c1f": 1796456469.8452477,
@@ -1473,7 +1472,9 @@
   "5c40ee0736d9bd7e": 1797059501.0658672,
   "218e6a8300277ef7": 1797059501.065869,
   "db47723b918b49ae": 1797059505.3173668,
-  "6db8e7aea4503102": 1797059512.5019507
+  "6db8e7aea4503102": 1797059512.5019507,
+  "2001df0f44af374f": 1797060860.6562283,
+  "1113d9dae007c4b3": 1797060860.6562312
  },
  "pending": {},
  "queue": [],
@@ -2364,10 +2365,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 12:21",
+  "time": "2026-12-12 12:34",
   "items": 17,
   "sample": [
-   "Australia 75/2 & 379/10 * v New Zealand 480/10",
+   "Australia 86/2 & 379/10 * v New Zealand 480/10",
    "South Africa Women 276/10 & 159/2 * v India Women 457/10",
    "New Zealand Women 169/3 v Bangladesh Women 104/7 *"
   ]
@@ -4792,72 +4793,8 @@
   "last": 1797057186.1512463
  },
  "trends": {
-  "last": 1797049292.4910047,
+  "last": 1797060753.6373432,
   "terms": [
-   {
-    "term": "missile",
-    "traffic": 500,
-    "news": "New space weapons developments mark an 'acceleration', says expert",
-    "t": 1796447449,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "jersey cricket team vs united arab emirates national cricket team match scorecard",
-    "traffic": 1000,
-    "news": "United Arab Emirates vs Jersey Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
-    "t": 1796447449,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "today's weather",
-    "traffic": 200,
-    "news": "Pleasant with sunshine and clouds – Thursday weather forecast",
-    "t": 1796447449,
-    "cat": "weather_disaster",
-    "sindh": false
-   },
-   {
-    "term": "deportivo alavés vs espanyol standings",
-    "traffic": 500,
-    "news": "Sánchez Flores calls Espanyol's Eder Sarabia a \"very scientific\" coach before Alavés clash",
-    "t": 1796447449,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "marvel iron man",
-    "traffic": 100,
-    "news": "Marvel's Iron Man Gameplay Trailer Reveals 2027 Release",
-    "t": 1796447449,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "dar-e-nijaat",
-    "traffic": 2000,
-    "news": "Gu​​jjar Community Seeks Ban on Pakistani Drama Over Portrayal of Character",
-    "t": 1796447449,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "general dynamics f-16 fighting falcon",
-    "traffic": 500,
-    "news": "Pilot rescued after US fighter jet went down near Strait of Hormuz, US military says",
-    "t": 1796447449,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "copper mine",
-    "traffic": 500,
-    "news": "Reko Diq Mining Site Attacked in Chagai, BLF Claims Responsibility, Government Says Hostage Rescue Operation Underway",
-    "t": 1796447449,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "android 18",
     "traffic": 100,
@@ -7809,15 +7746,71 @@
     "t": 1797049292,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "ramiz raja",
+    "traffic": 100,
+    "news": "Ramiz Recalls How Loss to India Led to Retirement",
+    "t": 1797060754,
+    "cat": "cricket",
+    "sindh": false
+   },
+   {
+    "term": "gold price in pakistan 11 december 2026",
+    "traffic": 500,
+    "news": "Gold outperforms bank deposits despite falling over 33% from record high: report",
+    "t": 1797060754,
+    "cat": "dollar_gold_business",
+    "sindh": false
+   },
+   {
+    "term": "matt renshaw",
+    "traffic": 1000,
+    "news": "Australia v New Zealand: Pat Cummins takes superb catch but tourists lead",
+    "t": 1797060754,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "don mclean american pie",
+    "traffic": 200,
+    "news": "Jon Bon Jovi reveals the one song he wishes he had written in tribute",
+    "t": 1797060754,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "international monetary fund (imf)",
+    "traffic": 1000,
+    "news": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks",
+    "t": 1797060754,
+    "cat": "budget_tax_imf",
+    "sindh": false
+   },
+   {
+    "term": "t",
+    "traffic": 100,
+    "news": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act",
+    "t": 1797060754,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "jersey cricket team vs nepal national cricket team match scorecard",
+    "traffic": 500,
+    "news": "Match Predictions: ICC Cricket World Cup Qualifier Playoff 2026 - 13th Match - Nepal vs Jersey and 14th Match - Namibia vs Canada - 12th December 2026",
+    "t": 1797060754,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 156,
-  "fail": 139,
-  "limit": 281
+  "ok": 160,
+  "fail": 143,
+  "limit": 289
  },
  "posted_heads": [
   {
@@ -8142,7 +8135,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 12:21",
+  "time": "2026-12-12 12:34",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8250,7 +8243,7 @@
   "text": 21,
   "story": 18
  },
- "ai_last_error": "12:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:34 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8293,30 +8286,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 76,
+   "fail": 77,
    "items": 10,
-   "fail_streak": 130,
+   "fail_streak": 131,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
    "ok": 66,
-   "fail": 10,
+   "fail": 11,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
    "ok": 67,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8324,7 +8317,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8332,14 +8325,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 75,
+   "ok": 76,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8347,7 +8340,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 76,
+   "ok": 77,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8602,8 +8595,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 12,
-  "old": 12,
+  "found": 18,
+  "old": 18,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8679,8 +8672,8 @@
  "sindh_stream": {
   "date": "2026-12-12",
   "count": 4,
-  "last": 1797059499.269328,
-  "city_i": 12,
+  "last": 1797060859.0076885,
+  "city_i": 16,
   "dry": 1797057105.7042804
  },
  "gemini_day_dead": {
@@ -9288,7 +9281,8 @@
   "done": [
    "08:00",
    "09:30",
-   "11:00"
+   "11:00",
+   "12:30"
   ]
  },
  "kawish_queue": [],
@@ -9298,13 +9292,6 @@
   "last": 1797000713.39329
  },
  "tg_debug": [
-  {
-   "t": "12-12 06:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-12 06:10",
    "ok": true,
@@ -9573,6 +9560,13 @@
   },
   {
    "t": "12-12 12:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 12:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13946,7 +13940,7 @@
  "quality": {
   "date": "2026-12-12",
   "editor_fixed": 14,
-  "editor_rejected": 3,
+  "editor_rejected": 4,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
