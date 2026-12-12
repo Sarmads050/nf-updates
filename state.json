@@ -2385,12 +2385,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 05:11",
+  "time": "2026-12-12 05:21",
   "items": 16,
   "sample": [
    "Australia 379/10 v New Zealand 383/7 *",
    "South Africa Women 276/10 & 159/2 * v India Women 457/10",
-   "New Zealand Women v Bangladesh Women"
+   "New Zealand Women 3 * v Bangladesh Women"
   ]
  },
  "agri_news": {
@@ -8179,7 +8179,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 05:11",
+  "time": "2026-12-12 05:21",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8330,14 +8330,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 32,
+   "fail": 33,
    "items": 10,
-   "fail_streak": 86,
+   "fail_streak": 87,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 25,
+   "ok": 26,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8345,7 +8345,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 25,
+   "ok": 26,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8353,7 +8353,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8361,7 +8361,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8369,14 +8369,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 31,
+   "ok": 32,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8384,7 +8384,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 32,
+   "ok": 33,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8639,8 +8639,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 7,
-  "old": 7,
+  "found": 14,
+  "old": 14,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9364,13 +9364,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 22:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 22:50",
    "ok": true,
    "n": 0,
@@ -9638,6 +9631,13 @@
   },
   {
    "t": "12-12 05:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 05:20",
    "ok": true,
    "n": 0,
    "ids": [],
