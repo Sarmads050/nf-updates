@@ -1464,7 +1464,13 @@
   "9abc42a0b94ce4b8": 1797073950.4549396,
   "68cf6d5c5b14bf0c": 1797073950.454941,
   "9d698d2b02e5d429": 1797073950.454942,
-  "2386f712fd89c080": 1797074063.3130035
+  "2386f712fd89c080": 1797074063.3130035,
+  "b29390193bffbffd": 1797074655.5812407,
+  "158129cde35c2ad8": 1797074655.581243,
+  "62a8f28e35c40646": 1797074655.581245,
+  "01c33888315cb928": 1797074655.581246,
+  "f4ab5e1279e3861f": 1797074655.5812466,
+  "7b8648ec56524728": 1797074655.581249
  },
  "pending": {},
  "queue": [],
@@ -2350,11 +2356,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 16:14",
+  "time": "2026-12-12 16:24",
   "items": 16,
   "sample": [
    "Australia 379/10 & 185/4 * v New Zealand 480/10",
-   "South Africa Women 276/10 & 276/4 * v India Women 457/10",
+   "South Africa Women 276/10 & 284/4 * v India Women 457/10",
    "Nepal 172/7 * v Jersey 168/9"
   ]
  },
@@ -7793,9 +7799,9 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 221,
-  "fail": 177,
-  "limit": 362
+  "ok": 222,
+  "fail": 178,
+  "limit": 364
  },
  "posted_heads": [
   {
@@ -8120,7 +8126,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 16:14",
+  "time": "2026-12-12 16:24",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8228,7 +8234,7 @@
   "text": 24,
   "story": 20
  },
- "ai_last_error": "16:14 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:24 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8271,30 +8277,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 99,
+   "fail": 100,
    "items": 10,
-   "fail_streak": 153,
+   "fail_streak": 154,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
    "ok": 85,
-   "fail": 14,
+   "fail": 15,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
    "ok": 86,
-   "fail": 13,
+   "fail": 14,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8302,7 +8308,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8310,14 +8316,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 98,
+   "ok": 99,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8325,7 +8331,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8580,8 +8586,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 6,
-  "old": 6,
+  "found": 12,
+  "old": 12,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8657,8 +8663,8 @@
  "sindh_stream": {
   "date": "2026-12-12",
   "count": 12,
-  "last": 1797073337.4603443,
-  "city_i": 12,
+  "last": 1797074653.4343882,
+  "city_i": 16,
   "dry": 1797072130.3601573
  },
  "gemini_day_dead": {
@@ -9296,13 +9302,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-12 09:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-12 09:50",
    "ok": true,
    "n": 0,
@@ -9570,6 +9569,13 @@
   },
   {
    "t": "12-12 16:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 16:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13848,11 +13854,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-10 17:47",
-   "new": "عورتن تي تشدد جي خاتمي لاءِ قومي پاليسي جاري",
-   "old": "عورتن تي تشدد قبول ناهي: وزيراعظم قومي پاليسي جاري ڪري ڇڏي"
-  },
-  {
    "t": "12-10 19:32",
    "new": "پاڪستان ۾ رجب جو چنڊ نظر اچي ويو",
    "old": "سنڌ | رجب المرجب جي چاند جو اعلان"
@@ -13996,6 +13997,11 @@
    "t": "12-12 16:14",
    "new": "سنڌ | سنڌ حڪومت جو ٻين ضلعن ۾ پيپلز بس سروس هلائڻ جو فيصلو",
    "old": "شهيد بينظيرآباد سميت 4 شهرن جي عورتن لاءِ پنڪ اسڪوٽيز جو اعلان"
+  },
+  {
+   "t": "12-12 16:24",
+   "new": "سنڌو ديش ڪالهه به نامنظور هو ۽ اڄ به نامنظور آهي: مراد علي شاهه",
+   "old": "سنڌوديش نامنظور آهي، اسان پاڪستان کپي وارا آهيون: مراد علي شاهه"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14016,7 +14022,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 13
+  "repeat": 14
  },
  "_dup": true
 }
