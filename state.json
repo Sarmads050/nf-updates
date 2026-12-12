@@ -1,34 +1,5 @@
 {
  "seen": {
-  "a131839391fde55b": 1796484668.0766373,
-  "09020f59c50b72a6": 1796484672.6910925,
-  "5087bee18c49908d": 1796484672.6910937,
-  "5ea3bbd9711c0be2": 1796484672.6910946,
-  "35529c6f8bb14197": 1796484672.6910949,
-  "c19220aa0cef553c": 1796484672.691095,
-  "c19b47b83cc683e2": 1796484672.6910954,
-  "329fa3505af0801f": 1796484672.6910956,
-  "557fea991c6af566": 1796484672.6910956,
-  "840b6bf0e30c7ecf": 1796484672.6910958,
-  "f70535c8282b0bfe": 1796484672.6911824,
-  "e864dd75b34d6df8": 1796484704.2689064,
-  "475e3b8001a0752d": 1796484704.2689083,
-  "d759ab76b4490fa6": 1796484704.2689087,
-  "4afbdfffda14e191": 1796484704.2689102,
-  "1951b8f57f88d878": 1796484704.268911,
-  "824bf066503d9d58": 1796484704.2689116,
-  "e79e003461a613f6": 1796484704.268912,
-  "5cf16609005ae15c": 1796484704.2689126,
-  "68582953fba7b9f1": 1796484704.2689137,
-  "627ebc3dbf8fc4f7": 1796484704.2689147,
-  "5a15ab989ca348de": 1796484714.8287377,
-  "51b087f7c3f91c35": 1796484714.828739,
-  "f50c35ccde20250d": 1796484714.82874,
-  "b26618f9b0fdae4d": 1796484714.8287401,
-  "e3db16c1bceb1247": 1796484714.8287406,
-  "d8ac608f718d6b58": 1796484714.8287408,
-  "3b84919e7cdc27a2": 1796484714.8287413,
-  "1b5ce196f9911ff5": 1796484714.82887,
   "3d2b3ed3a4d635f4": 1796485252.697503,
   "dd46462a715a89cc": 1796485252.6975062,
   "a59f6aab7363046e": 1796485252.6975079,
@@ -1485,7 +1456,8 @@
   "4a4e0aded3925a82": 1797088273.0085964,
   "adf1de25dd36ce5f": 1797088305.8413775,
   "c9069f3aa7fdb2e4": 1797088877.9327102,
-  "d942df6447fd27ae": 1797088877.9328825
+  "d942df6447fd27ae": 1797088877.9328825,
+  "48c813e7cdca1e71": 1797090102.0861695
  },
  "pending": {},
  "queue": [],
@@ -1558,7 +1530,7 @@
  "sindh_single": {
   "date": "2026-12-12",
   "count": 0,
-  "last": 1797082321.890335,
+  "last": 1797090136.5449045,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2376,11 +2348,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 20:31",
+  "time": "2026-12-12 20:42",
   "items": 16,
   "sample": [
-   "Australia 379/10 & 185/4 * v New Zealand 480/10",
-   "South Africa Women 358/6 & 276/10 v India Women 457/10 & 85/5 *",
+   "Australia 185/4 & 379/10 * v New Zealand 480/10",
+   "South Africa Women 358/6 & 276/10 v India Women 457/10 & 87/5 *",
    "Nepal 172/7 * v Jersey 168/9"
   ]
  },
@@ -7827,9 +7799,9 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 294,
-  "fail": 236,
-  "limit": 482
+  "ok": 297,
+  "fail": 239,
+  "limit": 488
  },
  "posted_heads": [
   {
@@ -8154,7 +8126,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 20:31",
+  "time": "2026-12-12 20:42",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8262,7 +8234,7 @@
   "text": 26,
   "story": 21
  },
- "ai_last_error": "20:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "20:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8305,14 +8277,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 125,
+   "fail": 126,
    "items": 10,
-   "fail_streak": 179,
+   "fail_streak": 180,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 107,
+   "ok": 108,
    "fail": 18,
    "items": 10,
    "fail_streak": 0,
@@ -8320,7 +8292,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 108,
+   "ok": 109,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8328,7 +8300,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 125,
+   "ok": 126,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8336,7 +8308,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 125,
+   "ok": 126,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8344,14 +8316,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 125,
+   "ok": 126,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 124,
+   "ok": 125,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8359,7 +8331,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 125,
+   "ok": 126,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8614,8 +8586,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 24,
-  "old": 24,
+  "found": 32,
+  "old": 32,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8691,8 +8663,8 @@
  "sindh_stream": {
   "date": "2026-12-12",
   "count": 20,
-  "last": 1797088303.8850017,
-  "city_i": 24,
+  "last": 1797090100.2107785,
+  "city_i": 6,
   "dry": 1797086499.8758194
  },
  "gemini_day_dead": {
@@ -9349,13 +9321,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-12 14:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-12 14:10",
    "ok": true,
    "n": 0,
@@ -9623,6 +9588,13 @@
   },
   {
    "t": "12-12 20:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 20:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13830,11 +13802,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-10 19:32",
-   "new": "پاڪستان ۾ رجب جو چنڊ نظر اچي ويو",
-   "old": "سنڌ | رجب المرجب جي چاند جو اعلان"
-  },
-  {
    "t": "12-11 00:02",
    "new": "پيٽروليم اگهن ۾ واڌ ويجھ، ڊيزل سستو",
    "old": "پيٽروليم شين جا اگهه، ڊيزل ٻه رپيا سستو"
@@ -13978,6 +13945,11 @@
    "t": "12-12 16:24",
    "new": "سنڌو ديش ڪالهه به نامنظور هو ۽ اڄ به نامنظور آهي: مراد علي شاهه",
    "old": "سنڌوديش نامنظور آهي، اسان پاڪستان کپي وارا آهيون: مراد علي شاهه"
+  },
+  {
+   "t": "12-12 20:41",
+   "new": "سنڌو ديش جو چوڻر پيپلز پارٽي جو نالو بدلاين: فاروق ستار",
+   "old": "سنڌوديش نامنظور آهي، اسان پاڪستان کپي وارا آهيون: مراد علي شاهه"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13998,6 +13970,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 14
- }
+  "repeat": 15
+ },
+ "_dup": true
 }
