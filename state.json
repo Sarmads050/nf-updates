@@ -1,7 +1,5 @@
 {
  "seen": {
-  "9702992f7d5d9fd4": 1796443878.932411,
-  "8ed13df14fce1a59": 1796443878.9325995,
   "4283fa1df4259c59": 1796444477.960286,
   "91ff86952488e604": 1796444477.960288,
   "c661f3b880c2e7a7": 1796446279.6873572,
@@ -1457,7 +1455,13 @@
   "3c99102d39968989": 1797043331.120526,
   "714fd8a90773584c": 1797045860.0960898,
   "bc07b8c8f6ed7db2": 1797046307.4959443,
-  "18c4c4af5d103bd2": 1797048122.4677315
+  "18c4c4af5d103bd2": 1797048122.4677315,
+  "ee95de6210ece117": 1797049324.6720586,
+  "b5d7f743f8cf1391": 1797049324.6720617,
+  "63d98d7072b21827": 1797049324.6720624,
+  "91e49a638ad4d8f1": 1797049324.6720638,
+  "b626918d7a90848c": 1797049324.6720645,
+  "29299e7581ce9d8b": 1797049324.6722307
  },
  "pending": {},
  "queue": [],
@@ -2351,11 +2355,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 09:11",
+  "time": "2026-12-12 09:22",
   "items": 17,
   "sample": [
-   "Australia 379/10 v New Zealand 480/10 *",
-   "South Africa Women 159/2 & 276/10 * v India Women 457/10",
+   "Australia & 379/10 * v New Zealand 480/10",
+   "South Africa Women 276/10 & 159/2 * v India Women 457/10",
    "New Zealand Women 169/3 v Bangladesh Women 104/7 *"
   ]
  },
@@ -4779,48 +4783,8 @@
   "last": 1797048150.1070068
  },
  "trends": {
-  "last": 1797038476.0582905,
+  "last": 1797049292.4910047,
   "terms": [
-   {
-    "term": "weather karachi",
-    "traffic": 100,
-    "news": "Pakistan braces for warmer-than-usual winter this season: Met Office",
-    "t": 1796436136,
-    "cat": "weather_disaster",
-    "sindh": true
-   },
-   {
-    "term": "test",
-    "traffic": 200,
-    "news": "Pentagon confirms China tested a space weapon as U.S., China and Russia race to militarize space",
-    "t": 1796436136,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "mom and son",
-    "traffic": 100,
-    "news": "Mira Nair jokes about being a ‘nepo mom’ as son Zohran Mamdani plans NYC film industry makeover",
-    "t": 1796436136,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "toulouse fc vs psg standings",
-    "traffic": 2000,
-    "news": "Licensable picture: French football Ligue 1 match - FOOTBALL - FRENCH CHAMP - TOULOUSE v PARIS SG",
-    "t": 1796436136,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "btc price usd",
-    "traffic": 200,
-    "news": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto",
-    "t": 1796436136,
-    "cat": "dollar_gold_business",
-    "sindh": false
-   },
    {
     "term": "missile",
     "traffic": 500,
@@ -7804,15 +7768,47 @@
     "t": 1797038476,
     "cat": "technology",
     "sindh": false
+   },
+   {
+    "term": "jersey vs nepal",
+    "traffic": 1000,
+    "news": "Sixteen years after Division 5, Nepal and Jersey face off in Kirtipur",
+    "t": 1797049292,
+    "cat": "cricket",
+    "sindh": false
+   },
+   {
+    "term": "gold price today in pakistan",
+    "traffic": 200,
+    "news": "Latest Gold Prices in Pakistan- 11 December 2026",
+    "t": 1797049292,
+    "cat": "dollar_gold_business",
+    "sindh": false
+   },
+   {
+    "term": "nathan smith",
+    "traffic": 200,
+    "news": "A short Test summer could feel long if Australia don’t adapt",
+    "t": 1797049292,
+    "cat": "cricket",
+    "sindh": false
+   },
+   {
+    "term": "milwaukee",
+    "traffic": 200,
+    "news": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead",
+    "t": 1797049292,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 115,
-  "fail": 101,
-  "limit": 205
+  "ok": 119,
+  "fail": 105,
+  "limit": 213
  },
  "posted_heads": [
   {
@@ -8137,7 +8133,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 09:11",
+  "time": "2026-12-12 09:22",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8240,12 +8236,12 @@
  },
  "article_diag": {
   "date": "2026-12-12",
-  "tried": 17,
-  "decoded": 17,
-  "text": 17,
-  "story": 14
+  "tried": 18,
+  "decoded": 18,
+  "text": 18,
+  "story": 15
  },
- "ai_last_error": "09:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:22 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8288,14 +8284,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 57,
+   "fail": 58,
    "items": 10,
-   "fail_streak": 111,
+   "fail_streak": 112,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 48,
+   "ok": 49,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8303,7 +8299,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 49,
+   "ok": 50,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8311,7 +8307,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8319,7 +8315,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8327,14 +8323,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 56,
+   "ok": 57,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8342,7 +8338,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8597,8 +8593,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 7,
-  "old": 7,
+  "found": 14,
+  "old": 14,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8675,8 +8671,8 @@
   "date": "2026-12-12",
   "count": 1,
   "last": 1797022307.1266363,
-  "city_i": 12,
-  "dry": 1797048118.9282064
+  "city_i": 16,
+  "dry": 1797049321.8990183
  },
  "gemini_day_dead": {
   "day": "2026-12-11",
@@ -9308,13 +9304,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-12 02:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-12 03:00",
    "ok": true,
    "n": 0,
@@ -9582,6 +9571,13 @@
   },
   {
    "t": "12-12 09:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 09:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13955,11 +13951,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-09 09:02",
-   "new": "پاڪستان ۾ سون جي اگهن ۾ واڌ",
-   "old": "پاڪستان ۾ سون هڪ ڏينهن لسي کانپوءِ ٻئي ڏينهن وري مهانگو"
-  },
-  {
    "t": "12-09 09:41",
    "new": "حڪومت پاران ڊيزل جي قيمت ۾ گهٽات",
    "old": "حڪومت طرفان ڊيزل جي قيمت ۾ گهٽتائي"
@@ -14103,6 +14094,11 @@
    "t": "12-12 08:24",
    "new": "پاڪستان ۾ اڄ پرڏيهي ناڻي جو اگهه",
    "old": "پاڪستان ۾ اڄوڪي ڏهاڙي جو پرڏيهي ناڻي جو اگهه"
+  },
+  {
+   "t": "12-12 09:22",
+   "new": "آءِ ايم ايف پاڪستان لاءِ 1.2 ارب ڊالر منظور ڪري ورتا",
+   "old": "آءِ ايم ايف پاران پاڪستان لاءِ 1.2 ارب ڊالر منظور"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14123,6 +14119,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
- }
+  "repeat": 7
+ },
+ "_dup": true
 }
