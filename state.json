@@ -1468,7 +1468,8 @@
   "62a8f28e35c40646": 1797074655.581245,
   "01c33888315cb928": 1797074655.581246,
   "f4ab5e1279e3861f": 1797074655.5812466,
-  "7b8648ec56524728": 1797074655.581249
+  "7b8648ec56524728": 1797074655.581249,
+  "c3f030632a0f391e": 1797075864.0818777
  },
  "pending": {},
  "queue": [],
@@ -2354,11 +2355,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 16:31",
+  "time": "2026-12-12 16:44",
   "items": 16,
   "sample": [
    "Australia 379/10 & 185/4 * v New Zealand 480/10",
-   "South Africa Women 276/10 & 291/5 * v India Women 457/10",
+   "South Africa Women 299/5 & 276/10 * v India Women 457/10",
    "Nepal 172/7 * v Jersey 168/9"
   ]
  },
@@ -7797,9 +7798,9 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 222,
-  "fail": 178,
-  "limit": 364
+  "ok": 223,
+  "fail": 179,
+  "limit": 366
  },
  "posted_heads": [
   {
@@ -8124,7 +8125,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 16:31",
+  "time": "2026-12-12 16:44",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8232,7 +8233,7 @@
   "text": 24,
   "story": 20
  },
- "ai_last_error": "16:24 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:44 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8275,30 +8276,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 101,
+   "fail": 102,
    "items": 10,
-   "fail_streak": 155,
+   "fail_streak": 156,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
    "ok": 86,
-   "fail": 15,
+   "fail": 16,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
    "ok": 87,
-   "fail": 14,
+   "fail": 15,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 101,
+   "ok": 102,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8306,7 +8307,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 101,
+   "ok": 102,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8314,14 +8315,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 101,
+   "ok": 102,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 100,
+   "ok": 101,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8329,7 +8330,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 101,
+   "ok": 102,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8553,8 +8554,8 @@
    "10-12-2026",
    "11-12-2026"
   ],
-  "last_try": 1797073945.505801,
-  "last_try_note": "16:12 abhi nahi mila",
+  "last_try": 1797075749.990669,
+  "last_try_note": "16:42 abhi nahi mila",
   "paper": {
    "date": "11-12-2026",
    "read": [
@@ -8584,8 +8585,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 19,
-  "old": 19,
+  "found": 25,
+  "old": 25,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8662,8 +8663,8 @@
   "date": "2026-12-12",
   "count": 12,
   "last": 1797074653.4343882,
-  "city_i": 16,
-  "dry": 1797072130.3601573
+  "city_i": 20,
+  "dry": 1797075853.4092064
  },
  "gemini_day_dead": {
   "day": "2026-12-12",
@@ -9300,13 +9301,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-12 10:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-12 10:10",
    "ok": true,
    "n": 0,
@@ -9574,6 +9568,13 @@
   },
   {
    "t": "12-12 16:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 16:40",
    "ok": true,
    "n": 0,
    "ids": [],
