@@ -1,11 +1,5 @@
 {
  "seen": {
-  "afe7ff3fd7b826c6": 1796449247.9325256,
-  "65af11b3bca48bb9": 1796449258.2182438,
-  "194607255e5aff45": 1796449258.2182457,
-  "fbd5e4f458c7a06b": 1796449258.2182465,
-  "85041aa1fb650e01": 1796449258.218247,
-  "73cd29a01cb01b51": 1796449258.218427,
   "d629f001a17ac707": 1796450492.1737542,
   "8a78d50d6f0bd6b3": 1796450492.173756,
   "af0fd5b86a98435c": 1796450492.1737583,
@@ -1465,7 +1459,9 @@
   "34c6e91b243ffe27": 1797053515.2858894,
   "23c1cd1308cf48f7": 1797053515.2858915,
   "a9c1b733f2bb97f3": 1797053515.2858927,
-  "6dcd3cfb1e00ac5f": 1797053515.285895
+  "6dcd3cfb1e00ac5f": 1797053515.285895,
+  "7f9e6a85b0c273a2": 1797054754.8582013,
+  "52c9d7baa085b0e0": 1797054865.8076286
  },
  "pending": {},
  "queue": [],
@@ -2357,11 +2353,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 10:41",
+  "time": "2026-12-12 10:54",
   "items": 17,
   "sample": [
-   "Australia 379/10 & 32 * v New Zealand 480/10",
-   "South Africa Women 159/2 & 276/10 * v India Women 457/10",
+   "Australia 34/1 & 379/10 * v New Zealand 480/10",
+   "South Africa Women 276/10 & 159/2 * v India Women 457/10",
    "New Zealand Women 169/3 v Bangladesh Women 104/7 *"
   ]
  },
@@ -7808,9 +7804,9 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 132,
-  "fail": 118,
-  "limit": 239
+  "ok": 136,
+  "fail": 122,
+  "limit": 247
  },
  "posted_heads": [
   {
@@ -8135,7 +8131,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 10:41",
+  "time": "2026-12-12 10:54",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8238,12 +8234,12 @@
  },
  "article_diag": {
   "date": "2026-12-12",
-  "tried": 19,
-  "decoded": 19,
-  "text": 19,
-  "story": 16
+  "tried": 20,
+  "decoded": 20,
+  "text": 20,
+  "story": 17
  },
- "ai_last_error": "10:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:54 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8286,30 +8282,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 66,
+   "fail": 67,
    "items": 10,
-   "fail_streak": 120,
+   "fail_streak": 121,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
    "ok": 57,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
-   "last_status": 403
+   "fail_streak": 1,
+   "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
    "ok": 58,
-   "fail": 8,
+   "fail": 9,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8317,7 +8313,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8325,14 +8321,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 65,
+   "ok": 66,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8340,7 +8336,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8595,8 +8591,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 27,
-  "old": 27,
+  "found": 34,
+  "old": 34,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8673,8 +8669,8 @@
   "date": "2026-12-12",
   "count": 3,
   "last": 1797053513.294921,
-  "city_i": 10,
-  "dry": 1797051110.5547945
+  "city_i": 14,
+  "dry": 1797054855.9094474
  },
  "gemini_day_dead": {
   "day": "2026-12-11",
@@ -9291,13 +9287,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-12 04:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-12 04:30",
    "ok": true,
    "n": 0,
@@ -9565,6 +9554,13 @@
   },
   {
    "t": "12-12 10:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 10:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14031,7 +14027,7 @@
  "quality": {
   "date": "2026-12-12",
   "editor_fixed": 12,
-  "editor_rejected": 2,
+  "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
