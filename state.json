@@ -1,9 +1,5 @@
 {
  "seen": {
-  "7496887f79366e15": 1796481070.246324,
-  "c4d9152db13bf00e": 1796481070.2463262,
-  "a94d1245fc63a8aa": 1796481070.2463279,
-  "6e017766e03634e1": 1796481070.2463295,
   "940184cf80a40e65": 1796482270.8064427,
   "b9159c22884c3a8a": 1796482270.8064454,
   "797dfe17dca0ef86": 1796482270.8064475,
@@ -1479,7 +1475,14 @@
   "cd8ad8a153513814": 1797082280.8057046,
   "c02f35caf3a716fc": 1797082906.3647957,
   "0ede6a1135499bfe": 1797084133.6380637,
-  "72adcd74e04185f7": 1797085305.077379
+  "72adcd74e04185f7": 1797085305.077379,
+  "f2032c23cbdf5710": 1797086507.55282,
+  "4d8d55f9c62a111a": 1797086507.5528233,
+  "d6365855bd25eb96": 1797086507.55317,
+  "d185bd5a5cafbecd": 1797086636.6995516,
+  "48cf869c0e0a5e5e": 1797086636.6995535,
+  "833d4f969b837991": 1797086636.699555,
+  "44df7e3b185a28ba": 1797086636.6995556
  },
  "pending": {},
  "queue": [],
@@ -2365,11 +2368,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 19:31",
+  "time": "2026-12-12 19:43",
   "items": 16,
   "sample": [
    "Australia 185/4 & 379/10 * v New Zealand 480/10",
-   "South Africa Women 276/10 & 358/6 v India Women 24/1 & 457/10 *",
+   "South Africa Women 358/6 & 276/10 v India Women 30/1 & 457/10 *",
    "Nepal 172/7 * v Jersey 168/9"
   ]
  },
@@ -2385,12 +2388,6 @@
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122126124243503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1796131290
-   },
    {
     "id": "1444130002106066_122126138319503839",
     "sec": "sindh_stream",
@@ -4784,13 +4781,19 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1797085433
+   },
+   {
+    "id": "1444130002106066_122128666269503839",
+    "sec": "public_news",
+    "cat": "transport_trade",
+    "t": 1797086628
    }
   ]
  },
  "public_news": {
   "date": "2026-12-12",
-  "count": 7,
-  "last": 1797057186.1512463
+  "count": 8,
+  "last": 1797086628.4052744
  },
  "trends": {
   "last": 1797083473.2833793,
@@ -7816,15 +7819,11 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 260,
-  "fail": 208,
-  "limit": 424
+  "ok": 276,
+  "fail": 222,
+  "limit": 453
  },
  "posted_heads": [
-  {
-   "h": "ھڪ لساني جماعت سنڌ حڪومت خلاف پروپيگنڊا ڪري رھي آھي: شرجيل ميمڻ",
-   "t": 1796885515
-  },
   {
    "h": "پيپلز پارٽي جو اپوزيشن سان رابطو، ن ليگ سان ملاقاتن ۾ ڇا طئي ٿيو؟ تفصيل سامھون اچي ويا",
    "t": 1796886685
@@ -8140,10 +8139,14 @@
   {
    "h": "رٽائرمينٽ کان اڳ ڀارت لاءِ ٽي ورلڊ ڪپ کٽڻ چاهيان ٿو:شُڀمِن گِل",
    "t": 1797085433
+  },
+  {
+   "h": "Pakistan aims to carry more of its trade on its own ships",
+   "t": 1797086628
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 19:31",
+  "time": "2026-12-12 19:43",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8246,12 +8249,12 @@
  },
  "article_diag": {
   "date": "2026-12-12",
-  "tried": 24,
-  "decoded": 24,
-  "text": 24,
+  "tried": 25,
+  "decoded": 25,
+  "text": 25,
   "story": 20
  },
- "ai_last_error": "19:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "19:43 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8265,13 +8268,13 @@
  },
  "img_diag": {
   "date": "2026-12-12",
-  "tried": 32,
+  "tried": 33,
   "gemini": 0,
   "pollinations": 19,
   "skip": 8,
-  "fail": 15,
-  "last_note": "cricket bat and ball",
-  "mismatch": 1239,
+  "fail": 17,
+  "last_note": "cargo aircraft on runway",
+  "mismatch": 1240,
   "unverified": 4
  },
  "gemini_img": {
@@ -8294,14 +8297,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 119,
+   "fail": 120,
    "items": 10,
-   "fail_streak": 173,
+   "fail_streak": 174,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 101,
+   "ok": 102,
    "fail": 18,
    "items": 10,
    "fail_streak": 0,
@@ -8309,7 +8312,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 102,
+   "ok": 103,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8317,7 +8320,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8325,7 +8328,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8333,14 +8336,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 118,
+   "ok": 119,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8348,7 +8351,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8572,8 +8575,8 @@
    "10-12-2026",
    "11-12-2026"
   ],
-  "last_try": 1797084083.9323366,
-  "last_try_note": "19:01 abhi nahi mila",
+  "last_try": 1797086468.8668256,
+  "last_try_note": "19:41 abhi nahi mila",
   "paper": {
    "date": "11-12-2026",
    "read": [
@@ -8599,12 +8602,12 @@
   "date": "2026-12-12",
   "district": 2,
   "sindh": 18,
-  "pakistan": 13
+  "pakistan": 14
  },
  "report_acc": {
   "posted": 1,
-  "found": 24,
-  "old": 24,
+  "found": 32,
+  "old": 32,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8681,8 +8684,8 @@
   "date": "2026-12-12",
   "count": 18,
   "last": 1797085303.0464482,
-  "city_i": 12,
-  "dry": 1797077499.1588726
+  "city_i": 16,
+  "dry": 1797086499.8758194
  },
  "gemini_day_dead": {
   "day": "2026-12-12",
@@ -9298,6 +9301,14 @@
    "t": 1797085433,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "dac65b4bdd47743f",
+   "h": "پاڪستان جو پنهنجن جهازن تي واپار وڌائڻ جو فيصلو",
+   "x": "پاڪستان پنهنجي واپار جو وڏو حصو پنهنجن ئي جهازن ذريعي کڻي ਜਾਣ جي حڪمت عملي تي ڪم شروع ڪري ڏنو آهي، جنهن سان قومي ناڻي جي بچت ٿيندي!",
+   "t": 1797086628,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9320,13 +9331,6 @@
   "last": 1797000713.39329
  },
  "tg_debug": [
-  {
-   "t": "12-12 13:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-12 13:10",
    "ok": true,
@@ -9595,6 +9599,13 @@
   },
   {
    "t": "12-12 19:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 19:40",
    "ok": true,
    "n": 0,
    "ids": [],
