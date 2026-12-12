@@ -1444,7 +1444,17 @@
   "74ce2d030173e79e": 1797035512.1465235,
   "8c0d3c94f95dc1a8": 1797035512.1465242,
   "d8a6bd508e94ac69": 1797035512.1465251,
-  "bb61999f31c2ce4c": 1797035512.1467285
+  "bb61999f31c2ce4c": 1797035512.1467285,
+  "5f9fb08443645c89": 1797036117.2620108,
+  "80d63fc4435c1cdb": 1797036117.2620134,
+  "a258c99f376500d6": 1797036117.2620144,
+  "5cd24de6b4805265": 1797036117.2620153,
+  "aba46b2a61cac57c": 1797036117.2620165,
+  "a9039bc1e86f1ef3": 1797036117.2620173,
+  "88c39a4720969ae4": 1797036117.2620184,
+  "c94da4ca295aeffc": 1797036117.2620194,
+  "c5aa13d238a02ca4": 1797036117.2620199,
+  "dc0da85d6f562934": 1797036117.2622006
  },
  "pending": {
   "culture2026-12-11": {
@@ -2393,12 +2403,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 05:32",
+  "time": "2026-12-12 05:42",
   "items": 16,
   "sample": [
    "Australia 379/10 v New Zealand 383/7 *",
-   "South Africa Women 159/2 & 276/10 * v India Women 457/10",
-   "New Zealand Women 30 * v Bangladesh Women"
+   "South Africa Women 276/10 & 159/2 * v India Women 457/10",
+   "New Zealand Women 52 * v Bangladesh Women"
   ]
  },
  "agri_news": {
@@ -7860,9 +7870,9 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 47,
-  "fail": 40,
-  "limit": 81
+  "ok": 51,
+  "fail": 44,
+  "limit": 89
  },
  "posted_heads": [
   {
@@ -8187,7 +8197,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 05:32",
+  "time": "2026-12-12 05:42",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8290,12 +8300,12 @@
  },
  "article_diag": {
   "date": "2026-12-12",
-  "tried": 7,
-  "decoded": 7,
-  "text": 7,
+  "tried": 8,
+  "decoded": 8,
+  "text": 8,
   "story": 6
  },
- "ai_last_error": "05:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8338,14 +8348,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 34,
+   "fail": 35,
    "items": 10,
-   "fail_streak": 88,
+   "fail_streak": 89,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 27,
+   "ok": 28,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8353,7 +8363,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 27,
+   "ok": 28,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8361,7 +8371,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8369,7 +8379,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8377,14 +8387,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 33,
+   "ok": 34,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8392,7 +8402,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8647,8 +8657,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 22,
-  "old": 22,
+  "found": 29,
+  "old": 29,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8725,8 +8735,8 @@
   "date": "2026-12-12",
   "count": 1,
   "last": 1797022307.1266363,
-  "city_i": 8,
-  "dry": 1797035508.0699039
+  "city_i": 12,
+  "dry": 1797036101.4471908
  },
  "gemini_day_dead": {
   "day": "2026-12-11",
@@ -9372,13 +9382,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 23:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 23:10",
    "ok": true,
    "n": 0,
@@ -9646,6 +9649,13 @@
   },
   {
    "t": "12-12 05:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 05:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14118,11 +14128,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-09 04:31",
-   "new": "آمريڪي مرڪزي بئنڪ جي فيصلي کان پوءِ سون جي قيمت ۾ واڌ",
-   "old": "پاڪستان ۾ سون هڪ ڏينهن لسي کانپوءِ ٻئي ڏينهن وري مهانگو"
-  },
-  {
    "t": "12-09 06:31",
    "new": "پيٽرول اگهه برقرار، ڊيزل سستو",
    "old": "اننگز جو وقفو"
@@ -14266,6 +14271,11 @@
    "t": "12-12 05:32",
    "new": "جنوري ۾ پاڪستان ۽ روس وچ ۾ ڪارگو ٽرين سروس شروع ٿيندي",
    "old": "پاڪستان ۽ روس وچ ۾ مال بردار ريلوي سروس جو اعلان"
+  },
+  {
+   "t": "12-12 05:42",
+   "new": "سنڌ حڪومت پاران ڪمند جو اگهه مقرر",
+   "old": "سنڌ حڪومت پاران ڪمند جي نئين اگھه جو اعلان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14286,7 +14296,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
+  "repeat": 4
  },
  "_dup": true
 }
