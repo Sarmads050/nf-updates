@@ -1,7 +1,5 @@
 {
  "seen": {
-  "334db558cd514b34": 1796452869.2032154,
-  "5f69c2dc96d88179": 1796452869.203218,
   "14323387b3937ebd": 1796454079.6164026,
   "91da0e280f3a7664": 1796454079.616405,
   "2460a8c7856c8552": 1796454079.6164062,
@@ -1468,7 +1466,10 @@
   "e71ec77e3fe46477": 1797057108.8169167,
   "d96f75fded596a84": 1797057108.8169177,
   "3a8f77b10bbdb697": 1797057108.8169184,
-  "ad8febff3956e4a4": 1797057108.8170977
+  "ad8febff3956e4a4": 1797057108.8170977,
+  "f1a13728b5c94ace": 1797058302.4973931,
+  "38a6078154f5dd0f": 1797058302.4973972,
+  "99e36a177cb74399": 1797058311.5532823
  },
  "pending": {},
  "queue": [],
@@ -2359,10 +2360,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 11:41",
+  "time": "2026-12-12 11:51",
   "items": 17,
   "sample": [
-   "Australia 51/2 & 379/10 * v New Zealand 480/10",
+   "Australia 379/10 & 66/2 * v New Zealand 480/10",
    "South Africa Women 159/2 & 276/10 * v India Women 457/10",
    "New Zealand Women 169/3 v Bangladesh Women 104/7 *"
   ]
@@ -7810,9 +7811,9 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 148,
-  "fail": 131,
-  "limit": 265
+  "ok": 151,
+  "fail": 134,
+  "limit": 271
  },
  "posted_heads": [
   {
@@ -8137,7 +8138,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 11:41",
+  "time": "2026-12-12 11:51",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8245,7 +8246,7 @@
   "text": 21,
   "story": 18
  },
- "ai_last_error": "11:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8288,14 +8289,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 72,
+   "fail": 73,
    "items": 10,
-   "fail_streak": 126,
+   "fail_streak": 127,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 62,
+   "ok": 63,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8303,7 +8304,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 63,
+   "ok": 64,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8311,7 +8312,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8319,7 +8320,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8327,14 +8328,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 71,
+   "ok": 72,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8342,7 +8343,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8597,8 +8598,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 25,
-  "old": 25,
+  "found": 31,
+  "old": 31,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8674,8 +8675,8 @@
  "sindh_stream": {
   "date": "2026-12-12",
   "count": 4,
-  "last": 1797055314.0364172,
-  "city_i": 4,
+  "last": 1797058300.4447255,
+  "city_i": 8,
   "dry": 1797057105.7042804
  },
  "gemini_day_dead": {
@@ -9294,13 +9295,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-12 05:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-12 05:30",
    "ok": true,
    "n": 0,
@@ -9568,6 +9562,13 @@
   },
   {
    "t": "12-12 11:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 11:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13777,11 +13778,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-10 08:41",
-   "new": "سنڌ | سنڌ جي نوجوانن لاءِ نئون آءِ টি پروگرام شروع ڪرڻ جو فیصلو",
-   "old": "صبح جون سنڌ جون اهم خبرون"
-  },
-  {
    "t": "12-10 10:51",
    "new": "اسلام آباد، پنجاب ۽ بلوچستان ۾ برسات، ٿڌ ۾ واڌ",
    "old": "لاهور سميت مختلف شهرن ۾ برسات"
@@ -13925,6 +13921,11 @@
    "t": "12-12 10:11",
    "new": "نون صوبن بابت مشاورت نٿي وئي: بلاول ڀٽو",
    "old": "صوبن بابت مشاورت نه ٿي آهي: بلاول ڀٽو"
+  },
+  {
+   "t": "12-12 11:51",
+   "new": "ڪمند جو سرڪاري اگھ قبول ناھي، شگر ملز مالڪن جو ڪرشنگ بند ڪرڻ جو اعلان",
+   "old": "سنڌ حڪومت پاران ڪمند جي نئين اگھه جو اعلان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13945,6 +13946,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 9
- }
+  "repeat": 10
+ },
+ "_dup": true
 }
