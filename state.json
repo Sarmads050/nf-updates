@@ -1448,7 +1448,8 @@
   "c5aa13d238a02ca4": 1797036117.2620199,
   "dc0da85d6f562934": 1797036117.2622006,
   "d1263cefed0da7cc": 1797036720.551886,
-  "8fd2dd67ae2f080b": 1797037871.3511264
+  "8fd2dd67ae2f080b": 1797037871.3511264,
+  "e97f5eba9533502a": 1797038516.0908716
  },
  "pending": {
   "culture2026-12-11": {
@@ -2406,12 +2407,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 06:11",
+  "time": "2026-12-12 06:21",
   "items": 16,
   "sample": [
    "Australia 379/10 v New Zealand 383/7 *",
-   "South Africa Women 276/10 & 159/2 * v India Women 457/10",
-   "New Zealand Women 98/2 * v Bangladesh Women"
+   "South Africa Women 159/2 & 276/10 * v India Women 457/10",
+   "New Zealand Women 118/3 * v Bangladesh Women"
   ]
  },
  "agri_news": {
@@ -4834,56 +4835,8 @@
   "last": 1797032552.7567902
  },
  "trends": {
-  "last": 1797027082.6742444,
+  "last": 1797038476.0582905,
   "terms": [
-   {
-    "term": "ligue 1",
-    "traffic": 200,
-    "news": "PSG - Matvey Safonov revient sur la petite colère de Luis Enrique à son encontre face au TFC",
-    "t": 1796425267,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "voyager 1",
-    "traffic": 500,
-    "news": "NASA’s Eyes software: November release notes",
-    "t": 1796425267,
-    "cat": "technology",
-    "sindh": false
-   },
-   {
-    "term": "alavés vs espanyol",
-    "traffic": 200,
-    "news": "Alaves Hosts Unbeaten Espanyol in Mendizorroza Clash",
-    "t": 1796425267,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "bologna vs roma",
-    "traffic": 200,
-    "news": "Serie A: predicted line-ups for matchday 14",
-    "t": 1796425267,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "al-nassr vs al-qadsiah fc standings",
-    "traffic": 10000,
-    "news": "Al-Nassr 1-0 Al-Qadsiah FC: Cristiano Ronaldo moves within 12 goals of 1,000 landmark",
-    "t": 1796425267,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "lil wayne",
-    "traffic": 100,
-    "news": "Lil Wayne Targeted by Disturbing AI Health Hoax",
-    "t": 1796425267,
-    "cat": "health",
-    "sindh": false
-   },
    {
     "term": "weather karachi",
     "traffic": 100,
@@ -7867,15 +7820,55 @@
     "t": 1797027082,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "tyson fury vs anthony joshua",
+    "traffic": 100,
+    "news": "Tyson Fury vs Anthony Joshua - big fight predictions: Who will win all-British heavyweight mega-fight in Cardiff?",
+    "t": 1797038476,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "grace hayden",
+    "traffic": 200,
+    "news": "Matthew Hayden's Daughter Grace Hayden Draws Eyes With Beach Cricket Video",
+    "t": 1797038476,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "thirupparankundram dargah",
+    "traffic": 100,
+    "news": "India’s top court allows Muslim festival amid Hindu objections",
+    "t": 1797038476,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "pubg mobile",
+    "traffic": 100,
+    "news": "IVE Kicks Off PUBG’s Music Project With “Renegade”",
+    "t": 1797038476,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "nasa voyager 1",
+    "traffic": 500,
+    "news": "NASA’s Voyager 1 Sends Engineering Data Again After a 24-Day Silence",
+    "t": 1797038476,
+    "cat": "technology",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 59,
-  "fail": 51,
-  "limit": 103
+  "ok": 61,
+  "fail": 53,
+  "limit": 107
  },
  "posted_heads": [
   {
@@ -8200,7 +8193,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 06:11",
+  "time": "2026-12-12 06:21",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8308,7 +8301,7 @@
   "text": 9,
   "story": 7
  },
- "ai_last_error": "05:52 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8351,14 +8344,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 38,
+   "fail": 39,
    "items": 10,
-   "fail_streak": 92,
+   "fail_streak": 93,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 31,
+   "ok": 32,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8366,7 +8359,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 31,
+   "ok": 32,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8374,7 +8367,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8382,7 +8375,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8390,14 +8383,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 37,
+   "ok": 38,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8398,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8660,8 +8653,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 7,
-  "old": 7,
+  "found": 14,
+  "old": 14,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8738,8 +8731,8 @@
   "date": "2026-12-12",
   "count": 1,
   "last": 1797022307.1266363,
-  "city_i": 16,
-  "dry": 1797036703.4643495
+  "city_i": 20,
+  "dry": 1797038506.3465447
  },
  "gemini_day_dead": {
   "day": "2026-12-11",
@@ -9377,13 +9370,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 23:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 23:50",
    "ok": true,
    "n": 0,
@@ -9651,6 +9637,13 @@
   },
   {
    "t": "12-12 06:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 06:20",
    "ok": true,
    "n": 0,
    "ids": [],
