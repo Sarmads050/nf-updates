@@ -1,20 +1,5 @@
 {
  "seen": {
-  "2700113dad63819a": 1796468472.1234267,
-  "07aea2faba7d3c04": 1796468645.662213,
-  "5b878af921e00b4b": 1796468645.6764598,
-  "30f6c345d5b18e06": 1796468645.6788938,
-  "151adc72452783c0": 1796468645.6814578,
-  "b7c2bb6b0bd0f906": 1796468645.6841068,
-  "6da8e984b521aa5a": 1796468645.6865978,
-  "494f33f06dea1f07": 1796468645.689491,
-  "55cb9f0a45915d47": 1796468645.6929703,
-  "4e55d7fda3841bcb": 1796468645.6953568,
-  "baf798489ba9777c": 1796468645.6979196,
-  "06c672465e160e1f": 1796468645.700353,
-  "35e135dd4663e05e": 1796468645.702839,
-  "39409bd8544faa8a": 1796468645.7049778,
-  "921ad15bd82e6c8e": 1796468708.756754,
   "13537f0d9558d527": 1796469657.1274037,
   "f5268b5f3349e528": 1796469657.1274283,
   "83d4fdfdb58a6c55": 1796473868.3771183,
@@ -1468,7 +1453,18 @@
   "a4c3f1edf3626b19": 1797072147.9741483,
   "bceab1e8fa3eafd6": 1797072147.9741504,
   "7f4a7967db8732e4": 1797072147.9743786,
-  "44140dc0636e2735": 1797073339.900048
+  "44140dc0636e2735": 1797073339.900048,
+  "f305b1e88671fc17": 1797073950.454931,
+  "eaace2f8a4418c33": 1797073950.4549332,
+  "b2484e55cfc27f57": 1797073950.4549346,
+  "8716e8688a4ac883": 1797073950.4549358,
+  "f643ae5185244e88": 1797073950.454937,
+  "c7953a70334a8129": 1797073950.454938,
+  "8c2d666739715753": 1797073950.454939,
+  "9abc42a0b94ce4b8": 1797073950.4549396,
+  "68cf6d5c5b14bf0c": 1797073950.454941,
+  "9d698d2b02e5d429": 1797073950.454942,
+  "2386f712fd89c080": 1797074063.3130035
  },
  "pending": {},
  "queue": [],
@@ -1541,7 +1537,7 @@
  "sindh_single": {
   "date": "2026-12-12",
   "count": 0,
-  "last": 1797054096.7983634,
+  "last": 1797074056.3246932,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1662,7 +1658,8 @@
    "d173a07bcf793950",
    "7aa57af82d356f30",
    "318f4de3194dffd9",
-   "1bd4ad91c61d2de4"
+   "1bd4ad91c61d2de4",
+   "2386f712fd89c080"
   ]
  },
  "last_post_id": "1444130002106066_122128627401503839",
@@ -2353,11 +2350,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 16:03",
+  "time": "2026-12-12 16:14",
   "items": 16,
   "sample": [
    "Australia 379/10 & 185/4 * v New Zealand 480/10",
-   "South Africa Women 266/4 & 276/10 * v India Women 457/10",
+   "South Africa Women 276/10 & 276/4 * v India Women 457/10",
    "Nepal 172/7 * v Jersey 168/9"
   ]
  },
@@ -7796,9 +7793,9 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 218,
-  "fail": 174,
-  "limit": 356
+  "ok": 221,
+  "fail": 177,
+  "limit": 362
  },
  "posted_heads": [
   {
@@ -8123,7 +8120,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 16:03",
+  "time": "2026-12-12 16:14",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8231,7 +8228,7 @@
   "text": 24,
   "story": 20
  },
- "ai_last_error": "16:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:14 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8274,30 +8271,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 98,
+   "fail": 99,
    "items": 10,
-   "fail_streak": 152,
+   "fail_streak": 153,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
    "ok": 85,
-   "fail": 13,
+   "fail": 14,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
    "ok": 86,
-   "fail": 12,
+   "fail": 13,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8305,7 +8302,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8313,14 +8310,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 97,
+   "ok": 98,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8328,7 +8325,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8552,8 +8549,8 @@
    "10-12-2026",
    "11-12-2026"
   ],
-  "last_try": 1797072096.3612447,
-  "last_try_note": "15:41 abhi nahi mila",
+  "last_try": 1797073945.505801,
+  "last_try_note": "16:12 abhi nahi mila",
   "paper": {
    "date": "11-12-2026",
    "read": [
@@ -8583,8 +8580,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9299,13 +9296,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-12 09:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-12 09:40",
    "ok": true,
    "n": 0,
@@ -9573,6 +9563,13 @@
   },
   {
    "t": "12-12 16:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 16:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13851,11 +13848,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-10 17:02",
-   "new": "پاڪستان ۾ سون جي اگهه ۾ وڏي واڌ",
-   "old": "پاڪستان ۾ اڄ سون جي اگهن ۾ صورتحال"
-  },
-  {
    "t": "12-10 17:47",
    "new": "عورتن تي تشدد جي خاتمي لاءِ قومي پاليسي جاري",
    "old": "عورتن تي تشدد قبول ناهي: وزيراعظم قومي پاليسي جاري ڪري ڇڏي"
@@ -13999,6 +13991,11 @@
    "t": "12-12 15:42",
    "new": "جيٽ فيول جي قيمت ۾ وڏي لاٿ",
    "old": "پيٽرول ۽ ڊيزل جي اگھه ۾ گهٽتائي"
+  },
+  {
+   "t": "12-12 16:14",
+   "new": "سنڌ | سنڌ حڪومت جو ٻين ضلعن ۾ پيپلز بس سروس هلائڻ جو فيصلو",
+   "old": "شهيد بينظيرآباد سميت 4 شهرن جي عورتن لاءِ پنڪ اسڪوٽيز جو اعلان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14019,6 +14016,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 12
- }
+  "repeat": 13
+ },
+ "_dup": true
 }
