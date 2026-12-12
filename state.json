@@ -1,7 +1,5 @@
 {
  "seen": {
-  "85f4d6b04803d4e7": 1796432518.016957,
-  "9604dba20a84bff5": 1796432518.0171156,
   "ab2d51cdc1cb0788": 1796434282.0947232,
   "b62bf4e05446d3f0": 1796434298.7657087,
   "df71cf45b076b75e": 1796434298.7657113,
@@ -1449,7 +1447,8 @@
   "c94da4ca295aeffc": 1797036117.2620194,
   "c5aa13d238a02ca4": 1797036117.2620199,
   "dc0da85d6f562934": 1797036117.2622006,
-  "d1263cefed0da7cc": 1797036720.551886
+  "d1263cefed0da7cc": 1797036720.551886,
+  "8fd2dd67ae2f080b": 1797037871.3511264
  },
  "pending": {
   "culture2026-12-11": {
@@ -1509,6 +1508,15 @@
    "domain": "urdupoint.com",
    "source": "UrduPoint",
    "ts": 1796979638,
+   "local": false
+  },
+  {
+   "key": "8fd2dd67ae2f080b",
+   "title": "SPSC Dismisses Two Officers Over Misconduct",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3Y2ZWZYNGVmVGs5c3RqdWF0cXBhUzhLNkhjUGlLdWF2cThYZHBBb3hoWUF6V1dyUnc2Mi1rajVpNF82ZFdZaW5zU0lxSm1xTDdySkVMbTRsVkxtR0ZvNy1fb1BCM2Ytb2ZGWm1feDl4TjRjZG5nS3NqMmMxekhieWVVeGV2V2dhRGZnNDVpZmszMlcyaGF3c3U2V1A?oc=5",
+   "domain": "urdupoint.com",
+   "source": "UrduPoint",
+   "ts": 1796994044,
    "local": false
   }
  ],
@@ -2398,12 +2406,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 06:01",
+  "time": "2026-12-12 06:11",
   "items": 16,
   "sample": [
    "Australia 379/10 v New Zealand 383/7 *",
    "South Africa Women 276/10 & 159/2 * v India Women 457/10",
-   "New Zealand Women 83/1 * v Bangladesh Women"
+   "New Zealand Women 98/2 * v Bangladesh Women"
   ]
  },
  "agri_news": {
@@ -8192,7 +8200,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 06:01",
+  "time": "2026-12-12 06:11",
   "steps": []
  },
  "roundup_am": "2026-12-11",
@@ -8343,14 +8351,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 37,
+   "fail": 38,
    "items": 10,
-   "fail_streak": 91,
+   "fail_streak": 92,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 30,
+   "ok": 31,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8358,7 +8366,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 30,
+   "ok": 31,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8366,7 +8374,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8374,7 +8382,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8382,14 +8390,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 36,
+   "ok": 37,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8405,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8652,8 +8660,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 7,
+  "old": 7,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9369,13 +9377,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-11 23:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-11 23:40",
    "ok": true,
    "n": 0,
@@ -9643,6 +9644,13 @@
   },
   {
    "t": "12-12 06:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 06:10",
    "ok": true,
    "n": 0,
    "ids": [],
