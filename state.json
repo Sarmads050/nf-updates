@@ -1,6 +1,5 @@
 {
  "seen": {
-  "44e861a134415796": 1796465755.360754,
   "2b08dc5056d8d3bb": 1796466048.4239972,
   "d323dedf3a15e3ac": 1796466689.1538389,
   "7d34fe0ed907cec3": 1796466689.1539884,
@@ -1462,7 +1461,10 @@
   "f4f2f37092fc6383": 1797068515.8810387,
   "fa69e765cb64025f": 1797068515.8810396,
   "d7107a88e537284f": 1797068515.8812592,
-  "00f919284127b73f": 1797069749.2789497
+  "00f919284127b73f": 1797069749.2789497,
+  "64f3ba6b3c6a1402": 1797070899.288306,
+  "03f3423e1d1db1af": 1797070899.2883084,
+  "5a90997f4fd98bca": 1797070899.2883105
  },
  "pending": {},
  "queue": [],
@@ -1659,20 +1661,8 @@
    "1bd4ad91c61d2de4"
   ]
  },
- "last_post_id": "1444130002106066_122128615269503839",
+ "last_post_id": "1444130002106066_122128621143503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122128430055503839",
-   "title": "بلاول ۽ حمزا شهباز وچ ۾ ملاقات جا اندروني تفصيل سامهون",
-   "t": 1796992341.9644885,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122128430055503839"
-  },
   {
    "id": "1444130002106066_122128434945503839",
    "title": "ايم ڪيو ايم سدائين سازشون ڪندي رهي آهي: شرجيل ميمڻ",
@@ -1983,6 +1973,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122128615269503839"
+  },
+  {
+   "id": "1444130002106066_122128621143503839",
+   "title": "ڪراچي ۾ سي ٽي ڊي جي ڪارروائي، 3 دهشتگرد گرفتار",
+   "t": 1797070933.1145957,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122128621143503839"
   }
  ],
  "share_sent": {
@@ -2348,11 +2350,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-12 15:11",
+  "time": "2026-12-12 15:22",
   "items": 17,
   "sample": [
    "Australia 379/10 & 185/4 * v New Zealand 480/10",
-   "South Africa Women 249/4 & 276/10 * v India Women 457/10",
+   "South Africa Women 276/10 & 249/4 * v India Women 457/10",
    "New Zealand Women 169/3 v Bangladesh Women 104/7 *"
   ]
  },
@@ -2363,17 +2365,11 @@
  },
  "all_posts": {
   "date": "2026-12-12",
-  "count": 24,
-  "last": 1797069764.7005415
+  "count": 25,
+  "last": 1797070928.869638
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122126069499503839",
-    "sec": "cricket_news",
-    "cat": "cricket_news",
-    "t": 1796114049
-   },
    {
     "id": "1444130002106066_122126073009503839",
     "sec": "public_news",
@@ -4767,6 +4763,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1797069772
+   },
+   {
+    "id": "1444130002106066_122128621143503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1797070933
    }
   ]
  },
@@ -7791,15 +7793,11 @@
  },
  "ai_usage": {
   "date": "2026-12-12",
-  "ok": 193,
-  "fail": 152,
-  "limit": 314
+  "ok": 197,
+  "fail": 156,
+  "limit": 322
  },
  "posted_heads": [
-  {
-   "h": "Punjab to tighten monitoring of wheat transportation",
-   "t": 1796870515
-  },
   {
    "h": "Pakistan’s real purchasing power declines by 18.8%",
    "t": 1796872965
@@ -8115,10 +8113,14 @@
   {
    "h": "روس ۽ يوڪرين جو نئين سال تي جنگبندي لاءِ ٽرمپ جي تجويز جي حمايت جو اشارو",
    "t": 1797069772
+  },
+  {
+   "h": "ڪراچي: سي ٽي ڊي جي ڪارروائي، ٽي دهشتگرد گرفتار",
+   "t": 1797070933
   }
  ],
  "last_errors": {
-  "time": "2026-12-12 15:11",
+  "time": "2026-12-12 15:22",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8226,7 +8228,7 @@
   "text": 22,
   "story": 19
  },
- "ai_last_error": "15:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-12",
   "models": [
@@ -8240,10 +8242,10 @@
  },
  "img_diag": {
   "date": "2026-12-12",
-  "tried": 23,
+  "tried": 24,
   "gemini": 0,
   "pollinations": 13,
-  "skip": 7,
+  "skip": 8,
   "fail": 12,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1233,
@@ -8269,14 +8271,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-12",
    "ok": 0,
-   "fail": 93,
+   "fail": 94,
    "items": 10,
-   "fail_streak": 147,
+   "fail_streak": 148,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-12",
-   "ok": 81,
+   "ok": 82,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8284,7 +8286,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-12",
-   "ok": 82,
+   "ok": 83,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8292,7 +8294,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8300,7 +8302,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8308,14 +8310,14 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-12",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 50,
    "fail_streak": 0
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-12",
-   "ok": 92,
+   "ok": 93,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8323,7 +8325,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-12",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8573,13 +8575,13 @@
  "region_posts": {
   "date": "2026-12-12",
   "district": 2,
-  "sindh": 9,
+  "sindh": 10,
   "pakistan": 12
  },
  "report_acc": {
-  "posted": 0,
-  "found": 7,
-  "old": 7,
+  "posted": 1,
+  "found": 14,
+  "old": 14,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8654,9 +8656,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-12",
-  "count": 10,
-  "last": 1797069723.50022,
-  "city_i": 22,
+  "count": 11,
+  "last": 1797070897.1166968,
+  "city_i": 4,
   "dry": 1797068499.6474485
  },
  "gemini_day_dead": {
@@ -9249,6 +9251,14 @@
    "t": 1797069772,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "3923d51e3a7e5ba4",
+   "h": "ڪراچي ۾ سي ٽي ڊي جي ڪارروائي، 3 دهشتگرد گرفتار",
+   "x": "ڪراچي ۾ ڪائونٽر ٽيررزم ڊپارٽمينٽ (سي ٽي ڊي) وڏي ڪارروائي ڪندي پابندي مڙهيل تحريڪ طالبان پاڪستان (فتنه الخوارج) سان لاڳاپيل ٽن دهشتگردن کي گرفتار ڪري ورتو آهي. سي ٽي ڊي ترجمان موجب گرفتار دهشتگردن جي سڃاڻپ بلال عرف باٽا، عزيز نور عرف عبدالله ۽ ساجد عرف قاري طور ٿي آهي، جن جي قبضي مان ٽي هينڊ گرنيڊ هٿ ڪيا ويا آهن. ترجمان ٻڌايو ته جوابدار ڪراچي ۾ حساس هنڌن ۽ قانون لاڳو ڪندڙ ادارن جي آفيسن کي نشانو بڻائڻ جي منصوبابندي ڪري رهيا هئا. جاچ دوران دهشتگردن انڪشاف ڪيو ته هو افغانستان ۾ موجود امير جي هدايتن تي ڪم ڪري رهيا هئا.",
+   "t": 1797070933,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9268,13 +9278,6 @@
   "last": 1797000713.39329
  },
  "tg_debug": [
-  {
-   "t": "12-12 08:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-12 08:58",
    "ok": true,
@@ -9543,6 +9546,13 @@
   },
   {
    "t": "12-12 15:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-12 15:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13699,6 +13709,40 @@
     "ڪرسمس",
     "ڪريملن"
    ]
+  },
+  {
+   "t": 1797070933,
+   "h": "ڪراچي ۾ سي ٽي ڊي جي ڪارروائي، 3 دهشتگرد گرفتار",
+   "b": "ڪراچي ۾ ڪائونٽر ٽيررزم ڊپارٽمينٽ (سي ٽي ڊي) وڏي ڪارروائي ڪندي پابندي مڙهيل تحريڪ طالبان پاڪستان (فتنه",
+   "tt": [
+    "دهشتگرد",
+    "ڪارروائي،",
+    "ڪراچي",
+    "گرفتار"
+   ],
+   "bt": [
+    "الخوارج",
+    "اهي",
+    "تحريڪ",
+    "دهشتگرد",
+    "دهشتگردن",
+    "طالبان",
+    "فتنه",
+    "لاڳاپيل",
+    "مڙهيل",
+    "ورتو",
+    "وڏي",
+    "ٽيررزم",
+    "پابندي",
+    "پاڪستان",
+    "ڊپارٽمينٽ",
+    "ڪائونٽر",
+    "ڪارروائي",
+    "ڪارروائي،",
+    "ڪراچي",
+    "ڪندي",
+    "گرفتار"
+   ]
   }
  ],
  "repeat_log": [
@@ -13866,7 +13910,7 @@
  },
  "quality": {
   "date": "2026-12-12",
-  "editor_fixed": 20,
+  "editor_fixed": 21,
   "editor_rejected": 4,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
