@@ -1458,7 +1458,14 @@
   "a3279e5ca59e0f5e": 1797124886.586425,
   "da13a4d67d0cb621": 1797124886.5864255,
   "f464c3a015cae4d1": 1797124886.5864267,
-  "adbe8c36f045bf0c": 1797124886.5865986
+  "adbe8c36f045bf0c": 1797124886.5865986,
+  "9f21b453d9f41255": 1797126663.866507,
+  "dac62a8f7f0c7888": 1797126685.0954394,
+  "1242dcf1d67130e2": 1797126685.0954418,
+  "0c06288e37e0eddb": 1797126685.0954428,
+  "a6ded0289af0ade3": 1797126685.0954432,
+  "4aad03d01932d121": 1797126685.095444,
+  "6cd6118a85c537ee": 1797126685.0955565
  },
  "pending": {},
  "queue": [],
@@ -2364,18 +2371,18 @@
    },
    "wicket_posts": 9,
    "break_done": true,
-   "last_edit": 1797126358.0923097,
+   "last_edit": 1797127004.5247247,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-13 06:45",
+  "time": "2026-12-13 06:56",
   "items": 17,
   "sample": [
-   "Australia 185/4 & 379/10 * v New Zealand 480/10",
-   "West Indies Women 75/3 * v Pakistan Women 128/9",
+   "Australia 379/10 & 185/4 * v New Zealand 480/10",
+   "West Indies Women 108/3 * v Pakistan Women 128/9",
    "Bauhinia Stars Women v Jade Jets Women"
   ]
  },
@@ -7830,9 +7837,9 @@
  },
  "ai_usage": {
   "date": "2026-12-13",
-  "ok": 29,
-  "fail": 26,
-  "limit": 52
+  "ok": 35,
+  "fail": 32,
+  "limit": 64
  },
  "posted_heads": [
   {
@@ -8157,7 +8164,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-13 06:45",
+  "time": "2026-12-13 06:56",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8260,12 +8267,12 @@
  },
  "article_diag": {
   "date": "2026-12-13",
-  "tried": 6,
-  "decoded": 4,
-  "text": 4,
+  "tried": 7,
+  "decoded": 5,
+  "text": 5,
   "story": 4
  },
- "ai_last_error": "06:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-13",
   "models": [
@@ -8307,15 +8314,15 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-13",
-   "ok": 37,
+   "ok": 38,
    "fail": 5,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-13",
-   "ok": 38,
+   "ok": 39,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8323,7 +8330,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-13",
-   "ok": 38,
+   "ok": 39,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8331,7 +8338,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-13",
-   "ok": 42,
+   "ok": 43,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8339,7 +8346,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 42,
+   "ok": 43,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8348,14 +8355,14 @@
   "https://www.express.pk/feed/": {
    "date": "2026-12-13",
    "ok": 14,
-   "fail": 28,
+   "fail": 29,
    "items": 50,
-   "fail_streak": 28,
+   "fail_streak": 29,
    "last_status": 200
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 42,
+   "ok": 43,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8363,7 +8370,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-13",
-   "ok": 42,
+   "ok": 43,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8618,8 +8625,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 35,
-  "old": 35,
+  "found": 44,
+  "old": 44,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8697,8 +8704,8 @@
   "date": "2026-12-13",
   "count": 1,
   "last": 1797106861.35099,
-  "city_i": 6,
-  "dry": 1797124868.1855726
+  "city_i": 10,
+  "dry": 1797126659.7968247
  },
  "gemini_day_dead": {
   "day": "2026-12-12",
@@ -9336,20 +9343,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-13 03:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-13 03:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-13 03:40",
    "ok": true,
    "n": 0,
@@ -9610,6 +9603,20 @@
   },
   {
    "t": "12-13 06:45",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-13 06:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-13 06:56",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14023,11 +14030,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-11 07:21",
-   "new": "آءِ ايم ايف ٽيڪس نه ڏيندڙن خلاف گرفتاري جو حڪم",
-   "old": "قومي اسيمبلي ٽي ترميمي بل منظور ڪري ورتا"
-  },
-  {
    "t": "12-11 09:21",
    "new": "پاڪستان شاندار ڪارڪردگي سان سيريز برابر ڪري ورتي",
    "old": "پاڪستان ويس انڊيز کي شڪست ڏئي سيريز برابر ڪري ڇڏي"
@@ -14171,6 +14173,11 @@
    "t": "12-13 06:21",
    "new": "سنڌ ۾ شگر ملز پاران ڪمند جو اگهه ڏيڻ کان انڪار",
    "old": "سنڌ ۾ شگر ملز پاران سرڪاري اگھه تي ڪمند خريدڻ کان انڪار"
+  },
+  {
+   "t": "12-13 06:51",
+   "new": "سنڌ جي شگر ملز کي هڪ ارب روپين جو نقصان",
+   "old": "سنڌ ۾ شگر ملز پاران سرڪاري اگھه تي ڪمند خريدڻ کان انڪار"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14191,6 +14198,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
