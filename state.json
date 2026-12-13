@@ -1494,7 +1494,8 @@
   "77e274ae87bd256d": 1797175270.3664188,
   "a32112b9b9b04d57": 1797176522.863835,
   "0984c4f82f314c59": 1797177056.47134,
-  "5a76f28896ca0bf2": 1797182460.78761
+  "5a76f28896ca0bf2": 1797182460.78761,
+  "68dfd4ac3e111505": 1797186067.7930536
  },
  "pending": {},
  "queue": [],
@@ -2392,12 +2393,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-13 23:11",
+  "time": "2026-12-13 23:21",
   "items": 13,
   "sample": [
-   "Kuwait 231/10 * v Uganda 246/10",
-   "Italy 187/10 v United Arab Emirates 193/4 *",
-   "Lumbini Province Women 22/7 v Tribhuwan Army Club Women 25 *"
+   "Kuwait 231/10 v Uganda 246/10",
+   "Italy 187/10 v United Arab Emirates 193/4",
+   "Lumbini Province Women 22/7 v Tribhuwan Army Club Women 25"
   ]
  },
  "agri_news": {
@@ -7923,9 +7924,9 @@
  },
  "ai_usage": {
   "date": "2026-12-13",
-  "ok": 301,
-  "fail": 229,
-  "limit": 457
+  "ok": 305,
+  "fail": 233,
+  "limit": 465
  },
  "posted_heads": [
   {
@@ -8250,7 +8251,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-13 23:11",
+  "time": "2026-12-13 23:21",
   "steps": []
  },
  "roundup_am": "2026-12-13",
@@ -8353,12 +8354,12 @@
  },
  "article_diag": {
   "date": "2026-12-13",
-  "tried": 28,
-  "decoded": 26,
-  "text": 24,
-  "story": 16
+  "tried": 29,
+  "decoded": 27,
+  "text": 25,
+  "story": 17
  },
- "ai_last_error": "23:10 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "23:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-13",
   "models": [
@@ -8400,7 +8401,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-13",
-   "ok": 129,
+   "ok": 130,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8408,7 +8409,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-13",
-   "ok": 126,
+   "ok": 127,
    "fail": 16,
    "items": 10,
    "fail_streak": 0,
@@ -8416,7 +8417,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-13",
-   "ok": 128,
+   "ok": 129,
    "fail": 14,
    "items": 10,
    "fail_streak": 0,
@@ -8424,7 +8425,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-13",
-   "ok": 141,
+   "ok": 142,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8432,7 +8433,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8440,7 +8441,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-13",
-   "ok": 72,
+   "ok": 73,
    "fail": 70,
    "items": 50,
    "fail_streak": 0,
@@ -8448,7 +8449,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 139,
+   "ok": 140,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8456,7 +8457,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-13",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8616,8 +8617,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8694,8 +8695,8 @@
  "sindh_stream": {
   "date": "2026-12-13",
   "count": 14,
-  "last": 1797176521.0974157,
-  "city_i": 6,
+  "last": 1797186065.4919753,
+  "city_i": 10,
   "dry": 1797185469.79004
  },
  "gemini_day_dead": {
@@ -9337,13 +9338,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-13 16:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-13 16:50",
    "ok": false,
    "n": 0,
@@ -9611,6 +9605,13 @@
   },
   {
    "t": "12-13 23:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-13 23:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13845,7 +13846,7 @@
  "quality": {
   "date": "2026-12-13",
   "editor_fixed": 26,
-  "editor_rejected": 3,
+  "editor_rejected": 4,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
