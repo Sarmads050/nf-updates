@@ -1490,7 +1490,8 @@
   "82fc7f5eb9124ca0": 1797146481.6001942,
   "928b30135204a6d4": 1797146501.4045737,
   "eb348e35973f15f4": 1797147073.0243378,
-  "f3e0ec17199f9d40": 1797147073.0243392
+  "f3e0ec17199f9d40": 1797147073.0243392,
+  "f65dc2c85322b051": 1797148258.3646586
  },
  "pending": {},
  "queue": [],
@@ -1688,20 +1689,8 @@
    "2386f712fd89c080"
   ]
  },
- "last_post_id": "1444130002106066_122128820361503839",
+ "last_post_id": "1444130002106066_122128822557503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122128606497503839",
-   "title": "ڪراچي: منشيات ڪيس، شاهد انمول عرف پنڪي کي سڃاڻڻ کان انڪار ڪري ڇڏيو",
-   "t": 1797066270.9016154,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122128606497503839"
-  },
   {
    "id": "1444130002106066_122128610295503839",
    "title": "محرابپور: ڳوڌو شاخ مان ناياب نسل جي انڌي ٻلهڻ هٿ، انتظاميا نه پهتي",
@@ -2017,6 +2006,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122128820361503839"
+  },
+  {
+   "id": "1444130002106066_122128822557503839",
+   "title": "وڏن ڊيمن جو سراب ۽ زميني حقيقتون",
+   "t": 1797148385.0064359,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122128822557503839"
   }
  ],
  "share_sent": {
@@ -2386,12 +2387,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-13 12:41",
+  "time": "2026-12-13 12:53",
   "items": 17,
   "sample": [
-   "Australia 379/10 & 297/6 * v New Zealand 480/10",
+   "Australia 305/6 & 379/10 * v New Zealand 480/10",
    "Bauhinia Stars Women v Jade Jets Women",
-   "Kuwait 30/1 * v Uganda 246/10"
+   "Kuwait 47/2 * v Uganda 246/10"
   ]
  },
  "agri_news": {
@@ -2401,17 +2402,11 @@
  },
  "all_posts": {
   "date": "2026-12-13",
-  "count": 28,
-  "last": 1797147188.4724786
+  "count": 29,
+  "last": 1797148374.7458417
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122126270301503839",
-    "sec": "public_news",
-    "cat": "dollar_gold_business",
-    "t": 1796184792
-   },
    {
     "id": "1444130002106066_122126286141503839",
     "sec": "sindh_stream",
@@ -4805,6 +4800,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1797147196
+   },
+   {
+    "id": "1444130002106066_122128822557503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1797148385
    }
   ]
  },
@@ -7869,15 +7870,11 @@
  },
  "ai_usage": {
   "date": "2026-12-13",
-  "ok": 141,
-  "fail": 125,
-  "limit": 248
+  "ok": 146,
+  "fail": 129,
+  "limit": 256
  },
  "posted_heads": [
-  {
-   "h": "Mirpurkhas Officials Ordered to Inspect Fertilizer Markets and Enforce Government Rates",
-   "t": 1796929649
-  },
   {
    "h": "Ramiz Raja wants Babar Azam to assess whether captaincy is a burden",
    "t": 1796933060
@@ -8193,10 +8190,14 @@
   {
    "h": "وزيرن ۽ سياسي اڳواڻن کي نفرت، ڌمڪين ۽ وڙهڻ وارن بيانن ۽ تقريرن کان روڪيو وڃي",
    "t": 1797147196
+  },
+  {
+   "h": "وڏن ڊيمن جو سراب ۽ زميني حقيقتون",
+   "t": 1797148385
   }
  ],
  "last_errors": {
-  "time": "2026-12-13 12:41",
+  "time": "2026-12-13 12:53",
   "steps": []
  },
  "roundup_am": "2026-12-13",
@@ -8304,7 +8305,7 @@
   "text": 16,
   "story": 12
  },
- "ai_last_error": "12:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-13",
   "models": [
@@ -8318,11 +8319,11 @@
  },
  "img_diag": {
   "date": "2026-12-13",
-  "tried": 14,
+  "tried": 15,
   "gemini": 0,
-  "pollinations": 11,
+  "pollinations": 12,
   "skip": 1,
-  "fail": 8,
+  "fail": 10,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1249,
   "unverified": 4
@@ -8346,7 +8347,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-13",
-   "ok": 70,
+   "ok": 71,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8354,7 +8355,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-13",
-   "ok": 71,
+   "ok": 72,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8362,7 +8363,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-13",
-   "ok": 72,
+   "ok": 73,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8370,7 +8371,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-13",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8378,7 +8379,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8387,14 +8388,14 @@
   "https://www.express.pk/feed/": {
    "date": "2026-12-13",
    "ok": 14,
-   "fail": 64,
+   "fail": 65,
    "items": 50,
-   "fail_streak": 64,
+   "fail_streak": 65,
    "last_status": 200
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 75,
+   "ok": 76,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8402,7 +8403,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-13",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8652,13 +8653,13 @@
  "region_posts": {
   "date": "2026-12-13",
   "district": 0,
-  "sindh": 4,
+  "sindh": 5,
   "pakistan": 9
  },
  "report_acc": {
-  "posted": 1,
-  "found": 30,
-  "old": 30,
+  "posted": 2,
+  "found": 36,
+  "old": 36,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8734,9 +8735,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-13",
-  "count": 3,
-  "last": 1797147071.287843,
-  "city_i": 10,
+  "count": 4,
+  "last": 1797148256.3217156,
+  "city_i": 14,
   "dry": 1797146460.407556
  },
  "gemini_day_dead": {
@@ -9321,6 +9322,14 @@
    "t": 1797147196,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "f65dc2c85322b051",
+   "h": "وڏن ڊيمن جو سراب ۽ زميني حقيقتون",
+   "x": "پاڪستان گذريل ٻن ڏهاڪن کان کربين روپيا خرچ ڪري هڪ اهڙي حقيقت ثابت ڪري رهيو آهي، جنهن کي اسان جي آبي انتظاميا مڃڻ لاءِ تيار ناهي. واپڊا هن وقت جن وڏن ڊيمن جي اڏاوت ڪري رهيو آهي، تن مان هر هڪ پنهنجي ڪٿيل ۽ مقرر ٿيل مدي کان ڪيترائي سال پوءِ ۽ منظور ٿيل بجيٽ يا لاڳت کان ڪيترائي ڀيرا وڌيڪ خرچ ڪرڻ جي باوجود اڻپورا آهن. پراجيڪٽن جي ٻولي ۾ انھن کي ڪاسٽ اينڊ ٽائيم اور رن چئبو آھي. انهن مان ڪنهن به منصوبي ۾ دير جو سبب سنڌ جي مخالفت ناهي. اصل سبب اهو آهي ته سنڌو درياهه جي مٿانهين وهڪري وارن علائقن ۾ ايڏا وڏا ڊيم تعمير ڪرڻ جا معاملا فني ۽ زميني حقيقتن سان متصادم آهن، جنهن سبب اهي منصوبا اڃا تائين مڪمل ٿي نه سگهيا آهن!",
+   "t": 1797148385,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9339,13 +9348,6 @@
   "last": 1797000713.39329
  },
  "tg_debug": [
-  {
-   "t": "12-13 09:06",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-13 09:10",
    "ok": true,
@@ -9614,6 +9616,13 @@
   },
   {
    "t": "12-13 12:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-13 12:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13696,6 +13705,43 @@
     "ڏنل",
     "ڪان"
    ]
+  },
+  {
+   "t": 1797148385,
+   "h": "وڏن ڊيمن جو سراب ۽ زميني حقيقتون",
+   "b": "پاڪستان گذريل ٻن ڏهاڪن کان کربين روپيا خرچ ڪري هڪ اهڙي حقيقت ثابت ڪري رهيو آهي، جنهن کي اسان جي آبي انتظاميا",
+   "tt": [
+    "حقيقتون",
+    "زميني",
+    "سراب",
+    "وڏن",
+    "ڊيمن"
+   ],
+   "bt": [
+    "ابي",
+    "اسان",
+    "انتظاميا",
+    "اهي،",
+    "اهڙي",
+    "تيار",
+    "ثابت",
+    "حقيقت",
+    "حقيقتون",
+    "خرچ",
+    "رهيو",
+    "روپيا",
+    "زميني",
+    "سراب",
+    "مڃڻ",
+    "ناهي",
+    "وڏن",
+    "پاڪستان",
+    "ڊيمن",
+    "ڏهاڪن",
+    "ڪان",
+    "ڪربين",
+    "گذريل"
+   ]
   }
  ],
  "repeat_log": [
@@ -13863,7 +13909,7 @@
  },
  "quality": {
   "date": "2026-12-13",
-  "editor_fixed": 10,
+  "editor_fixed": 11,
   "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
