@@ -1654,7 +1654,7 @@
    "2386f712fd89c080"
   ]
  },
- "last_post_id": "1444130002106066_122128762917503839",
+ "last_post_id": "1444130002106066_122128764405503839",
  "shareable": [
   {
    "id": "1444130002106066_122128558473503839",
@@ -2347,22 +2347,23 @@
   "httpwwwcricinfocomcienginematch1564610htmlcmpotcrss": {
    "post": "1444130002106066_122128748841503839",
    "wkts": {
-    "Pakistan Women|1": 9
+    "Pakistan Women|1": 9,
+    "West Indies Women|1": 2
    },
    "wicket_posts": 8,
-   "break_done": false,
-   "last_edit": 1797122758.2704835,
-   "batting": "Pakistan Women",
+   "break_done": true,
+   "last_edit": 1797123470.551288,
+   "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-13 05:45",
+  "time": "2026-12-13 05:57",
   "items": 17,
   "sample": [
    "Australia 379/10 & 185/4 * v New Zealand 480/10",
-   "West Indies Women v Pakistan Women 128/9 *",
+   "West Indies Women 9/2 * v Pakistan Women 128/9",
    "Bauhinia Stars Women v Jade Jets Women"
   ]
  },
@@ -2373,8 +2374,8 @@
  },
  "all_posts": {
   "date": "2026-12-13",
-  "count": 12,
-  "last": 1797122174.6487641
+  "count": 13,
+  "last": 1797123167.6370215
  },
  "perf": {
   "posts": [
@@ -7817,9 +7818,9 @@
  },
  "ai_usage": {
   "date": "2026-12-13",
-  "ok": 24,
-  "fail": 22,
-  "limit": 44
+  "ok": 26,
+  "fail": 23,
+  "limit": 46
  },
  "posted_heads": [
   {
@@ -8144,7 +8145,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-13 05:45",
+  "time": "2026-12-13 05:57",
   "steps": []
  },
  "roundup_am": "2026-12-12",
@@ -8252,7 +8253,7 @@
   "text": 4,
   "story": 4
  },
- "ai_last_error": "04:12 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:50 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-13",
   "models": [
@@ -8266,12 +8267,12 @@
  },
  "img_diag": {
   "date": "2026-12-13",
-  "tried": 3,
+  "tried": 4,
   "gemini": 0,
-  "pollinations": 2,
+  "pollinations": 3,
   "skip": 1,
-  "fail": 0,
-  "last_note": "cricket bat and ball",
+  "fail": 2,
+  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1243,
   "unverified": 4
  },
@@ -8294,7 +8295,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-13",
-   "ok": 32,
+   "ok": 33,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8302,7 +8303,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-13",
-   "ok": 32,
+   "ok": 33,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8310,7 +8311,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-13",
-   "ok": 32,
+   "ok": 33,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8318,7 +8319,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-13",
-   "ok": 36,
+   "ok": 37,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8326,7 +8327,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 36,
+   "ok": 37,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8335,14 +8336,14 @@
   "https://www.express.pk/feed/": {
    "date": "2026-12-13",
    "ok": 14,
-   "fail": 22,
+   "fail": 23,
    "items": 50,
-   "fail_streak": 22,
+   "fail_streak": 23,
    "last_status": 200
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 36,
+   "ok": 37,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8350,7 +8351,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-13",
-   "ok": 36,
+   "ok": 37,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8604,9 +8605,9 @@
   "pakistan": 2
  },
  "report_acc": {
-  "posted": 4,
-  "found": 36,
-  "old": 36,
+  "posted": 5,
+  "found": 45,
+  "old": 45,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9323,20 +9324,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-13 01:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-13 01:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-13 01:40",
    "ok": true,
    "n": 0,
@@ -9601,28 +9588,24 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-13 05:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-13 05:57",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-13",
  "recent_posts": [
-  {
-   "t": 1796949440,
-   "h": "اننگز جو وقفو",
-   "b": "ويسٽ انڊيز وومين 7 🏏 پاڪستان وومين 176/8",
-   "tt": [
-    "اننگز",
-    "وقفو"
-   ],
-   "bt": [
-    "#176",
-    "اننگز",
-    "انڊيز",
-    "وقفو",
-    "وومين",
-    "ويسٽ",
-    "پاڪستان"
-   ]
-  },
   {
    "t": 1796950580,
    "h": "وڪيٽ! ويسٽ انڊيز وومين جو رانديگر آئوٽ، 2 وڪيٽون ڪري پيون",
@@ -14094,6 +14077,25 @@
     "وڪيٽون",
     "پاڪستان",
     "پيون"
+   ]
+  },
+  {
+   "t": 1797123167,
+   "h": "اننگز جو وقفو",
+   "b": "West Indies Women/2 🏏 پاڪستان وومين 128/9",
+   "tt": [
+    "اننگز",
+    "وقفو"
+   ],
+   "bt": [
+    "#128",
+    "indies",
+    "west",
+    "women",
+    "اننگز",
+    "وقفو",
+    "وومين",
+    "پاڪستان"
    ]
   }
  ],
