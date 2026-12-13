@@ -1,10 +1,5 @@
 {
  "seen": {
-  "193a485c0d7b95d8": 1796529674.5915105,
-  "3c6a590445f0b6f7": 1796529674.5915132,
-  "335639f619f61b29": 1796529674.5915143,
-  "d2d880c0ed7349e8": 1796529674.5915163,
-  "3f786ac07f7c6a8d": 1796529674.5917473,
   "01cec14f9a22a432": 1796530251.4473717,
   "d70cd8a56810fe29": 1796531491.7209487,
   "fe713891df65ee15": 1796531491.7211025,
@@ -1484,7 +1479,8 @@
   "d1c3e22b4a3d789b": 1797132681.3376374,
   "8e748aeda8c4f67f": 1797132693.768957,
   "31cccf28f79d6d8b": 1797133866.7440107,
-  "d23a716d2c4a1da0": 1797134478.5437658
+  "d23a716d2c4a1da0": 1797134478.5437658,
+  "d2bf62ab199bea0c": 1797135070.1339598
  },
  "pending": {},
  "queue": [],
@@ -2382,17 +2378,17 @@
    },
    "wicket_posts": 12,
    "break_done": true,
-   "last_edit": 1797134789.596124,
+   "last_edit": 1797135380.8066614,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-13 09:06",
+  "time": "2026-12-13 09:16",
   "items": 18,
   "sample": [
-   "Australia 254/5 & 379/10 * v New Zealand 480/10",
+   "Australia 255/6 & 379/10 * v New Zealand 480/10",
    "West Indies Women 131/7 * v Pakistan Women 128/9",
    "Bauhinia Stars Women v Jade Jets Women"
   ]
@@ -7824,9 +7820,9 @@
  },
  "ai_usage": {
   "date": "2026-12-13",
-  "ok": 66,
-  "fail": 61,
-  "limit": 122
+  "ok": 67,
+  "fail": 62,
+  "limit": 124
  },
  "posted_heads": [
   {
@@ -8151,7 +8147,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-13 09:06",
+  "time": "2026-12-13 09:16",
   "steps": []
  },
  "roundup_am": "2026-12-13",
@@ -8259,7 +8255,7 @@
   "text": 9,
   "story": 6
  },
- "ai_last_error": "09:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-13",
   "models": [
@@ -8301,7 +8297,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-13",
-   "ok": 50,
+   "ok": 51,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8309,7 +8305,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-13",
-   "ok": 52,
+   "ok": 53,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8317,7 +8313,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-13",
-   "ok": 52,
+   "ok": 53,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8325,7 +8321,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-13",
-   "ok": 56,
+   "ok": 57,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8333,7 +8329,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 56,
+   "ok": 57,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8342,14 +8338,14 @@
   "https://www.express.pk/feed/": {
    "date": "2026-12-13",
    "ok": 14,
-   "fail": 42,
+   "fail": 43,
    "items": 50,
-   "fail_streak": 42,
+   "fail_streak": 43,
    "last_status": 200
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-13",
-   "ok": 55,
+   "ok": 56,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8357,7 +8353,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-13",
-   "ok": 56,
+   "ok": 57,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8612,8 +8608,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8691,8 +8687,8 @@
   "date": "2026-12-13",
   "count": 1,
   "last": 1797106861.35099,
-  "city_i": 12,
-  "dry": 1797134471.1085632
+  "city_i": 16,
+  "dry": 1797135060.788955
  },
  "gemini_day_dead": {
   "day": "2026-12-12",
@@ -9308,20 +9304,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-13 05:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-13 05:57",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-13 06:00",
    "ok": true,
    "n": 0,
@@ -9582,6 +9564,20 @@
   },
   {
    "t": "12-13 09:06",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-13 09:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-13 09:16",
    "ok": true,
    "n": 0,
    "ids": [],
