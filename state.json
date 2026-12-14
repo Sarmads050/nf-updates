@@ -1535,7 +1535,10 @@
   "d36338d64b666cf6": 1797207828.8719127,
   "a3b7ffea7121a465": 1797207828.8719144,
   "7553d75cac65d6f9": 1797207836.2714252,
-  "8fefc8f8a5735f8b": 1797207836.2714279
+  "8fefc8f8a5735f8b": 1797207836.2714279,
+  "fd452a1132f6f20d": 1797208291.9810076,
+  "0352a4dec49853ab": 1797208291.9810112,
+  "68557f26a93cb2a2": 1797208291.981226
  },
  "pending": {},
  "queue": [],
@@ -2434,7 +2437,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 05:23",
+  "time": "2026-12-14 05:31",
   "items": 29,
   "sample": [
    "Nepal v Canada",
@@ -7909,9 +7912,9 @@
  },
  "ai_usage": {
   "date": "2026-12-14",
-  "ok": 62,
-  "fail": 54,
-  "limit": 104
+  "ok": 65,
+  "fail": 57,
+  "limit": 110
  },
  "posted_heads": [
   {
@@ -8236,7 +8239,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 05:23",
+  "time": "2026-12-14 05:31",
   "steps": []
  },
  "roundup_am": "2026-12-13",
@@ -8339,12 +8342,12 @@
  },
  "article_diag": {
   "date": "2026-12-14",
-  "tried": 8,
-  "decoded": 7,
-  "text": 7,
+  "tried": 9,
+  "decoded": 8,
+  "text": 8,
   "story": 5
  },
- "ai_last_error": "05:23 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-14",
   "models": [
@@ -8386,31 +8389,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
-   "ok": 33,
+   "ok": 34,
    "fail": 1,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
-   "ok": 27,
+   "ok": 28,
    "fail": 7,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
-   "ok": 27,
+   "ok": 28,
    "fail": 7,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8418,7 +8421,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8426,7 +8429,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8434,7 +8437,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8442,7 +8445,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8602,8 +8605,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 4,
-  "old": 4,
+  "found": 7,
+  "old": 7,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8682,8 +8685,8 @@
   "date": "2026-12-14",
   "count": 1,
   "last": 1797199282.0016296,
-  "city_i": 8,
-  "dry": 1797207813.8557367
+  "city_i": 12,
+  "dry": 1797208272.7237322
  },
  "gemini_day_dead": {
   "day": "2026-12-13",
@@ -9313,13 +9316,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-13 23:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-13 23:10",
    "ok": true,
    "n": 0,
@@ -9587,6 +9583,13 @@
   },
   {
    "t": "12-14 05:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 05:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14010,11 +14013,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-11 15:01",
-   "new": "ڊيزل جي قيمت ۾ واڌ، پيٽرول برقرار",
-   "old": "شام جون سنڌ جون اهم خبرون"
-  },
-  {
    "t": "12-11 16:32",
    "new": "پاڪستان ۾ سون 11 هزار 500 رپيا سستو ٿي ويو",
    "old": "شام جون سنڌ جون اهم خبرون"
@@ -14158,6 +14156,11 @@
    "t": "12-14 01:11",
    "new": "پاڪستان ۾ پنج اسمگل ٿيل دوائون ضايع",
    "old": "سنڌ | ڊريپ پاران پنج غير قانوني ۽ اسمگل ٿيل دوائن بابت ريپڊ الرٽ جاري"
+  },
+  {
+   "t": "12-14 05:31",
+   "new": "پاڪستان ۾ ڪڻڪ جو بحران ۽ اگهه وڌڻ جو خدشو",
+   "old": "اٽو مهانگو، 20 ڪلو ٿيلهو 4 هزار رپيا ٿي ويو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14178,6 +14181,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
