@@ -1558,7 +1558,9 @@
   "d6911f9607f5b568": 1797259277.3667226,
   "c30a3fc3df140614": 1797259277.3667257,
   "a0e0e16815924181": 1797261086.7872899,
-  "eb33830a1bec6e82": 1797262279.4538178
+  "eb33830a1bec6e82": 1797262279.4538178,
+  "e187c202c856bf39": 1797263478.1054726,
+  "5d2cd869a86e264d": 1797263500.354851
  },
  "pending": {},
  "queue": [],
@@ -1653,7 +1655,7 @@
  "sindh_single": {
   "date": "2026-12-14",
   "count": 1,
-  "last": 1797255879.2014706,
+  "last": 1797263492.833465,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1777,7 +1779,8 @@
    "1bd4ad91c61d2de4",
    "2386f712fd89c080",
    "ee8afeae86357d5f",
-   "6f3423ae97b5e118"
+   "6f3423ae97b5e118",
+   "5d2cd869a86e264d"
   ]
  },
  "last_post_id": "1444130002106066_122129237991503839",
@@ -2463,7 +2466,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 20:40",
+  "time": "2026-12-14 20:51",
   "items": 32,
   "sample": [
    "Peshawar Region Blues 115/10 v Sialkot Region Blues 248/10 & 155/7 *",
@@ -8034,9 +8037,9 @@
  },
  "ai_usage": {
   "date": "2026-12-14",
-  "ok": 354,
-  "fail": 274,
-  "limit": 533
+  "ok": 360,
+  "fail": 280,
+  "limit": 545
  },
  "posted_heads": [
   {
@@ -8361,7 +8364,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 20:40",
+  "time": "2026-12-14 20:51",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8469,7 +8472,7 @@
   "text": 34,
   "story": 26
  },
- "ai_last_error": "20:40 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "20:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-14",
   "models": [
@@ -8511,7 +8514,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
-   "ok": 119,
+   "ok": 120,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8519,7 +8522,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
-   "ok": 109,
+   "ok": 110,
    "fail": 19,
    "items": 10,
    "fail_streak": 0,
@@ -8527,7 +8530,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
-   "ok": 113,
+   "ok": 114,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8535,7 +8538,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 128,
+   "ok": 129,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8543,7 +8546,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 128,
+   "ok": 129,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8551,7 +8554,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 128,
+   "ok": 129,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8559,7 +8562,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 124,
+   "ok": 125,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8567,7 +8570,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 128,
+   "ok": 129,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8743,8 +8746,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8822,8 +8825,8 @@
  "sindh_stream": {
   "date": "2026-12-14",
   "count": 12,
-  "last": 1797262276.706532,
-  "city_i": 8,
+  "last": 1797263468.842977,
+  "city_i": 12,
   "dry": 1797258118.0029685
  },
  "gemini_day_dead": {
@@ -9428,13 +9431,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-14 14:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-14 14:50",
    "ok": true,
    "n": 0,
@@ -9708,6 +9704,13 @@
   },
   {
    "t": "12-14 20:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 20:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13942,11 +13945,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-12 11:51",
-   "new": "ڪمند جو سرڪاري اگھ قبول ناھي، شگر ملز مالڪن جو ڪرشنگ بند ڪرڻ جو اعلان",
-   "old": "سنڌ حڪومت پاران ڪمند جي نئين اگھه جو اعلان"
-  },
-  {
    "t": "12-12 12:11",
    "new": "پاڪستان کي ربيع جي فصل دوران سخت چئلينجن کي منهن ڏيڻو پوندو",
    "old": "ملڪ ۾ ڪڻڪ درآمد ڪرڻ باوجود اٽي جا اگھ آسمان تي"
@@ -14090,6 +14088,11 @@
    "t": "12-14 20:31",
    "new": "نوابشاهه ۾ نوان ڏينهن بعد قتل ٿيل نياڻي جو ڪيس",
    "old": "نوابشاهه ۾ گم ٿيل معصوم ٻارڙي جو لاش هٿ"
+  },
+  {
+   "t": "12-14 20:51",
+   "new": "سنڌ | اسٽيٽ بئنڪ پاران شرح سود 12 سيڪڙو تي برقرار",
+   "old": "مهانگائي جي حوالي سان اسٽيٽ بئنڪ جو اهم قدم"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14110,7 +14113,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 15
+  "repeat": 16
  },
  "_dup": true
 }
