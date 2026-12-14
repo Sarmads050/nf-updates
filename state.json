@@ -1546,7 +1546,17 @@
   "774eee7a501de82c": 1797243682.5232296,
   "640f40a2c88ea598": 1797243682.5232317,
   "c8379619c0552672": 1797243682.5234063,
-  "c2f6429f057c069d": 1797244261.6509092
+  "c2f6429f057c069d": 1797244261.6509092,
+  "226ae8aff3987bf5": 1797245486.4090703,
+  "a226cde148341686": 1797245486.4090729,
+  "db960a092707a70b": 1797245486.409074,
+  "c17fae3055fd865c": 1797245486.4090753,
+  "b5f447dc516f0d40": 1797245486.4090767,
+  "f53ad3b92f3662a8": 1797245486.4090776,
+  "936d274c5fb2f505": 1797245486.4090784,
+  "11a0313880b84678": 1797245486.409079,
+  "39c6c9aa6915ace5": 1797245486.4090796,
+  "b14e57f9f934b4b5": 1797245486.409081
  },
  "pending": {},
  "queue": [],
@@ -2442,12 +2452,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 15:42",
+  "time": "2026-12-14 15:51",
   "items": 29,
   "sample": [
    "Nepal 200/5 * v Canada 199/10",
    "Jersey 163/10 v Namibia 165/4 *",
-   "Assam 192/6 * v Keralam 283/10"
+   "Assam 210/6 * v Keralam 283/10"
   ]
  },
  "agri_news": {
@@ -8005,9 +8015,9 @@
  },
  "ai_usage": {
   "date": "2026-12-14",
-  "ok": 270,
-  "fail": 219,
-  "limit": 431
+  "ok": 272,
+  "fail": 221,
+  "limit": 435
  },
  "posted_heads": [
   {
@@ -8332,7 +8342,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 15:42",
+  "time": "2026-12-14 15:51",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8440,7 +8450,7 @@
   "text": 30,
   "story": 23
  },
- "ai_last_error": "15:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-14",
   "models": [
@@ -8482,31 +8492,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
-   "ok": 87,
+   "ok": 88,
    "fail": 8,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
-   "ok": 80,
+   "ok": 81,
    "fail": 15,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
-   "ok": 83,
+   "ok": 84,
    "fail": 12,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 95,
+   "ok": 96,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8514,7 +8524,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 95,
+   "ok": 96,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8522,7 +8532,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 95,
+   "ok": 96,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8530,7 +8540,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 91,
+   "ok": 92,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8538,7 +8548,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 95,
+   "ok": 96,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8698,8 +8708,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 8,
-  "old": 7,
+  "found": 11,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8777,8 +8787,8 @@
  "sindh_stream": {
   "date": "2026-12-14",
   "count": 5,
-  "last": 1797242515.5522792,
-  "city_i": 22,
+  "last": 1797245484.3435557,
+  "city_i": 4,
   "dry": 1797243671.4788463
  },
  "gemini_day_dead": {
@@ -9400,13 +9410,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-14 09:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-14 09:10",
    "ok": true,
    "n": 0,
@@ -9674,6 +9677,13 @@
   },
   {
    "t": "12-14 15:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 15:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13845,11 +13855,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-12 08:24",
-   "new": "پاڪستان ۾ اڄ پرڏيهي ناڻي جو اگهه",
-   "old": "پاڪستان ۾ اڄوڪي ڏهاڙي جو پرڏيهي ناڻي جو اگهه"
-  },
-  {
    "t": "12-12 09:22",
    "new": "آءِ ايم ايف پاڪستان لاءِ 1.2 ارب ڊالر منظور ڪري ورتا",
    "old": "آءِ ايم ايف پاران پاڪستان لاءِ 1.2 ارب ڊالر منظور"
@@ -13993,6 +13998,11 @@
    "t": "12-14 14:41",
    "new": "قاضي احمد ۾ معصوم نياڻي جو بيدردي سان قتل",
    "old": "نوابشاهه ۾ گم ٿيل معصوم ٻارڙي جو لاش هٿ"
+  },
+  {
+   "t": "12-14 15:51",
+   "new": "اسٽيٽ بئنڪ وياج جي شرح 12 سيڪڙو تي برقرار رکي",
+   "old": "مهانگائي جي حوالي سان اسٽيٽ بئنڪ جو اهم قدم"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14013,6 +14023,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 11
- }
+  "repeat": 12
+ },
+ "_dup": true
 }
