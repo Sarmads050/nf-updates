@@ -1563,7 +1563,8 @@
   "6762eea5b8b30e84": 1797264765.7486815,
   "93914916dd040f6f": 1797265952.3645363,
   "8acd40c6077c6bc0": 1797266475.3025105,
-  "f6bfa6bd1927e404": 1797268454.8235095
+  "f6bfa6bd1927e404": 1797268454.8235095,
+  "78253fec8f17ed03": 1797268876.1017365
  },
  "pending": {},
  "queue": [],
@@ -1593,6 +1594,15 @@
    "domain": "english.aaj.tv",
    "source": "Aaj English TV",
    "ts": 1797253031,
+   "local": false
+  },
+  {
+   "key": "78253fec8f17ed03",
+   "title": "How Successful Is Pakistan’s Education System in Preparing Youth for Jobs? - Aaj Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82SS1pcFE1TjNSc2JfaTlJU0tSbGMxWFF6anBiaF9NbWNCZk1WY0lvNHZXS3pHNDNHbUxraFN3OTU1TWhiVzh6SDVqYUExSzJVWHd30gFTQVVfeXFMTzZJLWlwUTVOM1JzYl9pOUlTS1JsYzFYUXpqcGJoX01tY0JmTVZjSW80dldLekc0M0dtTGtoU3c5NTVNaGJXOHpINWphQTFLMlVYd3c?oc=5",
+   "domain": "english.aaj.tv",
+   "source": "Aaj English TV",
+   "ts": 1797235326,
    "local": false
   }
  ],
@@ -2482,10 +2492,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 22:15",
+  "time": "2026-12-14 22:21",
   "items": 32,
   "sample": [
-   "Peshawar Region Blues 115/10 v Sialkot Region Blues 248/10 & 155/7 *",
+   "Peshawar Region Blues 115/10 v Sialkot Region Blues 155/7 & 248/10 *",
    "Nepal 200/5 * v Canada 199/10",
    "Jersey 163/10 v Namibia 165/4 *"
   ]
@@ -8380,7 +8390,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 22:15",
+  "time": "2026-12-14 22:21",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8530,7 +8540,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
-   "ok": 126,
+   "ok": 127,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8538,23 +8548,23 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
-   "ok": 115,
+   "ok": 116,
    "fail": 22,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
-   "ok": 119,
+   "ok": 120,
    "fail": 18,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 136,
+   "ok": 137,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8562,7 +8572,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 137,
+   "ok": 138,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8570,7 +8580,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 137,
+   "ok": 138,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8578,7 +8588,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 133,
+   "ok": 134,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8586,7 +8596,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 137,
+   "ok": 138,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8762,8 +8772,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 1,
-  "old": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9448,13 +9458,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-14 16:02",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-14 16:10",
    "ok": true,
    "n": 0,
@@ -9728,6 +9731,13 @@
   },
   {
    "t": "12-14 22:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 22:20",
    "ok": true,
    "n": 0,
    "ids": [],
