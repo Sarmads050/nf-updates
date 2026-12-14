@@ -1530,7 +1530,13 @@
   "211dfa383c3e499b": 1797211305.159881,
   "80c9091543c774ae": 1797211305.1598835,
   "16b97ed8b6b575d5": 1797211305.1598847,
-  "67ef1e80fded03ef": 1797211305.1600974
+  "67ef1e80fded03ef": 1797211305.1600974,
+  "8dcd5aefc11eff65": 1797213089.9900544,
+  "dae15f1509259c92": 1797213089.9900568,
+  "dd2f87284fe7bd65": 1797213089.9900582,
+  "ec1b870e6369b10e": 1797213089.9900594,
+  "04d787c00f7e42d0": 1797213089.9900599,
+  "40d6f3e592cbab80": 1797213089.9903002
  },
  "pending": {},
  "queue": [],
@@ -2429,7 +2435,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 06:40",
+  "time": "2026-12-14 06:51",
   "items": 29,
   "sample": [
    "Nepal v Canada",
@@ -7904,9 +7910,9 @@
  },
  "ai_usage": {
   "date": "2026-12-14",
-  "ok": 79,
-  "fail": 69,
-  "limit": 132
+  "ok": 84,
+  "fail": 74,
+  "limit": 142
  },
  "posted_heads": [
   {
@@ -8231,7 +8237,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 06:40",
+  "time": "2026-12-14 06:51",
   "steps": []
  },
  "roundup_am": "2026-12-13",
@@ -8334,12 +8340,12 @@
  },
  "article_diag": {
   "date": "2026-12-14",
-  "tried": 11,
-  "decoded": 10,
-  "text": 10,
-  "story": 7
+  "tried": 12,
+  "decoded": 11,
+  "text": 11,
+  "story": 8
  },
- "ai_last_error": "06:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-14",
   "models": [
@@ -8381,7 +8387,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
-   "ok": 41,
+   "ok": 42,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8395,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
-   "ok": 34,
+   "ok": 35,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8403,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
-   "ok": 34,
+   "ok": 35,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8411,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 42,
+   "ok": 43,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8413,7 +8419,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 42,
+   "ok": 43,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8421,7 +8427,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 42,
+   "ok": 43,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8429,7 +8435,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 42,
+   "ok": 43,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8437,7 +8443,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 42,
+   "ok": 43,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8597,8 +8603,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 12,
-  "old": 12,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8677,8 +8683,8 @@
   "date": "2026-12-14",
   "count": 1,
   "last": 1797199282.0016296,
-  "city_i": 24,
-  "dry": 1797211265.8865242
+  "city_i": 6,
+  "dry": 1797213066.8759162
  },
  "gemini_day_dead": {
   "day": "2026-12-13",
@@ -9308,13 +9314,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-14 00:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-14 00:30",
    "ok": true,
    "n": 0,
@@ -9582,6 +9581,13 @@
   },
   {
    "t": "12-14 06:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 06:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14012,11 +14018,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-11 16:32",
-   "new": "پاڪستان ۾ سون 11 هزار 500 رپيا سستو ٿي ويو",
-   "old": "شام جون سنڌ جون اهم خبرون"
-  },
-  {
    "t": "12-11 17:11",
    "new": "چين پاران پاڪستان جو هڪ ارب ڊالر قرض رول اوور",
    "old": "چين پاڪستان جو هڪ ارب ڊالر ڪمرشل قرض رول اوور ڪري ڇڏيو"
@@ -14160,6 +14161,11 @@
    "t": "12-14 05:31",
    "new": "پاڪستان ۾ ڪڻڪ جو بحران ۽ اگهه وڌڻ جو خدشو",
    "old": "اٽو مهانگو، 20 ڪلو ٿيلهو 4 هزار رپيا ٿي ويو"
+  },
+  {
+   "t": "12-14 06:51",
+   "new": "پاڪستان ۾ ڪڻڪ جو بحران ۽ آٽي جا اگهه وڌي ويا",
+   "old": "اٽو مهانگو، 20 ڪلو ٿيلهو 4 هزار رپيا ٿي ويو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14180,6 +14186,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
