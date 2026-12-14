@@ -1,17 +1,5 @@
 {
  "seen": {
-  "a27b0de3d99d897b": 1796602274.006156,
-  "baa38dbbdaef8b3c": 1796602274.0061586,
-  "c0ab70d6228c810c": 1796602283.706171,
-  "020981a315461b69": 1796602283.7061734,
-  "05dd62178234203d": 1796602283.7061741,
-  "d6395f231ebbd639": 1796602283.706176,
-  "8ea2978f4c274c67": 1796602283.7061772,
-  "976176833613de3a": 1796602283.7061782,
-  "c9087ff30fc6bb7e": 1796602283.7061791,
-  "3877be9d03e1e716": 1796602283.7061803,
-  "5da5186cd7a99a08": 1796602283.706181,
-  "51f71e034d611331": 1796602283.7063262,
   "517ee9cdc6baca8a": 1796603465.4595313,
   "8f90409d4975952a": 1796604653.8869767,
   "3fa0e95c4bbd7ca6": 1796605287.7986772,
@@ -1540,7 +1528,14 @@
   "e2d742d354dd9f4b": 1797203476.4172988,
   "7b4a14dca2af0c7b": 1797203484.4742498,
   "43515314f7ee4763": 1797207080.2801492,
-  "2ace41073dadfa55": 1797207088.6077185
+  "2ace41073dadfa55": 1797207088.6077185,
+  "11d1a50df76e2042": 1797207824.6830754,
+  "48883431813fd6dd": 1797207824.6830778,
+  "c90952f8118f8f5c": 1797207824.6830792,
+  "d36338d64b666cf6": 1797207828.8719127,
+  "a3b7ffea7121a465": 1797207828.8719144,
+  "7553d75cac65d6f9": 1797207836.2714252,
+  "8fefc8f8a5735f8b": 1797207836.2714279
  },
  "pending": {},
  "queue": [],
@@ -2439,7 +2434,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 05:11",
+  "time": "2026-12-14 05:23",
   "items": 29,
   "sample": [
    "Nepal v Canada",
@@ -4867,72 +4862,8 @@
   "last": 1797203634.6863616
  },
  "trends": {
-  "last": 1797196329.5741498,
+  "last": 1797207729.7700746,
   "terms": [
-   {
-    "term": "robert kiyosaki",
-    "traffic": 200,
-    "news": "Robert Kiyosaki Says Cash Is Losing Value - Here Are the 4 Assets He Owns Instead",
-    "t": 1796592668,
-    "cat": "dollar_gold_business",
-    "sindh": false
-   },
-   {
-    "term": "milan vs parma",
-    "traffic": 200,
-    "news": "Licensable picture: Serie A - AC Milan v Parma",
-    "t": 1796592668,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "eetha movie",
-    "traffic": 100,
-    "news": "Shraddha Kapoor Calls Eetha Her Career Best; Admits She Cried After Watching the Biopic",
-    "t": 1796592668,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "atlético vs betis",
-    "traffic": 2000,
-    "news": "Dani Martínez y Jonathan David son titular: el XI oficial vs Betis",
-    "t": 1796592668,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "getafe vs valencia",
-    "traffic": 100,
-    "news": "Getafe vs Valencia Preview: Team News and Prediction",
-    "t": 1796592668,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "pakistan reko diq attack",
-    "traffic": 200,
-    "news": "'RAW was the mastermind': Naqvi says India behind attack on Reko Diq mining project camp",
-    "t": 1796592668,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "real madrid vs athletic club",
-    "traffic": 200,
-    "news": "La semana del terror del Real Madrid: Mourinho, ante tres pruebas de máxima exigencia",
-    "t": 1796592668,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "babar azam",
-    "traffic": 2000,
-    "news": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-    "t": 1796592668,
-    "cat": "cricket",
-    "sindh": false
-   },
    {
     "term": "atlético madrid vs real betis standings",
     "traffic": 2000,
@@ -7964,15 +7895,23 @@
     "t": 1797196329,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "real madrid vs osasuna standings",
+    "traffic": 2000,
+    "news": "Bernardo Silva scores his first La Liga goal",
+    "t": 1797207730,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-14",
-  "ok": 58,
-  "fail": 50,
-  "limit": 96
+  "ok": 62,
+  "fail": 54,
+  "limit": 104
  },
  "posted_heads": [
   {
@@ -8297,7 +8236,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 05:11",
+  "time": "2026-12-14 05:23",
   "steps": []
  },
  "roundup_am": "2026-12-13",
@@ -8405,7 +8344,7 @@
   "text": 7,
   "story": 5
  },
- "ai_last_error": "05:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:23 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-14",
   "models": [
@@ -8448,30 +8387,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
    "ok": 33,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
    "ok": 27,
-   "fail": 6,
+   "fail": 7,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
    "ok": 27,
-   "fail": 6,
+   "fail": 7,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8479,7 +8418,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8487,7 +8426,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8495,7 +8434,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8503,7 +8442,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8663,8 +8602,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8743,8 +8682,8 @@
   "date": "2026-12-14",
   "count": 1,
   "last": 1797199282.0016296,
-  "city_i": 4,
-  "dry": 1797207068.9133108
+  "city_i": 8,
+  "dry": 1797207813.8557367
  },
  "gemini_day_dead": {
   "day": "2026-12-13",
@@ -9374,13 +9313,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-13 22:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-13 23:00",
    "ok": true,
    "n": 0,
@@ -9648,6 +9580,13 @@
   },
   {
    "t": "12-14 05:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 05:20",
    "ok": true,
    "n": 0,
    "ids": [],
