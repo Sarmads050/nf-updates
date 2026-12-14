@@ -1510,7 +1510,10 @@
   "653964a8360563ad": 1797214899.486509,
   "4c35eac38e2b6e77": 1797215470.9206586,
   "1bae01a766afcda5": 1797216678.7732291,
-  "500afc1b9c00155e": 1797220275.1606586
+  "500afc1b9c00155e": 1797220275.1606586,
+  "7e1ff18335a5b0f3": 1797221481.7912226,
+  "e5c62e03aed3eba9": 1797221481.7912247,
+  "b4f2b7753cdd9cfc": 1797221481.7913926
  },
  "pending": {},
  "queue": [],
@@ -1521,7 +1524,7 @@
   "count": 0
  },
  "last_digest": "2026-12-14",
- "alert_day": "2026-10-20",
+ "alert_day": "2026-12-14",
  "followers": 136,
  "promo": {
   "announced": false,
@@ -2397,12 +2400,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 09:01",
+  "time": "2026-12-14 09:13",
   "items": 29,
   "sample": [
-   "Nepal v Canada 55/3 *",
-   "Jersey 47/4 * v Namibia",
-   "Assam v Keralam 47 *"
+   "Nepal v Canada 66/4 *",
+   "Jersey 49/5 * v Namibia",
+   "Assam v Keralam 65 *"
   ]
  },
  "agri_news": {
@@ -7904,9 +7907,9 @@
  },
  "ai_usage": {
   "date": "2026-12-14",
-  "ok": 124,
-  "fail": 108,
-  "limit": 210
+  "ok": 130,
+  "fail": 113,
+  "limit": 220
  },
  "posted_heads": [
   {
@@ -8231,7 +8234,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 09:01",
+  "time": "2026-12-14 09:13",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8334,12 +8337,12 @@
  },
  "article_diag": {
   "date": "2026-12-14",
-  "tried": 17,
-  "decoded": 16,
-  "text": 16,
-  "story": 11
+  "tried": 18,
+  "decoded": 17,
+  "text": 17,
+  "story": 12
  },
- "ai_last_error": "09:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-14",
   "models": [
@@ -8353,12 +8356,12 @@
  },
  "img_diag": {
   "date": "2026-12-14",
-  "tried": 10,
+  "tried": 11,
   "gemini": 0,
-  "pollinations": 8,
+  "pollinations": 9,
   "skip": 0,
-  "fail": 2,
-  "last_note": "modern electric tram",
+  "fail": 4,
+  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1260,
   "unverified": 4
  },
@@ -8381,15 +8384,15 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
-   "ok": 53,
+   "ok": 54,
    "fail": 3,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
-   "ok": 46,
+   "ok": 47,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8400,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
-   "ok": 47,
+   "ok": 48,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8408,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 56,
+   "ok": 57,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8413,7 +8416,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 56,
+   "ok": 57,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8421,7 +8424,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 56,
+   "ok": 57,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8429,7 +8432,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 56,
+   "ok": 57,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8437,7 +8440,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 56,
+   "ok": 57,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8597,8 +8600,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8677,8 +8680,8 @@
   "date": "2026-12-14",
   "count": 1,
   "last": 1797214875.6018124,
-  "city_i": 8,
-  "dry": 1797220265.0907857
+  "city_i": 12,
+  "dry": 1797221467.2456477
  },
  "gemini_day_dead": {
   "day": "2026-12-13",
@@ -9302,13 +9305,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-14 02:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-14 02:50",
    "ok": true,
    "n": 0,
@@ -9576,6 +9572,13 @@
   },
   {
    "t": "12-14 09:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 09:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14082,7 +14085,7 @@
  },
  "quality": {
   "date": "2026-12-14",
-  "editor_fixed": 9,
+  "editor_fixed": 10,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
