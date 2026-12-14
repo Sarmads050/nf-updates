@@ -1,6 +1,5 @@
 {
  "seen": {
-  "030580b4d739c081": 1796625651.7546322,
   "a0f92205d3a57fe7": 1796626278.5033076,
   "bfa3879b3b0be09f": 1796626278.5033107,
   "1873dd192a315121": 1796626278.5033128,
@@ -1521,7 +1520,8 @@
   "d414d7fdaba51c34": 1797229917.117365,
   "c2f999a0d7232d85": 1797229921.473703,
   "37995428e64044d4": 1797229921.4737067,
-  "d80815f713e6236a": 1797229921.4738586
+  "d80815f713e6236a": 1797229921.4738586,
+  "0f55b6d0b5dc271f": 1797231219.494644
  },
  "pending": {},
  "queue": [],
@@ -1731,20 +1731,8 @@
    "6f3423ae97b5e118"
   ]
  },
- "last_post_id": "1444130002106066_122129117331503839",
+ "last_post_id": "1444130002106066_122129122035503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122128822557503839",
-   "title": "وڏن ڊيمن جو سراب ۽ زميني حقيقتون",
-   "t": 1797148385.0064359,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122128822557503839"
-  },
   {
    "id": "1444130002106066_122128826085503839",
    "title": "لاهور ۾ برسات ذريعي ملندڙ عارضي رليف کان پوءِ شهر ۾ هڪ ڀيرو ٻيهر زهريلي دونهين ڇائنجي وئي",
@@ -2048,6 +2036,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122129117331503839"
+  },
+  {
+   "id": "1444130002106066_122129122035503839",
+   "title": "نوابشاهه ۾ گم ٿيل معصوم ٻارڙي جو لاش هٿ",
+   "t": 1797231245.0641627,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122129122035503839"
   }
  ],
  "share_sent": {
@@ -2417,12 +2417,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 11:40",
+  "time": "2026-12-14 11:54",
   "items": 29,
   "sample": [
-   "Nepal 5 * v Canada 199/10",
-   "Jersey 163/10 * v Namibia",
-   "Assam v Keralam 225/8 *"
+   "Nepal 30 * v Canada 199/10",
+   "Jersey 163/10 v Namibia 23 *",
+   "Assam v Keralam 244/8 *"
   ]
  },
  "agri_news": {
@@ -2432,17 +2432,11 @@
  },
  "all_posts": {
   "date": "2026-12-14",
-  "count": 13,
-  "last": 1797230038.0333676
+  "count": 14,
+  "last": 1797231241.6251707
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122126408889503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1796232227
-   },
    {
     "id": "1444130002106066_122126434311503839",
     "sec": "sindh_stream",
@@ -4836,6 +4830,12 @@
     "sec": "public_news",
     "cat": "technology",
     "t": 1797230042
+   },
+   {
+    "id": "1444130002106066_122129122035503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1797231245
    }
   ]
  },
@@ -7988,15 +7988,11 @@
  },
  "ai_usage": {
   "date": "2026-12-14",
-  "ok": 195,
-  "fail": 166,
-  "limit": 326
+  "ok": 199,
+  "fail": 170,
+  "limit": 334
  },
  "posted_heads": [
-  {
-   "h": "”ميچ کان اڳ يا پوءِ گمڀير بابت نه ڳالهائجو“، بي سي سي آءِ جي ڪوهلي کي هدايت",
-   "t": 1796998379
-  },
   {
    "h": "پيپلزپارٽي کي ڪنهن سرٽيفڪيٽ جي ضرورت ناهي، ايم ڪيو ايم ماڻهن کي منهن ڏيکارڻ جهڙي ناهي رهي: سعيد غني",
    "t": 1796999628
@@ -8312,10 +8308,14 @@
   {
    "h": "Meta outage disrupts Facebook, Instagram and WhatsApp services in Pakistan, worldwide",
    "t": 1797230043
+  },
+  {
+   "h": "Nawabshah: Missing 3-year-old girl found dead after nine days, teenage cousin arrested - ARYnews.tv",
+   "t": 1797231245
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 11:40",
+  "time": "2026-12-14 11:54",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8418,12 +8418,12 @@
  },
  "article_diag": {
   "date": "2026-12-14",
-  "tried": 24,
+  "tried": 25,
   "decoded": 23,
   "text": 23,
   "story": 17
  },
- "ai_last_error": "11:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:53 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-14",
   "models": [
@@ -8437,10 +8437,10 @@
  },
  "img_diag": {
   "date": "2026-12-14",
-  "tried": 18,
+  "tried": 19,
   "gemini": 0,
   "pollinations": 12,
-  "skip": 1,
+  "skip": 2,
   "fail": 5,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1269,
@@ -8466,30 +8466,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
    "ok": 67,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
    "ok": 61,
-   "fail": 11,
+   "fail": 12,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
    "ok": 62,
-   "fail": 10,
+   "fail": 11,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8497,7 +8497,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8505,7 +8505,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8514,14 +8514,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
    "ok": 71,
-   "fail": 1,
+   "fail": 2,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_status": 502
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8676,13 +8676,13 @@
  "region_posts": {
   "date": "2026-12-14",
   "district": 0,
-  "sindh": 3,
+  "sindh": 4,
   "pakistan": 9
  },
  "report_acc": {
-  "posted": 1,
-  "found": 11,
-  "old": 11,
+  "posted": 2,
+  "found": 12,
+  "old": 12,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8759,9 +8759,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-14",
-  "count": 1,
-  "last": 1797229915.9582975,
-  "city_i": 4,
+  "count": 2,
+  "last": 1797231217.8394725,
+  "city_i": 8,
   "dry": 1797229917.117366
  },
  "gemini_day_dead": {
@@ -9338,6 +9338,14 @@
    "t": 1797230042,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "9632b72a8dd69af2",
+   "h": "نوابشاهه ۾ گم ٿيل معصوم ٻارڙي جو لاش هٿ",
+   "x": "نوابشاهه ۾ نائين ڏينهن تي گم ٿيل ٽن سالن جي معصوم ٻارڙي جو لاش هٿ آيو آهي. پوليس موجب واقعي بعد ڪارروائي ڪندي هڪ نوجوان کي گرفتار ڪيو ويو آهي. پوليس واقعي جي وڌيڪ جاچ شروع ڪري ڇڏي آهي. واقعي سبب علائقي ۾ سوڳ جي لهر ڇائينجي وئي آهي. وارثن ۽ مقامي ماڻهن انصاف جو مطالبو ڪيو آهي.",
+   "t": 1797231245,
+   "s": true,
+   "r": 8
   }
  ],
  "reels": {
@@ -9355,13 +9363,6 @@
   "last": 1797170599.9074583
  },
  "tg_debug": [
-  {
-   "t": "12-14 05:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-14 05:20",
    "ok": true,
@@ -9630,6 +9631,13 @@
   },
   {
    "t": "12-14 11:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 11:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13728,6 +13736,52 @@
     "ڪرڻ",
     "ڪيترن"
    ]
+  },
+  {
+   "t": 1797231245,
+   "h": "نوابشاهه ۾ گم ٿيل معصوم ٻارڙي جو لاش هٿ",
+   "b": "نوابشاهه ۾ نائين ڏينهن تي گم ٿيل ٽن سالن جي معصوم ٻارڙي جو لاش هٿ آيو آهي. پوليس موجب واقعي بعد ڪارروائي ڪندي",
+   "tt": [
+    "لاش",
+    "معصوم",
+    "نوابشاهه",
+    "ٻارڙي",
+    "ٿيل"
+   ],
+   "bt": [
+    "انصاف",
+    "اهي",
+    "ايو",
+    "بعد",
+    "جاچ",
+    "سالن",
+    "سبب",
+    "سوڳ",
+    "شروع",
+    "علائقي",
+    "لاش",
+    "لهر",
+    "ماڻهن",
+    "مطالبو",
+    "معصوم",
+    "مقامي",
+    "موجب",
+    "نائين",
+    "نوابشاهه",
+    "نوجوان",
+    "وارثن",
+    "واقعي",
+    "وڌيڪ",
+    "ٻارڙي",
+    "پوليس",
+    "ٿيل",
+    "ڇائينجي",
+    "ڇڏي",
+    "ڏينهن",
+    "ڪارروائي",
+    "ڪندي",
+    "گرفتار"
+   ]
   }
  ],
  "repeat_log": [
@@ -13895,7 +13949,7 @@
  },
  "quality": {
   "date": "2026-12-14",
-  "editor_fixed": 16,
+  "editor_fixed": 17,
   "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
