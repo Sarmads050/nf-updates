@@ -1556,7 +1556,8 @@
   "46d7457acbb1619a": 1797280888.4699264,
   "f4668a7fb1a6eace": 1797280888.469927,
   "c9fe985aa100b512": 1797280888.4701343,
-  "5fd5f1290f38e88f": 1797282065.1550238
+  "5fd5f1290f38e88f": 1797282065.1550238,
+  "9620bef7d2f93469": 1797283877.7703946
  },
  "pending": {},
  "queue": [],
@@ -2483,12 +2484,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 02:20",
+  "time": "2026-12-15 02:31",
   "items": 15,
   "sample": [
-   "Peshawar Region Blues 115/10 v Sialkot Region Blues 155/7 & 248/10 *",
-   "India A Women 368/9 v England A Women 147/10 *",
-   "Delhi Superheros 75/10 * v Majhi Mumbai 77/7"
+   "Peshawar Region Blues 115/10 v Sialkot Region Blues 248/10 & 155/7 *",
+   "India A Women 368/9 v England A Women 147/10",
+   "Delhi Superheros 75/10 v Majhi Mumbai 77/7"
   ]
  },
  "agri_news": {
@@ -8046,9 +8047,9 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 21,
-  "fail": 18,
-  "limit": 36
+  "ok": 23,
+  "fail": 20,
+  "limit": 40
  },
  "posted_heads": [
   {
@@ -8373,7 +8374,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 02:20",
+  "time": "2026-12-15 02:31",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8476,12 +8477,12 @@
  },
  "article_diag": {
   "date": "2026-12-15",
-  "tried": 3,
-  "decoded": 3,
-  "text": 3,
-  "story": 2
+  "tried": 4,
+  "decoded": 4,
+  "text": 4,
+  "story": 3
  },
- "ai_last_error": "01:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "02:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8523,7 +8524,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
-   "ok": 13,
+   "ok": 14,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8531,7 +8532,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
-   "ok": 13,
+   "ok": 14,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8539,7 +8540,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
-   "ok": 13,
+   "ok": 14,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8547,7 +8548,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 15,
+   "ok": 16,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8555,7 +8556,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 15,
+   "ok": 16,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8563,7 +8564,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 15,
+   "ok": 16,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8571,7 +8572,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 15,
+   "ok": 16,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8579,7 +8580,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 15,
+   "ok": 16,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8836,8 +8837,8 @@
   "date": "2026-12-15",
   "count": 0,
   "last": 1797268452.0254023,
-  "city_i": 14,
-  "dry": 1797280871.1455414
+  "city_i": 18,
+  "dry": 1797283872.0345602
  },
  "gemini_day_dead": {
   "day": "2026-12-14",
@@ -9439,13 +9440,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-14 19:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-14 20:00",
    "ok": true,
    "n": 0,
@@ -9713,6 +9707,13 @@
   },
   {
    "t": "12-15 02:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 02:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14249,11 +14250,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-12 12:11",
-   "new": "پاڪستان کي ربيع جي فصل دوران سخت چئلينجن کي منهن ڏيڻو پوندو",
-   "old": "ملڪ ۾ ڪڻڪ درآمد ڪرڻ باوجود اٽي جا اگھ آسمان تي"
-  },
-  {
    "t": "12-12 15:42",
    "new": "جيٽ فيول جي قيمت ۾ وڏي لاٿ",
    "old": "پيٽرول ۽ ڊيزل جي اگھه ۾ گهٽتائي"
@@ -14397,6 +14393,11 @@
    "t": "12-14 20:51",
    "new": "سنڌ | اسٽيٽ بئنڪ پاران شرح سود 12 سيڪڙو تي برقرار",
    "old": "مهانگائي جي حوالي سان اسٽيٽ بئنڪ جو اهم قدم"
+  },
+  {
+   "t": "12-15 02:31",
+   "new": "ڪراچي ۾ ٿڌي ۽ خشڪ موسم جي اڳڪٿي",
+   "old": "نوشهروفيروز جو اڄ | 14-12-2026"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14417,6 +14418,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 0
- }
+  "repeat": 1
+ },
+ "_dup": true
 }
