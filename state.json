@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a59dd2ed08051397": 1796616682.5013466,
   "879f0a3b141da0e4": 1796617267.9883993,
   "5ffe29c90388fb4a": 1796617267.9884014,
   "881a2c98ba6e89df": 1796617267.9884026,
@@ -1513,11 +1512,25 @@
   "500afc1b9c00155e": 1797220275.1606586,
   "7e1ff18335a5b0f3": 1797221481.7912226,
   "e5c62e03aed3eba9": 1797221481.7912247,
-  "b4f2b7753cdd9cfc": 1797221481.7913926
+  "b4f2b7753cdd9cfc": 1797221481.7913926,
+  "6e386c5ca1d83d75": 1797222058.439644,
+  "bea0ca87431785d8": 1797222084.249937,
+  "091fc4b51128435a": 1797222084.2500956,
+  "111debc9edc3c8e6": 1797222099.7409382
  },
  "pending": {},
  "queue": [],
- "jobs": [],
+ "jobs": [
+  {
+   "key": "6e386c5ca1d83d75",
+   "title": "How to Spot a Fake Job Ad in Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHJvZFNfbGxWN3d6dm1ER2k5OUpSaWFRT3ZsQzFPOTBGNXlnQW9LcFpBMEhoQkJwUzZ5YWxtS0htVC1tZll1S2pyUmJFajRULVNZRS1TY0ZHUXhiSXZQNE9Hd091cjFnRTRESDJKU0d0c0VpVTVXUXpqc0xKc2ppUWx3?oc=5",
+   "domain": "urdupoint.com",
+   "source": "UrduPoint",
+   "ts": 1797220800,
+   "local": false
+  }
+ ],
  "tg_offset": 92058805,
  "daily": {
   "date": "2026-12-14",
@@ -2400,12 +2413,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 09:13",
+  "time": "2026-12-14 09:21",
   "items": 29,
   "sample": [
-   "Nepal v Canada 66/4 *",
-   "Jersey 49/5 * v Namibia",
-   "Assam v Keralam 65 *"
+   "Nepal v Canada 79/4 *",
+   "Jersey 54/5 * v Namibia",
+   "Assam v Keralam 74 *"
   ]
  },
  "agri_news": {
@@ -7907,9 +7920,9 @@
  },
  "ai_usage": {
   "date": "2026-12-14",
-  "ok": 130,
-  "fail": 113,
-  "limit": 220
+  "ok": 134,
+  "fail": 117,
+  "limit": 228
  },
  "posted_heads": [
   {
@@ -8234,7 +8247,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 09:13",
+  "time": "2026-12-14 09:21",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8337,12 +8350,12 @@
  },
  "article_diag": {
   "date": "2026-12-14",
-  "tried": 18,
-  "decoded": 17,
-  "text": 17,
-  "story": 12
+  "tried": 19,
+  "decoded": 18,
+  "text": 18,
+  "story": 13
  },
- "ai_last_error": "09:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-14",
   "models": [
@@ -8384,7 +8397,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
-   "ok": 54,
+   "ok": 55,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8392,7 +8405,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
-   "ok": 47,
+   "ok": 48,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8400,7 +8413,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
-   "ok": 48,
+   "ok": 49,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8408,7 +8421,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8416,7 +8429,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8424,7 +8437,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8432,7 +8445,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8440,7 +8453,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8600,8 +8613,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8680,8 +8693,8 @@
   "date": "2026-12-14",
   "count": 1,
   "last": 1797214875.6018124,
-  "city_i": 12,
-  "dry": 1797221467.2456477
+  "city_i": 16,
+  "dry": 1797222072.1251614
  },
  "gemini_day_dead": {
   "day": "2026-12-13",
@@ -9305,13 +9318,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-14 02:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-14 03:00",
    "ok": true,
    "n": 0,
@@ -9579,6 +9585,13 @@
   },
   {
    "t": "12-14 09:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 09:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13922,11 +13935,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-12 01:04",
-   "new": "پاڪستان ٻئي ٽي ٽوينٽي ميچ ۾ ويسٽ انڊيز کي شست ڏئي ڇڏيو",
-   "old": "پاڪستان ويس انڊيز کي شڪست ڏئي سيريز برابر ڪري ڇڏي"
-  },
-  {
    "t": "12-12 01:51",
    "new": "نون صوبن بابت ڪا مشاورت ناهي ٿي: بلاول ڀٽو",
    "old": "صوبن بابت مشاورت نه ٿي آهي: بلاول ڀٽو"
@@ -14070,6 +14078,11 @@
    "t": "12-14 07:21",
    "new": "سنڌ ۾ چيني ملن جي هڙتال جي ڌمڪي",
    "old": "صبح جون سنڌ جون اهم خبرون"
+  },
+  {
+   "t": "12-14 09:21",
+   "new": "کاڌي پيتي جي شين جي اگهن تي ڪنٽرول",
+   "old": "مهانگائي جي حوالي سان اسٽيٽ بئنڪ جو اهم قدم"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14090,6 +14103,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
- }
+  "repeat": 7
+ },
+ "_dup": true
 }
