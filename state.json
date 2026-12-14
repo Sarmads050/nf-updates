@@ -1,7 +1,5 @@
 {
  "seen": {
-  "b44e962632f6b66f": 1796644867.52508,
-  "94e68313af9a4814": 1796644867.5252848,
   "dbb43dee8792d0e0": 1796645456.64528,
   "166aed922ae91a15": 1796645468.9563534,
   "495b635e6aad68a5": 1796645468.9563556,
@@ -1559,7 +1557,8 @@
   "b56e8cd3b6278029": 1797249066.9592793,
   "d32ab7c9fb9aa47f": 1797249066.9592829,
   "642e30c45f878acd": 1797249066.959284,
-  "9fca99368ac3219c": 1797249066.9592855
+  "9fca99368ac3219c": 1797249066.9592855,
+  "c35f7890078c30c7": 1797250270.6918383
  },
  "pending": {},
  "queue": [],
@@ -1769,20 +1768,8 @@
    "6f3423ae97b5e118"
   ]
  },
- "last_post_id": "1444130002106066_122129179479503839",
+ "last_post_id": "1444130002106066_122129184069503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122128888575503839",
-   "title": "انڊر 19 وومينز ايشيا ڪپ: ڀارت هٿان پاڪستان کي شڪست",
-   "t": 1797168754.7843513,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122128888575503839"
-  },
   {
    "id": "1444130002106066_122128891989503839",
    "title": "آسٽريليا ۽ نيوزيلينڊ وچ ۾ پهرين ٽيسٽ ميچ ڊرا",
@@ -2086,6 +2073,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122129179479503839"
+  },
+  {
+   "id": "1444130002106066_122129184069503839",
+   "title": "سنڌ انفارميشن ڪميشن جو سنڌ انسٽيٽيوٽ آف فزيڪل ميڊيسن مان رڪارڊ طلب",
+   "t": 1797250360.7196264,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122129184069503839"
   }
  ],
  "share_sent": {
@@ -2455,7 +2454,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-14 17:01",
+  "time": "2026-12-14 17:12",
   "items": 31,
   "sample": [
    "Peshawar Region Blues 115/10 v Sialkot Region Blues 155/7 & 248/10 *",
@@ -2470,17 +2469,11 @@
  },
  "all_posts": {
   "date": "2026-12-14",
-  "count": 26,
-  "last": 1797249142.936056
+  "count": 27,
+  "last": 1797250339.910723
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122126532807503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1796277100
-   },
    {
     "id": "1444130002106066_122126536167503839",
     "sec": "sindh_stream",
@@ -4874,6 +4867,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1797249150
+   },
+   {
+    "id": "1444130002106066_122129184069503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1797250360
    }
   ]
  },
@@ -8018,15 +8017,11 @@
  },
  "ai_usage": {
   "date": "2026-12-14",
-  "ok": 289,
-  "fail": 233,
-  "limit": 460
+  "ok": 294,
+  "fail": 237,
+  "limit": 468
  },
  "posted_heads": [
-  {
-   "h": "Pakistan secures $1.2bn in IMF funding as Executive Board clears two loan reviews",
-   "t": 1797046446
-  },
   {
    "h": "Gold loses Rs11,500/tola despite global recovery",
    "t": 1797048150
@@ -8342,10 +8337,14 @@
   {
    "h": "Ombudsman to Hold Open Court in Sanghar for Employees, Pensioners - UrduPoint",
    "t": 1797249150
+  },
+  {
+   "h": "سنڌ انسٽيٽيوٽ آف فزيڪل ميڊيسن ۾ مبينا مالي گهوٻين جو معاملو، سنڌ انفارميشن ڪميشن مڪمل رڪارڊ طلب ڪري ورتو",
+   "t": 1797250360
   }
  ],
  "last_errors": {
-  "time": "2026-12-14 17:01",
+  "time": "2026-12-14 17:12",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8453,7 +8452,7 @@
   "text": 31,
   "story": 24
  },
- "ai_last_error": "16:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-14",
   "models": [
@@ -8467,11 +8466,11 @@
  },
  "img_diag": {
   "date": "2026-12-14",
-  "tried": 31,
+  "tried": 32,
   "gemini": 0,
-  "pollinations": 17,
+  "pollinations": 18,
   "skip": 5,
-  "fail": 17,
+  "fail": 18,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1274,
   "unverified": 4
@@ -8495,7 +8494,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-14",
-   "ok": 96,
+   "ok": 97,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8503,15 +8502,15 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-14",
-   "ok": 88,
+   "ok": 89,
    "fail": 16,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 403
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-14",
-   "ok": 92,
+   "ok": 93,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8519,7 +8518,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 104,
+   "ok": 105,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8527,7 +8526,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 104,
+   "ok": 105,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8535,7 +8534,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-14",
-   "ok": 104,
+   "ok": 105,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8543,7 +8542,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-14",
-   "ok": 100,
+   "ok": 101,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8551,7 +8550,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-14",
-   "ok": 104,
+   "ok": 105,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8706,13 +8705,13 @@
  "region_posts": {
   "date": "2026-12-14",
   "district": 1,
-  "sindh": 9,
+  "sindh": 10,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 0,
-  "found": 0,
-  "old": 0,
+  "posted": 1,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8789,9 +8788,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-14",
-  "count": 7,
-  "last": 1797249062.747625,
-  "city_i": 16,
+  "count": 8,
+  "last": 1797250268.178452,
+  "city_i": 20,
   "dry": 1797243671.4788463
  },
  "gemini_day_dead": {
@@ -9392,6 +9391,14 @@
    "t": 1797249150,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "72a1d922356a69c4",
+   "h": "سنڌ انفارميشن ڪميشن جو سنڌ انسٽيٽيوٽ آف فزيڪل ميڊيسن مان رڪارڊ طلب",
+   "x": "ڪراچي (ويب ڊيسڪ) سنڌ انسٽيٽيوٽ آف فزيڪل ميڊيسن اينڊ ريهيبليٽيشن ۾ مبينا مالي بي ضابطگين بابت سينيئر ليڪچرارن ڊاڪٽر عرفان ۽ عمير بوزدار جي درخواست تي سنڌ انفارميشن ڪميشن اداري کان مڪمل رڪارڊ طلب ڪري ورتو آهي. ڪميشن طرفان جي پي فنڊ، بجيٽ ۽ ملازمن کان مبينا طور نقد رقم وصول ڪرڻ بابت تفصيل گهريا ويا آهن. درخواست ۾ ڀرتين، ترقين، سينيئرٽي ۽ هارڊشپ اپ گريڊيشن جي قانوني حيثيت تي به اعتراض اٿاريا ويا آهن، جڏهن ته ٽينڊرن، خريداري ۽ سرڪاري فنڊن جي استعمال جا تفصيل ظاهر ڪرڻ جو مطالبو ڪيو ويو آهي.",
+   "t": 1797250360,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9413,13 +9420,6 @@
   "last": 1797170599.9074583
  },
  "tg_debug": [
-  {
-   "t": "12-14 10:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-14 10:40",
    "ok": true,
@@ -9688,6 +9688,13 @@
   },
   {
    "t": "12-14 17:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-14 17:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13820,6 +13827,54 @@
     "ڪندو",
     "ڪچهري"
    ]
+  },
+  {
+   "t": 1797250360,
+   "h": "سنڌ انفارميشن ڪميشن جو سنڌ انسٽيٽيوٽ آف فزيڪل ميڊيسن مان رڪارڊ طلب",
+   "b": "ڪراچي (ويب ڊيسڪ) سنڌ انسٽيٽيوٽ آف فزيڪل ميڊيسن اينڊ ريهيبليٽيشن ۾ مبينا مالي بي ضابطگين بابت سينيئر ليڪچرارن",
+   "tt": [
+    "انسٽيٽيوٽ",
+    "انفارميشن",
+    "رڪارڊ",
+    "سنڌ",
+    "طلب",
+    "فزيڪل",
+    "مان",
+    "ميڊيسن",
+    "ڪميشن"
+   ],
+   "bt": [
+    "اداري",
+    "انسٽيٽيوٽ",
+    "انفارميشن",
+    "اهي",
+    "اينڊ",
+    "بابت",
+    "بوزدار",
+    "درخواست",
+    "ريهيبليٽيشن",
+    "رڪارڊ",
+    "سنڌ",
+    "سينيئر",
+    "ضابطگين",
+    "طلب",
+    "عرفان",
+    "عمير",
+    "فزيڪل",
+    "ليڪچرارن",
+    "مالي",
+    "مان",
+    "مبينا",
+    "ميڊيسن",
+    "مڪمل",
+    "ورتو",
+    "ويب",
+    "ڊاڪٽر",
+    "ڊيسڪ",
+    "ڪان",
+    "ڪراچي",
+    "ڪميشن"
+   ]
   }
  ],
  "repeat_log": [
@@ -13987,7 +14042,7 @@
  },
  "quality": {
   "date": "2026-12-14",
-  "editor_fixed": 25,
+  "editor_fixed": 26,
   "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
