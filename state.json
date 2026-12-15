@@ -1581,7 +1581,9 @@
   "f4b28c2bfba8442e": 1797324719.8110073,
   "06653393fdbae3f4": 1797324731.1582816,
   "04e02754278e09f3": 1797325339.2948153,
-  "53e4dc2268d7562f": 1797325383.8748631
+  "53e4dc2268d7562f": 1797325383.8748631,
+  "8f1b0cdda905cfc6": 1797326463.889388,
+  "3014575d84adbbb6": 1797326463.8893914
  },
  "pending": {},
  "queue": [],
@@ -2481,12 +2483,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 14:11",
+  "time": "2026-12-15 14:21",
   "items": 13,
   "sample": [
-   "Peshawar Region Blues 115/10 & 92/6 * v Sialkot Region Blues 248/10 & 206/10",
+   "Peshawar Region Blues 115/10 & 108/6 * v Sialkot Region Blues 206/10 & 248/10",
    "New Zealand Women 177/4 v Bangladesh Women 117/9 *",
-   "Italy 140/3 * v Uganda 269/8"
+   "Italy 149/4 * v Uganda 269/8"
   ]
  },
  "agri_news": {
@@ -8140,9 +8142,9 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 192,
-  "fail": 163,
-  "limit": 319
+  "ok": 195,
+  "fail": 166,
+  "limit": 325
  },
  "posted_heads": [
   {
@@ -8467,7 +8469,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 14:11",
+  "time": "2026-12-15 14:21",
   "steps": []
  },
  "roundup_am": "2026-12-15",
@@ -8575,7 +8577,7 @@
   "text": 20,
   "story": 15
  },
- "ai_last_error": "14:04 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8617,7 +8619,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
-   "ok": 76,
+   "ok": 77,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8625,7 +8627,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
-   "ok": 74,
+   "ok": 75,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8633,7 +8635,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
-   "ok": 74,
+   "ok": 75,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8641,7 +8643,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 87,
+   "ok": 88,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8649,7 +8651,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 87,
+   "ok": 88,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8657,7 +8659,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 87,
+   "ok": 88,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8665,7 +8667,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 87,
+   "ok": 88,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8673,7 +8675,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 85,
+   "ok": 86,
    "fail": 2,
    "items": 15,
    "fail_streak": 0,
@@ -8849,8 +8851,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 1,
-  "old": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8929,8 +8931,8 @@
  "sindh_stream": {
   "date": "2026-12-15",
   "count": 5,
-  "last": 1797323480.7706888,
-  "city_i": 8,
+  "last": 1797326461.335242,
+  "city_i": 12,
   "dry": 1797325283.3678215
  },
  "gemini_day_dead": {
@@ -9555,13 +9557,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-15 07:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-15 08:00",
    "ok": true,
    "n": 0,
@@ -9829,6 +9824,13 @@
   },
   {
    "t": "12-15 14:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 14:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14118,7 +14120,7 @@
  "quality": {
   "date": "2026-12-15",
   "editor_fixed": 15,
-  "editor_rejected": 2,
+  "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
