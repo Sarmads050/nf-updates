@@ -1,8 +1,5 @@
 {
  "seen": {
-  "72b4730ed4b748df": 1796731888.198447,
-  "aa3edc78c00a64d6": 1796731888.198449,
-  "4c916ef908464763": 1796731888.198451,
   "1c58fb5e56ae3c47": 1796733686.574331,
   "682e63ddcf43f532": 1796736718.0807743,
   "3a28b2c75f2a011c": 1796736718.0807767,
@@ -1587,7 +1584,8 @@
   "edad7d1060fa3e49": 1797335476.53315,
   "c39a9896d6bd4674": 1797335476.533152,
   "b6fc5ea95b7ea8b3": 1797336072.4291334,
-  "51b8fc266ce0a64c": 1797336092.526024
+  "51b8fc266ce0a64c": 1797336092.526024,
+  "cec0ac2dc492f462": 1797337283.7125866
  },
  "pending": {},
  "queue": [],
@@ -2491,7 +2489,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 17:13",
+  "time": "2026-12-15 17:21",
   "items": 12,
   "sample": [
    "Peshawar Region Blues 115/10 & 217/10 * v Sialkot Region Blues 248/10 & 206/10",
@@ -8166,9 +8164,9 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 236,
-  "fail": 199,
-  "limit": 389
+  "ok": 237,
+  "fail": 200,
+  "limit": 391
  },
  "posted_heads": [
   {
@@ -8493,7 +8491,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 17:13",
+  "time": "2026-12-15 17:21",
   "steps": []
  },
  "roundup_am": "2026-12-15",
@@ -8601,7 +8599,7 @@
   "text": 22,
   "story": 16
  },
- "ai_last_error": "17:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8643,31 +8641,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
-   "ok": 91,
+   "ok": 92,
    "fail": 13,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
-   "ok": 89,
+   "ok": 90,
    "fail": 15,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
-   "ok": 89,
+   "ok": 90,
    "fail": 15,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 104,
+   "ok": 105,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8675,7 +8673,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 104,
+   "ok": 105,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8683,7 +8681,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 104,
+   "ok": 105,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8691,7 +8689,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 104,
+   "ok": 105,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8699,7 +8697,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 102,
+   "ok": 103,
    "fail": 2,
    "items": 15,
    "fail_streak": 0,
@@ -8844,8 +8842,8 @@
    "13-12-2026",
    "14-12-2026"
   ],
-  "last_try": 1797335459.5770855,
-  "last_try_note": "16:51 abhi nahi mila",
+  "last_try": 1797337264.1350229,
+  "last_try_note": "17:21 abhi nahi mila",
   "paper": {
    "date": "14-12-2026",
    "read": [
@@ -8955,9 +8953,9 @@
  "sindh_stream": {
   "date": "2026-12-15",
   "count": 8,
-  "last": 1797335475.004118,
-  "city_i": 22,
-  "dry": 1797336820.4764209
+  "last": 1797337282.6296716,
+  "city_i": 4,
+  "dry": 1797337283.7125895
  },
  "gemini_day_dead": {
   "day": "2026-12-15",
@@ -9583,13 +9581,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-15 10:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-15 10:50",
    "ok": true,
    "n": 0,
@@ -9857,6 +9848,13 @@
   },
   {
    "t": "12-15 17:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 17:20",
    "ok": true,
    "n": 0,
    "ids": [],
