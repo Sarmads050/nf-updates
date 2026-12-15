@@ -1588,7 +1588,8 @@
   "d310ea951a56ba92": 1797330687.9194548,
   "4bf9de53a271abf9": 1797331879.0030847,
   "7422377c18cbebf8": 1797333082.0448625,
-  "9595fd832174f7ea": 1797333082.044866
+  "9595fd832174f7ea": 1797333082.044866,
+  "59ecdbdaba30cedd": 1797334281.8788564
  },
  "pending": {},
  "queue": [],
@@ -2490,10 +2491,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 16:21",
+  "time": "2026-12-15 16:31",
   "items": 12,
   "sample": [
-   "Peshawar Region Blues 217/10 & 115/10 * v Sialkot Region Blues 206/10 & 248/10",
+   "Peshawar Region Blues 115/10 & 217/10 * v Sialkot Region Blues 206/10 & 248/10",
    "Italy 271/6 * v Uganda 269/8",
    "Kuwait 208/3 * v United Arab Emirates 205/10"
   ]
@@ -8165,9 +8166,9 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 225,
-  "fail": 190,
-  "limit": 370
+  "ok": 226,
+  "fail": 191,
+  "limit": 372
  },
  "posted_heads": [
   {
@@ -8492,7 +8493,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 16:21",
+  "time": "2026-12-15 16:31",
   "steps": []
  },
  "roundup_am": "2026-12-15",
@@ -8600,7 +8601,7 @@
   "text": 21,
   "story": 16
  },
- "ai_last_error": "16:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8642,7 +8643,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
-   "ok": 88,
+   "ok": 89,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8650,7 +8651,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
-   "ok": 86,
+   "ok": 87,
    "fail": 14,
    "items": 10,
    "fail_streak": 0,
@@ -8658,7 +8659,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
-   "ok": 86,
+   "ok": 87,
    "fail": 14,
    "items": 10,
    "fail_streak": 0,
@@ -8666,7 +8667,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8674,7 +8675,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8682,7 +8683,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8690,7 +8691,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8698,7 +8699,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 98,
+   "ok": 99,
    "fail": 2,
    "items": 15,
    "fail_streak": 0,
@@ -8954,8 +8955,8 @@
  "sindh_stream": {
   "date": "2026-12-15",
   "count": 8,
-  "last": 1797333079.4934955,
-  "city_i": 10,
+  "last": 1797334280.1558828,
+  "city_i": 14,
   "dry": 1797328412.6577692
  },
  "gemini_day_dead": {
@@ -9581,13 +9582,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-15 10:01",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-15 10:10",
    "ok": true,
    "n": 0,
@@ -9855,6 +9849,13 @@
   },
   {
    "t": "12-15 16:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 16:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13924,11 +13925,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-13 02:21",
-   "new": "پاڪستان ۾ سون جي اگھه ۾ واڌ",
-   "old": "سون جي قيمت ۾ هزارين رپيا واڌ"
-  },
-  {
    "t": "12-13 06:21",
    "new": "آءِ ايم ايف پاران پاڪستان لاءِ 1.2 ارب ڊالر منظور",
    "old": "آءِ ايم ايف پاران پاڪستان لاءِ 1.2 ارب ڊالر منظور"
@@ -14072,6 +14068,11 @@
    "t": "12-15 15:11",
    "new": "سنڌ حڪومت پاران ڪمند جو اگھ 500 روپيا في مڻ برقرار",
    "old": "سنڌ | سنڌ حڪومت جو گني جي امدادي قيمت 500 روپيا فی من برقرار رکڻ جو اع"
+  },
+  {
+   "t": "12-15 16:31",
+   "new": "خيرپور ۾ اڪري ٿاڻي تي ڌماڪو، ٻه ڄڻا فوت، 7 زخمي",
+   "old": "خيرپور: فيض گنج ٿاڻي اندر ڌماڪو، ٻه ڄڻا فوت، ٽي زخمي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14092,6 +14093,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
- }
+  "repeat": 7
+ },
+ "_dup": true
 }
