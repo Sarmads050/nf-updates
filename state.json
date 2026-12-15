@@ -1557,7 +1557,14 @@
   "61e672393551ea9c": 1797295913.8850613,
   "0f4c7a4a1f90389e": 1797295913.8850622,
   "8abe633a651305d0": 1797295913.885063,
-  "ae660cb92ed7ec95": 1797295913.8853006
+  "ae660cb92ed7ec95": 1797295913.8853006,
+  "c950f2fcb0f4de51": 1797297687.884238,
+  "43e42ec9475ff45d": 1797297711.5480406,
+  "48a9659bd15b6b53": 1797297711.5480423,
+  "73d9539fc70e6649": 1797297711.548043,
+  "798dff3bdef223b7": 1797297711.5480433,
+  "6efd3943751619e5": 1797297711.5480435,
+  "af384f7197403a8a": 1797297711.5480437
  },
  "pending": {},
  "queue": [],
@@ -2481,7 +2488,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 06:10",
+  "time": "2026-12-15 06:21",
   "items": 12,
   "sample": [
    "Peshawar Region Blues 115/10 v Sialkot Region Blues 248/10 & 155/7 *",
@@ -8068,9 +8075,9 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 62,
-  "fail": 53,
-  "limit": 106
+  "ok": 66,
+  "fail": 57,
+  "limit": 114
  },
  "posted_heads": [
   {
@@ -8395,7 +8402,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 06:10",
+  "time": "2026-12-15 06:21",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8498,12 +8505,12 @@
  },
  "article_diag": {
   "date": "2026-12-15",
-  "tried": 9,
-  "decoded": 9,
-  "text": 9,
-  "story": 7
+  "tried": 10,
+  "decoded": 10,
+  "text": 10,
+  "story": 8
  },
- "ai_last_error": "05:52 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8545,7 +8552,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
-   "ok": 33,
+   "ok": 34,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8553,7 +8560,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
-   "ok": 35,
+   "ok": 36,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8561,7 +8568,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
-   "ok": 35,
+   "ok": 36,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8569,7 +8576,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8577,7 +8584,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8585,7 +8592,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8593,7 +8600,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8601,7 +8608,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 38,
+   "ok": 39,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8858,8 +8865,8 @@
   "date": "2026-12-15",
   "count": 0,
   "last": 1797268452.0254023,
-  "city_i": 6,
-  "dry": 1797295888.5456638
+  "city_i": 10,
+  "dry": 1797297675.371086
  },
  "gemini_day_dead": {
   "day": "2026-12-14",
@@ -9477,13 +9484,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-14 23:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-14 23:50",
    "ok": true,
    "n": 0,
@@ -9751,6 +9751,13 @@
   },
   {
    "t": "12-15 06:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 06:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14127,11 +14134,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-12 16:14",
-   "new": "سنڌ | سنڌ حڪومت جو ٻين ضلعن ۾ پيپلز بس سروس هلائڻ جو فيصلو",
-   "old": "شهيد بينظيرآباد سميت 4 شهرن جي عورتن لاءِ پنڪ اسڪوٽيز جو اعلان"
-  },
-  {
    "t": "12-12 16:24",
    "new": "سنڌو ديش ڪالهه به نامنظور هو ۽ اڄ به نامنظور آهي: مراد علي شاهه",
    "old": "سنڌوديش نامنظور آهي، اسان پاڪستان کپي وارا آهيون: مراد علي شاهه"
@@ -14275,6 +14277,11 @@
    "t": "12-15 05:31",
    "new": "حڪومت پاران پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي",
    "old": "حڪومت پاران پيٽرول ۽ ڊيزل سستو"
+  },
+  {
+   "t": "12-15 06:21",
+   "new": "ڊالر سستو ٿيڻ سبب سون جي قيمت ۾ گهٽتائي",
+   "old": "شام جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14295,6 +14302,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
