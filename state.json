@@ -1,8 +1,5 @@
 {
  "seen": {
-  "49980a2533d8073d": 1796700065.7591453,
-  "44fd3d1679f920cd": 1796700065.7591472,
-  "5257483ca8252812": 1796700065.7593079,
   "414588e40dc78aa7": 1796701292.1810257,
   "c0293e4c0abcef3d": 1796701307.0810816,
   "18f1623f8ef11c48": 1796701307.0810845,
@@ -1568,7 +1565,8 @@
   "c56b5e6cadcf32bd": 1797302643.380763,
   "039376de294d5148": 1797302643.3807642,
   "ecc03a979b37c451": 1797302643.3809063,
-  "a35101ba726915bd": 1797304956.0727224
+  "a35101ba726915bd": 1797304956.0727224,
+  "48f9844032c1b55a": 1797305652.5191293
  },
  "pending": {},
  "queue": [],
@@ -1809,17 +1807,8 @@
    "5d2cd869a86e264d"
   ]
  },
- "last_post_id": "1444130002106066_122129340837503839",
+ "last_post_id": "1444130002106066_122129345211503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122129131029503839",
-   "title": "هر پاڪستاني لاءِ سالانه پاڻي جو مقدار 900 ڪعبي ميٽر کان به گهٽجي ويو آهي جنهن سبب قلت وڌي",
-   "t": 1797234812.7867086,
-   "tags": [
-    "general"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122129131029503839"
-  },
   {
    "id": "1444130002106066_122129135241503839",
    "title": "ڪي ڊي اي رٽائرڊ ملازمن جي رهتن لاءِ 56 پلاٽ نيلام ڪرڻ جو فيصلو ڪري ورتو",
@@ -2122,6 +2111,16 @@
     "jobs"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122129338995503839"
+  },
+  {
+   "id": "1444130002106066_122129345211503839",
+   "title": "چين زرعي ۽ لائيو اسٽاڪ جي شعبن ۾ پاڪستان سان گڏيل منصوبا شروع ڪرڻ ۾ دلچسپي ظاهر ڪئي آهي",
+   "t": 1797305698.7591763,
+   "tags": [
+    "agri",
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122129345211503839"
   }
  ],
  "share_sent": {
@@ -2491,32 +2490,26 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 08:22",
+  "time": "2026-12-15 08:34",
   "items": 12,
   "sample": [
    "Peshawar Region Blues 115/10 v Sialkot Region Blues 155/7 & 248/10 *",
-   "New Zealand Women 22/2 * v Bangladesh Women",
-   "Italy v Uganda 10 *"
+   "New Zealand Women 48/2 * v Bangladesh Women",
+   "Italy v Uganda 26 *"
   ]
  },
  "agri_news": {
   "date": "2026-12-15",
-  "count": 2,
-  "last": 1797291130.1299086
+  "count": 3,
+  "last": 1797305698.7591565
  },
  "all_posts": {
   "date": "2026-12-15",
-  "count": 11,
-  "last": 1797303708.0023108
+  "count": 12,
+  "last": 1797305693.9900374
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122126611677503839",
-    "sec": "kawish",
-    "cat": "sindh",
-    "t": 1796302281
-   },
    {
     "id": "1444130002106066_122126616177503839",
     "sec": "kawish",
@@ -4910,6 +4903,12 @@
     "sec": "public_news",
     "cat": "education_jobs",
     "t": 1797302680
+   },
+   {
+    "id": "1444130002106066_122129345211503839",
+    "sec": "agri_news",
+    "cat": "agri_news",
+    "t": 1797305698
    }
   ]
  },
@@ -8078,15 +8077,11 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 103,
-  "fail": 90,
-  "limit": 180
+  "ok": 111,
+  "fail": 97,
+  "limit": 194
  },
  "posted_heads": [
-  {
-   "h": "13 ۽ 14 ڊسمبر جي وچ واري رات پاڪستان ۾ ٽٽندڙ تارن جي برسات، ڪٿي ڏسي سگهبي؟ تفصيل ڄاڻي وٺو",
-   "t": 1797079328
-  },
   {
    "h": "”مرسون مرسون سنڌ نه ڏيسون“ چوڻ وارن مان اميد رکڻ بيوقوفي آهي: سردار رحيم",
    "t": 1797081746
@@ -8402,10 +8397,14 @@
   {
    "h": "SAU to resume classes at Umerkot campus next week",
    "t": 1797302681
+  },
+  {
+   "h": "China eyes joint ventures in agriculture, livestock sectors",
+   "t": 1797305698
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 08:22",
+  "time": "2026-12-15 08:35",
   "steps": []
  },
  "roundup_am": "2026-12-15",
@@ -8508,12 +8507,12 @@
  },
  "article_diag": {
   "date": "2026-12-15",
-  "tried": 14,
-  "decoded": 14,
-  "text": 14,
+  "tried": 15,
+  "decoded": 15,
+  "text": 15,
   "story": 11
  },
- "ai_last_error": "08:22 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:34 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8527,9 +8526,9 @@
  },
  "img_diag": {
   "date": "2026-12-15",
-  "tried": 10,
+  "tried": 11,
   "gemini": 0,
-  "pollinations": 8,
+  "pollinations": 9,
   "skip": 1,
   "fail": 1,
   "last_note": "weather forecast and clock",
@@ -8556,30 +8555,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
    "ok": 45,
-   "fail": 6,
+   "fail": 7,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
    "ok": 46,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
    "ok": 46,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8587,7 +8586,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8595,7 +8594,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8603,7 +8602,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8611,7 +8610,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 51,
+   "ok": 52,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8783,12 +8782,12 @@
   "date": "2026-12-15",
   "district": 0,
   "sindh": 1,
-  "pakistan": 9
+  "pakistan": 10
  },
  "report_acc": {
-  "posted": 0,
-  "found": 0,
-  "old": 0,
+  "posted": 1,
+  "found": 1,
+  "old": 1,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8868,8 +8867,8 @@
   "date": "2026-12-15",
   "count": 0,
   "last": 1797268452.0254023,
-  "city_i": 16,
-  "dry": 1797304906.654557
+  "city_i": 20,
+  "dry": 1797305629.9653583
  },
  "gemini_day_dead": {
   "day": "2026-12-14",
@@ -9489,6 +9488,14 @@
    "t": 1797302680,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "1e83b432fe4d687c",
+   "h": "چين زراعت ۽ لائيو اسٽاڪ ۾ گڏيل سرماداري چاهي ٿو",
+   "x": "چين زرعي ۽ لائيو اسٽاڪ جي شعبن ۾ پاڪستان سان گڏيل منصوبا شروع ڪرڻ ۾ دلچسپي ظاهر ڪئي آهي!",
+   "t": 1797305698,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9504,13 +9511,6 @@
   "last": 1797254481.890212
  },
  "tg_debug": [
-  {
-   "t": "12-15 01:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-15 02:00",
    "ok": true,
@@ -9779,6 +9779,13 @@
   },
   {
    "t": "12-15 08:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 08:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14108,6 +14115,38 @@
     "ڊسمبر",
     "ڏڪيو",
     "ڪرائڻ"
+   ]
+  },
+  {
+   "t": 1797305698,
+   "h": "چين زراعت ۽ لائيو اسٽاڪ ۾ گڏيل سرماداري چاهي ٿو",
+   "b": "چين زرعي ۽ لائيو اسٽاڪ جي شعبن ۾ پاڪستان سان گڏيل منصوبا شروع ڪرڻ ۾ دلچسپي ظاهر ڪئي آهي!",
+   "tt": [
+    "اسٽاڪ",
+    "زراعت",
+    "سرماداري",
+    "لائيو",
+    "چاهي",
+    "چين",
+    "گڏيل"
+   ],
+   "bt": [
+    "اسٽاڪ",
+    "اهي",
+    "دلچسپي",
+    "زراعت",
+    "زرعي",
+    "سرماداري",
+    "شروع",
+    "شعبن",
+    "ظاهر",
+    "لائيو",
+    "منصوبا",
+    "پاڪستان",
+    "چاهي",
+    "چين",
+    "ڪرڻ",
+    "گڏيل"
    ]
   }
  ],
