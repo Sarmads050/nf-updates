@@ -1576,7 +1576,13 @@
   "7943408f85cf30c3": 1797321070.0017173,
   "016aa58890466230": 1797321070.0017183,
   "7ec24162924cd6b5": 1797321070.001719,
-  "786e00e1e5e8edc5": 1797321070.0017195
+  "786e00e1e5e8edc5": 1797321070.0017195,
+  "3000056e7dab2915": 1797321829.5120974,
+  "2bb9c888e02533ca": 1797321829.5120995,
+  "f668506a98faff84": 1797321829.5121007,
+  "33a278af5ebe1b1a": 1797321829.512102,
+  "377970a79a8af1b4": 1797322066.1106799,
+  "8c49aa6bd78603bc": 1797322329.6689236
  },
  "pending": {},
  "queue": [],
@@ -1594,7 +1600,7 @@
   "last_week": "",
   "last_check": "2026-12-15"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2482,12 +2488,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 12:51",
+  "time": "2026-12-15 13:12",
   "items": 13,
   "sample": [
-   "Peshawar Region Blues 115/10 & 48/3 * v Sialkot Region Blues 206/10 & 248/10",
+   "Peshawar Region Blues 67/3 & 115/10 * v Sialkot Region Blues 248/10 & 206/10",
    "New Zealand Women 177/4 v Bangladesh Women 117/9 *",
-   "Italy 32/2 * v Uganda 269/8"
+   "Italy 55/3 * v Uganda 269/8"
   ]
  },
  "agri_news": {
@@ -8141,8 +8147,8 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 169,
-  "fail": 153,
+  "ok": 172,
+  "fail": 155,
   "limit": 300
  },
  "posted_heads": [
@@ -8468,7 +8474,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 12:51",
+  "time": "2026-12-15 13:12",
   "steps": []
  },
  "roundup_am": "2026-12-15",
@@ -8576,7 +8582,7 @@
   "text": 18,
   "story": 13
  },
- "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:01 gemini-3.8-flash 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8618,7 +8624,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
-   "ok": 68,
+   "ok": 69,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8626,7 +8632,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
-   "ok": 66,
+   "ok": 67,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8634,7 +8640,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
-   "ok": 66,
+   "ok": 67,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8642,7 +8648,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8650,7 +8656,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8658,7 +8664,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8666,7 +8672,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8674,7 +8680,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 76,
+   "ok": 77,
    "fail": 2,
    "items": 15,
    "fail_streak": 0,
@@ -8849,14 +8855,14 @@
   "pakistan": 12
  },
  "report_acc": {
-  "posted": 1,
-  "found": 2,
-  "old": 2,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-15 12",
+ "report_hour": "2026-12-15 13",
  "kawish_upload_times": {
   "_date": "2026-12-15",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8930,19 +8936,13 @@
  "sindh_stream": {
   "date": "2026-12-15",
   "count": 5,
-  "last": 1797320460.9273102,
-  "city_i": 14,
-  "dry": 1797319279.2610648
+  "last": 1797321689.3249671,
+  "city_i": 18,
+  "dry": 1797321829.5121033
  },
  "gemini_day_dead": {
-  "day": "2026-12-14",
-  "models": [
-   "gemini-flash-latest",
-   "gemini-3.8-flash",
-   "gemini-3.7-flash",
-   "gemini-3.6-flash",
-   "gemini-3.5-flash"
-  ]
+  "day": "2026-12-15",
+  "models": []
  },
  "tg_done": [
   92058696,
@@ -9563,13 +9563,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-15 06:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-15 06:30",
    "ok": true,
    "n": 0,
@@ -9837,6 +9830,13 @@
   },
   {
    "t": "12-15 12:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 13:00",
    "ok": true,
    "n": 0,
    "ids": [],
