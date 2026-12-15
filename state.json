@@ -1585,7 +1585,8 @@
   "3014575d84adbbb6": 1797326463.8893914,
   "839e9fdb19197d64": 1797327077.7181294,
   "e9c85554a86bf6fe": 1797327077.7181315,
-  "f57a60f2a8b6465c": 1797327077.7182834
+  "f57a60f2a8b6465c": 1797327077.7182834,
+  "a0d4ebacef508262": 1797328499.827603
  },
  "pending": {},
  "queue": [],
@@ -1660,8 +1661,8 @@
  "last_question": "2026-12-14",
  "sindh_single": {
   "date": "2026-12-15",
-  "count": 0,
-  "last": 1797321083.5634842,
+  "count": 1,
+  "last": 1797328498.2199528,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1787,23 +1788,12 @@
    "ee8afeae86357d5f",
    "6f3423ae97b5e118",
    "5d2cd869a86e264d",
-   "f95595e30b223817"
+   "f95595e30b223817",
+   "a0d4ebacef508262"
   ]
  },
- "last_post_id": "1444130002106066_122129392227503839",
+ "last_post_id": "1444130002106066_122129395593503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122129216457503839",
-   "title": "شاهپورچاڪر ۾ زمين جي تڪرار تان هٿياربندن جي فائرنگ",
-   "t": 1797254481.8902595,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122129216457503839"
-  },
   {
    "id": "1444130002106066_122129219013503839",
    "title": "شهید بینظیر آباد ۾ پوليو مهم جو جائزو ورتو ويو",
@@ -2104,6 +2094,16 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122129392227503839"
+  },
+  {
+   "id": "1444130002106066_122129395593503839",
+   "title": "سنڌ حڪومت جو گني جي امدادي قيمت 500 روپيا فی من برقرار رکڻ جو اعلان سنڌ حڪومت گني جي",
+   "t": 1797328579.855821,
+   "tags": [
+    "general",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122129395593503839"
   }
  ],
  "share_sent": {
@@ -2482,12 +2482,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 14:40",
+  "time": "2026-12-15 14:56",
   "items": 13,
   "sample": [
-   "Peshawar Region Blues 115/10 & 146/6 * v Sialkot Region Blues 206/10 & 248/10",
+   "Peshawar Region Blues 115/10 & 146/6 * v Sialkot Region Blues 248/10 & 206/10",
    "New Zealand Women 177/4 v Bangladesh Women 117/9 *",
-   "Italy 184/4 * v Uganda 269/8"
+   "Italy 216/4 * v Uganda 269/8"
   ]
  },
  "agri_news": {
@@ -2497,17 +2497,11 @@
  },
  "all_posts": {
   "date": "2026-12-15",
-  "count": 22,
-  "last": 1797327204.534217
+  "count": 23,
+  "last": 1797328574.2499235
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122126648169503839",
-    "sec": "sindh_single",
-    "cat": "sindh",
-    "t": 1796315567
-   },
    {
     "id": "1444130002106066_122126652519503839",
     "sec": "sindh_stream",
@@ -4901,6 +4895,12 @@
     "sec": "public_news",
     "cat": "technology",
     "t": 1797327208
+   },
+   {
+    "id": "1444130002106066_122129395593503839",
+    "sec": "sindh_single",
+    "cat": "sindh",
+    "t": 1797328574
    }
   ]
  },
@@ -8141,9 +8141,9 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 202,
-  "fail": 171,
-  "limit": 335
+  "ok": 208,
+  "fail": 174,
+  "limit": 342
  },
  "posted_heads": [
   {
@@ -8468,7 +8468,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 14:40",
+  "time": "2026-12-15 14:56",
   "steps": []
  },
  "roundup_am": "2026-12-15",
@@ -8576,7 +8576,7 @@
   "text": 21,
   "story": 16
  },
- "ai_last_error": "14:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:55 openrouter google/gemma-4-31b-it:free 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily ra",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8590,13 +8590,13 @@
  },
  "img_diag": {
   "date": "2026-12-15",
-  "tried": 21,
+  "tried": 22,
   "gemini": 0,
-  "pollinations": 14,
+  "pollinations": 15,
   "skip": 4,
   "fail": 6,
-  "last_note": "telecom bill and envelope",
-  "mismatch": 1285,
+  "last_note": "stacked wheat sacks",
+  "mismatch": 1286,
   "unverified": 4
  },
  "gemini_img": {
@@ -8619,30 +8619,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
    "ok": 79,
-   "fail": 11,
+   "fail": 12,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
    "ok": 77,
-   "fail": 13,
+   "fail": 14,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
    "ok": 77,
-   "fail": 13,
+   "fail": 14,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 90,
+   "ok": 91,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8650,7 +8650,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 90,
+   "ok": 91,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8658,7 +8658,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 90,
+   "ok": 91,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8666,7 +8666,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 90,
+   "ok": 91,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8674,7 +8674,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 88,
+   "ok": 89,
    "fail": 2,
    "items": 15,
    "fail_streak": 0,
@@ -8685,7 +8685,7 @@
   "last": "2026-12-11",
   "idx": 8
  },
- "ai_last_model": "google/gemma-4-31b-it:free",
+ "ai_last_model": "google/gemma-4-26b-a4b-it:free",
  "probe": {
   "date": "2026-10-18",
   "targets": [
@@ -8845,13 +8845,13 @@
  "region_posts": {
   "date": "2026-12-15",
   "district": 0,
-  "sindh": 6,
+  "sindh": 7,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
-  "found": 3,
-  "old": 3,
+  "posted": 2,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8931,8 +8931,8 @@
   "date": "2026-12-15",
   "count": 5,
   "last": 1797326461.335242,
-  "city_i": 12,
-  "dry": 1797325283.3678215
+  "city_i": 16,
+  "dry": 1797328412.6577692
  },
  "gemini_day_dead": {
   "day": "2026-12-15",
@@ -9556,13 +9556,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-15 08:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-15 08:30",
    "ok": true,
    "n": 0,
@@ -9834,69 +9827,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-15 14:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-15",
  "recent_posts": [
-  {
-   "t": 1797155543,
-   "h": "آمريڪي ٽيرف تبديلي، پاڪستان کي واپار وڌائڻ جي صلاح",
-   "b": "ايس آر سي چيمبر آف ڪامرس اينڊ انڊسٽري جي اڳوڻي صدر افتخار علي ملڪ آچر جي ڏينهن پاڪستان جي واپار کي متنوع",
-   "tt": [
-    "امريڪي",
-    "تبديلي،",
-    "صلاح",
-    "واپار",
-    "وڌائڻ",
-    "ٽيرف",
-    "پاڪستان"
-   ],
-   "bt": [
-    "افتخار",
-    "امريڪي",
-    "انڊسٽري",
-    "اهي",
-    "ايس",
-    "اينڊ",
-    "اچر",
-    "اڳوڻي",
-    "برامد",
-    "بيان",
-    "بڻائڻ",
-    "تبديلي",
-    "تبديلي،",
-    "جاري",
-    "زور",
-    "سبب",
-    "سيڪڙو",
-    "سگهي",
-    "صدر",
-    "صلاح",
-    "علي",
-    "فائدو",
-    "لاهور",
-    "مان",
-    "متنوع",
-    "مقابلن",
-    "مقابلي",
-    "ملي",
-    "ملڪ",
-    "واپار",
-    "واپاري",
-    "وڌائڻ",
-    "ٽيرف",
-    "پاليسين",
-    "پاڪستان",
-    "پاڪستاني",
-    "چيمبر",
-    "ڏينهن",
-    "ڪامرس",
-    "ڪجه",
-    "ڪندڙن",
-    "ڪيل",
-    "گهٽ"
-   ]
-  },
   {
    "t": 1797157898,
    "h": "عمرڪوٽ ۾ زرعي يونيورسٽي سب ڪيمپس جي بحالي لاءِ احتجاجي ريلي",
@@ -13901,6 +13842,54 @@
     "ڪرڻ",
     "ڪيپ"
    ]
+  },
+  {
+   "t": 1797328574,
+   "h": "سنڌ | سنڌ حڪومت جو گني جي امدادي قيمت 500 روپيا فی من برقرار رکڻ جو اعلان",
+   "b": "سنڌ حڪومت گني جي امدادي قيمت 500 روپيا فی من برقرار رکڻ جو دو توڪ اعلان ڪيو آهي. صوبائي وزير زراعت سردار محمد",
+   "tt": [
+    "#500",
+    "اعلان",
+    "امدادي",
+    "برقرار",
+    "حڪومت",
+    "روپيا",
+    "رڪڻ",
+    "سنڌ",
+    "قيمت",
+    "گني"
+   ],
+   "bt": [
+    "#500",
+    "اعلان",
+    "امدادي",
+    "اهي",
+    "بخش",
+    "برقرار",
+    "توڪ",
+    "حڪومت",
+    "خان",
+    "روپيا",
+    "رڪڻ",
+    "زراعت",
+    "سردار",
+    "سمجهوتو",
+    "سنڌ",
+    "صوبائي",
+    "قيمت",
+    "محمد",
+    "معاشي",
+    "مفادن",
+    "مهر",
+    "نظرثاني",
+    "نوٽيفڪشن",
+    "واپسي",
+    "وزير",
+    "ويندو",
+    "ڪاشتڪارن",
+    "ڪندي",
+    "گني"
+   ]
   }
  ],
  "repeat_log": [
@@ -14068,7 +14057,7 @@
  },
  "quality": {
   "date": "2026-12-15",
-  "editor_fixed": 16,
+  "editor_fixed": 17,
   "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
