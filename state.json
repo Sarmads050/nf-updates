@@ -1,8 +1,5 @@
 {
  "seen": {
-  "b0858b5576792735": 1796712070.3788342,
-  "1e21372d2e7a56d9": 1796712089.6914716,
-  "4bd1ee8631a4ca49": 1796712089.6914773,
   "0be6df700c5ecac7": 1796713387.0192235,
   "7b00bb8e9d017706": 1796714468.6942782,
   "659ff8fc252c7ad7": 1796714468.6942801,
@@ -1567,7 +1564,10 @@
   "ffa9a9adcaa260c2": 1797315067.0923748,
   "2f6e3aec47bcc183": 1797315067.0923765,
   "0921d2cb7889e15f": 1797316315.1173904,
-  "8c880314046a9848": 1797316871.764585
+  "8c880314046a9848": 1797316871.764585,
+  "87aae0ad2fa25d3c": 1797317471.1346958,
+  "168cf86c74fb521a": 1797317477.5498593,
+  "aca04154cf4f7773": 1797317477.5498636
  },
  "pending": {},
  "queue": [],
@@ -2468,10 +2468,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 11:41",
+  "time": "2026-12-15 11:51",
   "items": 13,
   "sample": [
-   "Peshawar Region Blues 29/1 & 115/10 * v Sialkot Region Blues 206/10 & 248/10",
+   "Peshawar Region Blues 34/1 & 115/10 * v Sialkot Region Blues 248/10 & 206/10",
    "New Zealand Women 177/4 v Bangladesh Women 117/9 *",
    "Italy v Uganda 269/8 *"
   ]
@@ -8111,9 +8111,9 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 152,
-  "fail": 135,
-  "limit": 268
+  "ok": 154,
+  "fail": 137,
+  "limit": 272
  },
  "posted_heads": [
   {
@@ -8438,7 +8438,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 11:41",
+  "time": "2026-12-15 11:51",
   "steps": []
  },
  "roundup_am": "2026-12-15",
@@ -8541,12 +8541,12 @@
  },
  "article_diag": {
   "date": "2026-12-15",
-  "tried": 18,
-  "decoded": 18,
+  "tried": 19,
+  "decoded": 19,
   "text": 18,
   "story": 13
  },
- "ai_last_error": "11:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8588,7 +8588,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
-   "ok": 61,
+   "ok": 62,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8596,7 +8596,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
-   "ok": 59,
+   "ok": 60,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8604,7 +8604,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
-   "ok": 59,
+   "ok": 60,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8612,7 +8612,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8620,7 +8620,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8628,7 +8628,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8636,7 +8636,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8644,7 +8644,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 69,
+   "ok": 70,
    "fail": 2,
    "items": 15,
    "fail_streak": 0,
@@ -8820,8 +8820,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 1,
-  "old": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9532,13 +9532,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-15 05:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-15 05:20",
    "ok": true,
    "n": 0,
@@ -9806,6 +9799,13 @@
   },
   {
    "t": "12-15 11:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 11:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14043,11 +14043,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-12 20:41",
-   "new": "سنڌو ديش جو چوڻر پيپلز پارٽي جو نالو بدلاين: فاروق ستار",
-   "old": "سنڌوديش نامنظور آهي، اسان پاڪستان کپي وارا آهيون: مراد علي شاهه"
-  },
-  {
    "t": "12-13 01:21",
    "new": "شعو ڪلپر مولانا پهلوان سانگهڙ انتقال ڪري ويو",
    "old": "مولانا پهرون جو انتقال ٿي ويو"
@@ -14191,6 +14186,11 @@
    "t": "12-15 06:41",
    "new": "پيٽرول ۽ ڊيزل جي قيمتن ۾ گھٽتائي",
    "old": "حڪومت پاران پيٽرول ۽ ڊيزل سستو"
+  },
+  {
+   "t": "12-15 11:51",
+   "new": "پاڪستان ۽ ويسٽ انڊيز جون عورتون اڄ آھامنهن ٿينديون",
+   "old": "پاڪستان ۽ ويسٽ انڊيز جون عورتون سڀاڻي پهرين ون ڊي ۾ آمهون سامهون ٿيندي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14211,6 +14211,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
