@@ -1,11 +1,5 @@
 {
  "seen": {
-  "6b1fdf598c89e436": 1796715722.4714937,
-  "2bb9c888e02533ca": 1796715722.471496,
-  "b2cf1f732334368e": 1796715722.4714975,
-  "a47bcdfbbe323d03": 1796715722.4714985,
-  "5390c95ef3be51a1": 1796715722.4714992,
-  "2f8239e1e688b5a6": 1796715722.471501,
   "85e538ed199bfe0d": 1796716989.5834892,
   "bfdcc0c290aadd37": 1796716989.583491,
   "355cb5df9533180b": 1796717128.45058,
@@ -1572,7 +1566,17 @@
   "e27c116aa54f66c7": 1797320467.613113,
   "1b26f6122644133f": 1797320467.613115,
   "f68ff807404e3e90": 1797320467.6131165,
-  "d74d69aaf18e581c": 1797320467.6131184
+  "d74d69aaf18e581c": 1797320467.6131184,
+  "87796fbc46abfe72": 1797321070.0017102,
+  "cb6de316b0ab08db": 1797321070.0017126,
+  "1eac5f45434fed7a": 1797321070.0017138,
+  "40c6bc9df948ab31": 1797321070.0017152,
+  "7e240567f5b25933": 1797321070.001716,
+  "d376befae839f9ec": 1797321070.0017169,
+  "7943408f85cf30c3": 1797321070.0017173,
+  "016aa58890466230": 1797321070.0017183,
+  "7ec24162924cd6b5": 1797321070.001719,
+  "786e00e1e5e8edc5": 1797321070.0017195
  },
  "pending": {},
  "queue": [],
@@ -1648,7 +1652,7 @@
  "sindh_single": {
   "date": "2026-12-15",
   "count": 0,
-  "last": 1797312691.4839125,
+  "last": 1797321083.5634842,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2478,12 +2482,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 12:41",
+  "time": "2026-12-15 12:51",
   "items": 13,
   "sample": [
-   "Peshawar Region Blues 115/10 & 43/2 * v Sialkot Region Blues 248/10 & 206/10",
+   "Peshawar Region Blues 115/10 & 48/3 * v Sialkot Region Blues 206/10 & 248/10",
    "New Zealand Women 177/4 v Bangladesh Women 117/9 *",
-   "Italy 21/2 * v Uganda 269/8"
+   "Italy 32/2 * v Uganda 269/8"
   ]
  },
  "agri_news": {
@@ -8137,9 +8141,9 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 167,
-  "fail": 151,
-  "limit": 296
+  "ok": 169,
+  "fail": 153,
+  "limit": 300
  },
  "posted_heads": [
   {
@@ -8464,7 +8468,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 12:41",
+  "time": "2026-12-15 12:51",
   "steps": []
  },
  "roundup_am": "2026-12-15",
@@ -8572,7 +8576,7 @@
   "text": 18,
   "story": 13
  },
- "ai_last_error": "12:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8614,7 +8618,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
-   "ok": 67,
+   "ok": 68,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8622,7 +8626,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
-   "ok": 65,
+   "ok": 66,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8630,7 +8634,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
-   "ok": 65,
+   "ok": 66,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8638,7 +8642,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8646,7 +8650,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8654,7 +8658,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8662,7 +8666,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8670,7 +8674,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 75,
+   "ok": 76,
    "fail": 2,
    "items": 15,
    "fail_streak": 0,
@@ -9559,13 +9563,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-15 06:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-15 06:20",
    "ok": true,
    "n": 0,
@@ -9833,6 +9830,13 @@
   },
   {
    "t": "12-15 12:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 12:50",
    "ok": true,
    "n": 0,
    "ids": [],
