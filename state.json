@@ -1560,7 +1560,12 @@
   "4b3c0df803902b2e": 1797291097.03343,
   "8b24c5054a510349": 1797291097.0335925,
   "1d1f01c169448178": 1797294052.0958686,
-  "8def8b27fdbcbab1": 1797294076.8142889
+  "8def8b27fdbcbab1": 1797294076.8142889,
+  "3860ad37f19bd98d": 1797294657.6591218,
+  "dc9b13e7a603f1d1": 1797294681.6679776,
+  "0ee10abb26d1aa98": 1797294685.7851725,
+  "d6ff928fccf2a73b": 1797294685.7851748,
+  "db68940456339967": 1797294685.7853029
  },
  "pending": {},
  "queue": [],
@@ -2487,7 +2492,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-15 05:21",
+  "time": "2026-12-15 05:31",
   "items": 12,
   "sample": [
    "Peshawar Region Blues 115/10 v Sialkot Region Blues 155/7 & 248/10 *",
@@ -8066,9 +8071,9 @@
  },
  "ai_usage": {
   "date": "2026-12-15",
-  "ok": 50,
-  "fail": 42,
-  "limit": 84
+  "ok": 53,
+  "fail": 45,
+  "limit": 90
  },
  "posted_heads": [
   {
@@ -8393,7 +8398,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-15 05:21",
+  "time": "2026-12-15 05:31",
   "steps": []
  },
  "roundup_am": "2026-12-14",
@@ -8496,12 +8501,12 @@
  },
  "article_diag": {
   "date": "2026-12-15",
-  "tried": 7,
-  "decoded": 7,
-  "text": 7,
-  "story": 6
+  "tried": 8,
+  "decoded": 8,
+  "text": 8,
+  "story": 7
  },
- "ai_last_error": "05:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-15",
   "models": [
@@ -8543,7 +8548,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-15",
-   "ok": 28,
+   "ok": 29,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8551,7 +8556,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-15",
-   "ok": 30,
+   "ok": 31,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8559,7 +8564,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-15",
-   "ok": 30,
+   "ok": 31,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8567,7 +8572,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8575,7 +8580,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8583,7 +8588,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-15",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8591,7 +8596,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-15",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8599,7 +8604,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-15",
-   "ok": 33,
+   "ok": 34,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8856,8 +8861,8 @@
   "date": "2026-12-15",
   "count": 0,
   "last": 1797268452.0254023,
-  "city_i": 16,
-  "dry": 1797294061.4962502
+  "city_i": 20,
+  "dry": 1797294668.3360372
  },
  "gemini_day_dead": {
   "day": "2026-12-14",
@@ -9467,13 +9472,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-14 22:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-14 23:00",
    "ok": true,
    "n": 0,
@@ -9741,6 +9739,13 @@
   },
   {
    "t": "12-15 05:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-15 05:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14248,11 +14253,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-12 15:42",
-   "new": "جيٽ فيول جي قيمت ۾ وڏي لاٿ",
-   "old": "پيٽرول ۽ ڊيزل جي اگھه ۾ گهٽتائي"
-  },
-  {
    "t": "12-12 16:14",
    "new": "سنڌ | سنڌ حڪومت جو ٻين ضلعن ۾ پيپلز بس سروس هلائڻ جو فيصلو",
    "old": "شهيد بينظيرآباد سميت 4 شهرن جي عورتن لاءِ پنڪ اسڪوٽيز جو اعلان"
@@ -14396,6 +14396,11 @@
    "t": "12-15 02:31",
    "new": "ڪراچي ۾ ٿڌي ۽ خشڪ موسم جي اڳڪٿي",
    "old": "نوشهروفيروز جو اڄ | 14-12-2026"
+  },
+  {
+   "t": "12-15 05:31",
+   "new": "حڪومت پاران پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي",
+   "old": "حڪومت پاران پيٽرول ۽ ڊيزل سستو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14416,6 +14421,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 1
- }
+  "repeat": 2
+ },
+ "_dup": true
 }
