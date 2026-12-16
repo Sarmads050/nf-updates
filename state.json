@@ -1716,7 +1716,9 @@
   "8fe6d5632703d42c": 1797430891.6595476,
   "eea6bda8f2910aaf": 1797430891.659549,
   "6b3b54aeeb93386d": 1797430891.65955,
-  "2e1d91c539a0c35d": 1797430891.6595511
+  "2e1d91c539a0c35d": 1797430891.6595511,
+  "91f4f53dd077cb7b": 1797431494.3307328,
+  "314a57de343732f0": 1797431553.5946088
  },
  "pending": {},
  "queue": [],
@@ -1734,7 +1736,7 @@
   "last_week": "",
   "last_check": "2026-12-16"
  },
- "gemini_model": "gemini-3.5-flash-lite",
+ "gemini_model": "gemini-3.1-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2637,7 +2639,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-16 19:21",
+  "time": "2026-12-16 19:33",
   "items": 29,
   "sample": [
    "Assam 321/6 * v Odisha 317/6",
@@ -8272,9 +8274,9 @@
  },
  "ai_usage": {
   "date": "2026-12-16",
-  "ok": 301,
-  "fail": 245,
-  "limit": 445
+  "ok": 304,
+  "fail": 250,
+  "limit": 451
  },
  "posted_heads": [
   {
@@ -8607,7 +8609,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-16 19:21",
+  "time": "2026-12-16 19:33",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8710,12 +8712,12 @@
  },
  "article_diag": {
   "date": "2026-12-16",
-  "tried": 27,
-  "decoded": 24,
-  "text": 22,
-  "story": 19
+  "tried": 28,
+  "decoded": 25,
+  "text": 23,
+  "story": 20
  },
- "ai_last_error": "19:21 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "19:33 gemini-3.5-flash-lite 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-16",
   "models": [
@@ -8757,7 +8759,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-16",
-   "ok": 101,
+   "ok": 102,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8765,7 +8767,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-16",
-   "ok": 96,
+   "ok": 97,
    "fail": 22,
    "items": 10,
    "fail_streak": 0,
@@ -8773,7 +8775,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-16",
-   "ok": 97,
+   "ok": 98,
    "fail": 21,
    "items": 10,
    "fail_streak": 0,
@@ -8781,7 +8783,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 113,
+   "ok": 114,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8789,7 +8791,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 118,
+   "ok": 119,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8797,7 +8799,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 118,
+   "ok": 119,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8805,7 +8807,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 118,
+   "ok": 119,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8813,7 +8815,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-16",
-   "ok": 118,
+   "ok": 119,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9000,8 +9002,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9758,13 +9760,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 12:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 13:00",
    "ok": true,
    "n": 0,
@@ -10032,6 +10027,13 @@
   },
   {
    "t": "12-16 19:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 19:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14761,11 +14763,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-14 13:57",
-   "new": "سنڌ ۾ آٽي جي قيمتن ۾ مائيندي واڌ",
-   "old": "اٽو مهانگو، 20 ڪلو ٿيلهو 4 هزار رپيا ٿي ويو"
-  },
-  {
    "t": "12-14 14:41",
    "new": "قاضي احمد ۾ معصوم نياڻي جو بيدردي سان قتل",
    "old": "نوابشاهه ۾ گم ٿيل معصوم ٻارڙي جو لاش هٿ"
@@ -14909,6 +14906,11 @@
    "t": "12-16 17:51",
    "new": "سنڌ | سرڪاري ملازمن لاءِ نئون پينشن نظام منظور",
    "old": "سرڪاري ملازمن لاءِ نئين پينشن اسڪيم، 125 فنڊ قائم"
+  },
+  {
+   "t": "12-16 19:33",
+   "new": "موٽر ويز کي هر قسم جي ٽريفڪ لاءِ کوليو ويو",
+   "old": "ڌنڌ سبب بند ٿيل ايم 4 ۽ ايم 11 موٽرويز کوليون ويون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14929,6 +14931,7 @@
   "kawish_rejected": 5,
   "kawish_crosschecked": 2,
   "wrong_place": 0,
-  "repeat": 14
- }
+  "repeat": 15
+ },
+ "_dup": true
 }
