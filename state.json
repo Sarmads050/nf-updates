@@ -1,14 +1,5 @@
 {
  "seen": {
-  "1e927f8f62e9bc53": 1796804447.957113,
-  "b0e8ff4a01c75c28": 1796804447.9571166,
-  "1698e3510967db88": 1796804447.9571183,
-  "dc05865b11a6ec09": 1796804447.9571192,
-  "739bc9587f5c43a1": 1796804447.9571204,
-  "546748d174441cef": 1796804447.9571214,
-  "23d9f9a3333f3711": 1796804642.6366467,
-  "afe12327bb21fcdb": 1796804642.6366487,
-  "85ac48e56487a912": 1796804642.6368215,
   "695c031e9a490457": 1796805675.4142423,
   "be2cc53c64349441": 1796806271.9268818,
   "0279743915e6a762": 1796807467.9917986,
@@ -1629,7 +1620,30 @@
   "e95d554afd791efd": 1797407470.9290123,
   "a38a55c019fd15bd": 1797408684.3232687,
   "4f78178e61c45020": 1797408684.3232708,
-  "b1fbcba015703886": 1797408684.3232727
+  "b1fbcba015703886": 1797408684.3232727,
+  "6a4f6af5c4dc8043": 1797410181.402515,
+  "9cb4ee14024c1334": 1797410181.4025178,
+  "1884b68267240ba4": 1797410181.4025195,
+  "cd0989a97cebfbed": 1797410181.402521,
+  "ba89a3b8cdf923a6": 1797410181.402522,
+  "01592baa90d66185": 1797410181.402523,
+  "3756d675b868bb89": 1797410181.4025245,
+  "fc40e3d2613672c0": 1797410181.4025257,
+  "95dbd0dd73bc3841": 1797410181.4025264,
+  "441f1d3a6724743a": 1797410357.319424,
+  "5c26e6a721c03dc0": 1797410357.3194253,
+  "a3cf89bc64f71e77": 1797410357.319426,
+  "250c26437c00d25a": 1797410357.3194268,
+  "4585629b2b4f20d6": 1797410539.6424067,
+  "9f23c8d123151a78": 1797410539.6424093,
+  "e7f16861cd125992": 1797410539.6424105,
+  "946d16164061e82a": 1797410539.6424112,
+  "b70c219efd3c3840": 1797410539.642412,
+  "2d8184e46cf2fe5e": 1797410539.6424131,
+  "b2fe669cce7eaf5f": 1797410539.6424136,
+  "5ef213f7e0e31bb3": 1797410539.6424148,
+  "ae277ac53a2caa37": 1797410539.6424158,
+  "417000f675340a0e": 1797410539.6425812
  },
  "pending": {},
  "queue": [],
@@ -1647,7 +1661,7 @@
   "last_week": "",
   "last_check": "2026-12-16"
  },
- "gemini_model": "gemini-3.8-flash",
+ "gemini_model": "gemini-flash-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1705,7 +1719,7 @@
  "sindh_single": {
   "date": "2026-12-16",
   "count": 0,
-  "last": 1797400517.411609,
+  "last": 1797410449.9237227,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2555,11 +2569,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-16 13:21",
+  "time": "2026-12-16 13:42",
   "items": 27,
   "sample": [
-   "Assam v Odisha 317/6 *",
-   "Karnataka 49/1 * v Bengal 355/7",
+   "Assam 62 * v Odisha 317/6",
+   "Karnataka 63/2 * v Bengal 355/7",
    "Tripura 313/6 * v Puducherry"
   ]
  },
@@ -8150,9 +8164,9 @@
  },
  "ai_usage": {
   "date": "2026-12-16",
-  "ok": 157,
-  "fail": 137,
-  "limit": 266
+  "ok": 162,
+  "fail": 139,
+  "limit": 267
  },
  "posted_heads": [
   {
@@ -8477,7 +8491,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-16 13:21",
+  "time": "2026-12-16 13:42",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8580,12 +8594,12 @@
  },
  "article_diag": {
   "date": "2026-12-16",
-  "tried": 18,
+  "tried": 19,
   "decoded": 16,
   "text": 14,
   "story": 12
  },
- "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:41 gemini-3.8-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-16",
   "models": [
@@ -8627,7 +8641,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-16",
-   "ok": 69,
+   "ok": 70,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8636,22 +8650,22 @@
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-16",
    "ok": 66,
-   "fail": 16,
+   "fail": 17,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-16",
    "ok": 66,
-   "fail": 16,
+   "fail": 17,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8659,7 +8673,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8667,7 +8681,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8675,7 +8689,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8683,7 +8697,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-16",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8925,12 +8939,14 @@
   "date": "2026-12-16",
   "count": 10,
   "last": 1797408660.7611485,
-  "city_i": 16,
-  "dry": 1797400412.8291612
+  "city_i": 20,
+  "dry": 1797410028.7605312
  },
  "gemini_day_dead": {
   "day": "2026-12-16",
-  "models": []
+  "models": [
+   "gemini-3.8-flash"
+  ]
  },
  "tg_done": [
   92058696,
@@ -9575,13 +9591,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 09:25",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 09:30",
    "ok": true,
    "n": 0,
@@ -9849,6 +9858,13 @@
   },
   {
    "t": "12-16 13:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 13:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14828,11 +14844,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-14 07:21",
-   "new": "سنڌ ۾ چيني ملن جي هڙتال جي ڌمڪي",
-   "old": "صبح جون سنڌ جون اهم خبرون"
-  },
-  {
    "t": "12-14 09:21",
    "new": "کاڌي پيتي جي شين جي اگهن تي ڪنٽرول",
    "old": "مهانگائي جي حوالي سان اسٽيٽ بئنڪ جو اهم قدم"
@@ -14976,6 +14987,11 @@
    "t": "12-16 10:53",
    "new": "فاطمه ثناء جي شاندار ڪارڪردگي، پاڪستان ويسٽ انڊيز کي شڪست ڏئي ڇڏي",
    "old": "پاڪستان وومن ٽيم ويس انڊيز خلاف سيريز ۾ برتري حاصل ڪري ورتي"
+  },
+  {
+   "t": "12-16 13:42",
+   "new": "سنڌ: سرڪاري اگهه تان تڪرار، شگر ملن پيڙائي روڪي ڇڏي",
+   "old": "سنڌ ۾ ڪمند جي آبادگارن جو معاشي قتل عام جاري"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14996,6 +15012,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 10
- }
+  "repeat": 11
+ },
+ "_dup": true
 }
