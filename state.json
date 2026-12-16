@@ -1,10 +1,5 @@
 {
  "seen": {
-  "c15eba8c739c2f19": 1796793057.505203,
-  "cb1b7251761f8380": 1796793069.9298804,
-  "4593ab7d578007aa": 1796793069.9298818,
-  "b3cd5aa0c3329f81": 1796793069.9298828,
-  "78411062e04f7ed6": 1796793069.929885,
   "68cc00c27fb801b1": 1796793670.341641,
   "2c708cee9b1502e2": 1796794863.2094223,
   "894eef963f9c7806": 1796794863.209424,
@@ -1630,7 +1625,11 @@
   "c5d0d1cc57c293c1": 1797396676.3418188,
   "86212e42bce33a81": 1797396676.34182,
   "ab1ad2f9dbec3662": 1797397312.745075,
-  "9979a857b5e78e96": 1797397857.19334
+  "9979a857b5e78e96": 1797397857.19334,
+  "18df8e8a454fb3de": 1797398478.3385003,
+  "0cf282182fb431e3": 1797398478.338503,
+  "8ea1091979d41654": 1797398478.3386374,
+  "df0e4d37c99a380b": 1797398497.5743573
  },
  "pending": {},
  "queue": [],
@@ -2538,19 +2537,19 @@
    },
    "wicket_posts": 11,
    "break_done": true,
-   "last_edit": 1797398235.5101516,
+   "last_edit": 1797398801.6816063,
    "batting": "Pakistan Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-16 10:17",
+  "time": "2026-12-16 10:26",
   "items": 28,
   "sample": [
    "West Indies Women 241/9 v Pakistan Women 244/5 *",
    "Assam v Odisha 93 *",
-   "Karnataka v Bengal 157/2 *"
+   "Karnataka v Bengal 163/3 *"
   ]
  },
  "agri_news": {
@@ -8148,9 +8147,9 @@
  },
  "ai_usage": {
   "date": "2026-12-16",
-  "ok": 103,
-  "fail": 95,
-  "limit": 180
+  "ok": 107,
+  "fail": 99,
+  "limit": 188
  },
  "posted_heads": [
   {
@@ -8475,7 +8474,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-16 10:17",
+  "time": "2026-12-16 10:26",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8578,12 +8577,12 @@
  },
  "article_diag": {
   "date": "2026-12-16",
-  "tried": 15,
-  "decoded": 13,
+  "tried": 16,
+  "decoded": 14,
   "text": 12,
   "story": 10
  },
- "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-16",
   "models": [
@@ -8625,7 +8624,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-16",
-   "ok": 53,
+   "ok": 54,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8633,7 +8632,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-16",
-   "ok": 50,
+   "ok": 51,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8641,7 +8640,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-16",
-   "ok": 50,
+   "ok": 51,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8649,7 +8648,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8657,7 +8656,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8665,7 +8664,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8673,7 +8672,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8681,7 +8680,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-16",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9545,20 +9544,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 07:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-16 07:15",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 07:20",
    "ok": true,
    "n": 0,
@@ -9819,6 +9804,20 @@
   },
   {
    "t": "12-16 10:17",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 10:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 10:26",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14655,11 +14654,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-14 06:51",
-   "new": "پاڪستان ۾ ڪڻڪ جو بحران ۽ آٽي جا اگهه وڌي ويا",
-   "old": "اٽو مهانگو، 20 ڪلو ٿيلهو 4 هزار رپيا ٿي ويو"
-  },
-  {
    "t": "12-14 07:21",
    "new": "نوابشاهه ۾ اين ڊي ايف پاڪستان ۽ يونيسف پاران سياري جون شيون ۽ هائجين ڪ",
    "old": "نوابشاهه ۾ اين ڊي ايف پاڪستان ۽ يونيسف پاران سياري ۽ صفائي جو سامان ور"
@@ -14803,6 +14797,11 @@
    "t": "12-16 09:43",
    "new": "پي ايڇ ايم اي پاليسي ريٽ برقرار رکڻ تي سخت تنقيد ڪئي",
    "old": "اسٽيٽ بئنڪ پاران پاليسي ريٽ برقرار"
+  },
+  {
+   "t": "12-16 10:21",
+   "new": "پاڪستان جو اوڊي سيريز جو شاندار آغاز",
+   "old": "پاڪستان وومن ٽيم ويس انڊيز خلاف سيريز ۾ برتري حاصل ڪري ورتي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14823,6 +14822,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
- }
+  "repeat": 9
+ },
+ "_dup": true
 }
