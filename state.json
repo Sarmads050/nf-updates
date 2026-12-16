@@ -1,6 +1,5 @@
 {
  "seen": {
-  "70589828db2c67e5": 1796820064.6285684,
   "f39b3384a6da6893": 1796822476.823101,
   "20e4e4623b6f2ff4": 1796822497.955175,
   "f8435f71756a6735": 1796822497.9551785,
@@ -1699,7 +1698,8 @@
   "6ef708d8151d3ad8": 1797424361.630744,
   "7a5e0269c664c035": 1797424361.6307454,
   "2b19c5ca83148615": 1797424371.6157303,
-  "89cc2fb32f28bf65": 1797424881.3980985
+  "89cc2fb32f28bf65": 1797424881.3980985,
+  "290cf4c050cd01a0": 1797425504.9249191
  },
  "pending": {},
  "queue": [],
@@ -1775,7 +1775,7 @@
  "sindh_single": {
   "date": "2026-12-16",
   "count": 1,
-  "last": 1797417813.9412894,
+  "last": 1797425477.5989807,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1907,7 +1907,8 @@
    "73fa797c19e44a85",
    "f2f333071fe92e4e",
    "9fcaf1cc50c5083f",
-   "cc5735738a65af0c"
+   "cc5735738a65af0c",
+   "290cf4c050cd01a0"
   ]
  },
  "last_post_id": "1444130002106066_122129680431503839",
@@ -2614,7 +2615,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-16 17:42",
+  "time": "2026-12-16 17:51",
   "items": 27,
   "sample": [
    "Assam 321/6 * v Odisha 317/6",
@@ -8225,9 +8226,9 @@
  },
  "ai_usage": {
   "date": "2026-12-16",
-  "ok": 262,
-  "fail": 214,
-  "limit": 407
+  "ok": 266,
+  "fail": 218,
+  "limit": 415
  },
  "posted_heads": [
   {
@@ -8552,7 +8553,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-16 17:42",
+  "time": "2026-12-16 17:51",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8660,7 +8661,7 @@
   "text": 22,
   "story": 19
  },
- "ai_last_error": "17:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-16",
   "models": [
@@ -8702,7 +8703,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-16",
-   "ok": 91,
+   "ok": 92,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8710,7 +8711,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-16",
-   "ok": 86,
+   "ok": 87,
    "fail": 22,
    "items": 10,
    "fail_streak": 0,
@@ -8718,7 +8719,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-16",
-   "ok": 87,
+   "ok": 88,
    "fail": 21,
    "items": 10,
    "fail_streak": 0,
@@ -8726,7 +8727,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 103,
+   "ok": 104,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8734,7 +8735,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8742,7 +8743,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8750,7 +8751,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8758,7 +8759,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-16",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9667,13 +9668,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 11:38",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 11:40",
    "ok": true,
    "n": 0,
@@ -9941,6 +9935,13 @@
   },
   {
    "t": "12-16 17:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 17:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14863,11 +14864,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-14 13:55",
-   "new": "ٻوڏ متاثرن لاءِ 10 لک گھر تعمير: شرجيل ميمڻ",
-   "old": "منجهند جون خبرون | آچر، 13 ڊسمبر 2026"
-  },
-  {
    "t": "12-14 13:57",
    "new": "سنڌ ۾ آٽي جي قيمتن ۾ مائيندي واڌ",
    "old": "اٽو مهانگو، 20 ڪلو ٿيلهو 4 هزار رپيا ٿي ويو"
@@ -15011,6 +15007,11 @@
    "t": "12-16 17:02",
    "new": "پاڪستان کي آءِ ايم ايف کان 1.2 ارب ڊالر ملي ويا",
    "old": "ٽائر فيڪٽرين ۾ ڪيمرا مانيٽرنگ لاءِ 20 ڊسمبر جي آخري تاريخ"
+  },
+  {
+   "t": "12-16 17:51",
+   "new": "سنڌ | سرڪاري ملازمن لاءِ نئون پينشن نظام منظور",
+   "old": "سرڪاري ملازمن لاءِ نئين پينشن اسڪيم، 125 فنڊ قائم"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15031,6 +15032,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 13
- }
+  "repeat": 14
+ },
+ "_dup": true
 }
