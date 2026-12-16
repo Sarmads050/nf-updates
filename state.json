@@ -1641,7 +1641,19 @@
   "505f5bcef7c38800": 1797384278.4495,
   "0648e981394e0d35": 1797384278.4495013,
   "9119c4eb3b8aab1b": 1797384278.4495022,
-  "095dd0dec24d53c6": 1797384278.4496686
+  "095dd0dec24d53c6": 1797384278.4496686,
+  "dc3b7ba874dabb35": 1797384691.8978534,
+  "7a2dea6cfa4de83e": 1797384691.8980172,
+  "aa49900bc15dd00b": 1797384730.135638,
+  "7f952a04889b3490": 1797384730.1356416,
+  "bb3fc1a40f5edb0e": 1797384730.1356425,
+  "bcbbfea8e797c856": 1797384730.1356437,
+  "d3282935f73f9877": 1797384730.1356447,
+  "b48ca22ccd08dadc": 1797384730.1356456,
+  "b110000e06b33e6d": 1797384730.1356473,
+  "5184925c4d23b3f5": 1797384730.135648,
+  "854560878108d7a3": 1797384730.1356485,
+  "28b7b2663074ea39": 1797384730.1358178
  },
  "pending": {},
  "queue": [],
@@ -2579,14 +2591,14 @@
    },
    "wicket_posts": 11,
    "break_done": true,
-   "last_edit": 1797384592.829376,
+   "last_edit": 1797385051.6287656,
    "batting": "Pakistan Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-16 06:29",
+  "time": "2026-12-16 06:37",
   "items": 28,
   "sample": [
    "West Indies Women 241/9 v Pakistan Women 244/5 *",
@@ -8189,9 +8201,9 @@
  },
  "ai_usage": {
   "date": "2026-12-16",
-  "ok": 36,
-  "fail": 35,
-  "limit": 62
+  "ok": 43,
+  "fail": 42,
+  "limit": 76
  },
  "posted_heads": [
   {
@@ -8516,7 +8528,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-16 06:29",
+  "time": "2026-12-16 06:37",
   "steps": []
  },
  "roundup_am": "2026-12-15",
@@ -8619,12 +8631,12 @@
  },
  "article_diag": {
   "date": "2026-12-16",
-  "tried": 5,
-  "decoded": 3,
-  "text": 3,
-  "story": 2
+  "tried": 7,
+  "decoded": 5,
+  "text": 5,
+  "story": 3
  },
- "ai_last_error": "06:24 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-16",
   "models": [
@@ -8666,31 +8678,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-16",
-   "ok": 33,
+   "ok": 34,
    "fail": 6,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-16",
-   "ok": 32,
+   "ok": 33,
    "fail": 7,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-16",
-   "ok": 32,
+   "ok": 33,
    "fail": 7,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8698,7 +8710,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8706,7 +8718,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8714,7 +8726,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8722,7 +8734,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-16",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8882,8 +8894,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 1,
-  "old": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8964,8 +8976,8 @@
   "date": "2026-12-16",
   "count": 1,
   "last": 1797367274.2076,
-  "city_i": 8,
-  "dry": 1797384257.4013283
+  "city_i": 12,
+  "dry": 1797384675.9445682
  },
  "gemini_day_dead": {
   "day": "2026-12-15",
@@ -9567,20 +9579,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 03:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-16 03:16",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 03:20",
    "ok": true,
    "n": 0,
@@ -9841,6 +9839,20 @@
   },
   {
    "t": "12-16 06:29",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 06:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 06:37",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14587,16 +14599,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-13 08:31",
-   "new": "پاڪستان ۽ ويسٽ انڊيز عورتن جي ڪرڪيٽ ٽيم جو ميچ",
-   "old": "پاڪستان ۽ ويسٽ انڊيز عورتن جي ٽيم جي ميچ جي اسڪواڊ جو اعلان"
-  },
-  {
-   "t": "12-13 12:21",
-   "new": "پاڪستان خلاف ويس انڊيز ٽي ٢ آءِ سيريز کتي ورتي",
-   "old": "ويسٽ انڊيز خلاف پاڪستان وومينز ٽي ٢٠ سيريز هارجي وئي"
-  },
-  {
    "t": "12-14 00:02",
    "new": "سنڌ ۾ ڪيڻي جي قيمت ناانصافي آهي",
    "old": "سنڌ ايگريڪلچر چيمبر جو ڪمند جي اگهه تي زور"
@@ -14735,6 +14737,16 @@
    "t": "12-16 06:24",
    "new": "سنڌ ۾ ڪمند جوگهورو سٺو اگھه لاڳو ٿيندو",
    "old": "سنڌ | سنڌ حڪومت جو گني جي امدادي قيمت 500 روپيا فی من برقرار رکڻ جو اع"
+  },
+  {
+   "t": "12-16 06:31",
+   "new": "حڪومت طرفان ڊيزل جي قيمت ۾ گھٽتائي",
+   "old": "حڪومت طرفان ڊيزل جي قيمت ۾ گهٽتائي"
+  },
+  {
+   "t": "12-16 06:32",
+   "new": "سنڌ سرڪار جو ڪمند جو اگهه برقرار رکڻ جو اعلان",
+   "old": "سنڌ | سنڌ حڪومت جو گني جي امدادي قيمت 500 روپيا فی من برقرار رکڻ جو اع"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14755,7 +14767,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
+  "repeat": 5
  },
  "_dup": true
 }
