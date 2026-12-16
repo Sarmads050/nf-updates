@@ -1,11 +1,5 @@
 {
  "seen": {
-  "e496260d58811412": 1796842902.6072712,
-  "07a0dba4acbc18e1": 1796842950.7681124,
-  "0d45eb38e58cf680": 1796842950.7681143,
-  "9a2109899d63bfeb": 1796842950.7681158,
-  "af2272174ce3d96d": 1796842950.7681167,
-  "43391d9da67c4ebd": 1796842950.7681186,
   "e2e303906eee5870": 1796847073.3000622,
   "4b314cc28026bd98": 1796847073.3000653,
   "2e6408077a80c14d": 1796847073.3000662,
@@ -1725,7 +1719,8 @@
   "3681303a3a16dd4f": 1797447696.116412,
   "84c005bc7a291751": 1797447696.116413,
   "cf91e016c88f668e": 1797447696.116414,
-  "fe8084b6bab1d444": 1797447696.1164157
+  "fe8084b6bab1d444": 1797447696.1164157,
+  "1aef4888e8930cee": 1797448254.4009056
  },
  "pending": {},
  "queue": [],
@@ -1743,7 +1738,7 @@
   "last_week": "",
   "last_check": "2026-12-17"
  },
- "gemini_model": "gemini-3.5-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2651,7 +2646,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 00:02",
+  "time": "2026-12-17 00:11",
   "items": 19,
   "sample": [
    "United Arab Emirates Women Under-19s 86/9 * v Bangladesh Women Under-19s 114/7",
@@ -8270,7 +8265,7 @@
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 4,
+  "ok": 7,
   "fail": 6,
   "limit": 8
  },
@@ -8597,7 +8592,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 00:02",
+  "time": "2026-12-17 00:11",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8747,7 +8742,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8755,7 +8750,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8763,7 +8758,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8771,7 +8766,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8779,7 +8774,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8787,7 +8782,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8795,7 +8790,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8803,7 +8798,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 1,
+   "ok": 2,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8990,9 +8985,9 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
-  "irrelevant": 0,
+  "found": 3,
+  "old": 2,
+  "irrelevant": 1,
   "blocked": 0,
   "errors": []
  },
@@ -9732,13 +9727,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 17:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 17:50",
    "ok": true,
    "n": 0,
@@ -10006,6 +9994,13 @@
   },
   {
    "t": "12-17 00:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-17 00:10",
    "ok": true,
    "n": 0,
    "ids": [],
