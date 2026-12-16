@@ -1,11 +1,5 @@
 {
  "seen": {
-  "2c708cee9b1502e2": 1796794863.2094223,
-  "894eef963f9c7806": 1796794863.209424,
-  "fa0af2b3217b4400": 1796794863.2094254,
-  "06f395aa78149c5b": 1796794863.209426,
-  "e07b560bba841287": 1796794871.286511,
-  "824deb1cbaaf7a4a": 1796794871.2866414,
   "08ff7fabe592409a": 1796795465.9533675,
   "959d6e0b9f7a69b9": 1796796084.8766162,
   "5a3c9994a836c4b6": 1796796084.876618,
@@ -1632,7 +1626,11 @@
   "d08e90efc404a5b3": 1797399078.426034,
   "3eb709d2a4d72c7f": 1797399078.4260368,
   "f12640e0ff6355b3": 1797399078.4260387,
-  "a6a99ed5cb21172b": 1797399654.622899
+  "a6a99ed5cb21172b": 1797399654.622899,
+  "a73589021bdc2356": 1797400423.0279875,
+  "0f0816ec7fd5a46a": 1797400423.0279906,
+  "e75e62519ef7de02": 1797400423.028186,
+  "9fcaf1cc50c5083f": 1797400527.517596
  },
  "pending": {},
  "queue": [],
@@ -1708,7 +1706,7 @@
  "sindh_single": {
   "date": "2026-12-16",
   "count": 0,
-  "last": 1797391305.425621,
+  "last": 1797400517.411609,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1838,7 +1836,8 @@
    "a0d4ebacef508262",
    "51b8fc266ce0a64c",
    "73fa797c19e44a85",
-   "f2f333071fe92e4e"
+   "f2f333071fe92e4e",
+   "9fcaf1cc50c5083f"
   ]
  },
  "last_post_id": "1444130002106066_122129601465503839",
@@ -2543,19 +2542,19 @@
    },
    "wicket_posts": 11,
    "break_done": true,
-   "last_edit": 1797399958.799327,
+   "last_edit": 1797400846.095118,
    "batting": "Pakistan Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-16 10:45",
+  "time": "2026-12-16 11:00",
   "items": 28,
   "sample": [
    "West Indies Women 241/9 v Pakistan Women 244/5 *",
    "Assam v Odisha 187/3 *",
-   "Karnataka v Bengal 194/3 *"
+   "Karnataka v Bengal 224/3 *"
   ]
  },
  "agri_news": {
@@ -8153,9 +8152,9 @@
  },
  "ai_usage": {
   "date": "2026-12-16",
-  "ok": 113,
-  "fail": 103,
-  "limit": 198
+  "ok": 118,
+  "fail": 108,
+  "limit": 208
  },
  "posted_heads": [
   {
@@ -8480,7 +8479,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-16 10:45",
+  "time": "2026-12-16 11:00",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8583,12 +8582,12 @@
  },
  "article_diag": {
   "date": "2026-12-16",
-  "tried": 16,
-  "decoded": 14,
-  "text": 12,
-  "story": 10
+  "tried": 17,
+  "decoded": 15,
+  "text": 13,
+  "story": 11
  },
- "ai_last_error": "10:33 gemini-3.5-flash-lite 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "10:55 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-16",
   "models": [
@@ -8631,30 +8630,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-16",
    "ok": 56,
-   "fail": 10,
+   "fail": 11,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-16",
    "ok": 53,
-   "fail": 13,
+   "fail": 14,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-16",
    "ok": 53,
-   "fail": 13,
+   "fail": 14,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8662,7 +8661,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8670,7 +8669,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8678,7 +8677,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8686,7 +8685,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-16",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8845,14 +8844,14 @@
   "pakistan": 7
  },
  "report_acc": {
-  "posted": 2,
+  "posted": 0,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-16 10",
+ "report_hour": "2026-12-16 11",
  "kawish_upload_times": {
   "_date": "2026-12-16",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8928,8 +8927,8 @@
   "date": "2026-12-16",
   "count": 3,
   "last": 1797399073.1045792,
-  "city_i": 6,
-  "dry": 1797397289.0003927
+  "city_i": 10,
+  "dry": 1797400412.8291612
  },
  "gemini_day_dead": {
   "day": "2026-12-15",
@@ -9560,20 +9559,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 07:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-16 07:46",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 07:50",
    "ok": true,
    "n": 0,
@@ -9834,6 +9819,20 @@
   },
   {
    "t": "12-16 10:45",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 10:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 11:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14681,11 +14680,6 @@
  "repeat_log": [
   {
    "t": "12-14 07:21",
-   "new": "نوابشاهه ۾ اين ڊي ايف پاڪستان ۽ يونيسف پاران سياري جون شيون ۽ هائجين ڪ",
-   "old": "نوابشاهه ۾ اين ڊي ايف پاڪستان ۽ يونيسف پاران سياري ۽ صفائي جو سامان ور"
-  },
-  {
-   "t": "12-14 07:21",
    "new": "سنڌ ۾ چيني ملن جي هڙتال جي ڌمڪي",
    "old": "صبح جون سنڌ جون اهم خبرون"
   },
@@ -14828,6 +14822,11 @@
    "t": "12-16 10:21",
    "new": "پاڪستان جو اوڊي سيريز جو شاندار آغاز",
    "old": "پاڪستان وومن ٽيم ويس انڊيز خلاف سيريز ۾ برتري حاصل ڪري ورتي"
+  },
+  {
+   "t": "12-16 10:53",
+   "new": "فاطمه ثناء جي شاندار ڪارڪردگي، پاڪستان ويسٽ انڊيز کي شڪست ڏئي ڇڏي",
+   "old": "پاڪستان وومن ٽيم ويس انڊيز خلاف سيريز ۾ برتري حاصل ڪري ورتي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14844,10 +14843,11 @@
  "quality": {
   "date": "2026-12-16",
   "editor_fixed": 9,
-  "editor_rejected": 0,
+  "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 9
- }
+  "repeat": 10
+ },
+ "_dup": true
 }
