@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ffc7672bc366b000": 1796856665.523587,
   "b9f7ade468f127e3": 1796860272.2458808,
   "d29522ae64c3c459": 1796863270.4455678,
   "ea6c360c04c04d7c": 1796863280.4152875,
@@ -1727,7 +1726,8 @@
   "ae720db22ffdb261": 1797455089.7356384,
   "9466bd126951836f": 1797455089.7356389,
   "da59b14e180fdfeb": 1797455089.7358236,
-  "b18ded68edff4006": 1797458498.9923146
+  "b18ded68edff4006": 1797458498.9923146,
+  "58a1883bbf7678ff": 1797462097.498013
  },
  "pending": {},
  "queue": [],
@@ -1745,7 +1745,7 @@
   "last_week": "",
   "last_check": "2026-12-17"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2654,12 +2654,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 03:51",
-  "items": 18,
+  "time": "2026-12-17 04:01",
+  "items": 17,
   "sample": [
-   "Abu Dhabi Knight Riders 220/6 v Gulf Giants 182/5 *",
    "Australia v New Zealand",
-   "Italy v Kuwait"
+   "Italy v Kuwait",
+   "Canada v Jersey"
   ]
  },
  "agri_news": {
@@ -8273,9 +8273,9 @@
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 39,
-  "fail": 34,
-  "limit": 54
+  "ok": 40,
+  "fail": 36,
+  "limit": 56
  },
  "posted_heads": [
   {
@@ -8600,7 +8600,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 03:51",
+  "time": "2026-12-17 04:01",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8708,7 +8708,7 @@
   "text": 3,
   "story": 2
  },
- "ai_last_error": "03:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "04:01 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-17",
   "models": [
@@ -8750,7 +8750,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
-   "ok": 20,
+   "ok": 21,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8758,7 +8758,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
-   "ok": 21,
+   "ok": 22,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8766,7 +8766,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
-   "ok": 21,
+   "ok": 22,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8774,7 +8774,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 24,
+   "ok": 25,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8782,7 +8782,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 25,
+   "ok": 26,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8790,7 +8790,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 25,
+   "ok": 26,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8798,7 +8798,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 25,
+   "ok": 26,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8806,7 +8806,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 25,
+   "ok": 26,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8993,13 +8993,13 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 14,
-  "old": 14,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-17 03",
+ "report_hour": "2026-12-17 04",
  "kawish_upload_times": {
   "_date": "2026-12-17",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9075,8 +9075,8 @@
  "sindh_stream": {
   "date": "2026-12-17",
   "count": 3,
-  "last": 1797458478.7544897,
-  "city_i": 16,
+  "last": 1797462075.8970642,
+  "city_i": 20,
   "dry": 1797455059.6224213
  },
  "gemini_day_dead": {
@@ -9727,13 +9727,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 21:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 21:40",
    "ok": true,
    "n": 0,
@@ -10001,6 +9994,13 @@
   },
   {
    "t": "12-17 03:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-17 04:00",
    "ok": true,
    "n": 0,
    "ids": [],
