@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a2d0387be45e8a6a": 1796819462.8597186,
   "70589828db2c67e5": 1796820064.6285684,
   "f39b3384a6da6893": 1796822476.823101,
   "20e4e4623b6f2ff4": 1796822497.955175,
@@ -1699,7 +1698,8 @@
   "537fb8ec80fc18f2": 1797424361.6307418,
   "6ef708d8151d3ad8": 1797424361.630744,
   "7a5e0269c664c035": 1797424361.6307454,
-  "2b19c5ca83148615": 1797424371.6157303
+  "2b19c5ca83148615": 1797424371.6157303,
+  "89cc2fb32f28bf65": 1797424881.3980985
  },
  "pending": {},
  "queue": [],
@@ -1717,7 +1717,7 @@
   "last_week": "",
   "last_check": "2026-12-16"
  },
- "gemini_model": "gemini-3.5-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1910,20 +1910,8 @@
    "cc5735738a65af0c"
   ]
  },
- "last_post_id": "1444130002106066_122129675289503839",
+ "last_post_id": "1444130002106066_122129680431503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122129489985503839",
-   "title": "عمرڪوٽ ۾ ڪرڪيٽ ٽورنامينٽ: ڪراچي قاضي احمد کي هارائي ڇڏيو",
-   "t": 1797355926.0401587,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122129489985503839"
-  },
   {
    "id": "1444130002106066_122129522445503839",
    "title": "سنڌ ۾ نون صوبن خلاف ريلي ڪيس: 23 ڄڻن جا گرفتاري وارنٽ جاري",
@@ -2232,6 +2220,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122129675289503839"
+  },
+  {
+   "id": "1444130002106066_122129680431503839",
+   "title": "صوبن بابت اڄ سڀ ڪجهه سامهون اچي ويندو: راڻا ثناءُ الله",
+   "t": 1797424921.9051166,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122129680431503839"
   }
  ],
  "share_sent": {
@@ -2614,7 +2614,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-16 17:32",
+  "time": "2026-12-16 17:42",
   "items": 27,
   "sample": [
    "Assam 321/6 * v Odisha 317/6",
@@ -2629,17 +2629,11 @@
  },
  "all_posts": {
   "date": "2026-12-16",
-  "count": 42,
-  "last": 1797423793.8652916
+  "count": 43,
+  "last": 1797424913.1197069
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122126996553503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1796448702
-   },
    {
     "id": "1444130002106066_122126997951503839",
     "sec": "cricket_news",
@@ -5033,6 +5027,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1797423818
+   },
+   {
+    "id": "1444130002106066_122129680431503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1797424921
    }
   ]
  },
@@ -8225,15 +8225,11 @@
  },
  "ai_usage": {
   "date": "2026-12-16",
-  "ok": 257,
-  "fail": 210,
-  "limit": 399
+  "ok": 262,
+  "fail": 214,
+  "limit": 407
  },
  "posted_heads": [
-  {
-   "h": "Pakistan Women to face West Indies in first ODI tomorrow",
-   "t": 1797233551
-  },
   {
    "h": "Every Pakistani Now Has Less Than 900 Cubic Metres of Water a Year, and Falling",
    "t": 1797234813
@@ -8549,10 +8545,14 @@
   {
    "h": "پاڪستان، ڏکڻ آفريڪا ۽ زمبابوي وچ ۾ ٽه ملڪي ون ڊي سيريز جو امڪان",
    "t": 1797423819
+  },
+  {
+   "h": "صوبن بابت اڄ سڀ ڪجهه سامهون اچي ويندو، پ پ ۽ حڪومت پنهنجا موقف پيش ڪنديون: راڻا ثناءُ الله",
+   "t": 1797424922
   }
  ],
  "last_errors": {
-  "time": "2026-12-16 17:32",
+  "time": "2026-12-16 17:42",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8660,7 +8660,7 @@
   "text": 22,
   "story": 19
  },
- "ai_last_error": "17:32 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "17:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-16",
   "models": [
@@ -8674,9 +8674,9 @@
  },
  "img_diag": {
   "date": "2026-12-16",
-  "tried": 31,
+  "tried": 32,
   "gemini": 0,
-  "pollinations": 18,
+  "pollinations": 19,
   "skip": 5,
   "fail": 21,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
@@ -8702,31 +8702,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-16",
-   "ok": 90,
+   "ok": 91,
    "fail": 17,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-16",
-   "ok": 85,
+   "ok": 86,
    "fail": 22,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-16",
-   "ok": 86,
+   "ok": 87,
    "fail": 21,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 102,
+   "ok": 103,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8734,7 +8734,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8742,7 +8742,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8750,7 +8750,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8758,7 +8758,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-16",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8913,11 +8913,11 @@
  "region_posts": {
   "date": "2026-12-16",
   "district": 0,
-  "sindh": 16,
+  "sindh": 17,
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -8998,9 +8998,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-16",
-  "count": 14,
-  "last": 1797423698.7218993,
-  "city_i": 24,
+  "count": 15,
+  "last": 1797424873.8376868,
+  "city_i": 6,
   "dry": 1797422514.3068173
  },
  "gemini_day_dead": {
@@ -9637,6 +9637,14 @@
    "t": 1797423818,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "7b9a4b760bd716ba",
+   "h": "صوبن بابت اڄ سڀ ڪجهه سامهون اچي ويندو: راڻا ثناءُ الله",
+   "x": "اسلام آباد جي ويب ڊيسڪ موجب وزيراعظم جي صلاحڪار راڻا ثناءُ الله چيو آهي ته اڄ بلاول ڀٽو زرداري جي وزيراعظم سان اهم ملاقات ٿيندي، جنهن ۾ صوبن جي معاملي تي کليل نموني ڳالهه ٻولهه ڪئي ويندي. هن چيو ته صوبن جي حوالي سان اڄ سموري صورتحال سامهون اچي ويندي، پيپلز پارٽي وارا پنهنجو موقف پيش ڪندا، جڏهن ته اسان پنهنجو موقف ڏينداسين. راڻا ثناءُ الله موجب، معاملا هاڻي بهتريءَ طرف وڃي رهيا آهن. بيان: وزيراعظم جو صلاحڪار راڻا ثناءُ الله",
+   "t": 1797424921,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9658,13 +9666,6 @@
   "last": 1797345402.478253
  },
  "tg_debug": [
-  {
-   "t": "12-16 11:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-16 11:38",
    "ok": true,
@@ -9933,6 +9934,13 @@
   },
   {
    "t": "12-16 17:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 17:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14805,6 +14813,52 @@
     "ڪرڪيٽ",
     "ڳالهين"
    ]
+  },
+  {
+   "t": 1797424921,
+   "h": "صوبن بابت اڄ سڀ ڪجهه سامهون اچي ويندو: راڻا ثناءُ الله",
+   "b": "اسلام آباد جي ويب ڊيسڪ موجب وزيراعظم جي صلاحڪار راڻا ثناءُ الله چيو آهي ته اڄ بلاول ڀٽو زرداري جي وزيراعظم",
+   "tt": [
+    "الله",
+    "اچي",
+    "بابت",
+    "ثناء",
+    "راڻا",
+    "سامهون",
+    "صوبن",
+    "ويندو",
+    "ڪجهه"
+   ],
+   "bt": [
+    "اباد",
+    "اسلام",
+    "الله",
+    "اهم",
+    "اهي",
+    "اچي",
+    "بابت",
+    "بلاول",
+    "ثناء",
+    "راڻا",
+    "زرداري",
+    "سامهون",
+    "صلاحڪار",
+    "صوبن",
+    "معاملي",
+    "ملاقات",
+    "موجب",
+    "نموني",
+    "وزيراعظم",
+    "ويب",
+    "ويندو",
+    "ٻولهه",
+    "ٿيندي،",
+    "ڀٽو",
+    "ڊيسڪ",
+    "ڪجهه",
+    "ڪليل",
+    "ڳالهه"
+   ]
   }
  ],
  "repeat_log": [
@@ -14972,7 +15026,7 @@
  },
  "quality": {
   "date": "2026-12-16",
-  "editor_fixed": 27,
+  "editor_fixed": 28,
   "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
