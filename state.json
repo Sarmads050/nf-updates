@@ -1745,7 +1745,7 @@
   "last_week": "",
   "last_check": "2026-12-17"
  },
- "gemini_model": "gemini-3.5-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2654,7 +2654,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 04:01",
+  "time": "2026-12-17 04:10",
   "items": 17,
   "sample": [
    "Australia v New Zealand",
@@ -5082,72 +5082,8 @@
   "last": 1797414212.017609
  },
  "trends": {
-  "last": 1797451274.9261174,
+  "last": 1797462653.5024674,
   "terms": [
-   {
-    "term": "real madrid",
-    "traffic": 1000,
-    "news": "Arteta pide a 60,011 fans del Arsenal recrear la magia de su estadio contra el Real Madrid",
-    "t": 1796847678,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "champions league",
-    "traffic": 500,
-    "news": "Licensable picture: FC Barcelona and Manchester City",
-    "t": 1796847678,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "dortmund vs inter",
-    "traffic": 200,
-    "news": "BVB (Borussia Dortmund) vs. Inter LIVE: Champions League im LIVE-TICKER",
-    "t": 1796847678,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "liverpool vs porto",
-    "traffic": 500,
-    "news": "Liverpool vs Porto",
-    "t": 1796847678,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "psv vs atlético",
-    "traffic": 500,
-    "news": "Predicted PSV line-up: Bosz makes decision on Pepi",
-    "t": 1796847678,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "sharjah warriors vs abu dhabi knight riders standings",
-    "traffic": 2000,
-    "news": "ADKR vs SW Dream11 Prediction, Match 24, ILT20 Fantasy Cricket Tips, Playing XI, Pitch Report & Injury Updates for ILT20 2026",
-    "t": 1796847678,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "forex factory",
-    "traffic": 2000,
-    "news": "Warsh may try to tame inflation like Volcker, Joseph Wang says",
-    "t": 1796847678,
-    "cat": "dollar_gold_business",
-    "sindh": false
-   },
-   {
-    "term": "toobit",
-    "traffic": 500,
-    "news": "Grayscale’s Zach Pandl says AI may have acceler...",
-    "t": 1796847678,
-    "cat": "technology",
-    "sindh": false
-   },
    {
     "term": "federal reserve interest rates",
     "traffic": 100,
@@ -8267,15 +8203,31 @@
     "t": 1797451275,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "napoli vs fiorentina",
+    "traffic": 100,
+    "news": "Rigore revocato contro il Napoli e calcio d'angolo negato alla Fiorentina, Beto e Vanoli ammoniti: caos in Coppa Italia",
+    "t": 1797462653,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "bayern vs barcelona",
+    "traffic": 200,
+    "news": "El Barça recupera a Kerolin para buscar la primera plaza en Munich",
+    "t": 1797462653,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 40,
-  "fail": 36,
-  "limit": 56
+  "ok": 41,
+  "fail": 37,
+  "limit": 58
  },
  "posted_heads": [
   {
@@ -8600,7 +8552,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 04:01",
+  "time": "2026-12-17 04:10",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8708,7 +8660,7 @@
   "text": 3,
   "story": 2
  },
- "ai_last_error": "04:01 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "04:10 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-17",
   "models": [
@@ -8750,7 +8702,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
-   "ok": 21,
+   "ok": 22,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8758,7 +8710,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
-   "ok": 22,
+   "ok": 23,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8766,7 +8718,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
-   "ok": 22,
+   "ok": 23,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8774,7 +8726,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 25,
+   "ok": 26,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8782,7 +8734,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8790,7 +8742,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8798,7 +8750,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8806,7 +8758,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 26,
+   "ok": 27,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8993,8 +8945,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9727,13 +9679,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 21:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 21:50",
    "ok": true,
    "n": 0,
@@ -10001,6 +9946,13 @@
   },
   {
    "t": "12-17 04:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-17 04:10",
    "ok": true,
    "n": 0,
    "ids": [],
