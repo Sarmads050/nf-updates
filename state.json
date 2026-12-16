@@ -1,12 +1,5 @@
 {
  "seen": {
-  "fef0473fe24fe2ed": 1796791280.5119634,
-  "0b9e6ba5da052cd4": 1796791280.5119662,
-  "1aa8fdb2f47ca8fb": 1796791280.511968,
-  "8cb748e3baa45a09": 1796791280.5119693,
-  "81dcb689dd4f61c8": 1796791280.5119705,
-  "7ae8476eea45d198": 1796791280.511971,
-  "528b5d64ce0d22fd": 1796791280.512111,
   "bb73a92a089eb7f9": 1796791870.778789,
   "f3404cd485c3e94a": 1796791870.7787914,
   "8b2466181075bc9f": 1796791870.7787936,
@@ -1635,7 +1628,10 @@
   "9f3c39c7b2ed6f22": 1797395495.9501197,
   "3ab2ff5e114ae42d": 1797396227.9085019,
   "4c1b3e1cd07de866": 1797396227.9085047,
-  "ac070e4a1022c480": 1797396227.9086707
+  "ac070e4a1022c480": 1797396227.9086707,
+  "ad59b1f950fb765d": 1797396676.3418167,
+  "c5d0d1cc57c293c1": 1797396676.3418188,
+  "86212e42bce33a81": 1797396676.34182
  },
  "pending": {},
  "queue": [],
@@ -2543,19 +2539,19 @@
    },
    "wicket_posts": 11,
    "break_done": true,
-   "last_edit": 1797396533.5881817,
+   "last_edit": 1797396981.1854863,
    "batting": "Pakistan Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-16 09:48",
+  "time": "2026-12-16 09:56",
   "items": 28,
   "sample": [
    "West Indies Women 241/9 v Pakistan Women 244/5 *",
    "Assam v Odisha 93 *",
-   "Karnataka v Bengal 122/1 *"
+   "Karnataka v Bengal 132/1 *"
   ]
  },
  "agri_news": {
@@ -8153,9 +8149,9 @@
  },
  "ai_usage": {
   "date": "2026-12-16",
-  "ok": 95,
-  "fail": 89,
-  "limit": 168
+  "ok": 96,
+  "fail": 90,
+  "limit": 170
  },
  "posted_heads": [
   {
@@ -8480,7 +8476,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-16 09:48",
+  "time": "2026-12-16 09:56",
   "steps": []
  },
  "roundup_am": "2026-12-16",
@@ -8588,7 +8584,7 @@
   "text": 12,
   "story": 10
  },
- "ai_last_error": "09:43 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-16",
   "models": [
@@ -8630,31 +8626,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-16",
-   "ok": 50,
+   "ok": 51,
    "fail": 10,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-16",
-   "ok": 47,
+   "ok": 48,
    "fail": 13,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-16",
-   "ok": 47,
+   "ok": 48,
    "fail": 13,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8662,7 +8658,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8670,7 +8666,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-16",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8678,7 +8674,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-16",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8686,7 +8682,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-16",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8928,8 +8924,8 @@
   "date": "2026-12-16",
   "count": 1,
   "last": 1797367274.2076,
-  "city_i": 12,
-  "dry": 1797396215.2128084
+  "city_i": 16,
+  "dry": 1797396662.5140762
  },
  "gemini_day_dead": {
   "day": "2026-12-15",
@@ -9542,20 +9538,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-16 06:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-16 06:49",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-16 06:50",
    "ok": true,
    "n": 0,
@@ -9816,6 +9798,20 @@
   },
   {
    "t": "12-16 09:48",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 09:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-16 09:56",
    "ok": true,
    "n": 0,
    "ids": [],
