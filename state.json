@@ -1741,7 +1741,9 @@
   "d68a4c67582dddb6": 1797495285.261683,
   "1aa2733963948fa7": 1797496582.138439,
   "d87e575a7e4cc59b": 1797496941.0399606,
-  "7ef91cb93e92968e": 1797497534.6784759
+  "7ef91cb93e92968e": 1797497534.6784759,
+  "d3081ab14e623b7b": 1797498674.9946663,
+  "98c206bedf25b368": 1797498674.994671
  },
  "pending": {},
  "queue": [],
@@ -2683,12 +2685,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 14:01",
+  "time": "2026-12-17 14:11",
   "items": 18,
   "sample": [
    "Australia v New Zealand 240/4 *",
-   "Italy 111/6 * v Kuwait 235/8",
-   "Canada 158/6 * v Jersey 275/7"
+   "Italy 129/6 * v Kuwait 235/8",
+   "Canada 188/6 * v Jersey 275/7"
   ]
  },
  "agri_news": {
@@ -8286,9 +8288,9 @@
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 220,
-  "fail": 185,
-  "limit": 353
+  "ok": 226,
+  "fail": 191,
+  "limit": 365
  },
  "posted_heads": [
   {
@@ -8613,7 +8615,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 14:01",
+  "time": "2026-12-17 14:11",
   "steps": []
  },
  "roundup_am": "2026-12-17",
@@ -8716,12 +8718,12 @@
  },
  "article_diag": {
   "date": "2026-12-17",
-  "tried": 23,
-  "decoded": 22,
-  "text": 22,
+  "tried": 24,
+  "decoded": 23,
+  "text": 23,
   "story": 15
  },
- "ai_last_error": "13:43 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-17",
   "models": [
@@ -8763,7 +8765,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
-   "ok": 70,
+   "ok": 71,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8771,7 +8773,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
-   "ok": 72,
+   "ok": 73,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8779,7 +8781,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
-   "ok": 72,
+   "ok": 73,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8787,7 +8789,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 86,
+   "ok": 87,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8795,7 +8797,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 87,
+   "ok": 88,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8803,7 +8805,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 87,
+   "ok": 88,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8811,7 +8813,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 87,
+   "ok": 88,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8819,7 +8821,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 86,
+   "ok": 87,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9006,8 +9008,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9088,8 +9090,8 @@
  "sindh_stream": {
   "date": "2026-12-17",
   "count": 9,
-  "last": 1797494712.4592724,
-  "city_i": 22,
+  "last": 1797498667.9811528,
+  "city_i": 4,
   "dry": 1797498078.5213308
  },
  "gemini_day_dead": {
@@ -9786,13 +9788,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-17 07:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-17 07:48",
    "ok": true,
    "n": 0,
@@ -10060,6 +10055,13 @@
   },
   {
    "t": "12-17 14:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-17 14:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15141,11 +15143,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-15 05:31",
-   "new": "حڪومت پاران پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي",
-   "old": "حڪومت پاران پيٽرول ۽ ڊيزل سستو"
-  },
-  {
    "t": "12-15 06:21",
    "new": "ڊالر سستو ٿيڻ سبب سون جي قيمت ۾ گهٽتائي",
    "old": "شام جون سنڌ جون اهم خبرون"
@@ -15289,6 +15286,11 @@
    "t": "12-17 13:05",
    "new": "ڪنڊيارو ۾ ليڊي هيلٿ ورڪر پنهنجي گهر مان فوت ٿيل حالت ۾ هٿ آئي آهي.",
    "old": "نوشهروفيروز: ڀرياروڊ پوليس اسٽيشن ڀرسان گهر مان ليڊي هيلٿ ورڪر جو لاش "
+  },
+  {
+   "t": "12-17 14:11",
+   "new": "ڪنڊيارو ۾ ليڊي هيلٿ ورڪر گهر مان مردھ حالت ۾ هٿ",
+   "old": "نوشهروفيروز: ڀرياروڊ پوليس اسٽيشن ڀرسان گهر مان ليڊي هيلٿ ورڪر جو لاش "
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15309,6 +15311,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
- }
+  "repeat": 8
+ },
+ "_dup": true
 }
