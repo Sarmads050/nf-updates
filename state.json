@@ -1,14 +1,5 @@
 {
  "seen": {
-  "9e126c3f83f41f99": 1796890257.477234,
-  "dfc70f63103dbcff": 1796890348.7268438,
-  "7a4e0e58226fc344": 1796890405.1653945,
-  "27d1f228076813a0": 1796890405.1653981,
-  "d03639b3917b9b49": 1796890405.165399,
-  "ddab377216381f7c": 1796890405.1653998,
-  "d359f8914ae449a7": 1796890405.165577,
-  "642360a6b6102da1": 1796891507.9882872,
-  "76074c4b63156a33": 1796891507.9882903,
   "6de22a1be8a033c9": 1796892667.656443,
   "755075e2a7f4be48": 1796892684.861914,
   "12f4522a3dfe3e97": 1796893883.5040274,
@@ -1749,11 +1740,23 @@
   "91be2c90cc262761": 1797494759.1989455,
   "a21dc630f383d266": 1797494759.198947,
   "c909c8075e5bded6": 1797495175.1354022,
-  "d68a4c67582dddb6": 1797495285.261683
+  "d68a4c67582dddb6": 1797495285.261683,
+  "1aa2733963948fa7": 1797496582.138439,
+  "d87e575a7e4cc59b": 1797496941.0399606
  },
  "pending": {},
  "queue": [],
- "jobs": [],
+ "jobs": [
+  {
+   "key": "1aa2733963948fa7",
+   "title": "Australia backs pilot linking international students to regional jobs",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KZXdUSXVyUUkySXBNdmczR3I2aV9CRjN2ZGw0b2dJWlRnN1FxSU4walRiUkY3T0NKdkREX3QzNmJhMDBsWDRGaG5MbmtZQdIBU0FVX3lxTE1nQWVtU2VqYkpoVkdCV082elJ1V3JCSVhrOXlHdS0waHNLNXN6TExydHNvYzJ2YTdXTlZKVWV4MzhuRXM4bVRlQ2ZVWFNvM3dQM05j?oc=5",
+   "domain": "english.aaj.tv",
+   "source": "Aaj English TV",
+   "ts": 1797404407,
+   "local": false
+  }
+ ],
  "tg_offset": 92058810,
  "daily": {
   "date": "2026-12-17",
@@ -1767,7 +1770,7 @@
   "last_week": "",
   "last_check": "2026-12-17"
  },
- "gemini_model": "gemini-3.6-flash",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1960,20 +1963,8 @@
    "3f16d482b6688732"
   ]
  },
- "last_post_id": "1444130002106066_122129860749503839",
+ "last_post_id": "1444130002106066_122129871531503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122129680431503839",
-   "title": "صوبن بابت اڄ سڀ ڪجهه سامهون اچي ويندو: راڻا ثناءُ الله",
-   "t": 1797424921.9051166,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122129680431503839"
-  },
   {
    "id": "1444130002106066_122129689539503839",
    "title": "دادو ۾ پيءُ تي مبينا زيادتي جو الزام، ميڊيڪل رپورٽ جاري",
@@ -2284,6 +2275,15 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122129860749503839"
+  },
+  {
+   "id": "1444130002106066_122129871531503839",
+   "title": "پاڪستان وومين ٽيم جي ويسٽ انڊيز دوري تحت ٻئي ون ڊي ميچ لاءِ ٻنهي ٽيمن جي اسڪواڊز جو اعلان",
+   "t": 1797497162.8185515,
+   "tags": [
+    "cricket"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122129871531503839"
   }
  ],
  "share_sent": {
@@ -2414,8 +2414,8 @@
  },
  "cricket_news": {
   "date": "2026-12-17",
-  "count": 0,
-  "last": 1797421490.9603643
+  "count": 1,
+  "last": 1797497162.8185356
  },
  "cricket": {
   "httpwwwcricinfocomcienginematch1550713htmlcmpotcrss": {
@@ -2675,12 +2675,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 13:14",
+  "time": "2026-12-17 13:46",
   "items": 18,
   "sample": [
    "Australia v New Zealand 240/4 *",
-   "Italy 57/5 * v Kuwait 235/8",
-   "Canada 86/3 * v Jersey 275/7"
+   "Italy 74/6 * v Kuwait 235/8",
+   "Canada 144/5 * v Jersey 275/7"
   ]
  },
  "agri_news": {
@@ -2690,17 +2690,11 @@
  },
  "all_posts": {
   "date": "2026-12-17",
-  "count": 24,
-  "last": 1797493381.6966112
+  "count": 25,
+  "last": 1797497158.839929
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122127120825503839",
-    "sec": "public_news",
-    "cat": "health",
-    "t": 1796489492
-   },
    {
     "id": "1444130002106066_122127128247503839",
     "sec": "public_news",
@@ -5094,6 +5088,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1797493388
+   },
+   {
+    "id": "1444130002106066_122129871531503839",
+    "sec": "cricket_news",
+    "cat": "cricket_news",
+    "t": 1797497162
    }
   ]
  },
@@ -5103,56 +5103,8 @@
   "last": 1797484503.2833505
  },
  "trends": {
-  "last": 1797484350.1387699,
+  "last": 1797496582.139914,
   "terms": [
-   {
-    "term": "tom latham",
-    "traffic": 200,
-    "news": "Inside the weapon that's made Starc's inswinger even deadlier",
-    "t": 1796881278,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "federal reserve system",
-    "traffic": 200,
-    "news": "Fed meeting live updates: Fed raises rates by 25 basis points for the second time this year",
-    "t": 1796881278,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "weather murree",
-    "traffic": 200,
-    "news": "IESCO Places Field Staff on High Alert Ahead of Expected Snowfall in Hilly Areas",
-    "t": 1796881278,
-    "cat": "weather_disaster",
-    "sindh": false
-   },
-   {
-    "term": "nepal vs uae",
-    "traffic": 2000,
-    "news": "Nepal vs UAE Live Streaming: When And Where To Watch ICC World Cup Qualifier Play-Off 2026",
-    "t": 1796881278,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "new zealand vs bangladesh",
-    "traffic": 2000,
-    "news": "Australia confirm XI for opening Test against New Zealand",
-    "t": 1796881278,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "high court of andhra pradesh",
-    "traffic": 500,
-    "news": "Advocates across Andhra Pradesh stick to court boycott despite HC assurance on evening courts",
-    "t": 1796881278,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "visa fraud",
     "traffic": 200,
@@ -8240,21 +8192,97 @@
     "t": 1797484350,
     "cat": "none",
     "sindh": true
+   },
+   {
+    "term": "emilio gay",
+    "traffic": 500,
+    "news": "News Digest - December 2026",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "hobart hurricanes vs brisbane heat match scorecard",
+    "traffic": 2000,
+    "news": "Ellis to miss Hurricanes opener as interim skipper revealed",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "dan lawrence",
+    "traffic": 200,
+    "news": "Kolkata Knight Riders Sign Ben Stokes for £1.2 Million",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "ollie robinson",
+    "traffic": 200,
+    "news": "James Anderson says 2-1 defeat for England in South Africa Test series would not be 'disastrous' as he lauds Ollie Robinson and Kagiso Rabada",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "marco jansen",
+    "traffic": 200,
+    "news": "A diversion from Sandpapergate: SA head coach on Jansen's IPL retirement | Jansen played for MI, SRH and PBKS | Inshorts",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "asa tribe",
+    "traffic": 1000,
+    "news": "England chose to bat in first Test against South Africa",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "england vs south africa",
+    "traffic": 20000,
+    "news": "No Ashes but plenty of clashes when South Africa play England",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "daryl mitchell",
+    "traffic": 200,
+    "news": "PSL attracts more overseas stars as Mitchell, Bracewell, Nissanka join franchises",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "central provident fund",
+    "traffic": 500,
+    "news": "MediSave Basic Healthcare Sum to rise to $83,000 in 2027",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "jahangir jani",
+    "traffic": 200,
+    "news": "Ailing Pashto film star Jahangir Jani announces retirement from showbiz",
+    "t": 1797496582,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 210,
-  "fail": 179,
-  "limit": 336
+  "ok": 220,
+  "fail": 185,
+  "limit": 353
  },
  "posted_heads": [
-  {
-   "h": "China eyes joint ventures in agriculture, livestock sectors",
-   "t": 1797305698
-  },
   {
    "h": "Currency Exchange Rates in Pakistan Today – US Dollar, Euro, Dirham, Riyal, Pound Update - 15 December 2026",
    "t": 1797308150
@@ -8570,10 +8598,14 @@
   {
    "h": "اسٽاڪ مارڪيٽ ۾ اوچتو ٻاڙائي، سيڙپڪارن جا اربين رپيا ٻڏي ويا!",
    "t": 1797493388
+  },
+  {
+   "h": "Cricket match squads | WIW vs PAKW, 2nd ODI, Pakistan Women tour of West Indies, 2026",
+   "t": 1797497163
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 13:14",
+  "time": "2026-12-17 13:46",
   "steps": []
  },
  "roundup_am": "2026-12-17",
@@ -8676,12 +8708,12 @@
  },
  "article_diag": {
   "date": "2026-12-17",
-  "tried": 22,
-  "decoded": 21,
-  "text": 21,
+  "tried": 23,
+  "decoded": 22,
+  "text": 22,
   "story": 15
  },
- "ai_last_error": "13:14 gemini-3.7-flash 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "13:43 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-17",
   "models": [
@@ -8695,13 +8727,13 @@
  },
  "img_diag": {
   "date": "2026-12-17",
-  "tried": 25,
+  "tried": 26,
   "gemini": 0,
-  "pollinations": 9,
+  "pollinations": 10,
   "skip": 7,
-  "fail": 15,
-  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
-  "mismatch": 1331,
+  "fail": 16,
+  "last_note": "cricket bat and ball",
+  "mismatch": 1332,
   "unverified": 4
  },
  "gemini_img": {
@@ -8723,7 +8755,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
-   "ok": 65,
+   "ok": 66,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8731,7 +8763,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
-   "ok": 68,
+   "ok": 69,
    "fail": 14,
    "items": 10,
    "fail_streak": 0,
@@ -8739,7 +8771,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
-   "ok": 68,
+   "ok": 69,
    "fail": 14,
    "items": 10,
    "fail_streak": 0,
@@ -8747,7 +8779,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 81,
+   "ok": 82,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8755,7 +8787,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8763,7 +8795,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8771,7 +8803,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8779,7 +8811,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 81,
+   "ok": 82,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8962,12 +8994,12 @@
   "date": "2026-12-17",
   "district": 1,
   "sindh": 11,
-  "pakistan": 12
+  "pakistan": 13
  },
  "report_acc": {
-  "posted": 0,
-  "found": 5,
-  "old": 5,
+  "posted": 1,
+  "found": 10,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9049,12 +9081,18 @@
   "date": "2026-12-17",
   "count": 9,
   "last": 1797494712.4592724,
-  "city_i": 10,
-  "dry": 1797494724.9528997
+  "city_i": 14,
+  "dry": 1797496889.358725
  },
  "gemini_day_dead": {
   "day": "2026-12-17",
-  "models": []
+  "models": [
+   "gemini-flash-latest",
+   "gemini-3.8-flash",
+   "gemini-3.7-flash",
+   "gemini-3.5-flash",
+   "gemini-3.6-flash"
+  ]
  },
  "tg_done": [
   92058696,
@@ -9129,14 +9167,6 @@
   92058809
  ],
  "reel_pool": [
-  {
-   "k": "a89c03d2a1747045",
-   "h": "آءِ ايم ايف نوان ٽئڪس لاڳو ڪرڻ جو مطالبو ڪري ڇڏيو",
-   "x": "فئڊرل بورڊ آف ريونيو (FBR) اندازو لڳايو آهي ته نئين آٽو پاليسي تحت ايندڙ پنجن سالن دوران ٽئڪس رعايا سان حڪومت کي 2.1 ٽريلين روپين جو نقصان ٿيندو، جڏهن ته عالمي مالياتي فنڊ (IMF) پاڪستان کان انهن نقصانن جي ازالي لاءِ مساوي رقم جا نوان ٽئڪس لڳائڻ جو مطالبو ڪيو آهي. FBR جي تخميني موجب مالياتي سال 2026-31 دوران سيلز ٽئڪس، ڪسٽمز ڊيوٽي ۽ ٻين مدن ۾ گھٽتائي سان مجموعي نقصان 2.14 ٽريلين روپيا ٿيندو، جيڪو آخري سال 2030-31 ۾ سالياني 750 ارب روپين تائين پهچي ويندو. ٻئي طرف مالياتي وزارت ۽ FBR جي انگن اکرن ۾ فرق آهي، جتي وزارت مالياتي سال 2026-27 لاءِ نقصان جو اندازو 236 ارب روپيا لڳايو آهي، جڏهن ته FBR ان کي 263 ارب روپيا ٻڌايو آهي. وزيراعظم شهباز شريف پاران منظور ڪيل پاليسي تحت اليڪٽرڪ ۽ هائبرڊ گاڏين تي سيلز ٽئڪس 1 سيڪڙو کان 9 سيڪڙو تائين گھٽائي وئي آهي، جڏهن ته 15 هزار ڊالرن کان گھٽ قيمت واري ننڍين EVs تي ٻن سالن لاءِ 5 سيڪڙو ٽئرف تجويز ڪيو ويو آهي. ٻئي پاسي روايتي گاڏين تي 2 کان 10 سيڪڙو ليوي مان پنجن سالن ۾ صرف 232 ارب روپيا حاصل ٿي سگهندا، جيڪو نقصان جي مقابلي ۾ تمام گھٽ آهي. آئي ايم ايف ان پاليسي تي سخت خدشن جو اظهار ڪندي حڪومت کي دائمي آمدني وارا قدم کڻڻ جي هدايت ڪئي آهي. IMF جي اعتراضن سبب پاليسي اڃا لاڳو ناهي ٿي سگهي، جنهن سبب هزارين امپورٽڊ پارٽس ۽ انجڻ پورٽس تي بلاڪ ٿيل آهن.",
-   "t": 1797322720,
-   "s": false,
-   "r": 0
-  },
   {
    "k": "e31e1bc21097a06a",
    "h": "سنڌ جي گورنر ميرپورخاص ۾ ترقياتي منصوبن جو جائزو ورتو",
@@ -9720,6 +9750,14 @@
    "t": 1797493388,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "ffc02577ee08a754",
+   "h": "ويسٽ انڊيز ۽ پاڪستان وومينز ٻي ون ڊي جا اسڪواڊ",
+   "x": "پاڪستان وومين ٽيم جي ويسٽ انڊيز دوري تحت ٻئي ون ڊي ميچ لاءِ ٻنهي ٽيمن جي اسڪواڊز جو اعلان ڪيو ويو آهي!",
+   "t": 1797497162,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9738,13 +9776,6 @@
   "last": 1797429826.5642958
  },
  "tg_debug": [
-  {
-   "t": "12-17 06:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-17 07:00",
    "ok": true,
@@ -10017,69 +10048,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-17 13:36",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-17",
  "recent_posts": [
-  {
-   "t": 1797322720,
-   "h": "آءِ ايم ايف نوان ٽئڪس لاڳو ڪرڻ جو مطالبو ڪري ڇڏيو",
-   "b": "فئڊرل بورڊ آف ريونيو (FBR) اندازو لڳايو آهي ته نئين آٽو پاليسي تحت ايندڙ پنجن سالن دوران ٽئڪس رعايا سان حڪومت",
-   "tt": [
-    "ايف",
-    "ايم",
-    "لاڳو",
-    "مطالبو",
-    "نوان",
-    "ٽئڪس",
-    "ڇڏيو",
-    "ڪرڻ"
-   ],
-   "bt": [
-    "#2.1",
-    "fbr",
-    "imf",
-    "ازالي",
-    "اندازو",
-    "انهن",
-    "اهي",
-    "ايف",
-    "ايم",
-    "ايندڙ",
-    "اٽو",
-    "بورڊ",
-    "تحت",
-    "حڪومت",
-    "دوران",
-    "رعايا",
-    "رقم",
-    "روپين",
-    "ريونيو",
-    "سالن",
-    "عالمي",
-    "فئڊرل",
-    "فنڊ",
-    "لاڳو",
-    "لڳائڻ",
-    "لڳايو",
-    "مالياتي",
-    "مساوي",
-    "مطالبو",
-    "نئين",
-    "نقصان",
-    "نقصانن",
-    "نوان",
-    "ٽئڪس",
-    "ٽريلين",
-    "پاليسي",
-    "پاڪستان",
-    "پنجن",
-    "ٿيندو،",
-    "ڇڏيو",
-    "ڪان",
-    "ڪرڻ"
-   ]
-  },
   {
    "t": 1797325552,
    "h": "سنڌ جي گورنر ميرپورخاص ۾ ترقياتي منصوبن جو جائزو ورتو",
@@ -15118,6 +15097,36 @@
     "ڏٺي",
     "ڪاروباري",
     "ڪانپوء"
+   ]
+  },
+  {
+   "t": 1797497162,
+   "h": "ويسٽ انڊيز ۽ پاڪستان وومينز ٻي ون ڊي جا اسڪواڊ",
+   "b": "پاڪستان وومين ٽيم جي ويسٽ انڊيز دوري تحت ٻئي ون ڊي ميچ لاءِ ٻنهي ٽيمن جي اسڪواڊز جو اعلان ڪيو ويو آهي!",
+   "tt": [
+    "اسڪواڊ",
+    "انڊيز",
+    "وومينز",
+    "ويسٽ",
+    "پاڪستان"
+   ],
+   "bt": [
+    "اسڪواڊ",
+    "اسڪواڊز",
+    "اعلان",
+    "انڊيز",
+    "اهي",
+    "تحت",
+    "دوري",
+    "ميچ",
+    "وومين",
+    "وومينز",
+    "ويسٽ",
+    "ٻئي",
+    "ٻنهي",
+    "ٽيم",
+    "ٽيمن",
+    "پاڪستان"
    ]
   }
  ],
