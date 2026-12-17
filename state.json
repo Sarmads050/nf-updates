@@ -1741,7 +1741,8 @@
   "d30e59911deecdfb": 1797492073.1859052,
   "5e9b90b63650e286": 1797493262.6552682,
   "075df05ce3b168f7": 1797493262.6552706,
-  "eb231c6fb11ef541": 1797493262.6552727
+  "eb231c6fb11ef541": 1797493262.6552727,
+  "3f16d482b6688732": 1797494026.425891
  },
  "pending": {},
  "queue": [],
@@ -1814,7 +1815,7 @@
  "sindh_single": {
   "date": "2026-12-17",
   "count": 1,
-  "last": 1797485519.1863818,
+  "last": 1797494022.4058843,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1948,7 +1949,8 @@
    "9fcaf1cc50c5083f",
    "cc5735738a65af0c",
    "290cf4c050cd01a0",
-   "f23def317ebf7834"
+   "f23def317ebf7834",
+   "3f16d482b6688732"
   ]
  },
  "last_post_id": "1444130002106066_122129860749503839",
@@ -2666,12 +2668,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 12:43",
+  "time": "2026-12-17 12:53",
   "items": 18,
   "sample": [
-   "Australia v New Zealand 237/4 *",
-   "Italy 25/3 * v Kuwait 235/8",
-   "Canada 44/2 * v Jersey 275/7"
+   "Australia v New Zealand 238/4 *",
+   "Italy 33/4 * v Kuwait 235/8",
+   "Canada 67/2 * v Jersey 275/7"
   ]
  },
  "agri_news": {
@@ -8237,9 +8239,9 @@
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 199,
-  "fail": 174,
-  "limit": 332
+  "ok": 201,
+  "fail": 176,
+  "limit": 336
  },
  "posted_heads": [
   {
@@ -8564,7 +8566,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 12:43",
+  "time": "2026-12-17 12:53",
   "steps": []
  },
  "roundup_am": "2026-12-17",
@@ -8672,7 +8674,7 @@
   "text": 20,
   "story": 14
  },
- "ai_last_error": "12:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:53 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-17",
   "models": [
@@ -8715,30 +8717,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
    "ok": 63,
-   "fail": 16,
+   "fail": 17,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
    "ok": 66,
-   "fail": 13,
+   "fail": 14,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
    "ok": 66,
-   "fail": 13,
+   "fail": 14,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 78,
+   "ok": 79,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8746,7 +8748,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8754,7 +8756,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8762,7 +8764,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8770,7 +8772,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 78,
+   "ok": 79,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8957,8 +8959,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 14,
-  "old": 14,
+  "found": 16,
+  "old": 16,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9738,13 +9740,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-17 06:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-17 06:30",
    "ok": true,
    "n": 0,
@@ -10012,6 +10007,13 @@
   },
   {
    "t": "12-17 12:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-17 12:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15122,11 +15124,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-14 20:51",
-   "new": "سنڌ | اسٽيٽ بئنڪ پاران شرح سود 12 سيڪڙو تي برقرار",
-   "old": "مهانگائي جي حوالي سان اسٽيٽ بئنڪ جو اهم قدم"
-  },
-  {
    "t": "12-15 02:31",
    "new": "ڪراچي ۾ ٿڌي ۽ خشڪ موسم جي اڳڪٿي",
    "old": "نوشهروفيروز جو اڄ | 14-12-2026"
@@ -15270,6 +15267,11 @@
    "t": "12-17 10:51",
    "new": "آءِ ايم ايف پاران بجلي ۽ گئس سبسڊي تي نظرثاني جو مطالبو",
    "old": "پاور سيڪٽر ۾ سڌارن ۽ بجلي جي قيمت گھٽائڻ جو مطالبو"
+  },
+  {
+   "t": "12-17 12:53",
+   "new": "سنڌ | پيٽرول تي سبسڊي: حڪومت جو فيول رليف اسڪيم ختم ڪرڻ جو فيصلو",
+   "old": "سنڌ | وزيراعظم فيول سبسڊي اسڪيم 20 ڊسمبر تي ختم ٿيڻ جو امڪان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15290,6 +15292,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
- }
+  "repeat": 6
+ },
+ "_dup": true
 }
