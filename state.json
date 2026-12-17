@@ -1,6 +1,5 @@
 {
  "seen": {
-  "314c9099f1bc43b1": 1796895669.8709667,
   "ec484c97072584cd": 1796898686.5351493,
   "c5729a43eb21ad8b": 1796898686.535152,
   "738b20723eb58f9b": 1796900491.0195935,
@@ -1744,7 +1743,8 @@
   "b27ebf92b39f4f17": 1797499881.2201805,
   "34a6c4901c6e028b": 1797499881.220181,
   "2771b1b93126ab48": 1797499881.2201822,
-  "1af87f148a944762": 1797499881.220389
+  "1af87f148a944762": 1797499881.220389,
+  "d59d69b8798fc013": 1797501081.5703032
  },
  "pending": {},
  "queue": [],
@@ -1974,20 +1974,8 @@
    "3f16d482b6688732"
   ]
  },
- "last_post_id": "1444130002106066_122129879355503839",
+ "last_post_id": "1444130002106066_122129885133503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122129694249503839",
-   "title": "ٽنڊو آدم ۾ ايس پي جي آفيسر جو گرفتاري خلاف احتجاج ٽنڊو آدم (رپورٽ)",
-   "t": 1797428762.8133404,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122129694249503839"
-  },
   {
    "id": "1444130002106066_122129697213503839",
    "title": "ڪراچي پورٽ جي آپريشنل استعداد ۾ مزيد توسيع ڪراچي (رپورٽ)",
@@ -2292,6 +2280,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122129879355503839"
+  },
+  {
+   "id": "1444130002106066_122129885133503839",
+   "title": "قمبر ۾ آءِ بي اي يونيورسٽي ڪيمپس قائم ٿيندو",
+   "t": 1797501118.4117918,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122129885133503839"
   }
  ],
  "share_sent": {
@@ -2683,12 +2683,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 14:40",
+  "time": "2026-12-17 14:51",
   "items": 18,
   "sample": [
    "Australia v New Zealand 240/4 *",
-   "Italy 167/8 * v Kuwait 235/8",
-   "Canada 227/9 * v Jersey 275/7"
+   "Italy 183/10 * v Kuwait 235/8",
+   "Canada 228/10 * v Jersey 275/7"
   ]
  },
  "agri_news": {
@@ -2698,17 +2698,11 @@
  },
  "all_posts": {
   "date": "2026-12-17",
-  "count": 26,
-  "last": 1797500020.7423055
+  "count": 27,
+  "last": 1797501113.9268026
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122127133311503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1796492010
-   },
    {
     "id": "1444130002106066_122127135717503839",
     "sec": "public_news",
@@ -5102,6 +5096,12 @@
     "sec": "public_news",
     "cat": "electricity_gas",
     "t": 1797500026
+   },
+   {
+    "id": "1444130002106066_122129885133503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1797501118
    }
   ]
  },
@@ -8286,15 +8286,11 @@
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 239,
-  "fail": 201,
-  "limit": 386
+  "ok": 244,
+  "fail": 206,
+  "limit": 394
  },
  "posted_heads": [
-  {
-   "h": "SBP maintains policy rate at 12pc as economic activity gains momentum",
-   "t": 1797309981
-  },
   {
    "h": "مڪاني نظام ۾ تبديلين بابت سمورين پارٽين کان تجويزون ورتيون وڃن: بلاول ڀٽو",
    "t": 1797313928
@@ -8610,10 +8606,14 @@
   {
    "h": "Cheap Electricity, Gas may no longer be available to Everyone in Pakistan under new IMF conditions",
    "t": 1797500027
+  },
+  {
+   "h": "قمبر ۾ آءِ بي اي يونيورسٽي ڪيمپس قائم ٿيندو، 27 ايڪڙ زمين ڏيڻ جي منظوري",
+   "t": 1797501118
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 14:40",
+  "time": "2026-12-17 14:52",
   "steps": []
  },
  "roundup_am": "2026-12-17",
@@ -8721,7 +8721,7 @@
   "text": 25,
   "story": 16
  },
- "ai_last_error": "14:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-17",
   "models": [
@@ -8735,9 +8735,9 @@
  },
  "img_diag": {
   "date": "2026-12-17",
-  "tried": 27,
+  "tried": 28,
   "gemini": 0,
-  "pollinations": 10,
+  "pollinations": 11,
   "skip": 7,
   "fail": 17,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
@@ -8763,7 +8763,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
-   "ok": 74,
+   "ok": 75,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8771,7 +8771,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
-   "ok": 76,
+   "ok": 77,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8779,7 +8779,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
-   "ok": 76,
+   "ok": 77,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8787,7 +8787,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 90,
+   "ok": 91,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8795,7 +8795,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8803,7 +8803,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8811,7 +8811,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8819,7 +8819,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 90,
+   "ok": 91,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9001,13 +9001,13 @@
  "region_posts": {
   "date": "2026-12-17",
   "district": 1,
-  "sindh": 11,
+  "sindh": 12,
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 1,
-  "found": 20,
-  "old": 20,
+  "posted": 2,
+  "found": 25,
+  "old": 25,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9087,9 +9087,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-17",
-  "count": 9,
-  "last": 1797499868.3654377,
-  "city_i": 8,
+  "count": 10,
+  "last": 1797501073.0139573,
+  "city_i": 12,
   "dry": 1797499870.6450286
  },
  "gemini_day_dead": {
@@ -9758,6 +9758,14 @@
    "t": 1797500026,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "52c884ccf4aa583d",
+   "h": "قمبر ۾ آءِ بي اي يونيورسٽي ڪيمپس قائم ٿيندو",
+   "x": "سنڌ جي وڏي وزير سيد مراد علي شاهه جي صدارت هيٺ سنڌ ڪابينا جو اجلاس ٿيو، جنهن ۾ تعليم ۽ زمينن بابت اهم فيصلا ڪيا ويا. ڪابينا قمبر ۾ سکر آءِ بي اي يونيورسٽي جو ڪيمپس قائم ڪرڻ لاءِ سرڪاري زمين 99 سالن جي ليز تي ڏيڻ جي منظوري ڏئي ڇڏي. ڪابينا اجلاس ۾ قمبر شهدادڪوٽ جي تعلقي قمبر ۾ آءِ بي اي ڪيمپس لاءِ 23 کان 27 ايڪڙ سرڪاري زمين مختص ڪرڻ جو فيصلو ڪيو ويو. ان زمين ۾ ديهه باگو دڙو جي 13 ايڪڙ 27 گهنٽا سرڪاري زمين پڻ شامل آهي، جنهن لاءِ پبلڪ هيلٿ انجنيئرنگ کاتي اين او سي جاري ڪري ڇڏي آهي. بيان: سنڌ جو وڏو وزير سيد مراد علي شاهه",
+   "t": 1797501118,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9777,13 +9785,6 @@
   "last": 1797429826.5642958
  },
  "tg_debug": [
-  {
-   "t": "12-17 08:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-17 08:20",
    "ok": true,
@@ -10052,6 +10053,13 @@
   },
   {
    "t": "12-17 14:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-17 14:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15018,6 +15026,51 @@
     "پاڪستان",
     "گئس"
    ]
+  },
+  {
+   "t": 1797501118,
+   "h": "قمبر ۾ آءِ بي اي يونيورسٽي ڪيمپس قائم ٿيندو",
+   "b": "سنڌ جي وڏي وزير سيد مراد علي شاهه جي صدارت هيٺ سنڌ ڪابينا جو اجلاس ٿيو، جنهن ۾ تعليم ۽ زمينن بابت اهم فيصلا",
+   "tt": [
+    "قائم",
+    "قمبر",
+    "يونيورسٽي",
+    "ڪيمپس"
+   ],
+   "bt": [
+    "#99",
+    "اجلاس",
+    "اهم",
+    "بابت",
+    "تعليم",
+    "زمين",
+    "زمينن",
+    "سالن",
+    "سرڪاري",
+    "سنڌ",
+    "سيد",
+    "سڪر",
+    "شاهه",
+    "صدارت",
+    "علي",
+    "فيصلا",
+    "قائم",
+    "قمبر",
+    "ليز",
+    "مراد",
+    "منظوري",
+    "هيٺ",
+    "وزير",
+    "وڏي",
+    "يونيورسٽي",
+    "ٿيو،",
+    "ڇڏي",
+    "ڏئي",
+    "ڏيڻ",
+    "ڪابينا",
+    "ڪرڻ",
+    "ڪيمپس"
+   ]
   }
  ],
  "repeat_log": [
@@ -15185,7 +15238,7 @@
  },
  "quality": {
   "date": "2026-12-17",
-  "editor_fixed": 21,
+  "editor_fixed": 22,
   "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
