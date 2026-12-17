@@ -1738,7 +1738,9 @@
   "7bc3b12e6682fd93": 1797484363.1016293,
   "ae6cb980567985af": 1797485494.7954183,
   "810ee487e86b73ad": 1797485494.795421,
-  "f23def317ebf7834": 1797485529.8236878
+  "f23def317ebf7834": 1797485529.8236878,
+  "79d276cb2e53df20": 1797486676.434155,
+  "641c5f050f0e029d": 1797486676.434158
  },
  "pending": {},
  "queue": [],
@@ -2658,12 +2660,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 10:40",
+  "time": "2026-12-17 10:51",
   "items": 18,
   "sample": [
-   "Australia v New Zealand 166/2 *",
-   "Italy v Kuwait 154/6 *",
-   "Canada v Jersey 191/3 *"
+   "Australia v New Zealand 167/3 *",
+   "Italy v Kuwait 167/6 *",
+   "Canada v Jersey 216/4 *"
   ]
  },
  "agri_news": {
@@ -8229,9 +8231,9 @@
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 173,
-  "fail": 150,
-  "limit": 284
+  "ok": 175,
+  "fail": 152,
+  "limit": 288
  },
  "posted_heads": [
   {
@@ -8556,7 +8558,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 10:40",
+  "time": "2026-12-17 10:51",
   "steps": []
  },
  "roundup_am": "2026-12-17",
@@ -8664,7 +8666,7 @@
   "text": 19,
   "story": 13
  },
- "ai_last_error": "10:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-17",
   "models": [
@@ -8707,14 +8709,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
    "ok": 55,
-   "fail": 12,
+   "fail": 13,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
-   "ok": 56,
+   "ok": 57,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8722,7 +8724,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
-   "ok": 56,
+   "ok": 57,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8730,7 +8732,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 66,
+   "ok": 67,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8738,7 +8740,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8746,7 +8748,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8754,7 +8756,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8762,7 +8764,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8949,8 +8951,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 11,
-  "old": 11,
+  "found": 14,
+  "old": 14,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9031,8 +9033,8 @@
  "sindh_stream": {
   "date": "2026-12-17",
   "count": 4,
-  "last": 1797485489.0972102,
-  "city_i": 4,
+  "last": 1797486673.2882593,
+  "city_i": 8,
   "dry": 1797483068.0939956
  },
  "gemini_day_dead": {
@@ -9720,13 +9722,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-17 04:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-17 04:30",
    "ok": true,
    "n": 0,
@@ -9994,6 +9989,13 @@
   },
   {
    "t": "12-17 10:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-17 10:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15158,11 +15160,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-14 20:31",
-   "new": "نوابشاهه ۾ نوان ڏينهن بعد قتل ٿيل نياڻي جو ڪيس",
-   "old": "نوابشاهه ۾ گم ٿيل معصوم ٻارڙي جو لاش هٿ"
-  },
-  {
    "t": "12-14 20:51",
    "new": "سنڌ | اسٽيٽ بئنڪ پاران شرح سود 12 سيڪڙو تي برقرار",
    "old": "مهانگائي جي حوالي سان اسٽيٽ بئنڪ جو اهم قدم"
@@ -15306,6 +15303,11 @@
    "t": "12-17 10:31",
    "new": "پيپلز پارٽي نون صوبن جي قيام تي ڳالهين لاءِ تيار",
    "old": "صوبن بابت اڄ سڀ ڪجهه سامهون اچي ويندو: راڻا ثناءُ الله"
+  },
+  {
+   "t": "12-17 10:51",
+   "new": "آءِ ايم ايف پاران بجلي ۽ گئس سبسڊي تي نظرثاني جو مطالبو",
+   "old": "پاور سيڪٽر ۾ سڌارن ۽ بجلي جي قيمت گھٽائڻ جو مطالبو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15326,6 +15328,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
