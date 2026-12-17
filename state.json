@@ -1,9 +1,5 @@
 {
  "seen": {
-  "12f4522a3dfe3e97": 1796893883.5040274,
-  "48a1d70d21bc34b9": 1796893883.50403,
-  "34066c2486b9e150": 1796893883.504031,
-  "b365c9e988befd81": 1796893883.5040324,
   "bfb042fc714f2c0c": 1796894455.6915622,
   "4144993483061b25": 1796894455.691928,
   "9219c03e7127c831": 1796894455.691955,
@@ -1743,7 +1739,9 @@
   "d87e575a7e4cc59b": 1797496941.0399606,
   "7ef91cb93e92968e": 1797497534.6784759,
   "d3081ab14e623b7b": 1797498674.9946663,
-  "98c206bedf25b368": 1797498674.994671
+  "98c206bedf25b368": 1797498674.994671,
+  "d0afc43f4d375226": 1797499258.8129334,
+  "2acf65dd198327bc": 1797499258.8131156
  },
  "pending": {},
  "queue": [],
@@ -2685,12 +2683,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 14:11",
+  "time": "2026-12-17 14:21",
   "items": 18,
   "sample": [
    "Australia v New Zealand 240/4 *",
-   "Italy 129/6 * v Kuwait 235/8",
-   "Canada 188/6 * v Jersey 275/7"
+   "Italy 149/6 * v Kuwait 235/8",
+   "Canada 196/7 * v Jersey 275/7"
   ]
  },
  "agri_news": {
@@ -8288,9 +8286,9 @@
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 226,
-  "fail": 191,
-  "limit": 365
+  "ok": 229,
+  "fail": 194,
+  "limit": 371
  },
  "posted_heads": [
   {
@@ -8615,7 +8613,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 14:11",
+  "time": "2026-12-17 14:21",
   "steps": []
  },
  "roundup_am": "2026-12-17",
@@ -8718,12 +8716,12 @@
  },
  "article_diag": {
   "date": "2026-12-17",
-  "tried": 24,
-  "decoded": 23,
-  "text": 23,
-  "story": 15
+  "tried": 25,
+  "decoded": 24,
+  "text": 24,
+  "story": 16
  },
- "ai_last_error": "14:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-17",
   "models": [
@@ -8765,7 +8763,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
-   "ok": 71,
+   "ok": 72,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8773,7 +8771,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
-   "ok": 73,
+   "ok": 74,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8781,7 +8779,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
-   "ok": 73,
+   "ok": 74,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8789,7 +8787,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 87,
+   "ok": 88,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8797,7 +8795,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 88,
+   "ok": 89,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8805,7 +8803,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 88,
+   "ok": 89,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8813,7 +8811,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 88,
+   "ok": 89,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8821,7 +8819,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 87,
+   "ok": 88,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9008,8 +9006,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 5,
-  "old": 5,
+  "found": 10,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9788,13 +9786,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-17 07:48",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-17 07:50",
    "ok": true,
    "n": 0,
@@ -10066,6 +10057,13 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-17 14:20",
+   "ok": false,
+   "n": 0,
+   "ids": [],
+   "err": "{}"
   }
  ],
  "recent_seeded": "2026-12-17",
@@ -15143,11 +15141,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-15 06:21",
-   "new": "ڊالر سستو ٿيڻ سبب سون جي قيمت ۾ گهٽتائي",
-   "old": "شام جون سنڌ جون اهم خبرون"
-  },
-  {
    "t": "12-15 06:41",
    "new": "پيٽرول ۽ ڊيزل جي قيمتن ۾ گھٽتائي",
    "old": "حڪومت پاران پيٽرول ۽ ڊيزل سستو"
@@ -15291,6 +15284,11 @@
    "t": "12-17 14:11",
    "new": "ڪنڊيارو ۾ ليڊي هيلٿ ورڪر گهر مان مردھ حالت ۾ هٿ",
    "old": "نوشهروفيروز: ڀرياروڊ پوليس اسٽيشن ڀرسان گهر مان ليڊي هيلٿ ورڪر جو لاش "
+  },
+  {
+   "t": "12-17 14:21",
+   "new": "پاڪستان ۾ سوني جي اگهن ۾ واڌ",
+   "old": "پاڪستان ۾ سوني جي قيمت ۾ لاٿ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15311,7 +15309,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
+  "repeat": 9
  },
  "_dup": true
 }
