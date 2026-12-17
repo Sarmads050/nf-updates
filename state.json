@@ -1,9 +1,5 @@
 {
  "seen": {
-  "3b73368c5e596d69": 1796889070.7632146,
-  "a63b066dc733bb0e": 1796889070.7632167,
-  "916fe921ac090cbf": 1796889070.7632184,
-  "86cb3a4408afcffd": 1796889070.7632203,
   "9e126c3f83f41f99": 1796890257.477234,
   "dfc70f63103dbcff": 1796890348.7268438,
   "7a4e0e58226fc344": 1796890405.1653945,
@@ -1742,7 +1738,16 @@
   "5e9b90b63650e286": 1797493262.6552682,
   "075df05ce3b168f7": 1797493262.6552706,
   "eb231c6fb11ef541": 1797493262.6552727,
-  "3f16d482b6688732": 1797494026.425891
+  "3f16d482b6688732": 1797494026.425891,
+  "f2fc0af488bb214f": 1797494461.1320975,
+  "a59e97d909d9d306": 1797494724.952895,
+  "26ff7b8e23caa316": 1797494724.952898,
+  "03c7498b4e219ce2": 1797494753.518981,
+  "ef85535eac3e7c41": 1797494753.5189846,
+  "528a6b03661dd9ae": 1797494753.5189865,
+  "67632598ef10c565": 1797494753.5189872,
+  "91be2c90cc262761": 1797494759.1989455,
+  "a21dc630f383d266": 1797494759.198947
  },
  "pending": {},
  "queue": [],
@@ -1760,7 +1765,7 @@
   "last_week": "",
   "last_check": "2026-12-17"
  },
- "gemini_model": "gemini-3.1-flash-lite",
+ "gemini_model": "gemini-flash-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2668,12 +2673,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-17 12:53",
+  "time": "2026-12-17 13:06",
   "items": 18,
   "sample": [
-   "Australia v New Zealand 238/4 *",
-   "Italy 33/4 * v Kuwait 235/8",
-   "Canada 67/2 * v Jersey 275/7"
+   "Australia v New Zealand 240/4 *",
+   "Italy 43/5 * v Kuwait 235/8",
+   "Canada 82/3 * v Jersey 275/7"
   ]
  },
  "agri_news": {
@@ -8239,8 +8244,8 @@
  },
  "ai_usage": {
   "date": "2026-12-17",
-  "ok": 201,
-  "fail": 176,
+  "ok": 208,
+  "fail": 177,
   "limit": 336
  },
  "posted_heads": [
@@ -8566,7 +8571,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-17 12:53",
+  "time": "2026-12-17 13:06",
   "steps": []
  },
  "roundup_am": "2026-12-17",
@@ -8669,12 +8674,12 @@
  },
  "article_diag": {
   "date": "2026-12-17",
-  "tried": 21,
-  "decoded": 20,
-  "text": 20,
-  "story": 14
+  "tried": 22,
+  "decoded": 21,
+  "text": 21,
+  "story": 15
  },
- "ai_last_error": "12:53 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:01 gemini-flash-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-17",
   "models": [
@@ -8688,10 +8693,10 @@
  },
  "img_diag": {
   "date": "2026-12-17",
-  "tried": 24,
+  "tried": 25,
   "gemini": 0,
   "pollinations": 9,
-  "skip": 6,
+  "skip": 7,
   "fail": 15,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1331,
@@ -8716,31 +8721,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-17",
-   "ok": 63,
+   "ok": 64,
    "fail": 17,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-17",
-   "ok": 66,
+   "ok": 67,
    "fail": 14,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-17",
-   "ok": 66,
+   "ok": 67,
    "fail": 14,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 79,
+   "ok": 80,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8748,7 +8753,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8756,7 +8761,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-17",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8764,7 +8769,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-17",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8772,7 +8777,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-17",
-   "ok": 79,
+   "ok": 80,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8958,14 +8963,14 @@
   "pakistan": 12
  },
  "report_acc": {
-  "posted": 2,
-  "found": 16,
-  "old": 16,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-17 12",
+ "report_hour": "2026-12-17 13",
  "kawish_upload_times": {
   "_date": "2026-12-17",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9041,21 +9046,13 @@
  "sindh_stream": {
   "date": "2026-12-17",
   "count": 9,
-  "last": 1797493259.7269776,
-  "city_i": 6,
-  "dry": 1797483068.0939956
+  "last": 1797494712.4592724,
+  "city_i": 10,
+  "dry": 1797494724.9528997
  },
  "gemini_day_dead": {
-  "day": "2026-12-16",
-  "models": [
-   "gemini-3.8-flash",
-   "gemini-flash-latest",
-   "gemini-3.7-flash",
-   "gemini-3.6-flash",
-   "gemini-3.5-flash",
-   "gemini-flash-lite-latest",
-   "gemini-3.5-flash-lite"
-  ]
+  "day": "2026-12-17",
+  "models": []
  },
  "tg_done": [
   92058696,
@@ -9740,13 +9737,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-17 06:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-17 06:40",
    "ok": true,
    "n": 0,
@@ -10014,6 +10004,13 @@
   },
   {
    "t": "12-17 12:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-17 13:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15124,11 +15121,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-15 02:31",
-   "new": "ڪراچي ۾ ٿڌي ۽ خشڪ موسم جي اڳڪٿي",
-   "old": "نوشهروفيروز جو اڄ | 14-12-2026"
-  },
-  {
    "t": "12-15 05:31",
    "new": "حڪومت پاران پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي",
    "old": "حڪومت پاران پيٽرول ۽ ڊيزل سستو"
@@ -15272,6 +15264,11 @@
    "t": "12-17 12:53",
    "new": "سنڌ | پيٽرول تي سبسڊي: حڪومت جو فيول رليف اسڪيم ختم ڪرڻ جو فيصلو",
    "old": "سنڌ | وزيراعظم فيول سبسڊي اسڪيم 20 ڊسمبر تي ختم ٿيڻ جو امڪان"
+  },
+  {
+   "t": "12-17 13:05",
+   "new": "ڪنڊيارو ۾ ليڊي هيلٿ ورڪر پنهنجي گهر مان فوت ٿيل حالت ۾ هٿ آئي آهي.",
+   "old": "نوشهروفيروز: ڀرياروڊ پوليس اسٽيشن ڀرسان گهر مان ليڊي هيلٿ ورڪر جو لاش "
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15287,12 +15284,11 @@
  },
  "quality": {
   "date": "2026-12-17",
-  "editor_fixed": 20,
+  "editor_fixed": 21,
   "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
- },
- "_dup": true
+  "repeat": 7
+ }
 }
