@@ -1826,7 +1826,15 @@
   "8066b55f8976cb80": 1797585733.2113132,
   "1469d41452db5032": 1797585733.2115011,
   "04df0801434cfdd9": 1797586285.6497774,
-  "276f0ef385072f4d": 1797586293.4541252
+  "276f0ef385072f4d": 1797586293.4541252,
+  "bdd6bdcb65e44441": 1797587510.0495687,
+  "3819a6804eae414e": 1797587510.049571,
+  "070c95f071c4d28c": 1797587519.678751,
+  "9f897b6e1e4b8d27": 1797587519.6787539,
+  "10e292d8b7520e8b": 1797587519.678755,
+  "db0a6f1e578fd017": 1797587519.6787562,
+  "bdb88f74fb141290": 1797587519.6787584,
+  "5ec71dd14afa67e2": 1797587519.6787593
  },
  "pending": {
   "culture2026-12-18": {
@@ -2774,12 +2782,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-18 14:41",
+  "time": "2026-12-18 14:52",
   "items": 20,
   "sample": [
    "Australia 108/2 * v New Zealand 384/10",
-   "Badureliya Sports Club 151/10 v Colts Cricket Club 359/4 *",
-   "Nondescripts Cricket Club v Police Sports Club 459/5 *"
+   "Badureliya Sports Club 151/10 v Colts Cricket Club 383/4 *",
+   "Nondescripts Cricket Club v Police Sports Club 466/6 *"
   ]
  },
  "agri_news": {
@@ -8489,9 +8497,9 @@
  },
  "ai_usage": {
   "date": "2026-12-18",
-  "ok": 191,
-  "fail": 161,
-  "limit": 311
+  "ok": 194,
+  "fail": 164,
+  "limit": 317
  },
  "posted_heads": [
   {
@@ -8816,7 +8824,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-18 14:41",
+  "time": "2026-12-18 14:52",
   "steps": []
  },
  "roundup_am": "2026-12-18",
@@ -8924,7 +8932,7 @@
   "text": 22,
   "story": 18
  },
- "ai_last_error": "14:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-18",
   "models": [
@@ -8966,7 +8974,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-18",
-   "ok": 75,
+   "ok": 76,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8974,7 +8982,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-18",
-   "ok": 71,
+   "ok": 72,
    "fail": 21,
    "items": 10,
    "fail_streak": 0,
@@ -8982,7 +8990,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-18",
-   "ok": 74,
+   "ok": 75,
    "fail": 18,
    "items": 10,
    "fail_streak": 0,
@@ -8990,7 +8998,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-18",
-   "ok": 90,
+   "ok": 91,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8998,7 +9006,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-18",
-   "ok": 92,
+   "ok": 93,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9006,7 +9014,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-18",
-   "ok": 92,
+   "ok": 93,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -9014,7 +9022,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-18",
-   "ok": 91,
+   "ok": 92,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -9022,7 +9030,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-18",
-   "ok": 91,
+   "ok": 92,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9473,8 +9481,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 20,
-  "old": 20,
+  "found": 25,
+  "old": 25,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9556,8 +9564,8 @@
  "sindh_stream": {
   "date": "2026-12-18",
   "count": 5,
-  "last": 1797585699.6536415,
-  "city_i": 24,
+  "last": 1797587507.6264608,
+  "city_i": 6,
   "dry": 1797585701.6606998
  },
  "gemini_day_dead": {
@@ -10270,13 +10278,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-18 10:06",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-18 10:10",
    "ok": true,
    "n": 0,
@@ -10544,6 +10545,13 @@
   },
   {
    "t": "12-18 14:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-18 14:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15306,11 +15314,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-16 08:21",
-   "new": "پاڪستان وومينز ٽيم اڳڀرائي ڪري ورتي",
-   "old": "پاڪستان وومن ٽيم ويس انڊيز خلاف سيريز ۾ برتري حاصل ڪري ورتي"
-  },
-  {
    "t": "12-16 09:43",
    "new": "پي ايڇ ايم اي پاليسي ريٽ برقرار رکڻ تي سخت تنقيد ڪئي",
    "old": "اسٽيٽ بئنڪ پاران پاليسي ريٽ برقرار"
@@ -15454,6 +15457,11 @@
    "t": "12-18 14:22",
    "new": "پاڪستان جي آئي ٽي برآمدات ۾ واڌ",
    "old": "پاڪستان جون ٽيڪسٽائيل برآمدات ۾ واڌ"
+  },
+  {
+   "t": "12-18 14:51",
+   "new": "نوجوانن لاءِ 292 ارب رپين جو پيڪيج ۽ ڪروم بڪس جو اعلان",
+   "old": "سنڌ | حڪومت پاران ڏهين ڪلاس جي شاگردن لاءِ اڍائي لک ڪروم بڪس ۽ 292 ارب"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15474,6 +15482,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 10
- }
+  "repeat": 11
+ },
+ "_dup": true
 }
