@@ -1,12 +1,5 @@
 {
  "seen": {
-  "1253c092fe43db97": 1796986308.9230573,
-  "0416217a62be4e7b": 1796986308.92306,
-  "cc092a1e62505c0f": 1796986308.9230618,
-  "2a9cc5c3ec5ce7a0": 1796986308.9230623,
-  "1ca6fa243d354d07": 1796986308.9230633,
-  "3850445dcc20b6ef": 1796986308.923064,
-  "d519048db0e8de9b": 1796986308.9230661,
   "977874d93ec47f2a": 1796987502.4089718,
   "852c46535553b5a4": 1796987502.4089742,
   "4a7bef32fc9bf1b9": 1796987502.4089756,
@@ -1829,7 +1822,10 @@
   "69e9694c296b3ec4": 1797588925.9894426,
   "4c158212de44a153": 1797589271.3258846,
   "27e39c4239c947e4": 1797589271.3258874,
-  "1eab2b94fb51bef7": 1797590494.379536
+  "1eab2b94fb51bef7": 1797590494.379536,
+  "86e826a2b851e6df": 1797591890.7088904,
+  "d6de4ab416f2b544": 1797591890.7088928,
+  "2888f506a7af0a70": 1797591890.7090328
  },
  "pending": {
   "culture2026-12-18": {
@@ -1914,7 +1910,7 @@
  "sindh_single": {
   "date": "2026-12-18",
   "count": 2,
-  "last": 1797584291.4723852,
+  "last": 1797592025.3681505,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2777,8 +2773,8 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-18 15:51",
-  "items": 20,
+  "time": "2026-12-18 16:07",
+  "items": 19,
   "sample": [
    "Australia 108/2 * v New Zealand 384/10",
    "Badureliya Sports Club 151/10 v Colts Cricket Club 383/4 *",
@@ -8492,9 +8488,9 @@
  },
  "ai_usage": {
   "date": "2026-12-18",
-  "ok": 205,
-  "fail": 173,
-  "limit": 335
+  "ok": 208,
+  "fail": 177,
+  "limit": 341
  },
  "posted_heads": [
   {
@@ -8819,7 +8815,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-18 15:51",
+  "time": "2026-12-18 16:07",
   "steps": []
  },
  "roundup_am": "2026-12-18",
@@ -8922,12 +8918,12 @@
  },
  "article_diag": {
   "date": "2026-12-18",
-  "tried": 24,
-  "decoded": 22,
-  "text": 22,
-  "story": 18
+  "tried": 25,
+  "decoded": 23,
+  "text": 23,
+  "story": 19
  },
- "ai_last_error": "15:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:07 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-18",
   "models": [
@@ -8970,38 +8966,38 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-18",
    "ok": 81,
-   "fail": 18,
+   "fail": 19,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-18",
    "ok": 77,
-   "fail": 22,
+   "fail": 23,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-18",
    "ok": 80,
-   "fail": 19,
+   "fail": 20,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-18",
    "ok": 96,
-   "fail": 3,
+   "fail": 4,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-18",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9009,7 +9005,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-18",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -9017,7 +9013,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-18",
-   "ok": 98,
+   "ok": 99,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -9025,7 +9021,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-18",
-   "ok": 98,
+   "ok": 99,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9475,14 +9471,14 @@
   "pakistan": 10
  },
  "report_acc": {
-  "posted": 2,
-  "found": 19,
-  "old": 19,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-18 15",
+ "report_hour": "2026-12-18 16",
  "kawish_upload_times": {
   "_date": "2026-12-18",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9560,8 +9556,8 @@
   "date": "2026-12-18",
   "count": 7,
   "last": 1797590486.780166,
-  "city_i": 18,
-  "dry": 1797588918.8348768
+  "city_i": 22,
+  "dry": 1797591883.4890788
  },
  "gemini_day_dead": {
   "day": "2026-12-18",
@@ -10266,13 +10262,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-18 10:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-18 10:46",
    "ok": true,
    "n": 0,
@@ -10540,6 +10529,13 @@
   },
   {
    "t": "12-18 15:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-18 16:01",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15216,11 +15212,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-16 09:43",
-   "new": "پي ايڇ ايم اي پاليسي ريٽ برقرار رکڻ تي سخت تنقيد ڪئي",
-   "old": "اسٽيٽ بئنڪ پاران پاليسي ريٽ برقرار"
-  },
-  {
    "t": "12-16 10:21",
    "new": "پاڪستان جو اوڊي سيريز جو شاندار آغاز",
    "old": "پاڪستان وومن ٽيم ويس انڊيز خلاف سيريز ۾ برتري حاصل ڪري ورتي"
@@ -15364,6 +15355,11 @@
    "t": "12-18 14:51",
    "new": "نوجوانن لاءِ 292 ارب رپين جو پيڪيج ۽ ڪروم بڪس جو اعلان",
    "old": "سنڌ | حڪومت پاران ڏهين ڪلاس جي شاگردن لاءِ اڍائي لک ڪروم بڪس ۽ 292 ارب"
+  },
+  {
+   "t": "12-18 16:05",
+   "new": "آئرلينڊ ڪرڪيٽ ٽيم جو پاڪستان دورو",
+   "old": "آئرلينڊ جي ڪرڪيٽ ٽيم جو پاڪستان جو دورو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15384,6 +15380,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 11
- }
+  "repeat": 12
+ },
+ "_dup": true
 }
