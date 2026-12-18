@@ -1826,7 +1826,22 @@
   "30beaf949d4aca13": 1797627887.4455998,
   "185fc2657b6f6584": 1797627887.4456007,
   "ad73eae666166602": 1797627887.4456012,
-  "e06e2c9ad4363a0a": 1797627887.4457438
+  "e06e2c9ad4363a0a": 1797627887.4457438,
+  "03227661e5552c7f": 1797630692.0818288,
+  "345e03d6ee846677": 1797630692.0818317,
+  "e9cc8a23ac4fc87c": 1797630692.0818338,
+  "bc2ef0afad9de85e": 1797630692.0818348,
+  "7e06f0032da7e42c": 1797630692.0818355,
+  "ef8ff8b6280f61a3": 1797630707.664237,
+  "ad722dad90f4aa83": 1797630707.6642401,
+  "6ffe906717726cd3": 1797630707.6642406,
+  "7be40b0b85dea1bd": 1797630707.664241,
+  "86ca805c3244d47e": 1797630707.664242,
+  "e51eec6da2408ed9": 1797630707.664243,
+  "2b55dce6b6905ad6": 1797630707.6642435,
+  "b186d34eda63c5f7": 1797630707.6642444,
+  "6f35f7cb7df63c65": 1797630707.6642454,
+  "15cb2f7f28b4d31c": 1797630707.664479
  },
  "pending": {
   "culture2026-12-18": {
@@ -1875,7 +1890,7 @@
   "last_week": "",
   "last_check": "2026-12-19"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2803,7 +2818,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-19 02:41",
+  "time": "2026-12-19 02:52",
   "items": 34,
   "sample": [
    "Australia 108/2 * v New Zealand 384/10",
@@ -8430,9 +8445,9 @@
  },
  "ai_usage": {
   "date": "2026-12-19",
-  "ok": 22,
-  "fail": 15,
-  "limit": 30
+  "ok": 25,
+  "fail": 19,
+  "limit": 36
  },
  "posted_heads": [
   {
@@ -8757,7 +8772,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-19 02:41",
+  "time": "2026-12-19 02:52",
   "steps": []
  },
  "roundup_am": "2026-12-18",
@@ -8860,12 +8875,12 @@
  },
  "article_diag": {
   "date": "2026-12-19",
-  "tried": 1,
-  "decoded": 1,
-  "text": 1,
-  "story": 1
+  "tried": 2,
+  "decoded": 2,
+  "text": 2,
+  "story": 2
  },
- "ai_last_error": "02:22 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "02:51 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-19",
   "models": [
@@ -8907,7 +8922,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-19",
-   "ok": 14,
+   "ok": 15,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8915,7 +8930,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-19",
-   "ok": 14,
+   "ok": 15,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8923,7 +8938,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-19",
-   "ok": 14,
+   "ok": 15,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8931,7 +8946,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-19",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8939,7 +8954,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-19",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8947,7 +8962,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-19",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8955,7 +8970,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-19",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8963,7 +8978,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-19",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9283,8 +9298,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 14,
-  "old": 14,
+  "found": 18,
+  "old": 18,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9368,8 +9383,8 @@
   "date": "2026-12-19",
   "count": 2,
   "last": 1797624099.5603733,
-  "city_i": 8,
-  "dry": 1797627865.5979555
+  "city_i": 12,
+  "dry": 1797630682.9388394
  },
  "gemini_day_dead": {
   "day": "2026-12-18",
@@ -10091,13 +10106,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-18 20:31",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-18 20:37",
    "ok": true,
    "n": 0,
@@ -10365,6 +10373,13 @@
   },
   {
    "t": "12-19 02:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-19 02:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15464,11 +15479,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-16 10:53",
-   "new": "فاطمه ثناء جي شاندار ڪارڪردگي، پاڪستان ويسٽ انڊيز کي شڪست ڏئي ڇڏي",
-   "old": "پاڪستان وومن ٽيم ويس انڊيز خلاف سيريز ۾ برتري حاصل ڪري ورتي"
-  },
-  {
    "t": "12-16 13:42",
    "new": "سنڌ: سرڪاري اگهه تان تڪرار، شگر ملن پيڙائي روڪي ڇڏي",
    "old": "سنڌ ۾ ڪمند جي آبادگارن جو معاشي قتل عام جاري"
@@ -15612,6 +15622,11 @@
    "t": "12-18 19:02",
    "new": "حڪومت پاران معيشت جي بهتري لاءِ قدم",
    "old": "ملڪ ۾ غربت ۽ بيروزگاري ۾ اضافو"
+  },
+  {
+   "t": "12-19 02:51",
+   "new": "ڪڻڪ جو سپورٽ پرائس مقرر",
+   "old": "ڪڻڪ جو سپورٽ اگهه مقرر"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15632,6 +15647,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 0
- }
+  "repeat": 1
+ },
+ "_dup": true
 }
