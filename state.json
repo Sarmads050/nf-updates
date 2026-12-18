@@ -1811,7 +1811,24 @@
   "c6f618a5320de3f6": 1797584073.750062,
   "514b38be5d161fa5": 1797584073.7500637,
   "8acbfac16f41e250": 1797584073.7502851,
-  "95e98293d46f8a6f": 1797584338.5671175
+  "95e98293d46f8a6f": 1797584338.5671175,
+  "7dcde23ff8e17f79": 1797585701.660697,
+  "374e9b092f4a46f4": 1797585713.0184333,
+  "19d8b16822978699": 1797585713.0184362,
+  "3b0494218bad59e1": 1797585713.0184376,
+  "80c1b10f95d16d57": 1797585713.018438,
+  "ac74160b294c1c36": 1797585713.0184388,
+  "59415d445b43ff8f": 1797585713.0184398,
+  "add6853614104114": 1797585713.0184402,
+  "33245c2b36f27274": 1797585713.0184414,
+  "f723954e2449cfd9": 1797585713.0186157,
+  "3502fc337915b464": 1797585733.2113075,
+  "454c023a98dbec6d": 1797585733.2113097,
+  "fbc580db52567606": 1797585733.2113101,
+  "a04ee882595b8e52": 1797585733.2113113,
+  "3efa86d48d59efa8": 1797585733.211312,
+  "8066b55f8976cb80": 1797585733.2113132,
+  "1469d41452db5032": 1797585733.2115011
  },
  "pending": {
   "culture2026-12-18": {
@@ -2760,11 +2777,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-18 14:11",
+  "time": "2026-12-18 14:22",
   "items": 20,
   "sample": [
    "Australia 108/2 * v New Zealand 384/10",
-   "Badureliya Sports Club 151/10 v Colts Cricket Club 327/4 *",
+   "Badureliya Sports Club 151/10 v Colts Cricket Club 353/4 *",
    "Nondescripts Cricket Club v Police Sports Club 454/5 *"
   ]
  },
@@ -8475,9 +8492,9 @@
  },
  "ai_usage": {
   "date": "2026-12-18",
-  "ok": 177,
-  "fail": 148,
-  "limit": 285
+  "ok": 184,
+  "fail": 155,
+  "limit": 299
  },
  "posted_heads": [
   {
@@ -8802,7 +8819,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-18 14:11",
+  "time": "2026-12-18 14:22",
   "steps": []
  },
  "roundup_am": "2026-12-18",
@@ -8905,12 +8922,12 @@
  },
  "article_diag": {
   "date": "2026-12-18",
-  "tried": 21,
-  "decoded": 19,
-  "text": 19,
-  "story": 16
+  "tried": 23,
+  "decoded": 21,
+  "text": 21,
+  "story": 17
  },
- "ai_last_error": "14:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:22 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-18",
   "models": [
@@ -8952,7 +8969,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-18",
-   "ok": 72,
+   "ok": 73,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8960,15 +8977,15 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-18",
-   "ok": 68,
+   "ok": 69,
    "fail": 21,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 403
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-18",
-   "ok": 71,
+   "ok": 72,
    "fail": 18,
    "items": 10,
    "fail_streak": 0,
@@ -8976,7 +8993,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-18",
-   "ok": 87,
+   "ok": 88,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8984,7 +9001,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-18",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8992,7 +9009,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-18",
-   "ok": 89,
+   "ok": 90,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -9000,7 +9017,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-18",
-   "ok": 88,
+   "ok": 89,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -9008,7 +9025,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-18",
-   "ok": 88,
+   "ok": 89,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9459,8 +9476,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 5,
-  "old": 5,
+  "found": 10,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9542,9 +9559,9 @@
  "sindh_stream": {
   "date": "2026-12-18",
   "count": 5,
-  "last": 1797584017.1026337,
-  "city_i": 20,
-  "dry": 1797584048.074827
+  "last": 1797585699.6536415,
+  "city_i": 24,
+  "dry": 1797585701.6606998
  },
  "gemini_day_dead": {
   "day": "2026-12-18",
@@ -10264,13 +10281,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-18 09:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-18 09:56",
    "ok": true,
    "n": 0,
@@ -10538,6 +10548,13 @@
   },
   {
    "t": "12-18 14:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-18 14:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15368,16 +15385,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-16 06:32",
-   "new": "سنڌ سرڪار جو ڪمند جو اگهه برقرار رکڻ جو اعلان",
-   "old": "سنڌ | سنڌ حڪومت جو گني جي امدادي قيمت 500 روپيا فی من برقرار رکڻ جو اع"
-  },
-  {
-   "t": "12-16 06:44",
-   "new": "سنڌ حڪومت جو ڪمند جو اگهه واپس وٺڻ کان انڪار",
-   "old": "سنڌ | سنڌ حڪومت جو گني جي امدادي قيمت 500 روپيا فی من برقرار رکڻ جو اع"
-  },
-  {
    "t": "12-16 08:21",
    "new": "پاڪستان وومينز ٽيم اڳڀرائي ڪري ورتي",
    "old": "پاڪستان وومن ٽيم ويس انڊيز خلاف سيريز ۾ برتري حاصل ڪري ورتي"
@@ -15516,6 +15523,16 @@
    "t": "12-18 13:57",
    "new": "ويسٽ انڊيز هٿان پاڪستاني وومين ٽيم کي شڪست",
    "old": "مئچ ختم | ويسٽ انڊيز وومين بمقابلي پاڪستان وومين"
+  },
+  {
+   "t": "12-18 14:22",
+   "new": "آئرلينڊ جي ڪرڪيٽ ٽيم جو پاڪستان جو دورو",
+   "old": "آئرلينڊ جي ڪرڪيٽ ٽيم جو پاڪستان جو دورو"
+  },
+  {
+   "t": "12-18 14:22",
+   "new": "پاڪستان جي آئي ٽي برآمدات ۾ واڌ",
+   "old": "پاڪستان جون ٽيڪسٽائيل برآمدات ۾ واڌ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15536,6 +15553,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
- }
+  "repeat": 10
+ },
+ "_dup": true
 }
