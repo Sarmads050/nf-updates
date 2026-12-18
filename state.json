@@ -1,7 +1,5 @@
 {
  "seen": {
-  "1276bf633e2b90ec": 1796962867.6488633,
-  "3eee100ee6adefbb": 1796962867.6490455,
   "786776784650020a": 1796964048.0864131,
   "058e07a218938c65": 1796964061.1737723,
   "a0e18f13412214e1": 1796964061.1739542,
@@ -1794,7 +1792,10 @@
   "9c8f8e413d058e9e": 1797567669.7824798,
   "a1086d8aadcc17b0": 1797567669.7824829,
   "cd6740a099f5a4fa": 1797567669.7824843,
-  "0036844e7cc10241": 1797567669.7827344
+  "0036844e7cc10241": 1797567669.7827344,
+  "b4c1b9dceb407c66": 1797568312.0693378,
+  "a8e59e0ac88bf5c6": 1797568312.0693412,
+  "ecdefd66471db5ed": 1797568312.0694768
  },
  "pending": {
   "culture2026-12-18": {
@@ -2734,19 +2735,19 @@
    },
    "wicket_posts": 11,
    "break_done": true,
-   "last_edit": 1797568057.7507198,
+   "last_edit": 1797568627.393583,
    "batting": "Pakistan Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-18 09:27",
+  "time": "2026-12-18 09:37",
   "items": 21,
   "sample": [
-   "Australia v New Zealand 369/8 *",
+   "Australia v New Zealand 379/9 *",
    "Badureliya Sports Club 151/10 v Colts Cricket Club 54 *",
-   "Nondescripts Cricket Club v Police Sports Club 282/3 *"
+   "Nondescripts Cricket Club v Police Sports Club 286/3 *"
   ]
  },
  "agri_news": {
@@ -8384,9 +8385,9 @@
  },
  "ai_usage": {
   "date": "2026-12-18",
-  "ok": 106,
-  "fail": 95,
-  "limit": 182
+  "ok": 110,
+  "fail": 99,
+  "limit": 190
  },
  "posted_heads": [
   {
@@ -8711,7 +8712,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-18 09:27",
+  "time": "2026-12-18 09:37",
   "steps": []
  },
  "roundup_am": "2026-12-18",
@@ -8814,12 +8815,12 @@
  },
  "article_diag": {
   "date": "2026-12-18",
-  "tried": 14,
-  "decoded": 13,
-  "text": 13,
-  "story": 10
+  "tried": 15,
+  "decoded": 14,
+  "text": 14,
+  "story": 11
  },
- "ai_last_error": "09:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-18",
   "models": [
@@ -8861,7 +8862,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-18",
-   "ok": 47,
+   "ok": 48,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8869,7 +8870,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-18",
-   "ok": 45,
+   "ok": 46,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8877,7 +8878,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-18",
-   "ok": 45,
+   "ok": 46,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8885,7 +8886,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-18",
-   "ok": 58,
+   "ok": 59,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8893,7 +8894,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-18",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8901,7 +8902,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-18",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8909,7 +8910,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-18",
-   "ok": 59,
+   "ok": 60,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8917,7 +8918,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-18",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9368,8 +9369,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 10,
-  "old": 10,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9452,8 +9453,8 @@
   "date": "2026-12-18",
   "count": 0,
   "last": 1797529281.8961174,
-  "city_i": 16,
-  "dry": 1797567659.026027
+  "city_i": 20,
+  "dry": 1797568302.5205073
  },
  "gemini_day_dead": {
   "day": "2026-12-17",
@@ -10182,7 +10183,8 @@
  "reels": {
   "date": "2026-12-18",
   "done": [
-   "08:00"
+   "08:00",
+   "09:30"
   ]
  },
  "kawish_queue": [],
@@ -10192,20 +10194,6 @@
   "last": 1797531106.1355107
  },
  "tg_debug": [
-  {
-   "t": "12-18 06:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-18 06:26",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-18 06:30",
    "ok": true,
@@ -10467,6 +10455,20 @@
   },
   {
    "t": "12-18 09:27",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-18 09:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-18 09:37",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -15781,7 +15783,7 @@
  "quality": {
   "date": "2026-12-18",
   "editor_fixed": 7,
-  "editor_rejected": 0,
+  "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
