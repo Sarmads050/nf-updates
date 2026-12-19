@@ -1806,7 +1806,18 @@
   "7cace780280ed46b": 1797706890.4395883,
   "8794432dfa51d312": 1797706890.4395893,
   "47b6126228b3b405": 1797706890.4395905,
-  "b44ef982caba7e2a": 1797706890.43974
+  "b44ef982caba7e2a": 1797706890.43974,
+  "c44f073fa26450a4": 1797709870.8820488,
+  "80491160fe62e313": 1797709883.4732344,
+  "863273187a28c000": 1797709883.473239,
+  "2a73a51a0dac8504": 1797709883.4732401,
+  "5b067bbf9aa45195": 1797709883.4732416,
+  "d8f4d35163b667a5": 1797709883.4732425,
+  "f7959a84fe590c13": 1797709883.473244,
+  "3f607b7f030b5627": 1797709883.4732454,
+  "25b8812284a6246b": 1797709883.4732466,
+  "729951e28c4435e3": 1797709883.4732475,
+  "f19a26fa06210c70": 1797709883.4734385
  },
  "pending": {},
  "queue": [],
@@ -2784,7 +2795,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-20 00:40",
+  "time": "2026-12-20 00:51",
   "items": 19,
   "sample": [
    "Australia 363/10 v New Zealand 25 & 384/10 *",
@@ -8491,9 +8502,9 @@
  },
  "ai_usage": {
   "date": "2026-12-20",
-  "ok": 9,
-  "fail": 6,
-  "limit": 12
+  "ok": 16,
+  "fail": 13,
+  "limit": 26
  },
  "posted_heads": [
   {
@@ -8818,7 +8829,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-20 00:40",
+  "time": "2026-12-20 00:51",
   "steps": []
  },
  "roundup_am": "2026-12-19",
@@ -8921,12 +8932,12 @@
  },
  "article_diag": {
   "date": "2026-12-20",
-  "tried": 1,
-  "decoded": 1,
-  "text": 1,
-  "story": 1
+  "tried": 3,
+  "decoded": 3,
+  "text": 3,
+  "story": 3
  },
- "ai_last_error": "00:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "00:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-20",
   "models": [
@@ -8968,15 +8979,15 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-20",
-   "ok": 3,
+   "ok": 4,
    "fail": 2,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-20",
-   "ok": 4,
+   "ok": 5,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8984,7 +8995,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-20",
-   "ok": 4,
+   "ok": 5,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8992,7 +9003,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9000,7 +9011,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9008,7 +9019,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -9016,7 +9027,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9024,7 +9035,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-20",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9184,8 +9195,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9270,8 +9281,8 @@
   "date": "2026-12-20",
   "count": 0,
   "last": 1797698469.351391,
-  "city_i": 22,
-  "dry": 1797706881.951939
+  "city_i": 4,
+  "dry": 1797709867.2685227
  },
  "gemini_day_dead": {
   "day": "2026-12-19",
@@ -9913,13 +9924,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-19 18:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-19 18:30",
    "ok": true,
    "n": 0,
@@ -10187,6 +10191,13 @@
   },
   {
    "t": "12-20 00:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-20 00:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14894,11 +14905,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-16 17:02",
-   "new": "پاڪستان کي آءِ ايم ايف کان 1.2 ارب ڊالر ملي ويا",
-   "old": "ٽائر فيڪٽرين ۾ ڪيمرا مانيٽرنگ لاءِ 20 ڊسمبر جي آخري تاريخ"
-  },
-  {
    "t": "12-16 17:51",
    "new": "سنڌ | سرڪاري ملازمن لاءِ نئون پينشن نظام منظور",
    "old": "سرڪاري ملازمن لاءِ نئين پينشن اسڪيم، 125 فنڊ قائم"
@@ -15042,6 +15048,11 @@
    "t": "12-19 16:23",
    "new": "ڪمند جي آبادگارن جي هڙتال ۽ احتجاج جو اعلان",
    "old": "ڪمند جي قيمت تي پي ٽي آءِ جو ڊيڊلائين"
+  },
+  {
+   "t": "12-20 00:51",
+   "new": "پاڪستان ۾ انٽرنيٽ آف ٿنگس لاءِ پهرين نيٽ ورڪ جو افتتاح",
+   "old": "پاڪستان ۾ پهرين آءِ او ٽي نيٽ ورڪ جو افتتاح"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -15058,10 +15069,11 @@
  "quality": {
   "date": "2026-12-20",
   "editor_fixed": 1,
-  "editor_rejected": 0,
+  "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 0
- }
+  "repeat": 1
+ },
+ "_dup": true
 }
