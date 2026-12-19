@@ -1,8 +1,5 @@
 {
  "seen": {
-  "e8f6bc3ed32be2c1": 1797103249.7267747,
-  "d956635f3de096ab": 1797103754.3310516,
-  "02775b4664327126": 1797103754.332413,
   "1b3cfbae64e57ed1": 1797106863.1376035,
   "6f777693644b4f61": 1797110491.6343777,
   "7d2869096ad33919": 1797110491.63438,
@@ -2787,11 +2784,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-20 00:20",
+  "time": "2026-12-20 00:32",
   "items": 19,
   "sample": [
-   "Australia 363/10 v New Zealand 25 & 384/10 *",
-   "Badureliya Sports Club 50/4 & 151/10 * v Colts Cricket Club 416/4",
+   "Australia 363/10 v New Zealand 384/10 & 25 *",
+   "Badureliya Sports Club 151/10 & 50/4 * v Colts Cricket Club 416/4",
    "Nondescripts Cricket Club 321/2 * v Police Sports Club 510/8"
   ]
  },
@@ -8821,7 +8818,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-20 00:20",
+  "time": "2026-12-20 00:32",
   "steps": []
  },
  "roundup_am": "2026-12-19",
@@ -8972,30 +8969,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-20",
    "ok": 3,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-20",
    "ok": 3,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-20",
    "ok": 3,
-   "fail": 0,
+   "fail": 1,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 3,
+   "ok": 4,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9003,7 +9000,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 3,
+   "ok": 4,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9011,7 +9008,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 3,
+   "ok": 4,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -9019,7 +9016,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 3,
+   "ok": 4,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9027,7 +9024,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-20",
-   "ok": 3,
+   "ok": 4,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9187,8 +9184,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9916,13 +9913,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-19 18:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-19 18:10",
    "ok": true,
    "n": 0,
@@ -10190,6 +10180,13 @@
   },
   {
    "t": "12-20 00:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-20 00:30",
    "ok": true,
    "n": 0,
    "ids": [],
