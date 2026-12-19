@@ -1811,7 +1811,8 @@
   "4c9bda9300c9e12f": 1797691861.2125432,
   "219ad7d84209c29b": 1797692564.702701,
   "d8f525f8107f827a": 1797692564.7029378,
-  "15b7cf0d36b1fac9": 1797692564.7029576
+  "15b7cf0d36b1fac9": 1797692564.7029576,
+  "afa930ca5e196c4b": 1797693130.7583976
  },
  "pending": {},
  "queue": [],
@@ -1841,6 +1842,15 @@
    "domain": "urdupoint.com",
    "source": "UrduPoint",
    "ts": 1797669745,
+   "local": false
+  },
+  {
+   "key": "afa930ca5e196c4b",
+   "title": "Wasim Akram Says No One Is Forcing IPL Withdrawn Players, in Interview With Indian Journalist",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVEIwWlExeG9IWk4zS21BMnctb3RJN2xDVkdKaWxHbTJQUUZWYmpVcVB0RG9oeVE4eVZyeGc3V1dEWVNnZUpjMzRPN3pabUtlY3F4bTZvRVlJcDRqMlc3TWkzMi1PLWJnZGRwblFvRU9fODNaN3JRcjdMLUppMkJJN0RLcjY1bjJMTTlYZG56ZzI3TVJf?oc=5",
+   "domain": "urdupoint.com",
+   "source": "UrduPoint",
+   "ts": 1797671356,
    "local": false
   }
  ],
@@ -2775,13 +2785,9 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-19 20:04",
-  "items": 34,
-  "sample": [
-   "Australia 363/10 v New Zealand 25 & 384/10 *",
-   "Badureliya Sports Club 151/10 & 50/4 * v Colts Cricket Club 416/4",
-   "Nondescripts Cricket Club 321/2 * v Police Sports Club 510/8"
-  ]
+  "time": "2026-12-19 20:13",
+  "items": 0,
+  "sample": []
  },
  "agri_news": {
   "date": "2026-12-19",
@@ -8801,7 +8807,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-19 20:04",
+  "time": "2026-12-19 20:13",
   "steps": []
  },
  "roundup_am": "2026-12-19",
@@ -8952,30 +8958,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-19",
    "ok": 99,
-   "fail": 25,
+   "fail": 26,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-19",
    "ok": 97,
-   "fail": 27,
+   "fail": 28,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-19",
    "ok": 98,
-   "fail": 26,
+   "fail": 27,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-19",
-   "ok": 123,
+   "ok": 124,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8983,7 +8989,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-19",
-   "ok": 124,
+   "ok": 125,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8991,7 +8997,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-19",
-   "ok": 124,
+   "ok": 125,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8999,7 +9005,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-19",
-   "ok": 124,
+   "ok": 125,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9007,7 +9013,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-19",
-   "ok": 124,
+   "ok": 125,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9167,8 +9173,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 1,
+  "old": 1,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9252,8 +9258,8 @@
   "date": "2026-12-19",
   "count": 18,
   "last": 1797689472.5679934,
-  "city_i": 18,
-  "dry": 1797692653.8748426
+  "city_i": 22,
+  "dry": 1797693213.8828144
  },
  "gemini_day_dead": {
   "day": "2026-12-19",
@@ -9977,13 +9983,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-19 13:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-19 13:44",
    "ok": true,
    "n": 0,
@@ -10251,6 +10250,13 @@
   },
   {
    "t": "12-19 20:01",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-19 20:10",
    "ok": true,
    "n": 0,
    "ids": [],
