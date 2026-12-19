@@ -1,9 +1,5 @@
 {
  "seen": {
-  "d185bd5a5cafbecd": 1797086636.6995516,
-  "48cf869c0e0a5e5e": 1797086636.6995535,
-  "833d4f969b837991": 1797086636.699555,
-  "44df7e3b185a28ba": 1797086636.6995556,
   "359d0781bd3cba38": 1797087095.2213857,
   "f55c8940e06cf77a": 1797087095.2214265,
   "d348e17407166bd6": 1797087136.1104832,
@@ -1811,7 +1807,11 @@
   "5e532e083aab3459": 1797689474.6064596,
   "82f344a81e35a604": 1797690057.291283,
   "6a76aeb94160326a": 1797691336.6932373,
-  "59a88e146bb83e94": 1797691336.694668
+  "59a88e146bb83e94": 1797691336.694668,
+  "5b6caeb351ac4c79": 1797691861.2102761,
+  "5296cf93ee2567e5": 1797691861.2105951,
+  "8867c431c8143d09": 1797691861.2106242,
+  "4c9bda9300c9e12f": 1797691861.2125432
  },
  "pending": {},
  "queue": [],
@@ -1832,6 +1832,15 @@
    "domain": "urdupoint.com",
    "source": "UrduPoint",
    "ts": 1797691202,
+   "local": false
+  },
+  {
+   "key": "8867c431c8143d09",
+   "title": "US Blacklists 47 Entities in 12 Countries Over Chip Smuggling and Illegal Technology Transfers",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTM0c1NnWWhsOEEyOENkYXIyd0NBdHBjNG8wWlI4S3BWbklRRVVKSzVmWDBZYl9Qb2NvSFhRVU5uVUlJYXBxVTZSWlM2S2I2QVVTaXZQbUZUVGY3V0hDLWZkY1FoOHNNYm9VYl80cEpiWWdaU3hHeUI2QUl1Qmc1VWZEaUY3WlBjOUhVZzgxemhBY21pODNpZ1lrbTlIdldvM3Z6Uw?oc=5",
+   "domain": "urdupoint.com",
+   "source": "UrduPoint",
+   "ts": 1797669745,
    "local": false
   }
  ],
@@ -2766,11 +2775,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-19 19:42",
+  "time": "2026-12-19 19:51",
   "items": 34,
   "sample": [
    "Australia 363/10 v New Zealand 25 & 384/10 *",
-   "Badureliya Sports Club 151/10 & 50/4 * v Colts Cricket Club 416/4",
+   "Badureliya Sports Club 50/4 & 151/10 * v Colts Cricket Club 416/4",
    "Nondescripts Cricket Club 321/2 * v Police Sports Club 510/8"
   ]
  },
@@ -8792,7 +8801,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-19 19:42",
+  "time": "2026-12-19 19:51",
   "steps": []
  },
  "roundup_am": "2026-12-19",
@@ -8942,7 +8951,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-19",
-   "ok": 98,
+   "ok": 99,
    "fail": 24,
    "items": 10,
    "fail_streak": 0,
@@ -8950,7 +8959,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-19",
-   "ok": 96,
+   "ok": 97,
    "fail": 26,
    "items": 10,
    "fail_streak": 0,
@@ -8958,7 +8967,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-19",
-   "ok": 97,
+   "ok": 98,
    "fail": 25,
    "items": 10,
    "fail_streak": 0,
@@ -8966,7 +8975,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-19",
-   "ok": 121,
+   "ok": 122,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8974,7 +8983,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-19",
-   "ok": 122,
+   "ok": 123,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8982,7 +8991,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-19",
-   "ok": 122,
+   "ok": 123,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8990,7 +8999,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-19",
-   "ok": 122,
+   "ok": 123,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8998,7 +9007,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-19",
-   "ok": 122,
+   "ok": 123,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9158,8 +9167,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9243,8 +9252,8 @@
   "date": "2026-12-19",
   "count": 18,
   "last": 1797689472.5679934,
-  "city_i": 10,
-  "dry": 1797691345.5634713
+  "city_i": 14,
+  "dry": 1797691872.2581577
  },
  "gemini_day_dead": {
   "day": "2026-12-19",
@@ -9967,13 +9976,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-19 13:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-19 13:20",
    "ok": true,
    "n": 0,
@@ -10241,6 +10243,13 @@
   },
   {
    "t": "12-19 19:41",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-19 19:50",
    "ok": true,
    "n": 0,
    "ids": [],
