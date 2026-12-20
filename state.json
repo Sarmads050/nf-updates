@@ -1,14 +1,5 @@
 {
  "seen": {
-  "182fc41da4046c15": 1797154279.209073,
-  "02ef9e60c9457b3a": 1797154279.209076,
-  "4e316fe8018fc1a4": 1797154279.209077,
-  "4be1512e59d4da5b": 1797154279.2090778,
-  "45d808ee747cdc91": 1797154279.2090788,
-  "d03b63bc476b76a6": 1797154294.8973217,
-  "18281890b236fa4a": 1797154294.8973236,
-  "58b132066b2f32ae": 1797154294.8973246,
-  "c3da8409f3089003": 1797154294.8977332,
   "f9c03b569d3050b5": 1797154869.7025023,
   "a609505770397dce": 1797154869.7025046,
   "8909c111e5a01fa7": 1797155463.802245,
@@ -1840,7 +1831,7 @@
   "last_week": "",
   "last_check": "2026-12-20"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1895,7 +1886,7 @@
  "sindh_single": {
   "date": "2026-12-20",
   "count": 2,
-  "last": 1797752048.459955,
+  "last": 1797759911.2400613,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2749,12 +2740,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-20 14:31",
+  "time": "2026-12-20 14:45",
   "items": 19,
   "sample": [
-   "Australia 9 & 363/10 * v New Zealand 384/10 & 329/8",
+   "Australia 363/10 & 9 * v New Zealand 384/10 & 329/8",
    "Badureliya Sports Club 151/10 & 240/10 * v Colts Cricket Club 416/4",
-   "Nondescripts Cricket Club 549/6 * v Police Sports Club 510/8"
+   "Nondescripts Cricket Club 549/6 v Police Sports Club 510/8 & 12/2 *"
   ]
  },
  "agri_news": {
@@ -8472,9 +8463,9 @@
  },
  "ai_usage": {
   "date": "2026-12-20",
-  "ok": 208,
-  "fail": 173,
-  "limit": 340
+  "ok": 209,
+  "fail": 175,
+  "limit": 342
  },
  "posted_heads": [
   {
@@ -8799,7 +8790,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-20 14:31",
+  "time": "2026-12-20 14:45",
   "steps": []
  },
  "roundup_am": "2026-12-20",
@@ -8907,7 +8898,7 @@
   "text": 21,
   "story": 16
  },
- "ai_last_error": "14:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:45 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-20",
   "models": [
@@ -8949,7 +8940,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-20",
-   "ok": 66,
+   "ok": 67,
    "fail": 25,
    "items": 10,
    "fail_streak": 0,
@@ -8958,22 +8949,22 @@
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-20",
    "ok": 69,
-   "fail": 22,
+   "fail": 23,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-20",
    "ok": 69,
-   "fail": 22,
+   "fail": 23,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8981,7 +8972,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8989,7 +8980,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8997,7 +8988,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9005,10 +8996,10 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-20",
-   "ok": 89,
+   "ok": 90,
    "fail": 2,
    "items": 15,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   }
  },
@@ -9165,8 +9156,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9251,8 +9242,8 @@
   "date": "2026-12-20",
   "count": 5,
   "last": 1797756827.461606,
-  "city_i": 18,
-  "dry": 1797759081.3299668
+  "city_i": 22,
+  "dry": 1797759818.8506606
  },
  "gemini_day_dead": {
   "day": "2026-12-20",
@@ -9932,13 +9923,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-20 08:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-20 08:20",
    "ok": true,
    "n": 0,
@@ -10206,6 +10190,13 @@
   },
   {
    "t": "12-20 14:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-20 14:40",
    "ok": true,
    "n": 0,
    "ids": [],
