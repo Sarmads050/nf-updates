@@ -1834,7 +1834,16 @@
   "08869c164dae90b6": 1797733307.128631,
   "b75618d8e0b3ad4c": 1797733307.1286318,
   "a2698e43337d8c3c": 1797733307.1286328,
-  "0d6c237beabe3a14": 1797733307.1288393
+  "0d6c237beabe3a14": 1797733307.1288393,
+  "2b645c872770d28f": 1797733899.0265481,
+  "a979d895b7812ea3": 1797733899.0265503,
+  "fc628902f0359b8a": 1797733910.9453132,
+  "c63557f654ca7b66": 1797733910.9451282,
+  "8d34b6d0cffdf8b0": 1797733923.773858,
+  "4e4dd3c360faea3e": 1797733923.7738607,
+  "b64008bfa139689e": 1797733923.7738614,
+  "b50a71041c4115b1": 1797733923.7738621,
+  "a5923a7d1c28f5b8": 1797733923.7738638
  },
  "pending": {},
  "queue": [],
@@ -2814,10 +2823,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-20 07:21",
+  "time": "2026-12-20 07:32",
   "items": 18,
   "sample": [
-   "Australia 363/10 v New Zealand 110/2 & 384/10 *",
+   "Australia 363/10 v New Zealand 384/10 & 117/2 *",
    "Badureliya Sports Club 151/10 & 50/4 * v Colts Cricket Club 416/4",
    "Nondescripts Cricket Club 321/2 * v Police Sports Club 510/8"
   ]
@@ -8481,9 +8490,9 @@
  },
  "ai_usage": {
   "date": "2026-12-20",
-  "ok": 101,
-  "fail": 80,
-  "limit": 157
+  "ok": 105,
+  "fail": 84,
+  "limit": 165
  },
  "posted_heads": [
   {
@@ -8808,7 +8817,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-20 07:21",
+  "time": "2026-12-20 07:32",
   "steps": []
  },
  "roundup_am": "2026-12-19",
@@ -8911,12 +8920,12 @@
  },
  "article_diag": {
   "date": "2026-12-20",
-  "tried": 15,
-  "decoded": 15,
-  "text": 13,
-  "story": 12
+  "tried": 16,
+  "decoded": 16,
+  "text": 14,
+  "story": 13
  },
- "ai_last_error": "07:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "07:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-20",
   "models": [
@@ -8958,7 +8967,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-20",
-   "ok": 34,
+   "ok": 35,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8966,7 +8975,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-20",
-   "ok": 36,
+   "ok": 37,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8974,7 +8983,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-20",
-   "ok": 36,
+   "ok": 37,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8982,7 +8991,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8990,7 +8999,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8998,7 +9007,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -9006,7 +9015,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 47,
+   "ok": 48,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9014,7 +9023,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-20",
-   "ok": 46,
+   "ok": 47,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9174,8 +9183,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9259,9 +9268,9 @@
  "sindh_stream": {
   "date": "2026-12-20",
   "count": 1,
-  "last": 1797713460.1691787,
-  "city_i": 8,
-  "dry": 1797733285.7378793
+  "last": 1797733897.3476908,
+  "city_i": 12,
+  "dry": 1797733899.0265527
  },
  "gemini_day_dead": {
   "day": "2026-12-19",
@@ -9927,13 +9936,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-20 01:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-20 01:20",
    "ok": true,
    "n": 0,
@@ -10201,6 +10203,13 @@
   },
   {
    "t": "12-20 07:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-20 07:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14738,11 +14747,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-17 06:21",
-   "new": "پاڪستان جي مغربي انڊيز خلاف شاندار سوڀ",
-   "old": "پاڪستان وومن ٽيم ويس انڊيز خلاف سيريز ۾ برتري حاصل ڪري ورتي"
-  },
-  {
    "t": "12-17 06:22",
    "new": "حڪومت پيٽرول ۽ ڊيزل اگهه گھٽ ڪري ڇڏيا",
    "old": "پيٽروليم سبسڊي اسڪيم، اربين روپين جو رليف"
@@ -14886,6 +14890,11 @@
    "t": "12-20 07:21",
    "new": "پنجاب ۾ ڪمند جو گھٽ ۾ گھٽ اگهه مقرر",
    "old": "سنڌ ۽ پنجاب ۾ ڪمند جو اگهه مقرر"
+  },
+  {
+   "t": "12-20 07:31",
+   "new": "مهانگائي وڌيڪ وڌڻ جو امڪان",
+   "old": "آءِ ايم ايف پاران پاڪستان ۾ مهانگائي وڌڻ جو امڪان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14906,7 +14915,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
+  "repeat": 5
  },
  "_dup": true
 }
