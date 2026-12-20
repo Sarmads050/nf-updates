@@ -21,10 +21,52 @@ def log(*a):
     print(*a, flush=True)
 
 
-def tts(text, models, key):
+def _wav_b64(pcm):
+    import io, wave
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(RATE)
+        w.writeframes((np.clip(pcm, -1, 1) * 32767).astype("<i2").tobytes())
+    return base64.b64encode(buf.getvalue()).decode()
+
+
+def english_lead(pcm, key):
+    """Awaz ke shuru (11 second) mein Angrezi bol di gayi (TTS ne hidayat parh di)? True/False; jaanch na ho sake to None."""
+    try:
+        cfg = json.load(open(os.path.join(os.path.dirname(HERE), "config.json"), encoding="utf-8"))
+        models = cfg.get("gemini_models") or ["gemini-flash-latest"]
+    except Exception:
+        models = ["gemini-flash-latest"]
+    body = {"contents": [{"parts": [
+        {"text": "Listen to this audio clip (first seconds of a Sindhi news/story narration). Is ANY part of it spoken in ENGLISH "
+                 "(for example someone reading instructions such as 'read aloud', 'news anchor', 'storyteller', 'Sindhi', "
+                 "'say the following')? Sindhi or Urdu words do NOT count, and English names or numbers inside Sindhi "
+                 "sentences do not count. Answer with JSON only: {\"english\": true} or {\"english\": false}."},
+        {"inlineData": {"mimeType": "audio/wav", "data": _wav_b64(pcm[:int(11 * RATE)])}}]}],
+        "generationConfig": {"responseMimeType": "application/json"}}
+    for m in models:
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                              headers={"x-goog-api-key": key}, json=body, timeout=90)
+            if r.status_code != 200:
+                continue
+            txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            v = json.loads(txt)
+            v = v[0] if isinstance(v, list) and v else v
+            res = bool(v.get("english")) if isinstance(v, dict) else None
+            log("english-lead check", m, res)
+            return res
+        except Exception as e:
+            log("english-lead check error", m, str(e)[:80])
+    return None
+
+
+def _tts_once(prefix, text, models, key):
     base = "https://generativelanguage.googleapis.com/v1beta/models"
     for m in models:
-        body = {"contents": [{"parts": [{"text": STYLE + text}]}],
+        body = {"contents": [{"parts": [{"text": prefix + text}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Charon"}}}}}
         for attempt in range(2):
@@ -43,6 +85,19 @@ def tts(text, models, key):
             log("tts", m, r.status_code, r.text[:120])
             if r.status_code not in (500, 503):
                 break
+    return None
+
+
+def tts(text, models, key):
+    """Pehle style-hidayat ke saath (behtar andaaz); agar awaz ke shuru mein hidayat Angrezi mein parh di gayi ho to
+    bina hidayat ke dobara. Phir bhi Angrezi aaye to None (ghalat awaz wali video nahi banti)."""
+    for prefix in (STYLE, "", ""):
+        pcm = _tts_once(prefix, text, models, key)
+        if pcm is None:
+            return None
+        if english_lead(pcm, key) is not True:
+            return pcm
+        log("awaz ke shuru mein Angrezi parh di gayi, dobara bana raha hoon", "(bina hidayat)" if prefix == "" else "")
     return None
 
 
