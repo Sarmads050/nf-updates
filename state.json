@@ -1841,7 +1841,8 @@
   "c19807ca6655a3d6": 1797745877.615819,
   "b319db841dd8f7b1": 1797745877.615821,
   "494f9f63d87f4edf": 1797745877.6158223,
-  "0a821c0eb9bd7c61": 1797745877.6159596
+  "0a821c0eb9bd7c61": 1797745877.6159596,
+  "d1c3e22b4a3d789b": 1797746663.618224
  },
  "pending": {},
  "queue": [],
@@ -2059,20 +2060,8 @@
    "5ad8f78f72370188"
   ]
  },
- "last_post_id": "1444130002106066_122130566673503839",
+ "last_post_id": "1444130002106066_122130568569503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122130367059503839",
-   "title": "ڪراچي ۾ صحافين ۾ فيملي هيلٿ ڪارڊ ورهائڻ جي تقريب سڀاڻي ٿيندي",
-   "t": 1797672940.5096397,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122130367059503839"
-  },
   {
    "id": "1444130002106066_122130369975503839",
    "title": "شهيد بينظير ڀٽو يونيورسٽي جو ستون ڪانووڪيشن، ڊگريون ۽ ميڊل ورهايا ويا",
@@ -2379,6 +2368,15 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122130566673503839"
+  },
+  {
+   "id": "1444130002106066_122130568569503839",
+   "title": "پاڪستان عورتن جي ڪرڪيٽ ٽيم جو دورگي ويس انڊيز خلاف پهرين ون ڊي ميچ لاءِ اسڪواڊ سامهون اچي",
+   "t": 1797746786.2641048,
+   "tags": [
+    "cricket"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122130568569503839"
   }
  ],
  "share_sent": {
@@ -2509,8 +2507,8 @@
  },
  "cricket_news": {
   "date": "2026-12-20",
-  "count": 1,
-  "last": 1797707023.7504373
+  "count": 2,
+  "last": 1797746786.2640874
  },
  "cricket": {
   "httpwwwcricinfocomcienginematch1559195htmlcmpotcrss": {
@@ -2774,12 +2772,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-20 10:53",
+  "time": "2026-12-20 11:06",
   "items": 19,
   "sample": [
-   "Australia 363/10 v New Zealand 218/6 & 384/10 *",
-   "Badureliya Sports Club 151/10 & 92/4 * v Colts Cricket Club 416/4",
-   "Nondescripts Cricket Club 402/3 * v Police Sports Club 510/8"
+   "Australia 363/10 v New Zealand 233/6 & 384/10 *",
+   "Badureliya Sports Club 151/10 & 110/5 * v Colts Cricket Club 416/4",
+   "Nondescripts Cricket Club 412/4 * v Police Sports Club 510/8"
   ]
  },
  "agri_news": {
@@ -2789,17 +2787,11 @@
  },
  "all_posts": {
   "date": "2026-12-20",
-  "count": 18,
-  "last": 1797746009.8483772
+  "count": 19,
+  "last": 1797746782.8584921
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122127896901503839",
-    "sec": "public_news",
-    "cat": "health",
-    "t": 1796797956
-   },
    {
     "id": "1444130002106066_122127898707503839",
     "sec": "sindh_stream",
@@ -5193,6 +5185,12 @@
     "sec": "public_news",
     "cat": "dollar_gold_business",
     "t": 1797746015
+   },
+   {
+    "id": "1444130002106066_122130568569503839",
+    "sec": "cricket_news",
+    "cat": "cricket_news",
+    "t": 1797746786
    }
   ]
  },
@@ -8497,15 +8495,11 @@
  },
  "ai_usage": {
   "date": "2026-12-20",
-  "ok": 180,
-  "fail": 149,
-  "limit": 295
+  "ok": 186,
+  "fail": 154,
+  "limit": 303
  },
  "posted_heads": [
-  {
-   "h": "Sugar mills in Sindh halt crushing over Rs500/maund rate dispute",
-   "t": 1797547929
-  },
   {
    "h": "Govt plans to transform Chaunsa mango into digitally traceable agri-product",
    "t": 1797556460
@@ -8821,10 +8815,14 @@
   {
    "h": "Currency Exchange Rates in Pakistan Today – US Dollar, Euro, Pound, Riyal Rates December 20, 2026",
    "t": 1797746015
+  },
+  {
+   "h": "Cricket match squads | WIW vs PAKW, 1st ODI, Pakistan Women tour of West Indies, 2026",
+   "t": 1797746786
   }
  ],
  "last_errors": {
-  "time": "2026-12-20 10:53",
+  "time": "2026-12-20 11:06",
   "steps": []
  },
  "roundup_am": "2026-12-20",
@@ -8927,12 +8925,12 @@
  },
  "article_diag": {
   "date": "2026-12-20",
-  "tried": 24,
+  "tried": 25,
   "decoded": 24,
   "text": 20,
   "story": 15
  },
- "ai_last_error": "10:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:05 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-20",
   "models": [
@@ -8946,13 +8944,13 @@
  },
  "img_diag": {
   "date": "2026-12-20",
-  "tried": 18,
+  "tried": 19,
   "gemini": 0,
-  "pollinations": 10,
+  "pollinations": 11,
   "skip": 0,
-  "fail": 7,
-  "last_note": "foreign currency exchange rates",
-  "mismatch": 1423,
+  "fail": 8,
+  "last_note": "cricket bat and ball",
+  "mismatch": 1424,
   "unverified": 4
  },
  "gemini_img": {
@@ -8975,30 +8973,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-20",
    "ok": 52,
-   "fail": 17,
+   "fail": 18,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-20",
    "ok": 55,
-   "fail": 14,
+   "fail": 15,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-20",
    "ok": 55,
-   "fail": 14,
+   "fail": 15,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9006,7 +9004,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9014,7 +9012,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -9022,7 +9020,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -9030,7 +9028,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-20",
-   "ok": 68,
+   "ok": 69,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9186,17 +9184,17 @@
   "date": "2026-12-20",
   "district": 1,
   "sindh": 3,
-  "pakistan": 14
+  "pakistan": 15
  },
  "report_acc": {
-  "posted": 3,
-  "found": 5,
-  "old": 5,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-20 10",
+ "report_hour": "2026-12-20 11",
  "kawish_upload_times": {
   "_date": "2026-12-20",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9276,8 +9274,8 @@
   "date": "2026-12-20",
   "count": 2,
   "last": 1797735074.0444906,
-  "city_i": 24,
-  "dry": 1797745864.670033
+  "city_i": 6,
+  "dry": 1797746656.4092872
  },
  "gemini_day_dead": {
   "day": "2026-12-19",
@@ -9937,13 +9935,22 @@
    "t": 1797746015,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "c003d131cded6703",
+   "h": "ويس انڊيز خلاف پهرين ون ڊي لاءِ قومي اسڪواڊ جو اعلان",
+   "x": "پاڪستان عورتن جي ڪرڪيٽ ٽيم جي دورعي ويس انڊيز خلاف پهرين ون ڊي ميچ لاءِ اسڪواڊ سامهون اچي ويو آهي!",
+   "t": 1797746786,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
   "date": "2026-12-20",
   "done": [
    "08:00",
-   "09:30"
+   "09:30",
+   "11:00"
   ]
  },
  "kawish_queue": [],
@@ -9953,13 +9960,6 @@
   "last": 1797609084.2990468
  },
  "tg_debug": [
-  {
-   "t": "12-20 04:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-20 04:50",
    "ok": true,
@@ -10228,6 +10228,13 @@
   },
   {
    "t": "12-20 10:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-20 11:01",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14673,6 +14680,38 @@
     "ڪرنسيء",
     "گهڻو"
    ]
+  },
+  {
+   "t": 1797746786,
+   "h": "ويس انڊيز خلاف پهرين ون ڊي لاءِ قومي اسڪواڊ جو اعلان",
+   "b": "پاڪستان عورتن جي ڪرڪيٽ ٽيم جي دورعي ويس انڊيز خلاف پهرين ون ڊي ميچ لاءِ اسڪواڊ سامهون اچي ويو آهي!",
+   "tt": [
+    "اسڪواڊ",
+    "اعلان",
+    "انڊيز",
+    "خلاف",
+    "قومي",
+    "ويس",
+    "پهرين"
+   ],
+   "bt": [
+    "اسڪواڊ",
+    "اعلان",
+    "انڊيز",
+    "اهي",
+    "اچي",
+    "خلاف",
+    "دورعي",
+    "سامهون",
+    "عورتن",
+    "قومي",
+    "ميچ",
+    "ويس",
+    "ٽيم",
+    "پاڪستان",
+    "پهرين",
+    "ڪرڪيٽ"
+   ]
   }
  ],
  "repeat_log": [
@@ -14840,7 +14879,7 @@
  },
  "quality": {
   "date": "2026-12-20",
-  "editor_fixed": 14,
+  "editor_fixed": 15,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
