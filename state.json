@@ -1792,7 +1792,8 @@
   "33f9a0fc51356f83": 1797778888.2170463,
   "51c5dac480b1b50c": 1797782469.4833128,
   "4e9db19d01c0e97b": 1797782993.1367,
-  "803c33e267f3d8a3": 1797783155.2135444
+  "803c33e267f3d8a3": 1797783155.2135444,
+  "bc20874bb91e2c04": 1797784880.7764137
  },
  "pending": {},
  "queue": [],
@@ -2730,7 +2731,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-20 21:34",
+  "time": "2026-12-20 21:41",
   "items": 20,
   "sample": [
    "Australia 9 & 363/10 * v New Zealand 384/10 & 329/8",
@@ -8397,9 +8398,9 @@
  },
  "ai_usage": {
   "date": "2026-12-20",
-  "ok": 312,
-  "fail": 235,
-  "limit": 464
+  "ok": 315,
+  "fail": 238,
+  "limit": 470
  },
  "posted_heads": [
   {
@@ -8724,7 +8725,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-20 21:34",
+  "time": "2026-12-20 21:41",
   "steps": []
  },
  "roundup_am": "2026-12-20",
@@ -8827,12 +8828,12 @@
  },
  "article_diag": {
   "date": "2026-12-20",
-  "tried": 28,
-  "decoded": 26,
-  "text": 22,
-  "story": 17
+  "tried": 29,
+  "decoded": 27,
+  "text": 23,
+  "story": 18
  },
- "ai_last_error": "21:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "21:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-20",
   "models": [
@@ -8874,31 +8875,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-20",
-   "ok": 102,
+   "ok": 103,
    "fail": 33,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-20",
-   "ok": 104,
+   "ok": 105,
    "fail": 31,
    "items": 10,
-   "fail_streak": 3,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-20",
-   "ok": 104,
+   "ok": 105,
    "fail": 31,
    "items": 10,
-   "fail_streak": 3,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 135,
+   "ok": 136,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8906,7 +8907,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 135,
+   "ok": 136,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8914,7 +8915,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-20",
-   "ok": 135,
+   "ok": 136,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8922,7 +8923,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-20",
-   "ok": 135,
+   "ok": 136,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8930,10 +8931,10 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-20",
-   "ok": 132,
+   "ok": 133,
    "fail": 3,
    "items": 15,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   }
  },
@@ -9138,8 +9139,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9223,8 +9224,8 @@
  "sindh_stream": {
   "date": "2026-12-20",
   "count": 12,
-  "last": 1797778885.232542,
-  "city_i": 12,
+  "last": 1797784877.5761595,
+  "city_i": 16,
   "dry": 1797784446.4833736
  },
  "gemini_day_dead": {
@@ -9886,13 +9887,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-20 15:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-20 15:30",
    "ok": true,
    "n": 0,
@@ -10160,6 +10154,13 @@
   },
   {
    "t": "12-20 21:31",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-20 21:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14082,11 +14083,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-17 12:53",
-   "new": "سنڌ | پيٽرول تي سبسڊي: حڪومت جو فيول رليف اسڪيم ختم ڪرڻ جو فيصلو",
-   "old": "سنڌ | وزيراعظم فيول سبسڊي اسڪيم 20 ڊسمبر تي ختم ٿيڻ جو امڪان"
-  },
-  {
    "t": "12-17 13:05",
    "new": "ڪنڊيارو ۾ ليڊي هيلٿ ورڪر پنهنجي گهر مان فوت ٿيل حالت ۾ هٿ آئي آهي.",
    "old": "نوشهروفيروز: ڀرياروڊ پوليس اسٽيشن ڀرسان گهر مان ليڊي هيلٿ ورڪر جو لاش "
@@ -14230,6 +14226,11 @@
    "t": "12-20 16:53",
    "new": "سنڌ حڪومت گندن جو اگهه گهٽائي 425 روپيا ڪري ڇڏيو، شگر ملز مالڪن هدايتن",
    "old": "سنڌ ۽ پنجاب ۾ ڪمند جو اگهه مقرر"
+  },
+  {
+   "t": "12-20 21:41",
+   "new": "سانگهڙ ۾ گئس سليڊر جو ڌماڪو، اٺ ڄڻا زخمي",
+   "old": "سانگهڙ ۾ برياني دڪان تي سلنڈر ڌماڪو، 8 ڄڻا زخمي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14250,6 +14251,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
- }
+  "repeat": 9
+ },
+ "_dup": true
 }
