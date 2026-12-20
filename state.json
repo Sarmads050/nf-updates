@@ -1,17 +1,5 @@
 {
  "seen": {
-  "4a14a63abd5e484a": 1797197494.6922073,
-  "cf38adfc1076020d": 1797197494.6922097,
-  "c2ab523117db3951": 1797197494.6922107,
-  "61f51235d157568d": 1797197494.6922114,
-  "e94041755d526920": 1797197494.692212,
-  "7f34006b9c8f6458": 1797197494.692213,
-  "d13935ef04a31364": 1797197494.692214,
-  "b1e5fa4ab99f26a5": 1797197494.692215,
-  "c745aa9219b1940e": 1797197494.6922154,
-  "d706b5bd3e4c4682": 1797197494.6922164,
-  "523f6f402b0e20a1": 1797197504.2931712,
-  "c3fb42d133d9d512": 1797197504.293173,
   "85e56d3219d5143d": 1797198069.2029407,
   "2774f8b69989f60b": 1797198069.2029436,
   "16d08409847954d5": 1797198069.2029452,
@@ -1968,7 +1956,7 @@
    "4e9db19d01c0e97b"
   ]
  },
- "last_post_id": "1444130002106066_122130741771503839",
+ "last_post_id": "1444130002106066_122130790587503839",
  "shareable": [
   {
    "id": "1444130002106066_122130520971503839",
@@ -2676,22 +2664,23 @@
   "httpwwwcricinfocomcienginematch1564613htmlcmpotcrss": {
    "post": "1444130002106066_122130701619503839",
    "wkts": {
-    "Pakistan Women|1": 10
+    "Pakistan Women|1": 10,
+    "West Indies Women|1": 10
    },
    "wicket_posts": 9,
-   "break_done": false,
-   "last_edit": 1797802570.2998145,
-   "batting": "Pakistan Women",
+   "break_done": true,
+   "last_edit": 1797803184.48124,
+   "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-21 02:36",
+  "time": "2026-12-21 02:46",
   "items": 31,
   "sample": [
-   "Australia 9 & 363/10 * v New Zealand 384/10 & 329/8",
-   "South Africa 150/10 & 332/10 * v England 372/10 & 328/8",
+   "Australia 363/10 & 9 * v New Zealand 384/10 & 329/8",
+   "South Africa 332/10 & 150/10 * v England 372/10 & 328/8",
    "Mountaineers 215/4 & 414/7 v Mid West Rhinos 256/10 & 235/10 *"
   ]
  },
@@ -2702,8 +2691,8 @@
  },
  "all_posts": {
   "date": "2026-12-21",
-  "count": 8,
-  "last": 1797801065.9150198
+  "count": 9,
+  "last": 1797802878.482389
  },
  "perf": {
   "posts": [
@@ -8354,9 +8343,9 @@
  },
  "ai_usage": {
   "date": "2026-12-21",
-  "ok": 1,
-  "fail": 1,
-  "limit": 2
+  "ok": 3,
+  "fail": 2,
+  "limit": 4
  },
  "posted_heads": [
   {
@@ -8681,7 +8670,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-21 02:36",
+  "time": "2026-12-21 02:46",
   "steps": []
  },
  "roundup_am": "2026-12-20",
@@ -8789,7 +8778,7 @@
   "text": 23,
   "story": 18
  },
- "ai_last_error": "00:40 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "02:40 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-21",
   "models": [
@@ -8802,12 +8791,12 @@
   ]
  },
  "img_diag": {
-  "date": "2026-12-20",
-  "tried": 36,
+  "date": "2026-12-21",
+  "tried": 1,
   "gemini": 0,
-  "pollinations": 19,
-  "skip": 4,
-  "fail": 16,
+  "pollinations": 1,
+  "skip": 0,
+  "fail": 0,
   "last_note": "local government office building",
   "mismatch": 1435,
   "unverified": 4
@@ -8831,7 +8820,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-21",
-   "ok": 10,
+   "ok": 11,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8839,7 +8828,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-21",
-   "ok": 11,
+   "ok": 12,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8847,7 +8836,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-21",
-   "ok": 11,
+   "ok": 12,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8855,7 +8844,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 16,
+   "ok": 17,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8863,7 +8852,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 17,
+   "ok": 18,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8871,7 +8860,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 17,
+   "ok": 18,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8879,7 +8868,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 17,
+   "ok": 18,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8887,7 +8876,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-21",
-   "ok": 17,
+   "ok": 18,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9094,9 +9083,9 @@
   "pakistan": 0
  },
  "report_acc": {
-  "posted": 1,
-  "found": 3,
-  "old": 3,
+  "posted": 2,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9833,20 +9822,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-20 23:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-20 23:36",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-20 23:40",
    "ok": true,
    "n": 0,
@@ -10107,6 +10082,20 @@
   },
   {
    "t": "12-21 02:36",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 02:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 02:46",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14415,6 +14404,25 @@
     "وڪيٽون",
     "پاڪستان",
     "پيون"
+   ]
+  },
+  {
+   "t": 1797802878,
+   "h": "اننگز جو وقفو",
+   "b": "ويسٽ انڊيز وومين 1 🏏 پاڪستان وومين 209/10",
+   "tt": [
+    "اننگز",
+    "وقفو"
+   ],
+   "bt": [
+    "#10",
+    "#209",
+    "اننگز",
+    "انڊيز",
+    "وقفو",
+    "وومين",
+    "ويسٽ",
+    "پاڪستان"
    ]
   }
  ],
