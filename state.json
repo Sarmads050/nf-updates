@@ -1,17 +1,5 @@
 {
  "seen": {
-  "25ac9339c9d538c7": 1797223869.3624089,
-  "b7580127ae96451e": 1797223869.3624115,
-  "e04b5b60210c4885": 1797223869.3624132,
-  "e0ad1f95ee9e9e94": 1797223869.362414,
-  "90cb2a4ae088feb5": 1797223869.362415,
-  "24741e4a009a2684": 1797223869.3624156,
-  "4175e028d4d6c914": 1797223869.362416,
-  "e8e2124d6b13a283": 1797223869.3624172,
-  "80af574fa443328d": 1797223869.362418,
-  "4eab0acff15518dc": 1797223869.3626053,
-  "3cf4d79a7a481000": 1797223920.3374689,
-  "5827efa555264e01": 1797223920.3376653,
   "450f74ebb0602cf7": 1797224482.4277575,
   "c9c13cf958afcdff": 1797224497.9263585,
   "37ae062adaf44ea0": 1797224505.7374773,
@@ -1737,7 +1725,9 @@
   "8a04ff89d93c99bc": 1797827634.1681972,
   "2d7f2cac8e6c7528": 1797828084.0085356,
   "822d4a4e077fdf3d": 1797828084.0085385,
-  "56bbb152a50f6095": 1797828084.0087552
+  "56bbb152a50f6095": 1797828084.0087552,
+  "5d8eafd52c81368b": 1797829289.4705145,
+  "0f3a8db500e8a130": 1797829289.4705167
  },
  "pending": {},
  "queue": [],
@@ -2287,13 +2277,9 @@
   "16": "2026-10-18",
   "21": "2026-10-17",
   "17": "2026-12-20",
-  "10": "2026-12-20"
+  "10": "2026-12-21"
  },
  "share_done": [
-  "1444130002106066_122128670493503839",
-  "1444130002106066_122128666269503839",
-  "1444130002106066_122128662417503839",
-  "1444130002106066_122128658325503839",
   "1444130002106066_122128794063503839",
   "1444130002106066_122128790739503839",
   "1444130002106066_122128788159503839",
@@ -2389,7 +2375,11 @@
   "1444130002106066_122130660543503839",
   "1444130002106066_122130656841503839",
   "1444130002106066_122130653157503839",
-  "1444130002106066_122130648213503839"
+  "1444130002106066_122130648213503839",
+  "1444130002106066_122130861813503839",
+  "1444130002106066_122130856665503839",
+  "1444130002106066_122130853425503839",
+  "1444130002106066_122130849057503839"
  ],
  "group_index": 0,
  "token_check": {
@@ -2671,19 +2661,19 @@
    },
    "wicket_posts": 12,
    "break_done": true,
-   "last_edit": 1797828953.8248808,
+   "last_edit": 1797829605.7342882,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-21 09:55",
+  "time": "2026-12-21 10:06",
   "items": 27,
   "sample": [
-   "Australia 363/10 & 178/3 * v New Zealand 329/8 & 384/10",
+   "Australia 363/10 & 184/3 * v New Zealand 384/10 & 329/8",
    "West Indies Women 163/10 * v Pakistan Women 209/10",
-   "New Zealand Women 175/3 * v Bangladesh Women 194/9"
+   "New Zealand Women 179/3 * v Bangladesh Women 194/9"
   ]
  },
  "agri_news": {
@@ -5106,64 +5096,8 @@
   "last": 1797828126.5255592
  },
  "trends": {
-  "last": 1797818203.4887638,
+  "last": 1797829272.41879,
   "terms": [
-   {
-    "term": "jersey cricket team vs namibia national cricket team match scorecard",
-    "traffic": 200,
-    "news": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-    "t": 1797219061,
-    "cat": "cricket",
-    "sindh": false
-   },
-   {
-    "term": "yair lapid",
-    "traffic": 200,
-    "news": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-    "t": 1797219061,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "p",
-    "traffic": 100,
-    "news": "Adam Back backs pairing SHRINCS with P-521 to counter AI and quantum risks to Bitcoin",
-    "t": 1797219061,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "qatar",
-    "traffic": 100,
-    "news": "Lamsat Wafa exhibition chronicles journey of HH the Father Amir and his lasting legacy in Qatar's development",
-    "t": 1797219061,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "temperature",
-    "traffic": 100,
-    "news": "Federal Reserve actions may deepen risk-driven volatility for Solana",
-    "t": 1797219061,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "laliga",
-    "traffic": 500,
-    "news": "Cristiano Ronaldo’s eight-year Real Madrid record ends as Bernardo Silva makes La Liga history",
-    "t": 1797219061,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "new zealand",
-    "traffic": 500,
-    "news": "Australia draw with New Zealand in first men’s Test, day five – as it happened | Australia cricket team",
-    "t": 1797219061,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "news",
     "traffic": 100,
@@ -8315,15 +8249,79 @@
     "t": 1797818203,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "tim paine",
+    "traffic": 200,
+    "news": "Multan Sultans table reported AUD 23.2 million offer for Travis Head",
+    "t": 1797829272,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "anthropic rattle programming language",
+    "traffic": 100,
+    "news": "Anthropic launches Rattle programming language for safer AI coding",
+    "t": 1797829272,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "کرنسی",
+    "traffic": 200,
+    "news": "",
+    "t": 1797829272,
+    "cat": "dollar_gold_business",
+    "sindh": false
+   },
+   {
+    "term": "kieron pollard",
+    "traffic": 100,
+    "news": "IPL: Pollard bids emotional farewell to Mumbai Indians playing career | The Daily Guardian - newspaper",
+    "t": 1797829272,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "strait of hormuz",
+    "traffic": 200,
+    "news": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+    "t": 1797829272,
+    "cat": "transport_trade",
+    "sindh": false
+   },
+   {
+    "term": "s-400 missile system",
+    "traffic": 200,
+    "news": "Russia confirms Ukrainian ballistic missile attack on Moscow",
+    "t": 1797829272,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "neel nanda ai",
+    "traffic": 500,
+    "news": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast",
+    "t": 1797829272,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "nepal vs kuwait",
+    "traffic": 2000,
+    "news": "Nepal Vs Kuwait Live Score, ICC Cricket World Cup Qualifier Play-off: Follow Scorecard And Match Action Fro",
+    "t": 1797829272,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-21",
-  "ok": 108,
-  "fail": 88,
-  "limit": 176
+  "ok": 110,
+  "fail": 90,
+  "limit": 180
  },
  "posted_heads": [
   {
@@ -8648,40 +8646,40 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-21 09:55",
+  "time": "2026-12-21 10:06",
   "steps": []
  },
  "roundup_am": "2026-12-21",
  "group_shares": {
   "1": {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "count": 3,
-   "last": 1797742873.8832288
+   "last": 1797829299.2695668
   },
   "14": {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "count": 3,
-   "last": 1797742873.8832316
+   "last": 1797829299.2695704
   },
   "0": {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "count": 3,
-   "last": 1797742873.8832345
+   "last": 1797829299.2695737
   },
   "5": {
-   "date": "2026-12-20",
-   "count": 3,
-   "last": 1797768072.7722547
+   "date": "2026-12-21",
+   "count": 1,
+   "last": 1797829299.2696187
   },
   "10": {
-   "date": "2026-12-20",
-   "count": 3,
-   "last": 1797768072.7722583
+   "date": "2026-12-21",
+   "count": 1,
+   "last": 1797829299.2696257
   },
   "13": {
-   "date": "2026-12-20",
-   "count": 3,
-   "last": 1797768072.7722619
+   "date": "2026-12-21",
+   "count": 1,
+   "last": 1797829299.2696323
   },
   "4": {
    "date": "2026-12-20",
@@ -8756,7 +8754,7 @@
   "text": 12,
   "story": 9
  },
- "ai_last_error": "09:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-21",
   "models": [
@@ -8798,7 +8796,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-21",
-   "ok": 53,
+   "ok": 54,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8806,7 +8804,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-21",
-   "ok": 53,
+   "ok": 54,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8814,7 +8812,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-21",
-   "ok": 53,
+   "ok": 54,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8822,7 +8820,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 62,
+   "ok": 63,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8830,7 +8828,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8838,7 +8836,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8846,7 +8844,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8854,7 +8852,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-21",
-   "ok": 62,
+   "ok": 63,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9061,14 +9059,14 @@
   "pakistan": 7
  },
  "report_acc": {
-  "posted": 2,
-  "found": 5,
-  "old": 5,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-21 09",
+ "report_hour": "2026-12-21 10",
  "kawish_upload_times": {
   "_date": "2026-12-21",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9148,9 +9146,9 @@
  "sindh_stream": {
   "date": "2026-12-21",
   "count": 0,
-  "last": 1797816679.950201,
-  "city_i": 4,
-  "dry": 1797828071.780357
+  "last": 1797829288.4590561,
+  "city_i": 8,
+  "dry": 1797829289.4705188
  },
  "gemini_day_dead": {
   "day": "2026-12-20",
@@ -9723,20 +9721,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-21 06:56",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-21 07:01",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-21 07:02",
    "ok": true,
    "n": 0,
@@ -9997,6 +9981,20 @@
   },
   {
    "t": "12-21 09:55",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 10:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 10:06",
    "ok": true,
    "n": 0,
    "ids": [],
