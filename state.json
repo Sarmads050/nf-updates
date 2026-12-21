@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c35f7890078c30c7": 1797250270.6918383,
   "787e690e9ff7b84f": 1797251634.4116685,
   "0bcb3dbcc938d841": 1797252813.872311,
   "d581ff41b0e905bc": 1797252813.8828554,
@@ -1723,7 +1722,8 @@
   "cba8ef3b1c23ebfe": 1797854504.8205402,
   "e912b1e8816cea28": 1797854504.8205428,
   "613caba8a042692b": 1797855134.5309575,
-  "ab59a4dbaa69220c": 1797855134.530983
+  "ab59a4dbaa69220c": 1797855134.530983,
+  "5c4c12fcc0bbfc35": 1797855677.9462662
  },
  "pending": {},
  "queue": [],
@@ -1946,20 +1946,8 @@
    "85b43f4b4b0003c5"
   ]
  },
- "last_post_id": "1444130002106066_122130940383503839",
+ "last_post_id": "1444130002106066_122130944829503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122130648213503839",
-   "title": "ڀارت انڊر 19 وومينز ٽيم ايشين چيمپيئن بڻجي وئي",
-   "t": 1797774095.450053,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122130648213503839"
-  },
   {
    "id": "1444130002106066_122130653157503839",
    "title": "گھر بیٹھے پاسپورٹ جي ٻيهر اشاعت جو طريقو نادرا پاران پاڪ آءِ ڊي ايپ ذريعي گھر بیٹھے",
@@ -2263,6 +2251,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122130940383503839"
+  },
+  {
+   "id": "1444130002106066_122130944829503839",
+   "title": "مورو ۾ انفارميشنڊائريڪٽر پاران عملدار سان تعزيت",
+   "t": 1797855708.3889437,
+   "tags": [
+    "local",
+    "padidan"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122130944829503839"
   }
  ],
  "share_sent": {
@@ -2662,10 +2660,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-21 17:16",
+  "time": "2026-12-21 17:21",
   "items": 25,
   "sample": [
-   "Australia 363/10 & 273/10 * v New Zealand 384/10 & 329/8",
+   "Australia 273/10 & 363/10 * v New Zealand 384/10 & 329/8",
    "Nepal 279/6 v Kuwait 69/10 *",
    "Canada 264/9 v Uganda 168/10 *"
   ]
@@ -2677,17 +2675,11 @@
  },
  "all_posts": {
   "date": "2026-12-21",
-  "count": 39,
-  "last": 1797854615.2056253
+  "count": 40,
+  "last": 1797855704.0306199
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122128135623503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1796889147
-   },
    {
     "id": "1444130002106066_122128139067503839",
     "sec": "public_news",
@@ -5081,6 +5073,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1797854628
+   },
+   {
+    "id": "1444130002106066_122130944829503839",
+    "sec": "sindh_stream",
+    "cat": "district",
+    "t": 1797855708
    }
   ]
  },
@@ -8289,15 +8287,11 @@
  },
  "ai_usage": {
   "date": "2026-12-21",
-  "ok": 273,
-  "fail": 220,
-  "limit": 420
+  "ok": 280,
+  "fail": 227,
+  "limit": 434
  },
  "posted_heads": [
-  {
-   "h": "Pakistan launches first dedicated IoT network, operator plans expansion to 400 cities",
-   "t": 1797647058
-  },
   {
    "h": "Flour prices stay elevated despite wheat imports",
    "t": 1797648121
@@ -8613,10 +8607,14 @@
   {
    "h": "سولر وارن ۽ آبادگارن لاءِ نئون ٽيڪس بار؟ آءِ ايم ايف جون اهم سفارشون سامهون اچي ويون",
    "t": 1797854628
+  },
+  {
+   "h": "Information Director Offers Condolences to Staff Member in Moro - UrduPoint",
+   "t": 1797855708
   }
  ],
  "last_errors": {
-  "time": "2026-12-21 17:16",
+  "time": "2026-12-21 17:21",
   "steps": []
  },
  "roundup_am": "2026-12-21",
@@ -8719,12 +8717,12 @@
  },
  "article_diag": {
   "date": "2026-12-21",
-  "tried": 28,
-  "decoded": 28,
-  "text": 26,
+  "tried": 29,
+  "decoded": 29,
+  "text": 27,
   "story": 19
  },
- "ai_last_error": "17:16 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-21",
   "models": [
@@ -8738,10 +8736,10 @@
  },
  "img_diag": {
   "date": "2026-12-21",
-  "tried": 27,
+  "tried": 28,
   "gemini": 0,
   "pollinations": 15,
-  "skip": 3,
+  "skip": 4,
   "fail": 16,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
   "mismatch": 1456,
@@ -8766,31 +8764,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-21",
-   "ok": 92,
+   "ok": 93,
    "fail": 16,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-21",
-   "ok": 92,
+   "ok": 93,
    "fail": 16,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-21",
-   "ok": 92,
+   "ok": 93,
    "fail": 16,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 104,
+   "ok": 105,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8798,7 +8796,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8806,7 +8804,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8814,7 +8812,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8822,7 +8820,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-21",
-   "ok": 107,
+   "ok": 108,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -8959,12 +8957,12 @@
  "gemini_off_alert": "2026-10-19",
  "region_posts": {
   "date": "2026-12-21",
-  "district": 0,
+  "district": 1,
   "sindh": 12,
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 0,
+  "posted": 1,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -9050,9 +9048,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-21",
-  "count": 10,
-  "last": 1797854502.4415426,
-  "city_i": 4,
+  "count": 11,
+  "last": 1797855675.4200468,
+  "city_i": 8,
   "dry": 1797853318.8092034
  },
  "gemini_day_dead": {
@@ -9625,6 +9623,14 @@
    "t": 1797854628,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "56c1a5cdca23b3fa",
+   "h": "مورو ۾ انفارميشن ڊائريڪٽر پاران عملدار سان تعزيت",
+   "x": "اطلاع کاتي جي انفارميشن ڊائريڪٽر مورو ۾ پنهنجي هڪ عملدار سان تعزيت جو اظهار ڪيو آهي. مورو شهر سان تعلق رکող هن واقعي ۾ انفارميشن ڊائريڪٽر عملدار جي خاندان سان همدردي ۽ ڏک جو اظهار ڪيو. اردو پوائنٽ جي رپورٽ موجب هن خبر ۾ عملدار جي فوت ٿيڻ يا ٻين لاڳاپيل تفصيلن بابت آگاهه ڪيو ويو آهي. هن حوالي سان وڌيڪ تفصيل سامهون نه آيا آهن پر اختيارين طرفان تعزيت جو سلسلو جاري آهي.",
+   "t": 1797855708,
+   "s": false,
+   "r": 3
   }
  ],
  "reels": {
@@ -9646,13 +9652,6 @@
   "last": 1797772386.439617
  },
  "tg_debug": [
-  {
-   "t": "12-21 11:26",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-21 11:30",
    "ok": true,
@@ -9925,53 +9924,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-21 17:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-21",
  "recent_posts": [
-  {
-   "t": 1797682086,
-   "h": "شام جون خبرون | ڇنڇر، 19 ڊسمبر 2026",
-   "b": "1️⃣ سرڪاري گاڏيون بجلي تي هلائڻ جي هدايت صدر آصف علي زرداري سرڪاري گاڏين کي مرحليوار بجلي تي هلائڻ جي هدايت",
-   "tt": [
-    "#19",
-    "خبرون",
-    "شام",
-    "ڇنڇر،",
-    "ڊسمبر"
-   ],
-   "bt": [
-    "#19",
-    "اصف",
-    "اندر",
-    "اهي",
-    "باهه",
-    "باهه،",
-    "بجلي",
-    "خبرون",
-    "زرداري",
-    "سبب",
-    "سرڪاري",
-    "سڙي",
-    "شام",
-    "صدر",
-    "علي",
-    "فوت",
-    "لڳڻ",
-    "مرحليوار",
-    "معصوم",
-    "منگهوپير",
-    "هدايت",
-    "هلائڻ",
-    "ٻار",
-    "ڇنڇر،",
-    "ڊسمبر",
-    "ڪراچي",
-    "گاڏين",
-    "گاڏيون",
-    "گهر"
-   ]
-  },
   {
    "t": 1797683613,
    "h": "سنڌ | پنجاب ۾ دفعہ 144 جي نفاذ ۾ واڌ",
@@ -13905,6 +13868,50 @@
     "ڪرڻ",
     "ڪرڻ،"
    ]
+  },
+  {
+   "t": 1797855708,
+   "h": "مورو ۾ انفارميشن ڊائريڪٽر پاران عملدار سان تعزيت",
+   "b": "اطلاع کاتي جي انفارميشن ڊائريڪٽر مورو ۾ پنهنجي هڪ عملدار سان تعزيت جو اظهار ڪيو آهي. مورو شهر سان تعلق رکող",
+   "tt": [
+    "انفارميشن",
+    "تعزيت",
+    "عملدار",
+    "مورو",
+    "پاران",
+    "ڊائريڪٽر"
+   ],
+   "bt": [
+    "اردو",
+    "اطلاع",
+    "اظهار",
+    "انفارميشن",
+    "اهي",
+    "اگاهه",
+    "بابت",
+    "تعزيت",
+    "تعلق",
+    "تفصيلن",
+    "خاندان",
+    "خبر",
+    "رپورٽ",
+    "رڪող",
+    "شهر",
+    "عملدار",
+    "فوت",
+    "لاڳاپيل",
+    "موجب",
+    "مورو",
+    "همدردي",
+    "واقعي",
+    "ٻين",
+    "پاران",
+    "پنهنجي",
+    "پوائنٽ",
+    "ٿيڻ",
+    "ڊائريڪٽر",
+    "ڪاتي"
+   ]
   }
  ],
  "repeat_log": [
@@ -14072,7 +14079,7 @@
  },
  "quality": {
   "date": "2026-12-21",
-  "editor_fixed": 23,
+  "editor_fixed": 24,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
