@@ -1225,12 +1225,13 @@
       "21:00"
     ],
     "window_minutes": 60,
-    "stories_per_reel": 10,
+    "stories_per_reel": 18,
     "max_age_hours": 24,
-    "_note": "Din mein sirf 3 bulletin video (15:00, 18:30, 21:00 PK waqt, publish ka waqt; bot 25 min pehle banana shuru karta hai). Har video mein pichle 24 ghante ki taaza khabrein (10 tak, pehle aap ke shehron wali), koi khabar dobara nahi. 90 second se lambi ho to normal page video.",
+    "_note": "Din mein sirf 3 bulletin video (15:00, 18:30, 21:00 PK waqt, publish ka waqt; bot 25 min pehle banana shuru karta hai). Har video mein aaj raat 12 baje se ab tak ki wo saari khabrein jo pehle kisi video mein nahi gayin (ek video mein 18 tak, baqi agli video mein), pehle aap ke shehron wali; koi khabar dobara nahi. 90 second se lambi ho to normal page video.",
     "bulletin": true,
     "lead_minutes": 25,
-    "max_words": 520
+    "max_words": 950,
+    "since_midnight": true
   },
   "tg_listener": true,
   "approve_gap_seconds": [

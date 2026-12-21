@@ -34,7 +34,8 @@ OUTD = os.path.join(HERE, "out")
 os.makedirs(OUTD, exist_ok=True)
 USED_F = os.path.join(HERE, "reels.json")
 NUM_SD = ["پهرين خبر", "ٻي خبر", "ٽين خبر", "چوٿين خبر", "پنجين خبر", "ڇهين خبر", "ستين خبر", "اٺين خبر", "نائين خبر", "ڏهين خبر"]
-EMO = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"]
+NUM_SD += [f"خبر نمبر {i}" for i in range(len(NUM_SD) + 1, 60)]
+EMO = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"] + [f"{i}." for i in range(11, 60)]
 IMG_Y, IMG_H = 600, 860
 E = html.escape
 
@@ -62,6 +63,8 @@ def pick_stories(n):
     cfg = bot.CONFIG.get("reels", {})
     used = json.load(open(USED_F, encoding="utf-8")) if os.path.exists(USED_F) else {"used": [], "log": []}
     max_age = cfg.get("max_age_hours", 14) * 3600
+    if cfg.get("since_midnight"):  # aaj raat 12 baje se ab tak ki saari khabrein (jo pehle kisi video mein nahi gayin)
+        max_age = min(max_age, time.time() - dt.datetime.now(TZ).replace(hour=0, minute=0, second=0, microsecond=0).timestamp())
     pool = [x for x in bot.S.get("reel_pool", []) if x["k"] not in used["used"] and not x.get("s")
             and time.time() - x["t"] < max_age and not bot.blocked_reason(x["h"] + " " + x["x"])
             # ghalat huroof / Urdu mili / adhoori khabar: reel mein nahi
@@ -355,7 +358,7 @@ def screens(items, now, n):
         background:linear-gradient(to bottom,#14213D,#0b1430)"></div>
       <div style="position:absolute;left:0;right:0;top:{IMG_Y + IMG_H + 120}px;display:flex;justify-content:center">{pill}</div>
     """, W, H, "r_frame")
-    ticker_text = "  ◆  ".join(E(it["head"]) for it in items) + "  ◆  "
+    ticker_text = "  ◆  ".join(E(it["head"]) for it in items[:8]) + "  ◆  "
     tick = nv.png(f"""<div style="height:80px;display:flex;align-items:center;white-space:nowrap;font-size:40px;
       font-weight:600;direction:rtl;padding:0 40px">{ticker_text}</div>""", 7000, 80, "r_ticker")
     from PIL import Image
