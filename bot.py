@@ -3562,7 +3562,8 @@ def handle_reels():
     cur = n.hour * 60 + n.minute
     for slot in cfg.get("slots", ["09:30", "12:30", "15:30", "18:30", "21:30"]):
         hh, mm = map(int, slot.split(":"))
-        if slot in st["done"] or not (hh * 60 + mm <= cur < hh * 60 + mm + cfg.get("window_minutes", 90)):
+        start = hh * 60 + mm - cfg.get("lead_minutes", 0)  # video thora pehle banna shuru, slot ke waqt publish
+        if slot in st["done"] or not (start <= cur < start + cfg.get("window_minutes", 90)):
             continue
         try:  # do runs ek saath chalein to bhi reel ek hi dafa: pichle 45 minute mein koi reel run?
             rr = requests.get(f"https://api.github.com/repos/{repo}/actions/workflows/news-reel.yml/runs",

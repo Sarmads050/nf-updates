@@ -7,6 +7,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -32,7 +33,8 @@ SLOT = os.getenv("REEL_SLOT", "")
 OUTD = os.path.join(HERE, "out")
 os.makedirs(OUTD, exist_ok=True)
 USED_F = os.path.join(HERE, "reels.json")
-NUM_SD = ["پهرين خبر", "ٻي خبر", "ٽين خبر", "چوٿين خبر"]
+NUM_SD = ["پهرين خبر", "ٻي خبر", "ٽين خبر", "چوٿين خبر", "پنجين خبر", "ڇهين خبر", "ستين خبر", "اٺين خبر", "نائين خبر", "ڏهين خبر"]
+EMO = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"]
 IMG_Y, IMG_H = 600, 860
 E = html.escape
 
@@ -157,21 +159,45 @@ def speed_up(pcm, factor):
     return out
 
 
-def make_audio(paras):
-    """Ek hi TTS call (quota bachao); phir khamoshi se har hisse ka waqt. Music, intro/outro sting, whoosh."""
-    pcm = None
-    for attempt in range(2):
-        pcm = vs.tts("\n\n".join(paras), tts_models(), bot.GEMINI_KEY)
-        if pcm is not None:
-            break
-        time.sleep(20)
-    if pcm is None:
-        return None
+def make_audio(paras, max_s=88.5):
+    """TTS hisson (<=120 lafz) mein (lambi bulletin ke liye); phir khamoshi se har hisse ka waqt. Music, intro/outro sting, whoosh.
+    max_s=None: lambi video, awaz tez nahi ki jati."""
+    chunks, cur, words = [], [], 0
+    for p in paras:
+        w = len(p.split())
+        if cur and words + w > 120:
+            chunks.append(cur)
+            cur, words = [], 0
+        cur.append(p)
+        words += w
+    if cur:
+        chunks.append(cur)
+    models = tts_models()
+    gap = 0.6
+    parts, starts, t = [], [], 0.0
+    for ch in chunks:
+        pcm = None
+        for attempt in range(3):
+            pcm = vs.tts("\n\n".join(ch), models, bot.GEMINI_KEY)
+            if pcm is not None:
+                break
+            time.sleep(25)
+        if pcm is None:
+            return None
+        bb = nv.boundaries(pcm, ch)
+        starts += [t + x for x in bb[:-1]]
+        parts += [pcm, np.zeros(int(gap * RATE), np.float32)]
+        t += len(pcm) / RATE + gap
+    pcm = np.concatenate(parts[:-1])
+    t -= gap
     lead, tail = 3.2, 3.6
-    need = (88.5 - lead - tail) * RATE
-    if len(pcm) > need and len(pcm) <= need * 1.15:  # thori si lambi: awaz halki tez (pitch wahi), dobara TTS nahi
-        pcm = speed_up(pcm, len(pcm) / need)
-    b = nv.boundaries(pcm, paras)  # [0, ..., dur] har paragraph ka shuru
+    if max_s and len(chunks) == 1:
+        need = (max_s - lead - tail) * RATE
+        if len(pcm) > need and len(pcm) <= need * 1.15:  # thori si lambi: awaz halki tez (pitch wahi), dobara TTS nahi
+            pcm = speed_up(pcm, len(pcm) / need)
+            starts = [x * (len(pcm) / RATE) / t for x in starts]
+            t = len(pcm) / RATE
+    b = starts + [len(pcm) / RATE]  # [0, ..., dur] har paragraph ka shuru
     total = lead + len(pcm) / RATE + tail
     bed = vs.music(total)
     n = len(bed)
@@ -290,8 +316,10 @@ def date_sd(now):
 
 def slot_name(now):
     h = now.hour
-    return ("صبح جون خبرون" if h < 11 else "منجهند جون خبرون" if h < 15 else
-            "شام جون خبرون" if h < 19 else "رات جون خبرون")
+    if re.match(r"^\d{1,2}:\d{2}$", SLOT or ""):  # publish ka muqarrar waqt (workflow thora pehle chalta hai)
+        h = int(SLOT.split(":")[0])
+    return ("صبح جون خبرون" if h < 11 else "منجهند جون خبرون" if h < 16 else
+            "شام جون خبرون" if h < 20 else "رات جون خبرون")
 
 
 def screens(items, now, n):
@@ -456,6 +484,21 @@ def fb_reel(path, description):
     return vid, st
 
 
+def fb_long_video(path, description):
+    """90 second se lambi bulletin: Reel ki jagah normal vertical Page video (Reel ki had 90 second)."""
+    pid, tok = os.getenv("FB_PAGE_ID", ""), os.getenv("FB_PAGE_TOKEN", "")
+    G = f"https://graph.facebook.com/{bot.CONFIG.get('graph_version', 'v23.0')}"
+    with open(path, "rb") as f:
+        r = requests.post(f"{G}/{pid}/videos", data={"description": description, "access_token": tok},
+                          files={"source": ("video.mp4", f, "video/mp4")}, timeout=900).json()
+    vid = r.get("id")
+    if not vid:
+        raise RuntimeError("video upload: " + json.dumps(r)[:300])
+    time.sleep(20)
+    st = requests.get(f"{G}/{vid}", params={"fields": "permalink_url,status", "access_token": tok}, timeout=30).json()
+    return vid, st
+
+
 def main():
     bot.S.update(json.load(open("state.json", encoding="utf-8")))
     cfg = bot.CONFIG.get("reels", {})
@@ -475,9 +518,14 @@ def main():
         if DRY:
             tg("sendMessage", {"text": "🎬 Reel test: abhi reel ke liye kafi nayi khabrein nahi (kam az kam 2 chahiye)."})
         return
-    pairs = write_script(stories)
-    if pairs is None:
-        raise RuntimeError("script nahi bana")
+    pairs = []
+    for i in range(0, len(stories), 5):  # 5-5 khabrein ek dafa (lambi bulletin mein ek hi bari request na ho)
+        part = write_script(stories[i:i + 5])
+        if part is None and i == 0:
+            raise RuntimeError("script nahi bana")
+        pairs += part or []
+        if len(pairs) >= n:
+            break
     pairs = pairs[:n]
     if len(pairs) < 2:
         log("saaf khabrein kam hain, reel nahi bani")
@@ -488,16 +536,18 @@ def main():
     intro_say = f"السلام عليڪم! نوشهروفيروز اپڊيٽس ۾ ڀليڪار. هي آهن هن وقت جون اهم خبرون."
     outro_say = "وڌيڪ خبرن لاءِ نوشهروفيروز اپڊيٽس کي فالو ڪريو. الله حافظ."
     # TTS ka quota kam hai: pehle hi andaza (takreeban 2.3 lafz/second) — lambi ho to aakhri khabar hata do
-    while len(items) > 2 and len(" ".join([intro_say, outro_say] + [it["say"] for it in items]).split()) > 170:
+    bulletin = bool(cfg.get("bulletin"))
+    max_words = cfg.get("max_words", 520) if bulletin else 170
+    while len(items) > 2 and len(" ".join([intro_say, outro_say] + [it["say"] for it in items]).split()) > max_words:
         stories, items = stories[:-1], items[:-1]
     while True:
         paras = [intro_say] + [f"{NUM_SD[i]}. {it['say']}" for i, it in enumerate(items)] + [outro_say]
-        aud = make_audio(paras)
+        aud = make_audio(paras, None if bulletin else 88.5)
         if not aud:
             raise RuntimeError("awaz (TTS) nahi bani")
         audio, total, spans = aud
         log("audio seconds", round(total, 1), "khabrein", len(items), "lafz", len(" ".join(paras).split()))
-        if total <= 89:
+        if bulletin or total <= 89:
             break
         if len(items) <= 2:
             raise RuntimeError(f"reel lambi ho gayi ({total:.0f}s)")
@@ -506,7 +556,7 @@ def main():
     out = build_video(items, imgs, audio, total, spans, now)
     log("video", out, round(os.path.getsize(out) / 1e6, 1), "MB")
     desc = (f"📺 {slot_name(now)} | {date_sd(now)}\n\n" +
-            "\n\n".join(f"{['1️⃣', '2️⃣', '3️⃣', '4️⃣'][i]} {it['head']}" + (f"\n{it['line']}" if it['line'] else "")
+            "\n\n".join(f"{EMO[i]} {it['head']}" + (f"\n{it['line']}" if it['line'] else "")
                          for i, it in enumerate(items)) +
             f"\n\n{bot.footer()}")
     if DRY:
@@ -514,7 +564,7 @@ def main():
             tg("sendVideo", {"caption": "🎬 Namoona Reel (Facebook par post NAHI hui)\n\n" + desc[:900],
                              "supports_streaming": "true"}, {"video": ("reel.mp4", f, "video/mp4")})
         return
-    vid, st = fb_reel(out, desc)
+    vid, st = fb_reel(out, desc) if total <= 89 else fb_long_video(out, desc)
     link = st.get("permalink_url") or ""
     if link.startswith("/"):
         link = "https://www.facebook.com" + link

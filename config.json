@@ -1220,21 +1220,17 @@
   "reels": {
     "enabled": true,
     "slots": [
-      "08:00",
-      "09:30",
-      "11:00",
-      "12:30",
-      "14:00",
-      "15:30",
-      "17:00",
+      "15:00",
       "18:30",
-      "20:00",
-      "21:30"
+      "21:00"
     ],
     "window_minutes": 60,
-    "stories_per_reel": 3,
-    "max_age_hours": 16,
-    "_note": "Din mein 10 reels, har dedh ghante (PK waqt). Har reel mein 3 taaza khabrein (asal baat + ahem tafseel; ghalat alfaz wali khabar nahi; koi khabar dobara nahi) (pehle tarjeehi shehar), Sindhi anchor awaz, music, AI tasveer."
+    "stories_per_reel": 10,
+    "max_age_hours": 24,
+    "_note": "Din mein sirf 3 bulletin video (15:00, 18:30, 21:00 PK waqt, publish ka waqt; bot 25 min pehle banana shuru karta hai). Har video mein pichle 24 ghante ki taaza khabrein (10 tak, pehle aap ke shehron wali), koi khabar dobara nahi. 90 second se lambi ho to normal page video.",
+    "bulletin": true,
+    "lead_minutes": 25,
+    "max_words": 520
   },
   "tg_listener": true,
   "approve_gap_seconds": [
