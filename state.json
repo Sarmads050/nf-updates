@@ -1727,7 +1727,10 @@
   "74fc4eacae1168d8": 1797820984.1801684,
   "833d4f969b837991": 1797823270.692972,
   "85b43f4b4b0003c5": 1797823289.9868417,
-  "4434b80858ed3fc7": 1797823867.7190914
+  "4434b80858ed3fc7": 1797823867.7190914,
+  "d10ff5c97b5b8d7e": 1797824483.7058725,
+  "f4fe46d58c4210af": 1797824502.1717186,
+  "351422a5cc458228": 1797824502.1720061
  },
  "pending": {},
  "queue": [],
@@ -2662,19 +2665,19 @@
    },
    "wicket_posts": 12,
    "break_done": true,
-   "last_edit": 1797824171.643715,
+   "last_edit": 1797824817.2309995,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-21 08:36",
+  "time": "2026-12-21 08:46",
   "items": 27,
   "sample": [
-   "Australia 117/2 & 363/10 * v New Zealand 384/10 & 329/8",
+   "Australia 120/2 & 363/10 * v New Zealand 329/8 & 384/10",
    "West Indies Women 163/10 * v Pakistan Women 209/10",
-   "New Zealand Women 57/2 * v Bangladesh Women 194/9"
+   "New Zealand Women 72/2 * v Bangladesh Women 194/9"
   ]
  },
  "agri_news": {
@@ -8312,9 +8315,9 @@
  },
  "ai_usage": {
   "date": "2026-12-21",
-  "ok": 64,
-  "fail": 48,
-  "limit": 96
+  "ok": 72,
+  "fail": 56,
+  "limit": 112
  },
  "posted_heads": [
   {
@@ -8639,7 +8642,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-21 08:36",
+  "time": "2026-12-21 08:46",
   "steps": []
  },
  "roundup_am": "2026-12-21",
@@ -8742,12 +8745,12 @@
  },
  "article_diag": {
   "date": "2026-12-21",
-  "tried": 6,
-  "decoded": 6,
-  "text": 5,
-  "story": 4
+  "tried": 8,
+  "decoded": 8,
+  "text": 7,
+  "story": 6
  },
- "ai_last_error": "08:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-21",
   "models": [
@@ -8789,7 +8792,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-21",
-   "ok": 45,
+   "ok": 46,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8797,7 +8800,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-21",
-   "ok": 46,
+   "ok": 47,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8805,7 +8808,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-21",
-   "ok": 46,
+   "ok": 47,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8813,7 +8816,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 54,
+   "ok": 55,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8821,7 +8824,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8829,7 +8832,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8837,7 +8840,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8845,7 +8848,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-21",
-   "ok": 55,
+   "ok": 56,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9053,8 +9056,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9140,8 +9143,8 @@
   "date": "2026-12-21",
   "count": 0,
   "last": 1797816679.950201,
-  "city_i": 6,
-  "dry": 1797823262.6466098
+  "city_i": 10,
+  "dry": 1797824472.466429
  },
  "gemini_day_dead": {
   "day": "2026-12-20",
@@ -9705,20 +9708,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-21 05:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-21 05:36",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-21 05:40",
    "ok": true,
    "n": 0,
@@ -9979,6 +9968,20 @@
   },
   {
    "t": "12-21 08:36",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 08:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 08:46",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14236,16 +14239,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-17 14:21",
-   "new": "پاڪستان ۾ سوني جي اگهن ۾ واڌ",
-   "old": "پاڪستان ۾ سوني جي قيمت ۾ لاٿ"
-  },
-  {
-   "t": "12-17 18:13",
-   "new": "نئين صوبن جي معاملي تي پ پ ڳالهين لاءِ تيار آهي: راڻا ثناءُ الله",
-   "old": "شام جون خبرون | اربع، 16 ڊسمبر 2026"
-  },
-  {
    "t": "12-17 22:41",
    "new": "ڀٽ شاهه ڀرسان ڪار شاخ ۾ ڪرڻ سبب هڪ ئي خاندان جا 9 ڄڻا فوت",
    "old": "ڀٽ شاهه ڀرسان ڪار شاخ ۾ ڪرڻ سبب 9 ڄڻا فوت"
@@ -14384,6 +14377,16 @@
    "t": "12-21 06:31",
    "new": "سنڌ ۽ پاڪستان ۾ شگر ملن بابت اسٽاڪ مارڪيٽ جون خبرون",
    "old": "سانگهڙ شوگر ملز جي اسٽاڪ پرائس ۽ ڪاروباري تفصيل جاري"
+  },
+  {
+   "t": "12-21 08:41",
+   "new": "پاڪستان وومين ڪرڪيٽ ٽيم ون ڊي سيريز کاتي ورتي",
+   "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
+  },
+  {
+   "t": "12-21 08:41",
+   "new": "دواਵن جي سڃاڻپ لاءِ بارڪوڊ لازمي قرار",
+   "old": "شام جون خبرون | آچر، 20 ڊسمبر 2026"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14404,6 +14407,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
