@@ -1,9 +1,5 @@
 {
  "seen": {
-  "6e386c5ca1d83d75": 1797222058.439644,
-  "bea0ca87431785d8": 1797222084.249937,
-  "091fc4b51128435a": 1797222084.2500956,
-  "111debc9edc3c8e6": 1797222099.7409382,
   "00126dfb5ff3a059": 1797223275.5398815,
   "3fe726c3339ace2f": 1797223275.539884,
   "467be1a235536d35": 1797223275.5398858,
@@ -1741,7 +1737,9 @@
   "87fbd515aa89f3e0": 1797825109.9829905,
   "4e537ca6d16f8516": 1797826277.283343,
   "bb1e746001982431": 1797826315.4986906,
-  "8efbdd4cacb0864e": 1797826315.4988303
+  "8efbdd4cacb0864e": 1797826315.4988303,
+  "59a0d31da8267b1f": 1797827634.1679282,
+  "8a04ff89d93c99bc": 1797827634.1681972
  },
  "pending": {},
  "queue": [],
@@ -2676,19 +2674,19 @@
    },
    "wicket_posts": 12,
    "break_done": true,
-   "last_edit": 1797827161.6448712,
+   "last_edit": 1797827944.968187,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-21 09:26",
+  "time": "2026-12-21 09:39",
   "items": 27,
   "sample": [
-   "Australia 145/3 & 363/10 * v New Zealand 384/10 & 329/8",
+   "Australia 155/3 & 363/10 * v New Zealand 384/10 & 329/8",
    "West Indies Women 163/10 * v Pakistan Women 209/10",
-   "New Zealand Women 121/2 * v Bangladesh Women 194/9"
+   "New Zealand Women 148/3 * v Bangladesh Women 194/9"
   ]
  },
  "agri_news": {
@@ -8326,9 +8324,9 @@
  },
  "ai_usage": {
   "date": "2026-12-21",
-  "ok": 97,
-  "fail": 78,
-  "limit": 156
+  "ok": 100,
+  "fail": 81,
+  "limit": 162
  },
  "posted_heads": [
   {
@@ -8653,7 +8651,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-21 09:26",
+  "time": "2026-12-21 09:39",
   "steps": []
  },
  "roundup_am": "2026-12-21",
@@ -8756,12 +8754,12 @@
  },
  "article_diag": {
   "date": "2026-12-21",
-  "tried": 12,
-  "decoded": 12,
-  "text": 10,
-  "story": 8
+  "tried": 13,
+  "decoded": 13,
+  "text": 11,
+  "story": 9
  },
- "ai_last_error": "09:12 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:33 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-21",
   "models": [
@@ -8803,7 +8801,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-21",
-   "ok": 50,
+   "ok": 51,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8812,22 +8810,22 @@
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-21",
    "ok": 51,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-21",
    "ok": 51,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 59,
+   "ok": 60,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8835,7 +8833,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8843,7 +8841,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8851,7 +8849,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8859,7 +8857,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-21",
-   "ok": 59,
+   "ok": 60,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9067,8 +9065,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9154,8 +9152,8 @@
   "date": "2026-12-21",
   "count": 0,
   "last": 1797816679.950201,
-  "city_i": 18,
-  "dry": 1797826265.8805742
+  "city_i": 22,
+  "dry": 1797827625.7409792
  },
  "gemini_day_dead": {
   "day": "2026-12-20",
@@ -9716,7 +9714,8 @@
  "reels": {
   "date": "2026-12-21",
   "done": [
-   "08:00"
+   "08:00",
+   "09:30"
   ]
  },
  "kawish_queue": [],
@@ -9726,20 +9725,6 @@
   "last": 1797772386.439617
  },
  "tg_debug": [
-  {
-   "t": "12-21 06:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-21 06:39",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-21 06:40",
    "ok": true,
@@ -10001,6 +9986,20 @@
   },
   {
    "t": "12-21 09:25",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 09:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 09:39",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14206,11 +14205,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-18 02:41",
-   "new": "پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي",
-   "old": "پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي"
-  },
-  {
    "t": "12-18 03:51",
    "new": "آئرلينڊ جي پاڪستان دوري لاءِ اسڪواڊ جو اعلان",
    "old": "آئرلينڊ جي ڪرڪيٽ ٽيم جو پاڪستان جو دورو"
@@ -14354,6 +14348,11 @@
    "t": "12-21 09:11",
    "new": "پاڪستاني عورتنٽيم ويسٽ انڊيز خلاف سيريز کاتي ورتي",
    "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
+  },
+  {
+   "t": "12-21 09:33",
+   "new": "پاڪستان عورتن جي ڪرڪيٽ ٽيم سيريز کتي ورتي",
+   "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14374,6 +14373,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
- }
+  "repeat": 7
+ },
+ "_dup": true
 }
