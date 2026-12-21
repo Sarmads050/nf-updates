@@ -1,8 +1,5 @@
 {
  "seen": {
-  "5eeaae818499ebaa": 1797225663.4063907,
-  "94a32b2c339463ed": 1797225663.4063928,
-  "0075aa1980cb4f09": 1797225681.2564979,
   "6f3423ae97b5e118": 1797226280.5973127,
   "7c833b7261f694ec": 1797227463.495268,
   "e3808800b51f59d8": 1797227463.4952703,
@@ -1726,7 +1723,11 @@
   "5d8eafd52c81368b": 1797829289.4705145,
   "0f3a8db500e8a130": 1797829289.4705167,
   "92ad892f8fb3f350": 1797830486.7353842,
-  "414e43c2f2648dfe": 1797830486.7355704
+  "414e43c2f2648dfe": 1797830486.7355704,
+  "2269af18a9bce29a": 1797831127.158282,
+  "242fd65d580d6b26": 1797831127.1582842,
+  "362ae3948d7a9364": 1797831127.158286,
+  "869957a21efd8874": 1797831168.8527884
  },
  "pending": {},
  "queue": [],
@@ -2660,17 +2661,17 @@
    },
    "wicket_posts": 12,
    "break_done": true,
-   "last_edit": 1797830818.2189734,
+   "last_edit": 1797831474.044463,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-21 10:26",
+  "time": "2026-12-21 10:37",
   "items": 27,
   "sample": [
-   "Australia 363/10 & 188/3 * v New Zealand 384/10 & 329/8",
+   "Australia 363/10 & 196/3 * v New Zealand 329/8 & 384/10",
    "West Indies Women 163/10 * v Pakistan Women 209/10",
    "New Zealand Women 197/3 * v Bangladesh Women 194/9"
   ]
@@ -8318,9 +8319,9 @@
  },
  "ai_usage": {
   "date": "2026-12-21",
-  "ok": 114,
-  "fail": 94,
-  "limit": 188
+  "ok": 123,
+  "fail": 102,
+  "limit": 204
  },
  "posted_heads": [
   {
@@ -8645,7 +8646,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-21 10:26",
+  "time": "2026-12-21 10:37",
   "steps": []
  },
  "roundup_am": "2026-12-21",
@@ -8748,12 +8749,12 @@
  },
  "article_diag": {
   "date": "2026-12-21",
-  "tried": 15,
-  "decoded": 15,
-  "text": 13,
+  "tried": 16,
+  "decoded": 16,
+  "text": 14,
   "story": 10
  },
- "ai_last_error": "10:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-21",
   "models": [
@@ -8795,7 +8796,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-21",
-   "ok": 55,
+   "ok": 56,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8803,7 +8804,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-21",
-   "ok": 55,
+   "ok": 56,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8811,7 +8812,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-21",
-   "ok": 55,
+   "ok": 56,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8819,7 +8820,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 65,
+   "ok": 66,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8827,7 +8828,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8835,7 +8836,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8843,7 +8844,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8851,7 +8852,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-21",
-   "ok": 65,
+   "ok": 66,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9059,8 +9060,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9145,8 +9146,8 @@
  "sindh_stream": {
   "date": "2026-12-21",
   "count": 0,
-  "last": 1797829288.4590561,
-  "city_i": 12,
+  "last": 1797831108.9339144,
+  "city_i": 16,
   "dry": 1797830475.2236829
  },
  "gemini_day_dead": {
@@ -9720,20 +9721,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-21 07:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-21 07:28",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-21 07:30",
    "ok": true,
    "n": 0,
@@ -9994,6 +9981,20 @@
   },
   {
    "t": "12-21 10:26",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 10:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 10:37",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14128,11 +14129,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-18 06:11",
-   "new": "پيٽروليم شين جون قيمتون گهٽ",
-   "old": "پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي"
-  },
-  {
    "t": "12-18 07:56",
    "new": "پيٽروليم شين جي قيمتن ۾ گهٽتائي",
    "old": "پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي"
@@ -14276,6 +14272,11 @@
    "t": "12-21 10:21",
    "new": "پيٽروليم جي رعايتي اسڪيم ختم",
    "old": "سنڌ | وزيراعظم جي فيول سبسڊي اسڪيم ختم"
+  },
+  {
+   "t": "12-21 10:32",
+   "new": "سانگهڙ ۾ هوٽل تي گئس سلنڊر جو ڌماڪو، اٺ ڄڻا زخمي",
+   "old": "سانگهڙ ۾ برياني دڪان تي سلنڈر ڌماڪو، 8 ڄڻا زخمي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14296,7 +14297,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
+  "repeat": 9
  },
  "_dup": true
 }
