@@ -1731,7 +1731,8 @@
   "920785076f84f45f": 1797864700.3689516,
   "d243ac6e4fdcb0fa": 1797866457.3609512,
   "15c4f5f57f118e07": 1797867089.0866587,
-  "0328ccba290ad866": 1797867117.6532526
+  "0328ccba290ad866": 1797867117.6532526,
+  "ea46e23d35e811dd": 1797869632.2788444
  },
  "pending": {},
  "queue": [],
@@ -1768,7 +1769,7 @@
   "last_week": "",
   "last_check": "2026-12-21"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2693,8 +2694,8 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-21 21:01",
-  "items": 25,
+  "time": "2026-12-21 21:14",
+  "items": 24,
   "sample": [
    "Nepal 279/6 v Kuwait 69/10 *",
    "Canada 264/9 v Uganda 168/10 *",
@@ -8304,9 +8305,9 @@
  },
  "ai_usage": {
   "date": "2026-12-21",
-  "ok": 317,
-  "fail": 269,
-  "limit": 508
+  "ok": 320,
+  "fail": 273,
+  "limit": 514
  },
  "posted_heads": [
   {
@@ -8631,7 +8632,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-21 21:01",
+  "time": "2026-12-21 21:14",
   "steps": []
  },
  "roundup_am": "2026-12-21",
@@ -8734,12 +8735,12 @@
  },
  "article_diag": {
   "date": "2026-12-21",
-  "tried": 31,
-  "decoded": 31,
-  "text": 29,
-  "story": 21
+  "tried": 32,
+  "decoded": 32,
+  "text": 30,
+  "story": 22
  },
- "ai_last_error": "20:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "21:14 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-21",
   "models": [
@@ -8782,30 +8783,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-21",
    "ok": 111,
-   "fail": 20,
+   "fail": 21,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-21",
    "ok": 111,
-   "fail": 20,
+   "fail": 21,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-21",
    "ok": 111,
-   "fail": 20,
+   "fail": 21,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 127,
+   "ok": 128,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8813,7 +8814,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 131,
+   "ok": 132,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8821,7 +8822,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 131,
+   "ok": 132,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8830,17 +8831,17 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-21",
    "ok": 120,
-   "fail": 11,
+   "fail": 12,
    "items": 10,
-   "fail_streak": 10,
+   "fail_streak": 11,
    "last_status": 500
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-21",
    "ok": 125,
-   "fail": 6,
+   "fail": 7,
    "items": 15,
-   "fail_streak": 5,
+   "fail_streak": 6,
    "last_status": 404
   }
  },
@@ -9066,8 +9067,8 @@
  "sindh_stream": {
   "date": "2026-12-21",
   "count": 16,
-  "last": 1797867109.7844503,
-  "city_i": 4,
+  "last": 1797869629.8765247,
+  "city_i": 8,
   "dry": 1797868882.156656
  },
  "gemini_day_dead": {
@@ -9680,13 +9681,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-21 14:38",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-21 14:40",
    "ok": true,
    "n": 0,
@@ -9954,6 +9948,13 @@
   },
   {
    "t": "12-21 21:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 21:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14083,7 +14084,7 @@
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
-  "wrong_place": 0,
+  "wrong_place": 1,
   "repeat": 15
  }
 }
