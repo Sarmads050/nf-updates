@@ -1725,7 +1725,9 @@
   "1ec653b1a403064d": 1797832272.6137068,
   "0909223b8b3904fc": 1797832272.6137094,
   "7e00828a31e84de9": 1797833512.968726,
-  "d717f00d3d9a40b8": 1797833512.9687293
+  "d717f00d3d9a40b8": 1797833512.9687293,
+  "3b7b2ba179eb871b": 1797834703.4789004,
+  "7093bb7ded1171ed": 1797834703.478904
  },
  "pending": {},
  "queue": [],
@@ -2664,17 +2666,17 @@
    },
    "wicket_posts": 12,
    "break_done": true,
-   "last_edit": 1797834381.8757262,
+   "last_edit": 1797835012.9183097,
    "batting": "West Indies Women",
    "done": false,
    "seen_live": true
   }
  },
  "cricket_feed": {
-  "time": "2026-12-21 11:26",
+  "time": "2026-12-21 11:36",
   "items": 27,
   "sample": [
-   "Australia 363/10 & 236/5 * v New Zealand 384/10 & 329/8",
+   "Australia 251/5 & 363/10 * v New Zealand 329/8 & 384/10",
    "West Indies Women 163/10 * v Pakistan Women 209/10",
    "New Zealand Women 197/3 * v Bangladesh Women 194/9"
   ]
@@ -8322,9 +8324,9 @@
  },
  "ai_usage": {
   "date": "2026-12-21",
-  "ok": 131,
-  "fail": 109,
-  "limit": 218
+  "ok": 133,
+  "fail": 111,
+  "limit": 222
  },
  "posted_heads": [
   {
@@ -8649,7 +8651,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-21 11:26",
+  "time": "2026-12-21 11:36",
   "steps": []
  },
  "roundup_am": "2026-12-21",
@@ -8757,7 +8759,7 @@
   "text": 14,
   "story": 10
  },
- "ai_last_error": "11:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-21",
   "models": [
@@ -8799,7 +8801,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-21",
-   "ok": 61,
+   "ok": 62,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8807,7 +8809,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-21",
-   "ok": 61,
+   "ok": 62,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8815,7 +8817,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-21",
-   "ok": 61,
+   "ok": 62,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8823,15 +8825,15 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 69,
+   "ok": 70,
    "fail": 3,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8839,7 +8841,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8847,7 +8849,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8855,7 +8857,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-21",
-   "ok": 71,
+   "ok": 72,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9063,8 +9065,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9149,8 +9151,8 @@
  "sindh_stream": {
   "date": "2026-12-21",
   "count": 2,
-  "last": 1797833511.057517,
-  "city_i": 24,
+  "last": 1797834701.6325097,
+  "city_i": 6,
   "dry": 1797830475.2236829
  },
  "gemini_day_dead": {
@@ -9717,20 +9719,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-21 08:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
-   "t": "12-21 08:15",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-21 08:20",
    "ok": true,
    "n": 0,
@@ -9991,6 +9979,20 @@
   },
   {
    "t": "12-21 11:26",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 11:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 11:36",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14007,11 +14009,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-18 07:56",
-   "new": "پيٽروليم شين جي قيمتن ۾ گهٽتائي",
-   "old": "پيٽرول ۽ ڊيزل جي قيمتن ۾ گهٽتائي"
-  },
-  {
    "t": "12-18 08:54",
    "new": "گڙهه جي اگهه جو مسئلو",
    "old": "سنڌ ۾ اگھه تان تڪرار، کنڊ جون ملون بند"
@@ -14155,6 +14152,11 @@
    "t": "12-21 10:32",
    "new": "سانگهڙ ۾ هوٽل تي گئس سلنڊر جو ڌماڪو، اٺ ڄڻا زخمي",
    "old": "سانگهڙ ۾ برياني دڪان تي سلنڈر ڌماڪو، 8 ڄڻا زخمي"
+  },
+  {
+   "t": "12-21 11:31",
+   "new": "بلاول ڀٽو جو لاڙڪاڻي جو 7 ڏينهن وارو دورو",
+   "old": "صبح جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14175,6 +14177,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 9
- }
+  "repeat": 10
+ },
+ "_dup": true
 }
