@@ -1,7 +1,5 @@
 {
  "seen": {
-  "a8d96a00a8738f9b": 1797238192.5095909,
-  "819c7aaa848c34ea": 1797238192.5095923,
   "795bd082f91f3d9a": 1797238390.7948158,
   "0657762e66862318": 1797238390.794819,
   "7d7bfab4f47fcad1": 1797238390.79482,
@@ -1733,7 +1731,13 @@
   "6f275b2d694d7e42": 1797841972.9093685,
   "50603c1b90006b2f": 1797841972.90937,
   "b919e467c24673f4": 1797841972.909371,
-  "13c553272c81cd25": 1797841972.909547
+  "13c553272c81cd25": 1797841972.909547,
+  "29bcdd48fa93ddb3": 1797843086.3465683,
+  "3c83c8bc8a5e8b1b": 1797843086.3465712,
+  "7f9ea83aba468f66": 1797843086.3465736,
+  "4c08b6fa0816c757": 1797843097.9397087,
+  "b5fb5e019cb52b66": 1797843097.9397116,
+  "945d46dd06ab4ddf": 1797843097.93984
  },
  "pending": {},
  "queue": [],
@@ -1806,7 +1810,7 @@
  "sindh_single": {
   "date": "2026-12-21",
   "count": 1,
-  "last": 1797830511.2587988,
+  "last": 1797843140.914626,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2683,10 +2687,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-21 13:40",
+  "time": "2026-12-21 13:52",
   "items": 26,
   "sample": [
-   "Australia 273/10 & 363/10 * v New Zealand 329/8 & 384/10",
+   "Australia 363/10 & 273/10 * v New Zealand 384/10 & 329/8",
    "New Zealand Women 197/3 * v Bangladesh Women 194/9",
    "Nepal 279/6 v Kuwait 69/10 *"
   ]
@@ -8318,9 +8322,9 @@
  },
  "ai_usage": {
   "date": "2026-12-21",
-  "ok": 179,
-  "fail": 154,
-  "limit": 291
+  "ok": 188,
+  "fail": 163,
+  "limit": 309
  },
  "posted_heads": [
   {
@@ -8645,7 +8649,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-21 13:40",
+  "time": "2026-12-21 13:52",
   "steps": []
  },
  "roundup_am": "2026-12-21",
@@ -8748,12 +8752,12 @@
  },
  "article_diag": {
   "date": "2026-12-21",
-  "tried": 21,
-  "decoded": 21,
-  "text": 19,
+  "tried": 22,
+  "decoded": 22,
+  "text": 20,
   "story": 14
  },
- "ai_last_error": "13:34 gemini-3.6-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "13:52 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-21",
   "models": [
@@ -8795,7 +8799,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-21",
-   "ok": 74,
+   "ok": 75,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8803,7 +8807,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-21",
-   "ok": 74,
+   "ok": 75,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8811,7 +8815,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-21",
-   "ok": 74,
+   "ok": 75,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8819,7 +8823,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 83,
+   "ok": 84,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8827,7 +8831,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8835,7 +8839,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-21",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8843,7 +8847,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-21",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8851,7 +8855,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-21",
-   "ok": 85,
+   "ok": 86,
    "fail": 1,
    "items": 15,
    "fail_streak": 0,
@@ -9059,8 +9063,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9145,8 +9149,8 @@
  "sindh_stream": {
   "date": "2026-12-21",
   "count": 5,
-  "last": 1797841886.319568,
-  "city_i": 8,
+  "last": 1797843067.203003,
+  "city_i": 12,
   "dry": 1797841911.451294
  },
  "gemini_day_dead": {
@@ -9706,13 +9710,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-21 09:39",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-21 09:40",
    "ok": true,
    "n": 0,
@@ -9980,6 +9977,13 @@
   },
   {
    "t": "12-21 13:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-21 13:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13901,11 +13905,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-18 13:57",
-   "new": "ويسٽ انڊيز هٿان پاڪستاني وومين ٽيم کي شڪست",
-   "old": "مئچ ختم | ويسٽ انڊيز وومين بمقابلي پاڪستان وومين"
-  },
-  {
    "t": "12-18 14:22",
    "new": "آئرلينڊ جي ڪرڪيٽ ٽيم جو پاڪستان جو دورو",
    "old": "آئرلينڊ جي ڪرڪيٽ ٽيم جو پاڪستان جو دورو"
@@ -14049,6 +14048,11 @@
    "t": "12-21 12:21",
    "new": "شگر مل مافيا جي هٺ ڌرميءَ اڳيان سنڌ سرڪار بيوس",
    "old": "سنڌ ۾ ڪمند جو فصل تيار، آبادگارن کي پريشانيون"
+  },
+  {
+   "t": "12-21 13:52",
+   "new": "پاڪستان وومين ٽيم تاريخ رقم ڪري ڇڏي",
+   "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14069,6 +14073,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 12
- }
+  "repeat": 13
+ },
+ "_dup": true
 }
