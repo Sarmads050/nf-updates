@@ -1,6 +1,5 @@
 {
  "seen": {
-  "0921d2cb7889e15f": 1797316315.1173904,
   "8c880314046a9848": 1797316871.764585,
   "87aae0ad2fa25d3c": 1797317471.1346958,
   "168cf86c74fb521a": 1797317477.5498593,
@@ -1711,7 +1710,9 @@
   "8db4196896027fa0": 1797921222.264727,
   "a7acf9f56a128f84": 1797921222.264728,
   "7e04faefca2102e9": 1797921222.2647295,
-  "5245c6d71eade7ed": 1797921222.2649164
+  "5245c6d71eade7ed": 1797921222.2649164,
+  "cd7530e9a1cef931": 1797921678.3630395,
+  "e3680d81741a3a6b": 1797921678.3630424
  },
  "pending": {},
  "queue": [],
@@ -1729,7 +1730,7 @@
   "last_week": "",
   "last_check": "2026-12-22"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.1-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1935,17 +1936,8 @@
    "96e510feb054f34d"
   ]
  },
- "last_post_id": "1444130002106066_122131130247503839",
+ "last_post_id": "1444130002106066_122131131951503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122130914727503839",
-   "title": "محمد عامر چيو آهي ته هو پاڪستان ڪردي ٽيم جي ڪپتان شاهين شاهه آفريدي جي حاميت ڪري ٿو ۽ کيس",
-   "t": 1797847511.7673979,
-   "tags": [
-    "cricket"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122130914727503839"
-  },
   {
    "id": "1444130002106066_122130920253503839",
    "title": "ڊراپ فارما ڪمپنين کي دوائن جي ٽريڪنگ يقيني بنائڻ ۽ ٽيمپر پروف بارڪوڊ لڳائڻ جو حڪم ڏنو",
@@ -2253,6 +2245,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122131130247503839"
+  },
+  {
+   "id": "1444130002106066_122131131951503839",
+   "title": "محمد رضوان جي پرڏيهه سفر واري مامري تي ابهام برقرار",
+   "t": 1797921762.2989247,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122131131951503839"
   }
  ],
  "share_sent": {
@@ -2652,7 +2656,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-22 11:34",
+  "time": "2026-12-22 11:42",
   "items": 5,
   "sample": [
    "Sydney Sixers v Melbourne Renegades",
@@ -2667,17 +2671,11 @@
  },
  "all_posts": {
   "date": "2026-12-22",
-  "count": 16,
-  "last": 1797920581.5426164
+  "count": 17,
+  "last": 1797921755.2674572
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122128343217503839",
-    "sec": "public_news",
-    "cat": "transport_trade",
-    "t": 1796957520
-   },
    {
     "id": "1444130002106066_122128346715503839",
     "sec": "cricket_news",
@@ -5071,6 +5069,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1797920586
+   },
+   {
+    "id": "1444130002106066_122131131951503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1797921762
    }
   ]
  },
@@ -8247,15 +8251,11 @@
  },
  "ai_usage": {
   "date": "2026-12-22",
-  "ok": 137,
-  "fail": 128,
-  "limit": 240
+  "ok": 144,
+  "fail": 133,
+  "limit": 252
  },
  "posted_heads": [
-  {
-   "h": "قصور سرحد وٽ ڀارتي فائرنگ، پاڪستاني شهري شهيد تي اسلام آباد جو سخت ردعمل، شفاف جاچ جو مطالبو",
-   "t": 1797687102
-  },
   {
    "h": "وچ اوڀر جنگ جا پاڪستان جي معيشت تي خطرناڪ اثر پوندا؟ آءِ ايم ايف خبردار ڪري ڇڏيو",
    "t": 1797688568
@@ -8571,10 +8571,14 @@
   {
    "h": "ڪراچي ۾ موت جو راڄ، سال 2026ع دوران 2 هزار 363 ماڻھو حياتيون وڃائي ويٺا!",
    "t": 1797920586
+  },
+  {
+   "h": "رضوان حڪومت جي ٻٽي موقف ۾ ڦاسي پيو، ڪليئرنس باوجود سفري پابندي برقرار",
+   "t": 1797921762
   }
  ],
  "last_errors": {
-  "time": "2026-12-22 11:34",
+  "time": "2026-12-22 11:42",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8682,7 +8686,7 @@
   "text": 16,
   "story": 14
  },
- "ai_last_error": "11:34 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-22",
   "models": [
@@ -8696,13 +8700,13 @@
  },
  "img_diag": {
   "date": "2026-12-22",
-  "tried": 14,
+  "tried": 15,
   "gemini": 0,
-  "pollinations": 7,
+  "pollinations": 8,
   "skip": 2,
   "fail": 5,
-  "last_note": "petrol pump fuel nozzle",
-  "mismatch": 1466,
+  "last_note": "cricket bat and ball",
+  "mismatch": 1467,
   "unverified": 4
  },
  "gemini_img": {
@@ -8724,31 +8728,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-22",
-   "ok": 52,
+   "ok": 53,
    "fail": 20,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-22",
-   "ok": 53,
+   "ok": 54,
    "fail": 19,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-22",
-   "ok": 53,
+   "ok": 54,
    "fail": 19,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8756,7 +8760,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8764,7 +8768,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8772,7 +8776,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 57,
+   "ok": 58,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8780,7 +8784,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-22",
-   "ok": 60,
+   "ok": 61,
    "fail": 12,
    "items": 15,
    "fail_streak": 0,
@@ -8918,13 +8922,13 @@
  "region_posts": {
   "date": "2026-12-22",
   "district": 0,
-  "sindh": 5,
+  "sindh": 6,
   "pakistan": 9
  },
  "report_acc": {
-  "posted": 1,
-  "found": 3,
-  "old": 3,
+  "posted": 2,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9009,9 +9013,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-22",
-  "count": 4,
-  "last": 1797920540.8713155,
-  "city_i": 4,
+  "count": 5,
+  "last": 1797921668.0823698,
+  "city_i": 8,
   "dry": 1797919459.744025
  },
  "gemini_day_dead": {
@@ -9021,7 +9025,9 @@
    "gemini-3.8-flash",
    "gemini-3.7-flash",
    "gemini-3.5-flash",
-   "gemini-3.6-flash"
+   "gemini-3.6-flash",
+   "gemini-flash-lite-latest",
+   "gemini-3.5-flash-lite"
   ]
  },
  "tg_done": [
@@ -9560,6 +9566,14 @@
    "t": 1797920586,
    "s": true,
    "r": 0
+  },
+  {
+   "k": "d70519156c325267",
+   "h": "محمد رضوان جي پرڏيهه سفر واري مامري تي ابهام برقرار",
+   "x": "اسلام آباد ۾ مانيٽرنگ ڊيسڪ موجب پاڪستاني ڪرڪيٽر محمد رضوان جي پرڏيهه سفر بابت صورتحال اڃا تائين واضح نه ٿي سگهي آهي. هڪ طرف گهرو وزارت دعويٰ ڪئي آهي ته رضوان جي ٻاهرين ملڪ وڃڻ تي ڪا پابندي ناهي، ته ٻئي طرف ذريعن موجب سندس نالو اڃا تائين پروويزنل نيشنل آئيڊينٽيفڪيشن لسٽ (پي اين آءِ ايل) ۾ موجود آهي. ذريعن جو چوڻ آهي ته 13 ڊسمبر تي گهرو وزارت ۽ پاڪستان ڪرڪيٽ بورڊ (پي سي بي) واضح ڪيو هو ته محمد رضوان ۽ ڪرڪيٽر امام الحق جي پرڏيهه سفر تي ڪا پابندي ناهي. وزارت اهو اشارو ڏنو هو ته رضوان بابت لاڳاپيل اداري کان رپورٽ طلب ڪئي وئي آهي، پر عملي طور تي کيس ڪليئرنس ملڻ باوجود ٻاهرين ملڪ وڃڻ ۾ رڪاوٽن کي منهن ڏيڻو پئجي رهيو آهي.",
+   "t": 1797921762,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9573,13 +9587,6 @@
   "last": 1797772386.439617
  },
  "tg_debug": [
-  {
-   "t": "12-22 05:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-22 05:20",
    "ok": true,
@@ -9848,6 +9855,13 @@
   },
   {
    "t": "12-22 11:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-22 11:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14146,6 +14160,63 @@
     "ڪرنٽ",
     "ڪرڻ"
    ]
+  },
+  {
+   "t": 1797921762,
+   "h": "محمد رضوان جي پرڏيهه سفر واري مامري تي ابهام برقرار",
+   "b": "اسلام آباد ۾ مانيٽرنگ ڊيسڪ موجب پاڪستاني ڪرڪيٽر محمد رضوان جي پرڏيهه سفر بابت صورتحال اڃا تائين واضح نه ٿي",
+   "tt": [
+    "ابهام",
+    "برقرار",
+    "رضوان",
+    "سفر",
+    "مامري",
+    "محمد",
+    "پرڏيهه"
+   ],
+   "bt": [
+    "ائيڊينٽيفڪيشن",
+    "اباد",
+    "ابهام",
+    "اسلام",
+    "اهي",
+    "ايل",
+    "اين",
+    "اڃا",
+    "بابت",
+    "برقرار",
+    "تائين",
+    "دعوي",
+    "ذريعن",
+    "رضوان",
+    "سفر",
+    "سندس",
+    "سگهي",
+    "صورتحال",
+    "طرف",
+    "لسٽ",
+    "مامري",
+    "مانيٽرنگ",
+    "محمد",
+    "ملڪ",
+    "موجب",
+    "موجود",
+    "نالو",
+    "ناهي،",
+    "نيشنل",
+    "واضح",
+    "وزارت",
+    "وڃڻ",
+    "ٻئي",
+    "ٻاهرين",
+    "پابندي",
+    "پاڪستاني",
+    "پروويزنل",
+    "پرڏيهه",
+    "ڊيسڪ",
+    "ڪرڪيٽر",
+    "گهرو"
+   ]
   }
  ],
  "repeat_log": [
@@ -14313,12 +14384,11 @@
  },
  "quality": {
   "date": "2026-12-22",
-  "editor_fixed": 12,
+  "editor_fixed": 13,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
   "repeat": 5
- },
- "_dup": true
+ }
 }
