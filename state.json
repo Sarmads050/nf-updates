@@ -1,8 +1,5 @@
 {
  "seen": {
-  "8c49aa6bd78603bc": 1797322329.6689236,
-  "6a278db660f9151c": 1797322409.3894312,
-  "18ac0e9871ba677e": 1797322409.3896432,
   "4470bc26ab78f06e": 1797323535.6531484,
   "6717a2e1d78029a4": 1797323579.0545256,
   "16cc0564dd7fc504": 1797323579.054528,
@@ -1699,7 +1696,9 @@
   "b976ce611737edc2": 1797927380.500994,
   "e5adacc096f10c5a": 1797927380.501274,
   "bf7299b84c0c4c91": 1797927701.6192944,
-  "a69a37dd9305787f": 1797927701.6192973
+  "a69a37dd9305787f": 1797927701.6192973,
+  "57ff10fb30f86697": 1797928029.468776,
+  "74def68489a82b00": 1797928029.468779
  },
  "pending": {},
  "queue": [],
@@ -1923,20 +1922,8 @@
    "96e510feb054f34d"
   ]
  },
- "last_post_id": "1444130002106066_122131139061503839",
+ "last_post_id": "1444130002106066_122131143621503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122130934011503839",
-   "title": "حيدرآباد کان بندرگاهه تائين ايم 10 موٽروي ٺاهڻ جو فيصلو",
-   "t": 1797852206.1466284,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122130934011503839"
-  },
   {
    "id": "1444130002106066_122130937383503839",
    "title": "عوامي تحريڪ جي اڳواڻ وفاقي سنواٺ هيٺ علائقن ۾ اٽو عام واهپي جي پهچ کان ٻاهر هجڻ تي سوال",
@@ -2250,6 +2237,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122131139061503839"
+  },
+  {
+   "id": "1444130002106066_122131143621503839",
+   "title": "دادو: پوليس ۽ حساس اداري جي گڏيل ڪارروائي، 29 هٿيار هٿ",
+   "t": 1797928052.6571195,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122131143621503839"
   }
  ],
  "share_sent": {
@@ -2649,10 +2648,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-22 13:25",
+  "time": "2026-12-22 13:27",
   "items": 5,
   "sample": [
-   "Sydney Sixers v Melbourne Renegades 33/1 *",
+   "Sydney Sixers v Melbourne Renegades 47/1 *",
    "South Africa Women v India Women",
    "Bengaluru Strikers v Majhi Mumbai"
   ]
@@ -2664,17 +2663,11 @@
  },
  "all_posts": {
   "date": "2026-12-22",
-  "count": 20,
-  "last": 1797926003.4909523
+  "count": 21,
+  "last": 1797928045.0221636
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122128355571503839",
-    "sec": "public_news",
-    "cat": "electricity_gas",
-    "t": 1796964090
-   },
    {
     "id": "1444130002106066_122128356525503839",
     "sec": "sindh_stream",
@@ -5068,6 +5061,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1797926008
+   },
+   {
+    "id": "1444130002106066_122131143621503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1797928052
    }
   ]
  },
@@ -8244,15 +8243,11 @@
  },
  "ai_usage": {
   "date": "2026-12-22",
-  "ok": 167,
-  "fail": 158,
-  "limit": 284
+  "ok": 170,
+  "fail": 164,
+  "limit": 293
  },
  "posted_heads": [
-  {
-   "h": "Shaheed Benazirabad Range Police Athletes Honoured for Winning 30 Medals - UrduPoint",
-   "t": 1797698512
-  },
   {
    "h": "Wasim Akram calls Shaheen Afridis leadership Pakistans best option",
    "t": 1797707024
@@ -8568,10 +8563,14 @@
   {
    "h": "سنڌ جي ورھاست جي ڪنھن بہ سازش کي ڪامياب ٿيڻ نہ ڏينداسين: قادر مندوخيل",
    "t": 1797926008
+  },
+  {
+   "h": "دادو: پوليس ۽ حساس اداري جي گڏيل ڪارروائي، 29 هٿيار ۽ ڌماڪيدار مادو هٿ، هڪ جوابدار گرفتار",
+   "t": 1797928052
   }
  ],
  "last_errors": {
-  "time": "2026-12-22 13:25",
+  "time": "2026-12-22 13:27",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8679,7 +8678,7 @@
   "text": 17,
   "story": 15
  },
- "ai_last_error": "13:24 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:27 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-22",
   "models": [
@@ -8693,10 +8692,10 @@
  },
  "img_diag": {
   "date": "2026-12-22",
-  "tried": 18,
+  "tried": 19,
   "gemini": 0,
   "pollinations": 11,
-  "skip": 2,
+  "skip": 3,
   "fail": 6,
   "last_note": "Sindh map on wall",
   "mismatch": 1469,
@@ -8721,7 +8720,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-22",
-   "ok": 61,
+   "ok": 62,
    "fail": 22,
    "items": 10,
    "fail_streak": 0,
@@ -8729,7 +8728,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-22",
-   "ok": 62,
+   "ok": 63,
    "fail": 21,
    "items": 10,
    "fail_streak": 0,
@@ -8737,7 +8736,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-22",
-   "ok": 62,
+   "ok": 63,
    "fail": 21,
    "items": 10,
    "fail_streak": 0,
@@ -8745,7 +8744,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8753,7 +8752,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8761,7 +8760,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8770,14 +8769,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-22",
    "ok": 64,
-   "fail": 19,
+   "fail": 20,
    "items": 10,
-   "fail_streak": 4,
+   "fail_streak": 5,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-22",
-   "ok": 70,
+   "ok": 71,
    "fail": 13,
    "items": 15,
    "fail_streak": 0,
@@ -8915,13 +8914,13 @@
  "region_posts": {
   "date": "2026-12-22",
   "district": 0,
-  "sindh": 9,
+  "sindh": 10,
   "pakistan": 9
  },
  "report_acc": {
-  "posted": 0,
-  "found": 1,
-  "old": 1,
+  "posted": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9006,16 +9005,19 @@
  },
  "sindh_stream": {
   "date": "2026-12-22",
-  "count": 8,
-  "last": 1797927075.704569,
-  "city_i": 6,
+  "count": 9,
+  "last": 1797927979.3163912,
+  "city_i": 10,
   "dry": 1797927199.7926583
  },
  "gemini_day_dead": {
   "day": "2026-12-22",
   "models": [
    "gemini-3.7-flash",
-   "gemini-3.8-flash"
+   "gemini-3.8-flash",
+   "gemini-3.6-flash",
+   "gemini-3.5-flash",
+   "gemini-flash-latest"
   ]
  },
  "tg_done": [
@@ -9570,6 +9572,14 @@
    "t": 1797926008,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "a95fdba41278566a",
+   "h": "دادو: پوليس ۽ حساس اداري جي گڏيل ڪارروائي، 29 هٿيار هٿ",
+   "x": "دادو ۾ پوليس ۽ وفاقي سول انٽيليجنس ايجنسي گڏيل ڪارروائي ڪندي هٿيارن جي وڏي کيپ هٿ ڪري ورتي آهي. ايس ايس پي محمد مراد گهانگهرو موجب ڳجهي اطلاع تي ڦلجي اسٽيشن ٿاڻي جي حد ۾ ڪارروائي ڪئي وئي، جنهن دوران هڪ مبينا بين الصوبائي هٿيارن جي سپلائر پير حسن کي گرفتار ڪيو ويو آهي. ڪارروائي دوران هڪ جمني جيپ پڻ تحويل ۾ ورتي وئي آهي. گرفتار جوابدار وٽان 29 هٿيار ۽ 8 راڪيٽ گولا هٿ ڪيا ويا آهن. هٿيارن ۾ ڪلاشنڪوف، جي ٿري، رائفلون، بندوقون، ريپيٽر ۽ اينٽي ايئرڪرافٽ گن شامل آهن. ايس ايس پي چيو ته اهي هٿيار بلوچستان مان دادو منتقل ڪيا ويا هئا.",
+   "t": 1797928052,
+   "s": true,
+   "r": 0
   }
  ],
  "reels": {
@@ -9583,13 +9593,6 @@
   "last": 1797772386.439617
  },
  "tg_debug": [
-  {
-   "t": "12-22 06:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-22 07:00",
    "ok": true,
@@ -9858,6 +9861,13 @@
   },
   {
    "t": "12-22 13:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-22 13:25",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14179,6 +14189,61 @@
     "ڪامياب",
     "ڪندي"
    ]
+  },
+  {
+   "t": 1797928052,
+   "h": "دادو: پوليس ۽ حساس اداري جي گڏيل ڪارروائي، 29 هٿيار هٿ",
+   "b": "دادو ۾ پوليس ۽ وفاقي سول انٽيليجنس ايجنسي گڏيل ڪارروائي ڪندي هٿيارن جي وڏي کيپ هٿ ڪري ورتي آهي. ايس ايس پي",
+   "tt": [
+    "#29",
+    "اداري",
+    "حساس",
+    "دادو",
+    "هٿيار",
+    "پوليس",
+    "ڪارروائي،",
+    "گڏيل"
+   ],
+   "bt": [
+    "#29",
+    "اداري",
+    "اسٽيشن",
+    "اطلاع",
+    "الصوبائي",
+    "انٽيليجنس",
+    "اهي",
+    "ايجنسي",
+    "ايس",
+    "بين",
+    "حساس",
+    "حسن",
+    "دادو",
+    "دوران",
+    "سول",
+    "سپلائر",
+    "مبينا",
+    "محمد",
+    "مراد",
+    "موجب",
+    "هٿيار",
+    "هٿيارن",
+    "وئي،",
+    "ورتي",
+    "وفاقي",
+    "وڏي",
+    "پوليس",
+    "پير",
+    "ٿاڻي",
+    "ڦلجي",
+    "ڪارروائي",
+    "ڪارروائي،",
+    "ڪندي",
+    "ڪيپ",
+    "گرفتار",
+    "گهانگهرو",
+    "گڏيل",
+    "ڳجهي"
+   ]
   }
  ],
  "repeat_log": [
@@ -14346,12 +14411,11 @@
  },
  "quality": {
   "date": "2026-12-22",
-  "editor_fixed": 15,
+  "editor_fixed": 16,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
   "repeat": 6
- },
- "_dup": true
+ }
 }
