@@ -1747,7 +1747,26 @@
   "471a47ed0094fc02": 1797978722.9633863,
   "90a284fbb78e0d02": 1797978722.963552,
   "acdc065a6895d8e7": 1797978744.264927,
-  "00ee729b2bf73d20": 1797978744.2649293
+  "00ee729b2bf73d20": 1797978744.2649293,
+  "3295f1b6219cff9f": 1797979928.892635,
+  "3e6fa80363af77a4": 1797979928.8926387,
+  "3e3a15b8078d50c0": 1797979928.8926404,
+  "dff2168124ee1b92": 1797979928.892641,
+  "ec475d549ff9990e": 1797979928.8926418,
+  "d8bbd7c5b9f34e33": 1797979928.8926425,
+  "23465f6c69e8bba7": 1797979928.8926432,
+  "d46e0568edc20995": 1797979928.8926442,
+  "2a38d4488f9cf404": 1797979928.89284,
+  "7403297cb06732c1": 1797979955.771681,
+  "328bc9e64eb20ee0": 1797979955.7716825,
+  "4b18602e9d076210": 1797979955.7716832,
+  "0932ce8d3cd5851f": 1797979955.771684,
+  "d679f88b2e0b1a06": 1797979955.771685,
+  "c5a7b0d46ab03583": 1797979955.7716856,
+  "780ceb435192af75": 1797979955.7716863,
+  "cb5beb647212dac0": 1797979955.771687,
+  "fcfec9f2b0c3e833": 1797979955.7716875,
+  "73f30791858a4c77": 1797979955.7718978
  },
  "pending": {},
  "queue": [],
@@ -2712,11 +2731,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 03:41",
+  "time": "2026-12-23 03:53",
   "items": 5,
   "sample": [
    "South Africa Women 224/10 * v India Women 378/5",
-   "New Zealand Women v Bangladesh Women 35/2 *",
+   "New Zealand Women v Bangladesh Women 43/2 *",
    "Adelaide Strikers v Sydney Thunder"
   ]
  },
@@ -8251,9 +8270,9 @@
  },
  "ai_usage": {
   "date": "2026-12-23",
-  "ok": 46,
-  "fail": 35,
-  "limit": 70
+  "ok": 53,
+  "fail": 42,
+  "limit": 84
  },
  "posted_heads": [
   {
@@ -8578,7 +8597,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 03:41",
+  "time": "2026-12-23 03:53",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8681,12 +8700,12 @@
  },
  "article_diag": {
   "date": "2026-12-23",
-  "tried": 6,
-  "decoded": 6,
-  "text": 6,
-  "story": 4
+  "tried": 8,
+  "decoded": 8,
+  "text": 8,
+  "story": 6
  },
- "ai_last_error": "03:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "03:52 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-23",
   "models": [
@@ -8729,14 +8748,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 24,
+   "fail": 25,
    "items": 10,
-   "fail_streak": 79,
+   "fail_streak": 80,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
-   "ok": 20,
+   "ok": 21,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8744,7 +8763,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 20,
+   "ok": 21,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8752,7 +8771,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 23,
+   "ok": 24,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8760,7 +8779,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 24,
+   "ok": 25,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8768,7 +8787,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 24,
+   "ok": 25,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8777,14 +8796,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 24,
+   "fail": 25,
    "items": 10,
-   "fail_streak": 93,
+   "fail_streak": 94,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 24,
+   "ok": 25,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8976,8 +8995,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 12,
-  "old": 12,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9065,8 +9084,8 @@
   "date": "2026-12-23",
   "count": 0,
   "last": 1797955909.9928443,
-  "city_i": 8,
-  "dry": 1797979307.7221737
+  "city_i": 12,
+  "dry": 1797979916.0308511
  },
  "gemini_day_dead": {
   "day": "2026-12-22",
@@ -9741,13 +9760,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 21:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 21:30",
    "ok": true,
    "n": 0,
@@ -10015,6 +10027,13 @@
   },
   {
    "t": "12-23 03:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 03:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14344,16 +14363,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-20 16:53",
-   "new": "سنڌ حڪومت گندن جو اگهه گهٽائي 425 روپيا ڪري ڇڏيو، شگر ملز مالڪن هدايتن",
-   "old": "سنڌ ۽ پنجاب ۾ ڪمند جو اگهه مقرر"
-  },
-  {
-   "t": "12-20 21:41",
-   "new": "سانگهڙ ۾ گئس سليڊر جو ڌماڪو، اٺ ڄڻا زخمي",
-   "old": "سانگهڙ ۾ برياني دڪان تي سلنڈر ڌماڪو، 8 ڄڻا زخمي"
-  },
-  {
    "t": "12-21 05:11",
    "new": "سانگهڙ ۾ گيس سلڌر ڌماڪو، ڪمشنر نوٽيس ورتو",
    "old": "سانگهڙ ۾ برياني دڪان تي سلنڈر ڌماڪو، 8 ڄڻا زخمي"
@@ -14492,6 +14501,16 @@
    "t": "12-23 03:32",
    "new": "سونهن جي اگهن ۾ وڏي گهٽتائي",
    "old": "ملڪ ۾ سون جي اگهه ۾ وڏي گهٽتائي"
+  },
+  {
+   "t": "12-23 03:52",
+   "new": "پيٽرول اگهه ۾ واڌ",
+   "old": "پيٽرل اگهه برقرار، ڊيزل هڪ رپيو سستو"
+  },
+  {
+   "t": "12-23 03:53",
+   "new": "پنجاب ۾ ڪمند جو اگهه، هارين جو احتجاج",
+   "old": "پنجاب ۾ ڪمند جو اگهه مقرر ڪرڻ جو مطالبو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14512,7 +14531,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
+  "repeat": 4
  },
  "_dup": true
 }
