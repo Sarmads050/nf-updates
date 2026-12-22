@@ -1726,7 +1726,7 @@
  "tg_offset": 92058810,
  "daily": {
   "date": "2026-12-21",
-  "count": 1
+  "count": 2
  },
  "last_digest": "2026-12-21",
  "alert_day": "2026-12-14",
@@ -1736,7 +1736,7 @@
   "last_week": "",
   "last_check": "2026-12-22"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1942,7 +1942,7 @@
    "96e510feb054f34d"
   ]
  },
- "last_post_id": "1444130002106066_122131082619503839",
+ "last_post_id": "1444130002106066_122131093179503839",
  "shareable": [
   {
    "id": "1444130002106066_122130888687503839",
@@ -2660,7 +2660,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-22 07:53",
+  "time": "2026-12-22 08:02",
   "items": 5,
   "sample": [
    "Sydney Sixers v Melbourne Renegades",
@@ -2675,8 +2675,8 @@
  },
  "all_posts": {
   "date": "2026-12-22",
-  "count": 9,
-  "last": 1797904891.8208404
+  "count": 10,
+  "last": 1797908562.139049
  },
  "perf": {
   "posts": [
@@ -8263,9 +8263,9 @@
  },
  "ai_usage": {
   "date": "2026-12-22",
-  "ok": 81,
-  "fail": 71,
-  "limit": 134
+  "ok": 82,
+  "fail": 72,
+  "limit": 136
  },
  "posted_heads": [
   {
@@ -8590,10 +8590,10 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-22 07:53",
+  "time": "2026-12-22 08:02",
   "steps": []
  },
- "roundup_am": "2026-12-21",
+ "roundup_am": "2026-12-22",
  "group_shares": {
   "1": {
    "date": "2026-12-21",
@@ -8698,7 +8698,7 @@
   "text": 9,
   "story": 8
  },
- "ai_last_error": "07:53 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-22",
   "models": [
@@ -8740,31 +8740,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-22",
-   "ok": 34,
+   "ok": 35,
    "fail": 16,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-22",
-   "ok": 35,
+   "ok": 36,
    "fail": 15,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-22",
-   "ok": 35,
+   "ok": 36,
    "fail": 15,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8772,7 +8772,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8780,7 +8780,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8788,7 +8788,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 35,
+   "ok": 36,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8796,7 +8796,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-22",
-   "ok": 38,
+   "ok": 39,
    "fail": 12,
    "items": 15,
    "fail_streak": 0,
@@ -8934,18 +8934,18 @@
  "region_posts": {
   "date": "2026-12-22",
   "district": 0,
-  "sindh": 1,
+  "sindh": 2,
   "pakistan": 7
  },
  "report_acc": {
   "posted": 0,
-  "found": 5,
-  "old": 5,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-22 07",
+ "report_hour": "2026-12-22 08",
  "kawish_upload_times": {
   "_date": "2026-12-22",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9622,13 +9622,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 01:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 01:40",
    "ok": true,
    "n": 0,
@@ -9900,107 +9893,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-22 08:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-22",
  "recent_posts": [
-  {
-   "t": 1797732284,
-   "h": "نوشهروفيروز جو اڄ | 20-12-2026",
-   "b": "11 رَجَب 1448ھ نماز جا وقت: فجر 05:48 | ظهر 12:25 | عصر 16:02 مغرب 17:39 | عشا 19:02 سج اڀرڻ 07:11 اڄ جو",
-   "tt": [
-    "#12",
-    "#20",
-    "نوشهروفيروز"
-   ],
-   "bt": [
-    "#11",
-    "#12",
-    "#1448",
-    "#16",
-    "#17",
-    "#19",
-    "#2",
-    "#20",
-    "#25",
-    "#28",
-    "#39",
-    "#48",
-    "#5",
-    "#7",
-    "1448ه",
-    "اوهان",
-    "اڀرڻ",
-    "رجب",
-    "سٺو",
-    "سڀني",
-    "ظهر",
-    "عشا",
-    "عصر",
-    "فجر",
-    "مغرب",
-    "موسم",
-    "نماز",
-    "نوشهروفيروز",
-    "وقت",
-    "ڏينهن",
-    "ڪجهه",
-    "ڪڪر",
-    "گذري",
-    "گرمي",
-    "گهٽ"
-   ]
-  },
-  {
-   "t": 1797735107,
-   "h": "سانگهڙ شوگر ملز جي اسٽاڪ پرائس ۽ ڪاروباري تفصيل جاري",
-   "b": "ياهو فنانس ڪينيڊا پاران سانگهڙ شوگر ملز لمیٹڊ (SANSM.KA) جي اسٽاڪ پرائس، مارڪيٽ جي تازين خبرن، ڪوٽس ۽ هسٽري",
-   "tt": [
-    "اسٽاڪ",
-    "تفصيل",
-    "جاري",
-    "سانگهڙ",
-    "شوگر",
-    "ملز",
-    "پرائس",
-    "ڪاروباري"
-   ],
-   "bt": [
-    "sansm",
-    "اسٽاڪ",
-    "اهن",
-    "اهي",
-    "بابت",
-    "تازين",
-    "تفصيل",
-    "جاري",
-    "خبرن،",
-    "سال",
-    "سانگهڙ",
-    "سرمايه",
-    "شوگر",
-    "شيئرز",
-    "فنانس",
-    "قيمت",
-    "لميٹڊ",
-    "مارڪيٽ",
-    "مالي",
-    "مرحلي",
-    "معلومات",
-    "ملز",
-    "مهيا",
-    "هسٽري",
-    "واپار",
-    "ياهو",
-    "پاران",
-    "پرائس",
-    "پرائس،",
-    "ڪارن",
-    "ڪاروباري",
-    "ڪوٽس",
-    "ڪينيڊا"
-   ]
-  },
   {
    "t": 1797737091,
    "h": "پنجاب ۽ آذربائيجان جو زراعت ۾ تعاون تي اتفاق",
@@ -14259,6 +14162,46 @@
     "گذري",
     "گرمي",
     "گهٽ"
+   ]
+  },
+  {
+   "t": 1797908562,
+   "h": "صبح جون سنڌ جون اهم خبرون",
+   "b": "22 ڊسمبر 2026 1️⃣ آءِ ايم ايف پاران سولر پينلز ۽ کاد تي ٽيڪس رعايت ختم ڪرڻ جي سفارش آءِ ايم ايف پنهنجي رپورٽ",
+   "tt": [
+    "اهم",
+    "خبرون",
+    "سنڌ",
+    "صبح"
+   ],
+   "bt": [
+    "#22",
+    "اهم",
+    "اهي۔",
+    "ايس",
+    "ايف",
+    "ايم",
+    "خبرون",
+    "ختم",
+    "رعايت",
+    "رپورٽ",
+    "سفارش",
+    "سنڌ",
+    "سولر",
+    "صبح",
+    "صوبن",
+    "لاڳو",
+    "نظام",
+    "هڪجهڙو",
+    "وفاق",
+    "ٽيڪس",
+    "پاران",
+    "پنهنجي",
+    "پينلز",
+    "ڊسمبر",
+    "ڪاد",
+    "ڪرڻ",
+    "ڪرڻ،"
    ]
   }
  ],
