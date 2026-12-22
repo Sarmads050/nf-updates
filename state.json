@@ -1703,7 +1703,15 @@
   "31e086fdc6346d52": 1797920542.8959348,
   "eec7f0116a792cc4": 1797920542.8959358,
   "393ccc74eb04871b": 1797920542.8959367,
-  "b37018802071e477": 1797920542.895939
+  "b37018802071e477": 1797920542.895939,
+  "ed520bdae0e7af69": 1797921185.9900537,
+  "86a7c3caac4bd101": 1797921185.990216,
+  "4ce65707dc9061ac": 1797921222.2647226,
+  "f353851f7f25cd4d": 1797921222.2647262,
+  "8db4196896027fa0": 1797921222.264727,
+  "a7acf9f56a128f84": 1797921222.264728,
+  "7e04faefca2102e9": 1797921222.2647295,
+  "5245c6d71eade7ed": 1797921222.2649164
  },
  "pending": {},
  "queue": [],
@@ -2644,7 +2652,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-22 11:23",
+  "time": "2026-12-22 11:34",
   "items": 5,
   "sample": [
    "Sydney Sixers v Melbourne Renegades",
@@ -8239,9 +8247,9 @@
  },
  "ai_usage": {
   "date": "2026-12-22",
-  "ok": 127,
-  "fail": 118,
-  "limit": 220
+  "ok": 137,
+  "fail": 128,
+  "limit": 240
  },
  "posted_heads": [
   {
@@ -8566,7 +8574,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-22 11:23",
+  "time": "2026-12-22 11:34",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8669,12 +8677,12 @@
  },
  "article_diag": {
   "date": "2026-12-22",
-  "tried": 15,
-  "decoded": 15,
-  "text": 14,
-  "story": 12
+  "tried": 17,
+  "decoded": 17,
+  "text": 16,
+  "story": 14
  },
- "ai_last_error": "11:22 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:34 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-22",
   "models": [
@@ -8717,30 +8725,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-22",
    "ok": 52,
-   "fail": 19,
+   "fail": 20,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-22",
    "ok": 53,
-   "fail": 18,
+   "fail": 19,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-22",
    "ok": 53,
-   "fail": 18,
+   "fail": 19,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8748,7 +8756,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8756,7 +8764,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8764,7 +8772,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 56,
+   "ok": 57,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8772,7 +8780,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-22",
-   "ok": 59,
+   "ok": 60,
    "fail": 12,
    "items": 15,
    "fail_streak": 0,
@@ -8915,8 +8923,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9566,13 +9574,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 05:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 05:10",
    "ok": true,
    "n": 0,
@@ -9840,6 +9841,13 @@
   },
   {
    "t": "12-22 11:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-22 11:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14142,11 +14150,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-19 16:23",
-   "new": "ڪمند جي آبادگارن جي هڙتال ۽ احتجاج جو اعلان",
-   "old": "ڪمند جي قيمت تي پي ٽي آءِ جو ڊيڊلائين"
-  },
-  {
    "t": "12-20 00:51",
    "new": "پاڪستان ۾ انٽرنيٽ آف ٿنگس لاءِ پهرين نيٽ ورڪ جو افتتاح",
    "old": "پاڪستان ۾ پهرين آءِ او ٽي نيٽ ورڪ جو افتتاح"
@@ -14290,6 +14293,11 @@
    "t": "12-22 09:41",
    "new": "سوني جي قيمت ۾ گهٽتائي",
    "old": "شام جون سنڌ جون اهم خبرون"
+  },
+  {
+   "t": "12-22 11:34",
+   "new": "ايم پي سي پاران کنڊ جي برآمد ۽ مقامي خريداري جي منظوري",
+   "old": "سنڌ | گني جي کاشتڪارن لاءَ پنج لک ميٽرڪ ٽن اضافي چيني جي برآمد جي منظو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14306,10 +14314,11 @@
  "quality": {
   "date": "2026-12-22",
   "editor_fixed": 12,
-  "editor_rejected": 1,
+  "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
