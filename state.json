@@ -1711,7 +1711,9 @@
   "ce9bacac4ed7c34c": 1797935729.2519362,
   "7853f4a05d3c9b41": 1797935729.2519367,
   "e8f8f3681047850f": 1797935729.2519379,
-  "10d0f8cdbe771fd8": 1797935729.252084
+  "10d0f8cdbe771fd8": 1797935729.252084,
+  "0915cf437057124e": 1797936714.0966687,
+  "c6e8747377fc9c0b": 1797936726.2034533
  },
  "pending": {},
  "queue": [],
@@ -1784,7 +1786,7 @@
  "sindh_single": {
   "date": "2026-12-22",
   "count": 0,
-  "last": 1797927743.3843782,
+  "last": 1797936759.5387762,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2660,10 +2662,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-22 15:41",
+  "time": "2026-12-22 15:52",
   "items": 5,
   "sample": [
-   "Sydney Sixers 78/3 * v Melbourne Renegades 228/9",
+   "Sydney Sixers 108/3 * v Melbourne Renegades 228/9",
    "South Africa Women v India Women",
    "Bengaluru Strikers v Majhi Mumbai"
   ]
@@ -8263,9 +8265,9 @@
  },
  "ai_usage": {
   "date": "2026-12-22",
-  "ok": 201,
-  "fail": 196,
-  "limit": 346
+  "ok": 205,
+  "fail": 199,
+  "limit": 353
  },
  "posted_heads": [
   {
@@ -8590,7 +8592,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-22 15:41",
+  "time": "2026-12-22 15:52",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8698,7 +8700,7 @@
   "text": 21,
   "story": 19
  },
- "ai_last_error": "15:35 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:52 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-22",
   "models": [
@@ -8741,14 +8743,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-22",
    "ok": 69,
-   "fail": 29,
+   "fail": 30,
    "items": 10,
-   "fail_streak": 5,
+   "fail_streak": 6,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-22",
-   "ok": 73,
+   "ok": 74,
    "fail": 25,
    "items": 10,
    "fail_streak": 0,
@@ -8756,7 +8758,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-22",
-   "ok": 74,
+   "ok": 75,
    "fail": 24,
    "items": 10,
    "fail_streak": 0,
@@ -8764,7 +8766,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 93,
+   "ok": 94,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8772,7 +8774,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8780,7 +8782,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8789,14 +8791,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-22",
    "ok": 64,
-   "fail": 34,
+   "fail": 35,
    "items": 10,
-   "fail_streak": 19,
+   "fail_streak": 20,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-22",
-   "ok": 85,
+   "ok": 86,
    "fail": 13,
    "items": 15,
    "fail_streak": 0,
@@ -8939,8 +8941,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9026,8 +9028,8 @@
  "sindh_stream": {
   "date": "2026-12-22",
   "count": 10,
-  "last": 1797928864.9107804,
-  "city_i": 20,
+  "last": 1797936704.5044744,
+  "city_i": 24,
   "dry": 1797935713.4783986
  },
  "gemini_day_dead": {
@@ -9648,13 +9650,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 09:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 09:30",
    "ok": true,
    "n": 0,
@@ -9922,6 +9917,13 @@
   },
   {
    "t": "12-22 15:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-22 15:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14434,11 +14436,6 @@
  "repeat_log": [
   {
    "t": "12-20 03:41",
-   "new": "آمدني جو حدفورو نه ٿيڻ تي مني بجيٽ جو امڪان",
-   "old": "ايف بي آر شارٽ فال سبب نوان ٽيڪس لڳڻ جو امڪان"
-  },
-  {
-   "t": "12-20 03:41",
    "new": "ڪڻڪ ۽ ڪمند جي حوالي سان اهم فيصلو",
    "old": "ڪمند جي قيمت تي پي ٽي آءِ جو ڊيڊلائين"
   },
@@ -14581,6 +14578,11 @@
    "t": "12-22 13:20",
    "new": "رضوان جي سفر بابت غير يقيني صورتحال برقرار",
    "old": "محمد رضوان جي پرڏيهه سفر واري مامري تي ابهام برقرار"
+  },
+  {
+   "t": "12-22 15:51",
+   "new": "سنڌ ۾ بااختيار مڪاني نظام لاءِ پيپلز پارٽي جو مشاورت جو فيصلو",
+   "old": "سنڌ ۾ بااختيار مڪاني نظام جوڙڻ جي هدايت: بلاول ڀٽو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14601,6 +14603,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
- }
+  "repeat": 7
+ },
+ "_dup": true
 }
