@@ -13,8 +13,13 @@ owner ✅ dabaye tab hi Facebook par lagti hai.** Claude kabhi seedha Facebook p
      bandar (Debal, Thatta), sciences/architecture, Sindh ki dastkari, Ajrak, Sindhi ilm-o-adab, Sindh ka mausam/dariya ke saath rishta.
    - **research**: Sindh par Jan 2026 se ab tak (ya naye) research: sehat, taleem, zarat, paani, mausam, archaeology, maeeshat, iqtisadiyat, tech...
      Peer-reviewed journal / jaamia / bharosemand idara (UN, World Bank, WHO, Pak universities) ka primary source kholo.
-3. **Gehri research (zaroori):** kam az kam 3 alag sources; primary source (UNESCO, journal paper, official report) khud kholo;
-   har number, saal, naam verify karo. Jo pakka na ho wo na likho ya "andaza/mutabiq" ke saath likho. Research mein dizain/sample/limitation
+3. **Gehri research (zaroori):** kam az kam 3 alag sources; primary source (UNESCO, journal paper, official report) kholo agar khul jaye.
+   **Narm qaida (owner ka faisla 22 Dec 2026):** kuch sites (UNESCO, Dawn, Harappa) robot ko 403 deti hain. Aisa ho to primary source par ruk kar
+   video band mat karo: 3 alag bharosemand pages (Wikipedia, Britannica ya university/museum/akhbar ke pages; WebSearch ke natayij bhi chalte hain)
+   se milao. Sirf wohi saal/number/naam likho jo kam az kam 2 alag sources mein ek jaisa ho. Jahan sources aapas mein farq karein
+   (misaal: 5 se 10 lakh qabrein) wahan "andaza/mutabiq" likho ya number chhor do. Koi ek ajeeb dawa kisi ek hi source par ho to chhor do.
+   Wikipedia 429 de to kuch der baad dobara try karo ya doosre source lo. Video phir bhi Telegram par Sarmad ke ✅ ke baghair post nahi hoti.
+   Har number, saal, naam verify karo. Jo pakka na ho wo na likho ya "andaza/mutabiq" ke saath likho. Research mein dizain/sample/limitation
    ho to ek jumle mein batao (jhooti taareef nahi). Pro-Sindh ka matlab Sindh ki sachi khoobiyan dikhana hai, kisi doosre sooba/qaum
    ki burai ya siyasat ya mazhabi bahas ke baghair.
 4. Qaide: koi siyasi party/leader ki taareef-tanqeed nahi, mazhabi shakhsiyat ke qisse nahi, fauj ke baare mein manfi nahi, bachon ke liye saaf,
