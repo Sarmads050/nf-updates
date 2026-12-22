@@ -1719,7 +1719,19 @@
   "e7b1df2f000f73fc": 1797972134.9062755,
   "b7f04088abbb5698": 1797972134.9062767,
   "d87bb49ebaa3b082": 1797972134.9062777,
-  "4671fb01ea99d7de": 1797972134.9064481
+  "4671fb01ea99d7de": 1797972134.9064481,
+  "f602f742b686b2fe": 1797975118.5351012,
+  "97b0d63c1fe2236b": 1797975118.535104,
+  "e94930ac075e9766": 1797975118.5351057,
+  "8f344a07ddb871bf": 1797975118.535107,
+  "661eca6bb769c8f7": 1797975118.5351076,
+  "87a4345b7841aa43": 1797975118.5351088,
+  "4f49bcc0065884ef": 1797975118.5351093,
+  "6859990dcb40abc7": 1797975118.5351107,
+  "3ccc8f0201970a2d": 1797975118.5351114,
+  "a08474cd43a9ff90": 1797975118.5353112,
+  "6faab6b30507fb85": 1797975133.998857,
+  "73d718cedcfd432a": 1797975133.9988587
  },
  "pending": {},
  "queue": [],
@@ -2686,12 +2698,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 02:22",
-  "items": 7,
+  "time": "2026-12-23 02:32",
+  "items": 5,
   "sample": [
    "South Africa Women 224/10 * v India Women 378/5",
-   "India 169/5 * v Sri Lanka 168/8",
-   "Delhi Superheros 88/8 * v Tiigers Of Kolkata 92/9"
+   "New Zealand Women v Bangladesh Women",
+   "Adelaide Strikers v Sydney Thunder"
   ]
  },
  "agri_news": {
@@ -8225,9 +8237,9 @@
  },
  "ai_usage": {
   "date": "2026-12-23",
-  "ok": 28,
-  "fail": 20,
-  "limit": 40
+  "ok": 32,
+  "fail": 24,
+  "limit": 48
  },
  "posted_heads": [
   {
@@ -8552,7 +8564,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 02:22",
+  "time": "2026-12-23 02:32",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8655,12 +8667,12 @@
  },
  "article_diag": {
   "date": "2026-12-23",
-  "tried": 3,
-  "decoded": 3,
-  "text": 3,
-  "story": 2
+  "tried": 4,
+  "decoded": 4,
+  "text": 4,
+  "story": 3
  },
- "ai_last_error": "02:22 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "02:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-23",
   "models": [
@@ -8703,30 +8715,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 16,
+   "fail": 17,
    "items": 10,
-   "fail_streak": 71,
+   "fail_streak": 72,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
-   "ok": 14,
+   "ok": 15,
    "fail": 2,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 14,
+   "ok": 15,
    "fail": 2,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 15,
+   "ok": 16,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8734,7 +8746,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 16,
+   "ok": 17,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8742,7 +8754,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 16,
+   "ok": 17,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8751,14 +8763,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 16,
+   "fail": 17,
    "items": 10,
-   "fail_streak": 85,
+   "fail_streak": 86,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 16,
+   "ok": 17,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8950,8 +8962,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 6,
-  "old": 6,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9039,8 +9051,8 @@
   "date": "2026-12-23",
   "count": 0,
   "last": 1797955909.9928443,
-  "city_i": 14,
-  "dry": 1797972109.069085
+  "city_i": 18,
+  "dry": 1797975111.6404657
  },
  "gemini_day_dead": {
   "day": "2026-12-22",
@@ -9707,13 +9719,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 20:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 20:20",
    "ok": true,
    "n": 1,
@@ -9983,6 +9988,13 @@
   },
   {
    "t": "12-23 02:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 02:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14388,11 +14400,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-20 08:11",
-   "new": "سنڌ | گنے جي گھٽ ۾ گھٽ خريداري قيمت مقرر",
-   "old": "سنڌ ۽ پنجاب ۾ ڪمند جو اگهه مقرر"
-  },
-  {
    "t": "12-20 08:12",
    "new": "سنڌ ۽ پنجاب ۾ ڪمند جو اگهه مقرر",
    "old": "سنڌ ۽ پنجاب ۾ ڪمند جو اگهه مقرر"
@@ -14536,6 +14543,11 @@
    "t": "12-22 22:16",
    "new": "سنڌ | پيٽرس جي قيمت ۾ واڌ",
    "old": "پيٽرل اگهه برقرار، ڊيزل هڪ رپيو سستو"
+  },
+  {
+   "t": "12-23 02:32",
+   "new": "پيٽرول اگهه ۾ واڌ",
+   "old": "پيٽرل اگهه برقرار، ڊيزل هڪ رپيو سستو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14556,6 +14568,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 0
- }
+  "repeat": 1
+ },
+ "_dup": true
 }
