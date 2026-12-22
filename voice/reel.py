@@ -118,7 +118,13 @@ def write_script(stories):
               "- \"line\": one on-screen sentence (max 18 words) with the most important fact.\n"
               "Write head/line/say in Sindhi (Arabic script) with correct spelling.\n"
               "Return JSON: {\"items\": [{\"ok\": boolean, \"say\": string, \"head\": string, \"line\": string}]}")
-    res = bot.ask_gemini(prompt) if bot.GEMINI_KEY else bot.ask_openrouter(prompt)
+    res = None
+    for attempt in range(3):  # AI kabhi quota/busy ho: dobara, phir doosra provider
+        res = (bot.ask_gemini(prompt) if bot.GEMINI_KEY and attempt != 2 else None) or bot.ask_openrouter(prompt)
+        if isinstance(res, dict) and isinstance(res.get("items"), list):
+            break
+        log("script AI jawab nahi, dobara koshish", attempt + 1)
+        time.sleep(20)
     items = (res or {}).get("items") if isinstance(res, dict) else None
     if not isinstance(items, list) or len(items) < len(stories):
         return None
