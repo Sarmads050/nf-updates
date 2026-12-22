@@ -1,10 +1,5 @@
 {
  "seen": {
-  "3000056e7dab2915": 1797321829.5120974,
-  "2bb9c888e02533ca": 1797321829.5120995,
-  "f668506a98faff84": 1797321829.5121007,
-  "33a278af5ebe1b1a": 1797321829.512102,
-  "377970a79a8af1b4": 1797322066.1106799,
   "8c49aa6bd78603bc": 1797322329.6689236,
   "6a278db660f9151c": 1797322409.3894312,
   "18ac0e9871ba677e": 1797322409.3896432,
@@ -1698,7 +1693,13 @@
   "f8d0412f831350f7": 1797925877.0542824,
   "632b57e9b4c01a3a": 1797925877.0542839,
   "067aa9e55e3fe478": 1797925877.0542848,
-  "fb72c128acd72888": 1797925877.0542865
+  "fb72c128acd72888": 1797925877.0542865,
+  "3deabc89ea7d7ee3": 1797927199.792654,
+  "2bb9c888e02533ca": 1797927199.792657,
+  "b976ce611737edc2": 1797927380.500994,
+  "e5adacc096f10c5a": 1797927380.501274,
+  "bf7299b84c0c4c91": 1797927701.6192944,
+  "a69a37dd9305787f": 1797927701.6192973
  },
  "pending": {},
  "queue": [],
@@ -1716,7 +1717,7 @@
   "last_week": "",
   "last_check": "2026-12-22"
  },
- "gemini_model": "gemini-3.1-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1771,7 +1772,7 @@
  "sindh_single": {
   "date": "2026-12-22",
   "count": 0,
-  "last": 1797918684.332896,
+  "last": 1797927743.3843782,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2648,10 +2649,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-22 13:01",
+  "time": "2026-12-22 13:25",
   "items": 5,
   "sample": [
-   "Sydney Sixers v Melbourne Renegades",
+   "Sydney Sixers v Melbourne Renegades 33/1 *",
    "South Africa Women v India Women",
    "Bengaluru Strikers v Majhi Mumbai"
   ]
@@ -8243,9 +8244,9 @@
  },
  "ai_usage": {
   "date": "2026-12-22",
-  "ok": 161,
-  "fail": 146,
-  "limit": 278
+  "ok": 167,
+  "fail": 158,
+  "limit": 284
  },
  "posted_heads": [
   {
@@ -8570,7 +8571,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-22 13:01",
+  "time": "2026-12-22 13:25",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8673,12 +8674,12 @@
  },
  "article_diag": {
   "date": "2026-12-22",
-  "tried": 17,
-  "decoded": 17,
-  "text": 16,
-  "story": 14
+  "tried": 18,
+  "decoded": 18,
+  "text": 17,
+  "story": 15
  },
- "ai_last_error": "12:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:24 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-22",
   "models": [
@@ -8720,7 +8721,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-22",
-   "ok": 60,
+   "ok": 61,
    "fail": 22,
    "items": 10,
    "fail_streak": 0,
@@ -8728,7 +8729,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-22",
-   "ok": 61,
+   "ok": 62,
    "fail": 21,
    "items": 10,
    "fail_streak": 0,
@@ -8736,7 +8737,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-22",
-   "ok": 61,
+   "ok": 62,
    "fail": 21,
    "items": 10,
    "fail_streak": 0,
@@ -8744,7 +8745,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8752,7 +8753,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8760,7 +8761,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 82,
+   "ok": 83,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8769,14 +8770,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-22",
    "ok": 64,
-   "fail": 18,
+   "fail": 19,
    "items": 10,
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-22",
-   "ok": 69,
+   "ok": 70,
    "fail": 13,
    "items": 15,
    "fail_streak": 0,
@@ -8919,8 +8920,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 1,
+  "old": 1,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9006,20 +9007,15 @@
  "sindh_stream": {
   "date": "2026-12-22",
   "count": 8,
-  "last": 1797925874.7700803,
-  "city_i": 24,
-  "dry": 1797919459.744025
+  "last": 1797927075.704569,
+  "city_i": 6,
+  "dry": 1797927199.7926583
  },
  "gemini_day_dead": {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "models": [
-   "gemini-flash-latest",
-   "gemini-3.8-flash",
    "gemini-3.7-flash",
-   "gemini-3.5-flash",
-   "gemini-3.6-flash",
-   "gemini-flash-lite-latest",
-   "gemini-3.5-flash-lite"
+   "gemini-3.8-flash"
   ]
  },
  "tg_done": [
@@ -9588,13 +9584,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 06:45",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 06:50",
    "ok": true,
    "n": 0,
@@ -9862,6 +9851,13 @@
   },
   {
    "t": "12-22 13:01",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-22 13:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14187,11 +14183,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-20 00:51",
-   "new": "پاڪستان ۾ انٽرنيٽ آف ٿنگس لاءِ پهرين نيٽ ورڪ جو افتتاح",
-   "old": "پاڪستان ۾ پهرين آءِ او ٽي نيٽ ورڪ جو افتتاح"
-  },
-  {
    "t": "12-20 03:41",
    "new": "آمدني جو حدفورو نه ٿيڻ تي مني بجيٽ جو امڪان",
    "old": "ايف بي آر شارٽ فال سبب نوان ٽيڪس لڳڻ جو امڪان"
@@ -14335,6 +14326,11 @@
    "t": "12-22 11:34",
    "new": "ايم پي سي پاران کنڊ جي برآمد ۽ مقامي خريداري جي منظوري",
    "old": "سنڌ | گني جي کاشتڪارن لاءَ پنج لک ميٽرڪ ٽن اضافي چيني جي برآمد جي منظو"
+  },
+  {
+   "t": "12-22 13:20",
+   "new": "رضوان جي سفر بابت غير يقيني صورتحال برقرار",
+   "old": "محمد رضوان جي پرڏيهه سفر واري مامري تي ابهام برقرار"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14355,6 +14351,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
- }
+  "repeat": 6
+ },
+ "_dup": true
 }
