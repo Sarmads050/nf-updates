@@ -1,15 +1,5 @@
 {
  "seen": {
-  "7939dbd7928aa1dc": 1797302634.6158767,
-  "773ea17befb61734": 1797302643.3807542,
-  "dfc835892b4d326d": 1797302643.380757,
-  "978d0ca7666dd78b": 1797302643.3807585,
-  "6aba0fe26593175f": 1797302643.3807597,
-  "039b43610d69fc9c": 1797302643.380761,
-  "5f62a66a6c07d328": 1797302643.3807614,
-  "c56b5e6cadcf32bd": 1797302643.380763,
-  "039376de294d5148": 1797302643.3807642,
-  "ecc03a979b37c451": 1797302643.3809063,
   "a35101ba726915bd": 1797304956.0727224,
   "48f9844032c1b55a": 1797305652.5191293,
   "71211850714c79ac": 1797306827.971904,
@@ -1704,7 +1694,12 @@
   "b57dbfaad3775ac6": 1797901509.0956213,
   "619bd66ad6de5f08": 1797904138.2201812,
   "9f90defea4a7f961": 1797906227.962751,
-  "23d4a7cb5e0df099": 1797906227.9627533
+  "23d4a7cb5e0df099": 1797906227.9627533,
+  "0eb5346a79bfd4cf": 1797908038.1423101,
+  "85de86e7632fcd2a": 1797908038.142313,
+  "6d59f254b08c70ca": 1797908038.1423142,
+  "e2ecb4cf77ef7ec5": 1797908038.142315,
+  "6e30ae8cd526fa5e": 1797908038.1423163
  },
  "pending": {},
  "queue": [],
@@ -2665,7 +2660,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-22 07:41",
+  "time": "2026-12-22 07:53",
   "items": 5,
   "sample": [
    "Sydney Sixers v Melbourne Renegades",
@@ -5093,24 +5088,8 @@
   "last": 1797890197.8343284
  },
  "trends": {
-  "last": 1797896754.6769965,
+  "last": 1797907943.1056387,
   "terms": [
-   {
-    "term": "google ai",
-    "traffic": 500,
-    "news": "The free Gemini Agent begins rolling out in Gemini app today",
-    "t": 1797295869,
-    "cat": "technology",
-    "sindh": false
-   },
-   {
-    "term": "silver palace codes",
-    "traffic": 200,
-    "news": "Silver Palace Officially Launches Today!",
-    "t": 1797295869,
-    "cat": "technology",
-    "sindh": false
-   },
    {
     "term": "uae vs kuwait",
     "traffic": 1000,
@@ -8222,15 +8201,71 @@
     "t": 1797896754,
     "cat": "technology",
     "sindh": false
+   },
+   {
+    "term": "sahibzada farhan century national t20",
+    "traffic": 500,
+    "news": "Sahibzada Farhan hits 41-ball century in National T20 Cup Silver",
+    "t": 1797907943,
+    "cat": "cricket",
+    "sindh": false
+   },
+   {
+    "term": "athletic bilbao vs real betis standings",
+    "traffic": 100,
+    "news": "Williams brothers hero and villain as resilient Bilbao beat Betis in Christmas thriller",
+    "t": 1797907943,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "korean drama",
+    "traffic": 100,
+    "news": "New K-Dramas on Netflix in January 2027",
+    "t": 1797907943,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "price",
+    "traffic": 500,
+    "news": "PM’s fuel subsidy scheme ends today after Rs80b relief",
+    "t": 1797907943,
+    "cat": "fuel",
+    "sindh": false
+   },
+   {
+    "term": "sri lanka national cricket team",
+    "traffic": 1000,
+    "news": "India v Sri Lanka First T20 Tips: Back Kishan and Sharma as hosts' batters dominate",
+    "t": 1797907943,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "claude opus 5.6",
+    "traffic": 500,
+    "news": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "t": 1797907943,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "jannik sinner",
+    "traffic": 100,
+    "news": "Sinner, definito il programma di recupero: dopo Natale volerà a Doha",
+    "t": 1797907943,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-22",
-  "ok": 79,
-  "fail": 69,
-  "limit": 130
+  "ok": 81,
+  "fail": 71,
+  "limit": 134
  },
  "posted_heads": [
   {
@@ -8555,7 +8590,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-22 07:41",
+  "time": "2026-12-22 07:53",
   "steps": []
  },
  "roundup_am": "2026-12-21",
@@ -8663,7 +8698,7 @@
   "text": 9,
   "story": 8
  },
- "ai_last_error": "07:23 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "07:53 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-22",
   "models": [
@@ -8706,30 +8741,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-22",
    "ok": 34,
-   "fail": 15,
+   "fail": 16,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-22",
    "ok": 35,
-   "fail": 14,
+   "fail": 15,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-22",
    "ok": 35,
-   "fail": 14,
+   "fail": 15,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8737,7 +8772,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8745,7 +8780,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8753,7 +8788,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 34,
+   "ok": 35,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8761,7 +8796,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-22",
-   "ok": 37,
+   "ok": 38,
    "fail": 12,
    "items": 15,
    "fail_streak": 0,
@@ -8904,8 +8939,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8992,8 +9027,8 @@
   "date": "2026-12-22",
   "count": 1,
   "last": 1797898866.7915006,
-  "city_i": 14,
-  "dry": 1797907265.0111656
+  "city_i": 18,
+  "dry": 1797908028.5875678
  },
  "gemini_day_dead": {
   "day": "2026-12-21",
@@ -9587,13 +9622,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 01:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 01:30",
    "ok": true,
    "n": 0,
@@ -9861,6 +9889,13 @@
   },
   {
    "t": "12-22 07:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-22 07:50",
    "ok": true,
    "n": 0,
    "ids": [],
