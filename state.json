@@ -1698,7 +1698,9 @@
   "36678292297d2c31": 1797910285.9265115,
   "304a5fb03a86732f": 1797910285.9265127,
   "25023bca530ea2d9": 1797910285.9267054,
-  "84d497a6d9bcbe3b": 1797913886.566754
+  "84d497a6d9bcbe3b": 1797913886.566754,
+  "508f18383890635e": 1797914482.719359,
+  "31863f8464e22677": 1797914482.7195044
  },
  "pending": {},
  "queue": [],
@@ -2636,7 +2638,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-22 09:32",
+  "time": "2026-12-22 09:41",
   "items": 5,
   "sample": [
    "Sydney Sixers v Melbourne Renegades",
@@ -8239,9 +8241,9 @@
  },
  "ai_usage": {
   "date": "2026-12-22",
-  "ok": 99,
-  "fail": 90,
-  "limit": 168
+  "ok": 103,
+  "fail": 94,
+  "limit": 176
  },
  "posted_heads": [
   {
@@ -8566,7 +8568,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-22 09:32",
+  "time": "2026-12-22 09:41",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8669,12 +8671,12 @@
  },
  "article_diag": {
   "date": "2026-12-22",
-  "tried": 13,
-  "decoded": 13,
-  "text": 12,
-  "story": 10
+  "tried": 14,
+  "decoded": 14,
+  "text": 13,
+  "story": 11
  },
- "ai_last_error": "09:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-22",
   "models": [
@@ -8716,7 +8718,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-22",
-   "ok": 43,
+   "ok": 44,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8724,7 +8726,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-22",
-   "ok": 44,
+   "ok": 45,
    "fail": 16,
    "items": 10,
    "fail_streak": 0,
@@ -8732,7 +8734,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-22",
-   "ok": 44,
+   "ok": 45,
    "fail": 16,
    "items": 10,
    "fail_streak": 0,
@@ -8740,7 +8742,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8748,7 +8750,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8756,7 +8758,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-22",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8764,7 +8766,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-22",
-   "ok": 45,
+   "ok": 46,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8772,7 +8774,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-22",
-   "ok": 48,
+   "ok": 49,
    "fail": 12,
    "items": 15,
    "fail_streak": 0,
@@ -8915,8 +8917,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9003,8 +9005,8 @@
   "date": "2026-12-22",
   "count": 1,
   "last": 1797898866.7915006,
-  "city_i": 20,
-  "dry": 1797913874.927613
+  "city_i": 24,
+  "dry": 1797914467.06989
  },
  "gemini_day_dead": {
   "day": "2026-12-21",
@@ -9582,13 +9584,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 03:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 03:20",
    "ok": true,
    "n": 0,
@@ -9856,6 +9851,13 @@
   },
   {
    "t": "12-22 09:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-22 09:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14168,11 +14170,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-19 09:51",
-   "new": "پاڪستان ۾ پهرين انٽرنيٽ آف ٿنگز نيٽ ورڪ جو اجراءُ",
-   "old": "پاڪستان ۾ پهرين آءِ او ٽي نيٽ ورڪ جو افتتاح"
-  },
-  {
    "t": "12-19 16:23",
    "new": "ڪمند جي آبادگارن جي هڙتال ۽ احتجاج جو اعلان",
    "old": "ڪمند جي قيمت تي پي ٽي آءِ جو ڊيڊلائين"
@@ -14316,6 +14313,11 @@
    "t": "12-22 09:32",
    "new": "چيني مارڪيٽ ۾ ترجيحي رسائي لاءِ ڪوشش",
    "old": "سي پيڪ 2.0 جو رخ تبديل"
+  },
+  {
+   "t": "12-22 09:41",
+   "new": "سوني جي قيمت ۾ گهٽتائي",
+   "old": "شام جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14336,7 +14338,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
+  "repeat": 4
  },
  "_dup": true
 }
