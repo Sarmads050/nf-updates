@@ -1705,11 +1705,22 @@
   "1311a69a33cb9924": 1797966170.8128755,
   "8ea0486958a15ae3": 1797966170.8128765,
   "a0a0e7e351dea50b": 1797966170.8128774,
-  "b5d18d4f502ce1d3": 1797966170.8130949
+  "b5d18d4f502ce1d3": 1797966170.8130949,
+  "f0631fc5c5c5554b": 1797967281.6930926
  },
  "pending": {},
  "queue": [],
- "jobs": [],
+ "jobs": [
+  {
+   "key": "f0631fc5c5c5554b",
+   "title": "AI agents seek jobs, reach out to philosophers about machine consciousness",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TMkhnUFk2RVprSWdmd0l6YjVmQTlwNWdwemthV0NiZ0NIU2h5Q2o1VTlXU1lwZ0NfVkRfbTdTcDhSQ2VxcVRJUA?oc=5",
+   "domain": "dawn.com",
+   "source": "Dawn",
+   "ts": 1797952015,
+   "local": false
+  }
+ ],
  "tg_offset": 92058811,
  "daily": {
   "date": "2026-12-22",
@@ -2663,7 +2674,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 00:11",
+  "time": "2026-12-23 00:21",
   "items": 7,
   "sample": [
    "South Africa Women 224/10 * v India Women 378/5",
@@ -8569,7 +8580,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 00:11",
+  "time": "2026-12-23 00:21",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8720,14 +8731,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 2,
+   "fail": 3,
    "items": 10,
-   "fail_streak": 57,
+   "fail_streak": 58,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8735,7 +8746,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8743,15 +8754,15 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 1,
+   "ok": 2,
    "fail": 1,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8759,7 +8770,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8768,14 +8779,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 2,
+   "fail": 3,
    "items": 10,
-   "fail_streak": 71,
+   "fail_streak": 72,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 2,
+   "ok": 3,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8967,8 +8978,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9708,13 +9719,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 17:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 18:00",
    "ok": true,
    "n": 0,
@@ -9984,6 +9988,13 @@
   },
   {
    "t": "12-23 00:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 00:20",
    "ok": true,
    "n": 0,
    "ids": [],
