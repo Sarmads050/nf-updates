@@ -1,10 +1,5 @@
 {
  "seen": {
-  "36fe761759f1b60b": 1797428549.1802087,
-  "1f603b0a13ee24fd": 1797428609.3002586,
-  "9c450c4dc7e003b1": 1797428609.3019707,
-  "1a1c677b36a60b06": 1797428609.3038707,
-  "61132c36192fa378": 1797428609.3051746,
   "3d8a2cee9b206d60": 1797429672.5790865,
   "6cebfe4c85db4e1d": 1797430881.3037355,
   "ae8e5f23ca0ee71b": 1797430881.3037407,
@@ -1649,7 +1644,8 @@
   "8ec9b92de8f67565": 1798032287.5944693,
   "265904f25f8bfdef": 1798032287.594471,
   "6d4b41c7842ee0d6": 1798032287.5944717,
-  "8f844984146ecf86": 1798032287.594474
+  "8f844984146ecf86": 1798032287.594474,
+  "e0e0321f86afa7a4": 1798033966.5731535
  },
  "pending": {},
  "queue": [],
@@ -2596,11 +2592,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 18:43",
+  "time": "2026-12-23 18:52",
   "items": 4,
   "sample": [
    "Adelaide Strikers 135/6 * v Sydney Thunder 133/9",
-   "Ahmedabad Lions 92/5 v Chennai Singams 59/5 *",
+   "Ahmedabad Lions 92/5 v Chennai Singams 88/6 *",
    "Delhi Superheros v Srinagar Ke Veer"
   ]
  },
@@ -8167,9 +8163,9 @@
  },
  "ai_usage": {
   "date": "2026-12-23",
-  "ok": 245,
-  "fail": 213,
-  "limit": 390
+  "ok": 248,
+  "fail": 216,
+  "limit": 396
  },
  "posted_heads": [
   {
@@ -8494,7 +8490,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 18:43",
+  "time": "2026-12-23 18:52",
   "steps": []
  },
  "roundup_am": "2026-12-23",
@@ -8602,7 +8598,7 @@
   "text": 19,
   "story": 14
  },
- "ai_last_error": "18:43 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "18:52 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-23",
   "models": [
@@ -8645,14 +8641,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 116,
+   "fail": 117,
    "items": 10,
-   "fail_streak": 171,
+   "fail_streak": 172,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
-   "ok": 91,
+   "ok": 92,
    "fail": 25,
    "items": 10,
    "fail_streak": 0,
@@ -8660,7 +8656,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 95,
+   "ok": 96,
    "fail": 21,
    "items": 10,
    "fail_streak": 0,
@@ -8668,7 +8664,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 105,
+   "ok": 106,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8676,7 +8672,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 116,
+   "ok": 117,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8684,7 +8680,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 116,
+   "ok": 117,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8693,14 +8689,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 1,
-   "fail": 115,
+   "fail": 116,
    "items": 10,
-   "fail_streak": 13,
+   "fail_streak": 14,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 116,
+   "ok": 117,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8860,8 +8856,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 9,
-  "old": 9,
+  "found": 11,
+  "old": 11,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8948,8 +8944,8 @@
  "sindh_stream": {
   "date": "2026-12-23",
   "count": 10,
-  "last": 1798032280.3320646,
-  "city_i": 6,
+  "last": 1798033943.3999853,
+  "city_i": 10,
   "dry": 1798033355.0837932
  },
  "gemini_day_dead": {
@@ -9604,13 +9600,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-23 12:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-23 12:23",
    "ok": true,
    "n": 0,
@@ -9878,6 +9867,13 @@
   },
   {
    "t": "12-23 18:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 18:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13649,11 +13645,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-21 08:41",
-   "new": "دواਵن جي سڃاڻپ لاءِ بارڪوڊ لازمي قرار",
-   "old": "شام جون خبرون | آچر، 20 ڊسمبر 2026"
-  },
-  {
    "t": "12-21 08:51",
    "new": "پاڪستان وومين ڪرڪيٽ ٽيم ويسٽ انڊيز خلاف سيريز کتي ورتي",
    "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
@@ -13797,6 +13788,11 @@
    "t": "12-23 18:24",
    "new": "پاڪستان ۾ سون جي اگهه ۾ واڌ",
    "old": "شام جون سنڌ جون اهم خبرون"
+  },
+  {
+   "t": "12-23 18:52",
+   "new": "سنڌ جي وحدت خلاف سازشون ڪندڙن سان مقابلو ڪنداسين: سيد زين شاهه",
+   "old": "پيپلز پارٽي ٻٽو بلدياتي نظام آڻڻ چاهي ٿي: زين شاهه"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13817,7 +13813,7 @@
   "kawish_rejected": 5,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
+  "repeat": 8
  },
  "_dup": true
 }
