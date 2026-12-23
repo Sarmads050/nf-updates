@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9979a857b5e78e96": 1797397857.19334,
   "18df8e8a454fb3de": 1797398478.3385003,
   "0cf282182fb431e3": 1797398478.338503,
   "8ea1091979d41654": 1797398478.3386374,
@@ -1723,7 +1722,10 @@
   "6e4a95143d1e7b45": 1798002290.6228223,
   "2ebbc290418010b8": 1798002290.6228235,
   "494668a5e6fde687": 1798002290.622825,
-  "04a94097742eadfa": 1798002290.6229765
+  "04a94097742eadfa": 1798002290.6229765,
+  "481fa1bc04fc71ad": 1798003303.9361084,
+  "802ffec7f5113036": 1798003303.93611,
+  "0a294874924a48ff": 1798003303.9361122
  },
  "pending": {},
  "queue": [],
@@ -1950,20 +1952,8 @@
    "313f4adfe10f045f"
   ]
  },
- "last_post_id": "1444130002106066_122131336557503839",
+ "last_post_id": "1444130002106066_122131338183503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122131145943503839",
-   "title": "گمبٽ: ڳوٺ وڏا لاکا ۾ گهر ڊاهڻ خلاف احتجاج",
-   "t": 1797928889.4802701,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122131145943503839"
-  },
   {
    "id": "1444130002106066_122131150527503839",
    "title": "پنجاب جي ڪاليجن ۾ 24 ڊسمبر کان 9 جنوري تائين سياري جون موڪلون هونديون",
@@ -2261,6 +2251,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122131336557503839"
+  },
+  {
+   "id": "1444130002106066_122131338183503839",
+   "title": "صدارتي ايوارڊ يافته لوڪ ڳائڻي مائي ڍائي جي طبيعت خراب",
+   "t": 1798003372.137935,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122131338183503839"
   }
  ],
  "share_sent": {
@@ -2660,7 +2662,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 10:11",
+  "time": "2026-12-23 10:22",
   "items": 4,
   "sample": [
    "New Zealand Women 163/5 * v Bangladesh Women 162/10",
@@ -2675,17 +2677,11 @@
  },
  "all_posts": {
   "date": "2026-12-23",
-  "count": 14,
-  "last": 1798002370.4927604
+  "count": 15,
+  "last": 1798003366.2728834
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122128551387503839",
-    "sec": "agri_news",
-    "cat": "agri_news",
-    "t": 1797043384
-   },
    {
     "id": "1444130002106066_122128558473503839",
     "sec": "public_news",
@@ -5079,6 +5075,12 @@
     "sec": "public_news",
     "cat": "inflation",
     "t": 1798002376
+   },
+   {
+    "id": "1444130002106066_122131338183503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1798003372
    }
   ]
  },
@@ -8215,15 +8217,11 @@
  },
  "ai_usage": {
   "date": "2026-12-23",
-  "ok": 130,
-  "fail": 106,
-  "limit": 212
+  "ok": 136,
+  "fail": 110,
+  "limit": 220
  },
  "posted_heads": [
-  {
-   "h": "Fuel Prices See ‘Biggest Decline’ in Pakistan’s History",
-   "t": 1797815000
-  },
   {
    "h": "Weekly Cotton Review: Output surpasses last year’s level at 5.592m bales",
    "t": 1797816855
@@ -8539,10 +8537,14 @@
   {
    "h": "Lahore Fruit Prices Soar Despite Falling Petrol Prices - Aaj News",
    "t": 1798002376
+  },
+  {
+   "h": "مائي ڍائي جي طبيعت خراب، وارثن پاران بهتر علاج ڪرائڻ جي اپيل",
+   "t": 1798003372
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 10:11",
+  "time": "2026-12-23 10:22",
   "steps": []
  },
  "roundup_am": "2026-12-23",
@@ -8650,7 +8652,7 @@
   "text": 15,
   "story": 12
  },
- "ai_last_error": "10:04 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-23",
   "models": [
@@ -8664,13 +8666,13 @@
  },
  "img_diag": {
   "date": "2026-12-23",
-  "tried": 13,
+  "tried": 14,
   "gemini": 0,
-  "pollinations": 8,
+  "pollinations": 9,
   "skip": 1,
   "fail": 1,
-  "last_note": "fresh fruits in baskets",
-  "mismatch": 1493,
+  "last_note": "hospital building exterior",
+  "mismatch": 1494,
   "unverified": 4
  },
  "gemini_img": {
@@ -8693,14 +8695,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 64,
+   "fail": 65,
    "items": 10,
-   "fail_streak": 119,
+   "fail_streak": 120,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
-   "ok": 52,
+   "ok": 53,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8708,7 +8710,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 52,
+   "ok": 53,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8716,7 +8718,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 63,
+   "ok": 64,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8724,7 +8726,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8732,7 +8734,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8741,14 +8743,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 64,
+   "fail": 65,
    "items": 10,
-   "fail_streak": 133,
+   "fail_streak": 134,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8935,13 +8937,13 @@
  "region_posts": {
   "date": "2026-12-23",
   "district": 0,
-  "sindh": 1,
+  "sindh": 2,
   "pakistan": 12
  },
  "report_acc": {
-  "posted": 0,
-  "found": 3,
-  "old": 3,
+  "posted": 1,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9027,9 +9029,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-23",
-  "count": 0,
-  "last": 1797955909.9928443,
-  "city_i": 18,
+  "count": 1,
+  "last": 1798003302.3551853,
+  "city_i": 22,
   "dry": 1798002285.2187326
  },
  "gemini_day_dead": {
@@ -9699,6 +9701,14 @@
    "t": 1798002376,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "d5c7493fbf6cbbc7",
+   "h": "صدارتي ايوارڊ يافته لوڪ ڳائڻي مائي ڍائي جي طبيعت خراب",
+   "x": "صدارتي ايوارڊ يافته مشهور لوڪ ڳائڻي مائي ڍائي جي طبيعت خراب ٿيڻ سبب کيس مقامي اسپتال ۾ داخل ڪيو ويو آهي. مائي ڍائي جي وارثن ثقافت کاتي سنڌ جي وزير سيد ذوالفقار علي شاهه کي اپيل ڪئي آهي ته مقامي اسپتال ۾ علاج جون سهولتون نه هجڻ برابر آهن، تنهن ڪري مائي ڍائي جو آغا خان اسپتال يا لياقت نيشنل اسپتال مان بهتر علاج ڪرائڻ لاءِ قدم کنيا وڃن. بيان: مائي ڍائي جا وارث",
+   "t": 1798003372,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9712,13 +9722,6 @@
   "last": 1797939800.8690555
  },
  "tg_debug": [
-  {
-   "t": "12-23 03:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-23 04:00",
    "ok": true,
@@ -9987,6 +9990,13 @@
   },
   {
    "t": "12-23 10:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 10:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14148,6 +14158,41 @@
     "پڄاڻا",
     "گهٽجڻ"
    ]
+  },
+  {
+   "t": 1798003372,
+   "h": "صدارتي ايوارڊ يافته لوڪ ڳائڻي مائي ڍائي جي طبيعت خراب",
+   "b": "صدارتي ايوارڊ يافته مشهور لوڪ ڳائڻي مائي ڍائي جي طبيعت خراب ٿيڻ سبب کيس مقامي اسپتال ۾ داخل ڪيو ويو آهي.",
+   "tt": [
+    "ايوارڊ",
+    "خراب",
+    "صدارتي",
+    "طبيعت",
+    "لوڪ",
+    "مائي",
+    "يافته",
+    "ڍائي",
+    "ڳائڻي"
+   ],
+   "bt": [
+    "اسپتال",
+    "اهي",
+    "ايوارڊ",
+    "خراب",
+    "داخل",
+    "سبب",
+    "صدارتي",
+    "طبيعت",
+    "لوڪ",
+    "مائي",
+    "مشهور",
+    "مقامي",
+    "يافته",
+    "ٿيڻ",
+    "ڍائي",
+    "ڪيس",
+    "ڳائڻي"
+   ]
   }
  ],
  "repeat_log": [
@@ -14315,7 +14360,7 @@
  },
  "quality": {
   "date": "2026-12-23",
-  "editor_fixed": 8,
+  "editor_fixed": 9,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
