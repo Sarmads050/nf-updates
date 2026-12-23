@@ -1,27 +1,5 @@
 {
  "seen": {
-  "95ac5c461e6354d4": 1797381825.771074,
-  "d8fa615b93f5dae4": 1797381825.7710767,
-  "965accdce27709ea": 1797381825.7710779,
-  "f4191531503c85be": 1797381825.7710786,
-  "3525265cb72062cb": 1797381825.77108,
-  "ac8397c96985784b": 1797381825.7710807,
-  "5efaf095a0efa57a": 1797381825.7710817,
-  "e3667dcbc5e5a589": 1797381825.7710826,
-  "ac62cb85c9e8f870": 1797381825.7710836,
-  "50f4b32294142536": 1797381825.771085,
-  "95d13ab12eb6048b": 1797381829.468682,
-  "fe032141d37a1b47": 1797381829.4686844,
-  "af7a63a95285251f": 1797381829.4688191,
-  "dbf6a3ab7d0fef90": 1797381838.3741395,
-  "a675a0c61fa2ed55": 1797381838.3741417,
-  "196404d5c982f482": 1797381838.3741443,
-  "9bdeaaf0885f1e80": 1797381838.374145,
-  "c42c3d95e74cc0b1": 1797381838.374146,
-  "23e83f7f2e4e7fc5": 1797381838.3741467,
-  "c604de7579c5f05f": 1797381838.3741474,
-  "6a5d5edec06f68aa": 1797381838.3741484,
-  "7476e52a17bc673e": 1797381838.3742757,
   "319164c6613a7836": 1797382273.377923,
   "fa3cf1e817cc4cf1": 1797382273.3779242,
   "c4f6b406ca8fda6c": 1797382273.377925,
@@ -1764,7 +1742,17 @@
   "cc77ec5484a01c66": 1797986505.2195356,
   "003b456e7cbbd62d": 1797986505.2195377,
   "4acbb9d444d1a683": 1797986505.219539,
-  "8acf0eecae4cd850": 1797986505.2195396
+  "8acf0eecae4cd850": 1797986505.2195396,
+  "057049ca05fa27e9": 1797987110.7348301,
+  "f2a793863891b802": 1797987110.7348325,
+  "fc83dd5f32c77c99": 1797987110.734834,
+  "97a4ce0f617fc2b2": 1797987110.7348347,
+  "99f83ef70387b0f9": 1797987110.7348354,
+  "d376befae839f9ec": 1797987110.7348368,
+  "9744949b76f46774": 1797987110.7348375,
+  "7a315afed17d0d7d": 1797987110.7348382,
+  "56e3449f5a6eb5b9": 1797987110.7348392,
+  "6d14fad93e2237dd": 1797987110.735066
  },
  "pending": {},
  "queue": [],
@@ -2727,11 +2715,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 05:41",
+  "time": "2026-12-23 05:52",
   "items": 5,
   "sample": [
    "South Africa Women 224/10 * v India Women 378/5",
-   "New Zealand Women v Bangladesh Women 132/6 *",
+   "New Zealand Women v Bangladesh Women 139/8 *",
    "Adelaide Strikers v Sydney Thunder"
   ]
  },
@@ -8242,9 +8230,9 @@
  },
  "ai_usage": {
   "date": "2026-12-23",
-  "ok": 69,
-  "fail": 56,
-  "limit": 112
+  "ok": 72,
+  "fail": 59,
+  "limit": 118
  },
  "posted_heads": [
   {
@@ -8569,7 +8557,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 05:41",
+  "time": "2026-12-23 05:52",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8672,12 +8660,12 @@
  },
  "article_diag": {
   "date": "2026-12-23",
-  "tried": 10,
-  "decoded": 10,
-  "text": 10,
-  "story": 7
+  "tried": 11,
+  "decoded": 11,
+  "text": 11,
+  "story": 8
  },
- "ai_last_error": "05:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-23",
   "models": [
@@ -8720,14 +8708,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 36,
+   "fail": 37,
    "items": 10,
-   "fail_streak": 91,
+   "fail_streak": 92,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
-   "ok": 31,
+   "ok": 32,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8735,7 +8723,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 31,
+   "ok": 32,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8743,7 +8731,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 35,
+   "ok": 36,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8751,7 +8739,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 36,
+   "ok": 37,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8759,7 +8747,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 36,
+   "ok": 37,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8768,14 +8756,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 36,
+   "fail": 37,
    "items": 10,
-   "fail_streak": 105,
+   "fail_streak": 106,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 36,
+   "ok": 37,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8967,8 +8955,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 12,
-  "old": 12,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9056,8 +9044,8 @@
   "date": "2026-12-23",
   "count": 0,
   "last": 1797955909.9928443,
-  "city_i": 24,
-  "dry": 1797986501.8821602
+  "city_i": 6,
+  "dry": 1797987103.4194953
  },
  "gemini_day_dead": {
   "day": "2026-12-22",
@@ -9748,13 +9736,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 23:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 23:30",
    "ok": true,
    "n": 0,
@@ -10022,6 +10003,13 @@
   },
   {
    "t": "12-23 05:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 05:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14342,11 +14330,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-21 05:11",
-   "new": "سانگهڙ ۾ گيس سلڌر ڌماڪو، ڪمشنر نوٽيس ورتو",
-   "old": "سانگهڙ ۾ برياني دڪان تي سلنڈر ڌماڪو، 8 ڄڻا زخمي"
-  },
-  {
    "t": "12-21 06:31",
    "new": "سنڌ ۽ پاڪستان ۾ شگر ملن بابت اسٽاڪ مارڪيٽ جون خبرون",
    "old": "سانگهڙ شوگر ملز جي اسٽاڪ پرائس ۽ ڪاروباري تفصيل جاري"
@@ -14490,6 +14473,11 @@
    "t": "12-23 03:53",
    "new": "پنجاب ۾ ڪمند جو اگهه، هارين جو احتجاج",
    "old": "پنجاب ۾ ڪمند جو اگهه مقرر ڪرڻ جو مطالبو"
+  },
+  {
+   "t": "12-23 05:51",
+   "new": "پيٽرل اگهه ۾ واڌ، هاءِ اسپيڊڊيزل برقرار",
+   "old": "پيٽرل اگهه برقرار، ڊيزل هڪ رپيو سستو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14510,6 +14498,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
