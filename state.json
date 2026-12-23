@@ -1,8 +1,5 @@
 {
  "seen": {
-  "d08e90efc404a5b3": 1797399078.426034,
-  "3eb709d2a4d72c7f": 1797399078.4260368,
-  "f12640e0ff6355b3": 1797399078.4260387,
   "a6a99ed5cb21172b": 1797399654.622899,
   "a73589021bdc2356": 1797400423.0279875,
   "0f0816ec7fd5a46a": 1797400423.0279906,
@@ -1721,7 +1718,10 @@
   "04a94097742eadfa": 1798002290.6229765,
   "481fa1bc04fc71ad": 1798003303.9361084,
   "802ffec7f5113036": 1798003303.93611,
-  "0a294874924a48ff": 1798003303.9361122
+  "0a294874924a48ff": 1798003303.9361122,
+  "c76f2aae5fb6e412": 1798004518.201232,
+  "31952807ef4af448": 1798004518.201234,
+  "25f5171a36244076": 1798004518.20138
  },
  "pending": {},
  "queue": [],
@@ -1948,19 +1948,8 @@
    "313f4adfe10f045f"
   ]
  },
- "last_post_id": "1444130002106066_122131338183503839",
+ "last_post_id": "1444130002106066_122131341171503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122131150527503839",
-   "title": "پنجاب جي ڪاليجن ۾ 24 ڊسمبر کان 9 جنوري تائين سياري جون موڪلون هونديون",
-   "t": 1797930173.4878316,
-   "tags": [
-    "education",
-    "general",
-    "jobs"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122131150527503839"
-  },
   {
    "id": "1444130002106066_122131155015503839",
    "title": "پي سي سي پاران خبر ڏني وئي آهي ته جيڪڏهن ٽيڪس ۾ اضافو نه ڪيو ويو ته آفيسرن جي تعداد کي",
@@ -2259,6 +2248,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122131338183503839"
+  },
+  {
+   "id": "1444130002106066_122131341171503839",
+   "title": "عالمي منڊي ۾ آمريڪي مهانگائي جي انگن اکرن جو انتظار ڪيو پيو وڃي، جنهن سبب سون جو اگهه",
+   "t": 1798004565.473349,
+   "tags": [
+    "business",
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122131341171503839"
   }
  ],
  "share_sent": {
@@ -2658,7 +2657,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 10:31",
+  "time": "2026-12-23 10:42",
   "items": 4,
   "sample": [
    "New Zealand Women 163/5 * v Bangladesh Women 162/10",
@@ -2673,17 +2672,11 @@
  },
  "all_posts": {
   "date": "2026-12-23",
-  "count": 15,
-  "last": 1798003366.2728834
+  "count": 16,
+  "last": 1798004557.886252
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122128558473503839",
-    "sec": "public_news",
-    "cat": "budget_tax_imf",
-    "t": 1797046446
-   },
    {
     "id": "1444130002106066_122128561503503839",
     "sec": "public_news",
@@ -5077,13 +5070,19 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798003372
+   },
+   {
+    "id": "1444130002106066_122131341171503839",
+    "sec": "public_news",
+    "cat": "dollar_gold_business",
+    "t": 1798004565
    }
   ]
  },
  "public_news": {
   "date": "2026-12-23",
-  "count": 9,
-  "last": 1798002376.5607665
+  "count": 10,
+  "last": 1798004565.4733322
  },
  "trends": {
   "last": 1797996680.3530128,
@@ -8213,15 +8212,11 @@
  },
  "ai_usage": {
   "date": "2026-12-23",
-  "ok": 136,
-  "fail": 110,
-  "limit": 220
+  "ok": 144,
+  "fail": 117,
+  "limit": 234
  },
  "posted_heads": [
-  {
-   "h": "Weekly Cotton Review: Output surpasses last year’s level at 5.592m bales",
-   "t": 1797816855
-  },
   {
    "h": "Historic triumph for Pakistan with West Indies series victory",
    "t": 1797819813
@@ -8537,10 +8532,14 @@
   {
    "h": "مائي ڍائي جي طبيعت خراب، وارثن پاران بهتر علاج ڪرائڻ جي اپيل",
    "t": 1798003372
+  },
+  {
+   "h": "Gold muted as markets await US inflation data",
+   "t": 1798004565
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 10:31",
+  "time": "2026-12-23 10:42",
   "steps": []
  },
  "roundup_am": "2026-12-23",
@@ -8643,12 +8642,12 @@
  },
  "article_diag": {
   "date": "2026-12-23",
-  "tried": 17,
-  "decoded": 17,
-  "text": 15,
+  "tried": 18,
+  "decoded": 18,
+  "text": 16,
   "story": 12
  },
- "ai_last_error": "10:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-23",
   "models": [
@@ -8662,9 +8661,9 @@
  },
  "img_diag": {
   "date": "2026-12-23",
-  "tried": 14,
+  "tried": 15,
   "gemini": 0,
-  "pollinations": 9,
+  "pollinations": 10,
   "skip": 1,
   "fail": 1,
   "last_note": "hospital building exterior",
@@ -8691,22 +8690,22 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 66,
+   "fail": 67,
    "items": 10,
-   "fail_streak": 121,
+   "fail_streak": 122,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
    "ok": 54,
-   "fail": 12,
+   "fail": 13,
    "items": 10,
-   "fail_streak": 0,
-   "last_status": 0
+   "fail_streak": 1,
+   "last_status": 403
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 54,
+   "ok": 55,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8714,7 +8713,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 65,
+   "ok": 66,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8722,7 +8721,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8730,7 +8729,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8739,14 +8738,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 66,
+   "fail": 67,
    "items": 10,
-   "fail_streak": 135,
+   "fail_streak": 136,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8934,12 +8933,12 @@
   "date": "2026-12-23",
   "district": 0,
   "sindh": 2,
-  "pakistan": 12
+  "pakistan": 13
  },
  "report_acc": {
-  "posted": 1,
-  "found": 9,
-  "old": 9,
+  "posted": 2,
+  "found": 12,
+  "old": 12,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9027,8 +9026,8 @@
   "date": "2026-12-23",
   "count": 1,
   "last": 1798003302.3551853,
-  "city_i": 22,
-  "dry": 1798002285.2187326
+  "city_i": 4,
+  "dry": 1798004515.155677
  },
  "gemini_day_dead": {
   "day": "2026-12-22",
@@ -9705,6 +9704,14 @@
    "t": 1798003372,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "a04a477de1104dd3",
+   "h": "آمريڪا ۾ مهانگائي جي انگن اکرن جو انتظار، سون جو اگهه مستحڪم",
+   "x": "عالمي منڊي ۾ آمريڪي مهانگائي جي انگن اکرن جو انتظار ڪيو پيو وڃي، جنهن سبب سون جو اگهه مستحڪم رهيو آهي.",
+   "t": 1798004565,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9718,13 +9725,6 @@
   "last": 1797939800.8690555
  },
  "tg_debug": [
-  {
-   "t": "12-23 04:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-23 04:20",
    "ok": true,
@@ -9993,6 +9993,13 @@
   },
   {
    "t": "12-23 10:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 10:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14188,6 +14195,40 @@
     "ڍائي",
     "ڪيس",
     "ڳائڻي"
+   ]
+  },
+  {
+   "t": 1798004565,
+   "h": "آمريڪا ۾ مهانگائي جي انگن اکرن جو انتظار، سون جو اگهه مستحڪم",
+   "b": "عالمي منڊي ۾ آمريڪي مهانگائي جي انگن اکرن جو انتظار ڪيو پيو وڃي، جنهن سبب سون جو اگهه مستحڪم رهيو آهي.",
+   "tt": [
+    "امريڪا",
+    "انتظار،",
+    "انگن",
+    "اڪرن",
+    "اگهه",
+    "سون",
+    "مستحڪم",
+    "مهانگائي"
+   ],
+   "bt": [
+    "امريڪا",
+    "امريڪي",
+    "انتظار",
+    "انتظار،",
+    "انگن",
+    "اهي",
+    "اڪرن",
+    "اگهه",
+    "رهيو",
+    "سبب",
+    "سون",
+    "عالمي",
+    "مستحڪم",
+    "منڊي",
+    "مهانگائي",
+    "وڃي،",
+    "پيو"
    ]
   }
  ],
