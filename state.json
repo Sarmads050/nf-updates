@@ -1,19 +1,5 @@
 {
  "seen": {
-  "4585629b2b4f20d6": 1797410539.6424067,
-  "9f23c8d123151a78": 1797410539.6424093,
-  "e7f16861cd125992": 1797410539.6424105,
-  "946d16164061e82a": 1797410539.6424112,
-  "b70c219efd3c3840": 1797410539.642412,
-  "2d8184e46cf2fe5e": 1797410539.6424131,
-  "b2fe669cce7eaf5f": 1797410539.6424136,
-  "5ef213f7e0e31bb3": 1797410539.6424148,
-  "ae277ac53a2caa37": 1797410539.6424158,
-  "417000f675340a0e": 1797410539.6425812,
-  "d39c913eb939cbc7": 1797410644.5101542,
-  "367708928b807afd": 1797410681.097816,
-  "fb56150e148411a1": 1797410704.041093,
-  "c20b0f993c5f60c1": 1797410704.04124,
   "39099a6276086b8b": 1797411698.2562325,
   "4a6ccc73650d44d2": 1797411698.2562346,
   "4547c85384758b90": 1797411698.2562366,
@@ -1708,7 +1694,9 @@
   "ddbfb495319181b3": 1798013028.9718719,
   "b8cacf3343732315": 1798013028.9718738,
   "a123b5c259e6c1ad": 1798013028.9718773,
-  "e357293d2d6f9eee": 1798014867.3366694
+  "e357293d2d6f9eee": 1798014867.3366694,
+  "0a83415e996cf7a9": 1798015918.534664,
+  "376c3880b070a122": 1798015918.5346658
  },
  "pending": {},
  "queue": [],
@@ -2650,11 +2638,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 13:41",
+  "time": "2026-12-23 13:51",
   "items": 4,
   "sample": [
    "New Zealand Women 163/5 * v Bangladesh Women 162/10",
-   "Adelaide Strikers v Sydney Thunder 24/4 *",
+   "Adelaide Strikers v Sydney Thunder 30/5 *",
    "Ahmedabad Lions v Chennai Singams"
   ]
  },
@@ -8237,9 +8225,9 @@
  },
  "ai_usage": {
   "date": "2026-12-23",
-  "ok": 186,
-  "fail": 169,
-  "limit": 311
+  "ok": 187,
+  "fail": 170,
+  "limit": 313
  },
  "posted_heads": [
   {
@@ -8564,7 +8552,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 13:41",
+  "time": "2026-12-23 13:52",
   "steps": []
  },
  "roundup_am": "2026-12-23",
@@ -8672,7 +8660,7 @@
   "text": 19,
   "story": 14
  },
- "ai_last_error": "13:35 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-23",
   "models": [
@@ -8715,22 +8703,22 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 86,
+   "fail": 87,
    "items": 10,
-   "fail_streak": 141,
+   "fail_streak": 142,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
-   "ok": 68,
+   "ok": 69,
    "fail": 18,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 403
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 71,
+   "ok": 72,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8738,7 +8726,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 85,
+   "ok": 86,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8746,7 +8734,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8754,7 +8742,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8763,14 +8751,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 86,
+   "fail": 87,
    "items": 10,
-   "fail_streak": 155,
+   "fail_streak": 156,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8962,8 +8950,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 12,
-  "old": 12,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9050,9 +9038,9 @@
  "sindh_stream": {
   "date": "2026-12-23",
   "count": 5,
-  "last": 1798014718.3467221,
-  "city_i": 18,
-  "dry": 1798014133.1806338
+  "last": 1798015917.340592,
+  "city_i": 22,
+  "dry": 1798015918.5346677
  },
  "gemini_day_dead": {
   "day": "2026-12-23",
@@ -9743,13 +9731,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-23 07:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-23 07:30",
    "ok": true,
    "n": 0,
@@ -10017,6 +9998,13 @@
   },
   {
    "t": "12-23 13:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 13:50",
    "ok": true,
    "n": 0,
    "ids": [],
