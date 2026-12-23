@@ -2723,11 +2723,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 05:21",
+  "time": "2026-12-23 05:31",
   "items": 5,
   "sample": [
    "South Africa Women 224/10 * v India Women 378/5",
-   "New Zealand Women v Bangladesh Women 115/4 *",
+   "New Zealand Women v Bangladesh Women 127/5 *",
    "Adelaide Strikers v Sydney Thunder"
   ]
  },
@@ -5151,56 +5151,8 @@
   "last": 1797983556.535276
  },
  "trends": {
-  "last": 1797974558.4477108,
+  "last": 1797985879.637109,
   "terms": [
-   {
-    "term": "petroleum prices",
-    "traffic": 200,
-    "news": "Brent Crude Oil Falls to $85 as War Risk Fades and Supply Returns",
-    "t": 1797372659,
-    "cat": "fuel",
-    "sindh": false
-   },
-   {
-    "term": "barca",
-    "traffic": 500,
-    "news": "Zaragoza vs Barcelona: Regulation Time Total Goals",
-    "t": 1797372659,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "fred vasseur ferrari",
-    "traffic": 100,
-    "news": "Vasseur resigns as Ferrari team boss after difficult season",
-    "t": 1797372659,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "flex",
-    "traffic": 200,
-    "news": "Fantasy football waiver wire Week 15: Next-man-up pickups for the fantasy playoffs - The Athletic",
-    "t": 1797372659,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "real zaragoza vs barcelona",
-    "traffic": 10000,
-    "news": "Cabezazo letal de Adeyemi para el 0-2",
-    "t": 1797372659,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "man city vs bradford city",
-    "traffic": 5000,
-    "news": "Licensable picture: UK: Carabao Cup Quarter-finals Manchester City v Bradford City",
-    "t": 1797372659,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "fuel",
     "traffic": 200,
@@ -8256,15 +8208,39 @@
     "t": 1797974558,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "gpt 6.2 cyber",
+    "traffic": 200,
+    "news": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+    "t": 1797985879,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "supercoppa italiana",
+    "traffic": 200,
+    "news": "Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia della Lazio è senza freni",
+    "t": 1797985879,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "chris hemsworth",
+    "traffic": 100,
+    "news": "Chris Hemsworth: Playing Thor is the highlight of my career",
+    "t": 1797985879,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-23",
-  "ok": 67,
-  "fail": 54,
-  "limit": 108
+  "ok": 68,
+  "fail": 55,
+  "limit": 110
  },
  "posted_heads": [
   {
@@ -8589,7 +8565,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 05:21",
+  "time": "2026-12-23 05:31",
   "steps": []
  },
  "roundup_am": "2026-12-22",
@@ -8697,7 +8673,7 @@
   "text": 10,
   "story": 7
  },
- "ai_last_error": "04:52 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-23",
   "models": [
@@ -8740,14 +8716,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 34,
+   "fail": 35,
    "items": 10,
-   "fail_streak": 89,
+   "fail_streak": 90,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
-   "ok": 29,
+   "ok": 30,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8755,7 +8731,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 29,
+   "ok": 30,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8763,7 +8739,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 33,
+   "ok": 34,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8771,7 +8747,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8779,7 +8755,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8788,14 +8764,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 34,
+   "fail": 35,
    "items": 10,
-   "fail_streak": 103,
+   "fail_streak": 104,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 34,
+   "ok": 35,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8987,8 +8963,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 6,
-  "old": 6,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9768,13 +9744,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-22 23:01",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-22 23:10",
    "ok": true,
    "n": 0,
@@ -10042,6 +10011,13 @@
   },
   {
    "t": "12-23 05:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 05:30",
    "ok": true,
    "n": 0,
    "ids": [],
