@@ -1713,7 +1713,12 @@
   "e22572fa390817fd": 1798008123.5697618,
   "75b145e2c91b6e6f": 1798008123.5697634,
   "12938551b8169e05": 1798008123.5697653,
-  "c584eadc323719a0": 1798009980.7739062
+  "c584eadc323719a0": 1798009980.7739062,
+  "858bd45b52441ee6": 1798010703.4181662,
+  "f67e33e98b034e24": 1798010703.4181695,
+  "e8348152be983dfa": 1798010703.4181712,
+  "90a4a8b4374c8891": 1798010703.418172,
+  "c98a1f166f86b3f8": 1798010703.418174
  },
  "pending": {},
  "queue": [],
@@ -2650,7 +2655,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-23 12:21",
+  "time": "2026-12-23 12:25",
   "items": 4,
   "sample": [
    "New Zealand Women 163/5 * v Bangladesh Women 162/10",
@@ -8237,9 +8242,9 @@
  },
  "ai_usage": {
   "date": "2026-12-23",
-  "ok": 171,
-  "fail": 141,
-  "limit": 282
+  "ok": 172,
+  "fail": 142,
+  "limit": 284
  },
  "posted_heads": [
   {
@@ -8564,7 +8569,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-23 12:21",
+  "time": "2026-12-23 12:25",
   "steps": []
  },
  "roundup_am": "2026-12-23",
@@ -8672,7 +8677,7 @@
   "text": 18,
   "story": 13
  },
- "ai_last_error": "12:13 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:25 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-23",
   "models": [
@@ -8715,22 +8720,22 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 77,
+   "fail": 78,
    "items": 10,
-   "fail_streak": 132,
+   "fail_streak": 133,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-23",
-   "ok": 61,
+   "ok": 62,
    "fail": 16,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 403
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-23",
-   "ok": 63,
+   "ok": 64,
    "fail": 14,
    "items": 10,
    "fail_streak": 0,
@@ -8738,7 +8743,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 76,
+   "ok": 77,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8746,7 +8751,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-23",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8754,7 +8759,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-23",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8763,14 +8768,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-23",
    "ok": 0,
-   "fail": 77,
+   "fail": 78,
    "items": 10,
-   "fail_streak": 146,
+   "fail_streak": 147,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-23",
-   "ok": 77,
+   "ok": 78,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9050,8 +9055,8 @@
  "sindh_stream": {
   "date": "2026-12-23",
   "count": 2,
-  "last": 1798008116.548992,
-  "city_i": 20,
+  "last": 1798010701.4179318,
+  "city_i": 24,
   "dry": 1798009766.2768466
  },
  "gemini_day_dead": {
@@ -9761,13 +9766,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-23 06:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-23 06:10",
    "ok": true,
    "n": 0,
@@ -10035,6 +10033,13 @@
   },
   {
    "t": "12-23 12:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-23 12:23",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14252,11 +14257,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-21 06:31",
-   "new": "سنڌ ۽ پاڪستان ۾ شگر ملن بابت اسٽاڪ مارڪيٽ جون خبرون",
-   "old": "سانگهڙ شوگر ملز جي اسٽاڪ پرائس ۽ ڪاروباري تفصيل جاري"
-  },
-  {
    "t": "12-21 08:41",
    "new": "پاڪستان وومين ڪرڪيٽ ٽيم ون ڊي سيريز کاتي ورتي",
    "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
@@ -14400,6 +14400,11 @@
    "t": "12-23 05:51",
    "new": "پيٽرل اگهه ۾ واڌ، هاءِ اسپيڊڊيزل برقرار",
    "old": "پيٽرل اگهه برقرار، ڊيزل هڪ رپيو سستو"
+  },
+  {
+   "t": "12-23 12:25",
+   "new": "ٽيڪس وصوليون وڌڻ باوجود ھدف حاصل ڪرڻ ۾ ناڪامي: ايف بي آر چيئرمين",
+   "old": "سنڌ | ايف بي آر پاران ٽيڪس وصولين ۾ واڌ ۽ صنعتڪارن لاءِ سهولتون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14420,6 +14425,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
- }
+  "repeat": 6
+ },
+ "_dup": true
 }
