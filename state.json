@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e407eb3d9e3157a3": 1797483681.7719202,
   "025d13db6dbcf0ae": 1797484363.1014707,
   "b692d008bddac23a": 1797484363.1014738,
   "6fe6b57df7dd4063": 1797484363.101475,
@@ -1675,7 +1674,17 @@
   "31e7e2c1f3e7dcb9": 1798088522.046097,
   "83652cdb20e90784": 1798088522.0460994,
   "3d6cc56b836df29e": 1798088526.3929124,
-  "ae1f1d747b6b2135": 1798088526.3931437
+  "ae1f1d747b6b2135": 1798088526.3931437,
+  "9831d38f0a4658e7": 1798089086.3596919,
+  "db0e160514344d97": 1798089086.359695,
+  "d731b1aabb0e2766": 1798089086.3596961,
+  "ebf0f42120948587": 1798089086.3596969,
+  "2b84a61670ebc46b": 1798089086.3596976,
+  "7076667cd761ee99": 1798089086.359699,
+  "a11718c72fc949d4": 1798089086.3597,
+  "e6bdce58b817a3a7": 1798089086.3597004,
+  "016412b23e6c3d32": 1798089086.3597012,
+  "451ecca4ddcae099": 1798089086.3598433
  },
  "pending": {},
  "queue": [],
@@ -2623,12 +2632,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-24 10:02",
+  "time": "2026-12-24 10:11",
   "items": 23,
   "sample": [
    "Bengal 130/2 * v Keralam",
    "Karnataka 117/1 * v Puducherry",
-   "Tripura 111/2 * v Odisha"
+   "Tripura 135/2 * v Odisha"
   ]
  },
  "agri_news": {
@@ -8202,9 +8211,9 @@
  },
  "ai_usage": {
   "date": "2026-12-24",
-  "ok": 136,
-  "fail": 126,
-  "limit": 237
+  "ok": 138,
+  "fail": 128,
+  "limit": 241
  },
  "posted_heads": [
   {
@@ -8529,7 +8538,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-24 10:02",
+  "time": "2026-12-24 10:11",
   "steps": []
  },
  "roundup_am": "2026-12-24",
@@ -8632,12 +8641,12 @@
  },
  "article_diag": {
   "date": "2026-12-24",
-  "tried": 18,
-  "decoded": 18,
-  "text": 17,
-  "story": 13
+  "tried": 19,
+  "decoded": 19,
+  "text": 18,
+  "story": 14
  },
- "ai_last_error": "10:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-24",
   "models": [
@@ -8680,14 +8689,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 63,
+   "fail": 64,
    "items": 10,
-   "fail_streak": 266,
+   "fail_streak": 267,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-24",
-   "ok": 53,
+   "ok": 54,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8695,7 +8704,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-24",
-   "ok": 54,
+   "ok": 55,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8703,7 +8712,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8711,7 +8720,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-24",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8719,7 +8728,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8728,14 +8737,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 63,
+   "fail": 64,
    "items": 10,
-   "fail_streak": 108,
+   "fail_streak": 109,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-24",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8895,8 +8904,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9637,13 +9646,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-24 03:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-24 03:50",
    "ok": true,
    "n": 0,
@@ -9911,6 +9913,13 @@
   },
   {
    "t": "12-24 10:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-24 10:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13674,11 +13683,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-21 12:21",
-   "new": "شگر مل مافيا جي هٺ ڌرميءَ اڳيان سنڌ سرڪار بيوس",
-   "old": "سنڌ ۾ ڪمند جو فصل تيار، آبادگارن کي پريشانيون"
-  },
-  {
    "t": "12-21 13:52",
    "new": "پاڪستان وومين ٽيم تاريخ رقم ڪري ڇڏي",
    "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
@@ -13822,6 +13826,11 @@
    "t": "12-24 10:02",
    "new": "آءِ ايم ايف پاران پاڪستان ۾ معاشي سڌارن تي زور",
    "old": "آءِ ايم ايف پاران پاڪستان کي واڌاري لاءِ سهولتون ڏيڻ جي هدايت"
+  },
+  {
+   "t": "12-24 10:11",
+   "new": "پنجاب ۾ برسات ۽ موسم بدلجڻ جو امڪان",
+   "old": "پنجاب ۾ برسات ۽ مري ۾ برفباري جي اڳڪٿي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13842,7 +13851,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
+  "repeat": 6
  },
  "_dup": true
 }
