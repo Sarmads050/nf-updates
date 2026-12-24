@@ -1,6 +1,5 @@
 {
  "seen": {
-  "3f16d482b6688732": 1797494026.425891,
   "f2fc0af488bb214f": 1797494461.1320975,
   "a59e97d909d9d306": 1797494724.952895,
   "26ff7b8e23caa316": 1797494724.952898,
@@ -1676,7 +1675,13 @@
   "42b779a0f62d9e30": 1798098103.0484848,
   "79b1f2ad13b59f36": 1798098103.048486,
   "ff73e60879264883": 1798098103.048487,
-  "39cc69df1b1f6dd9": 1798098107.3710697
+  "39cc69df1b1f6dd9": 1798098107.3710697,
+  "2c16dabb25916d51": 1798099396.8388922,
+  "8c393edb6fd1b06e": 1798099396.8388946,
+  "efe4ec39a86e7044": 1798099396.8388956,
+  "32b5ab0e828c1370": 1798099586.907459,
+  "ad9c414efba70ad7": 1798099586.9076426,
+  "7186a08d69e1ae8a": 1798099729.7323492
  },
  "pending": {},
  "queue": [],
@@ -1694,7 +1699,7 @@
   "last_week": "",
   "last_check": "2026-12-24"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.6-flash",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1751,7 +1756,7 @@
  "sindh_single": {
   "date": "2026-12-24",
   "count": 1,
-  "last": 1798090324.2394037,
+  "last": 1798099770.3724866,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2631,12 +2636,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-24 12:51",
+  "time": "2026-12-24 13:10",
   "items": 23,
   "sample": [
-   "Bengal 424/8 * v Keralam",
+   "Bengal 424/8 v Keralam 2 *",
    "Karnataka 371/5 v Puducherry 20 *",
-   "Tripura 321/10 v Odisha 20 *"
+   "Tripura 321/10 v Odisha 48/2 *"
   ]
  },
  "agri_news": {
@@ -8210,9 +8215,9 @@
  },
  "ai_usage": {
   "date": "2026-12-24",
-  "ok": 185,
-  "fail": 170,
-  "limit": 323
+  "ok": 190,
+  "fail": 179,
+  "limit": 326
  },
  "posted_heads": [
   {
@@ -8537,7 +8542,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-24 12:51",
+  "time": "2026-12-24 13:10",
   "steps": []
  },
  "roundup_am": "2026-12-24",
@@ -8640,12 +8645,12 @@
  },
  "article_diag": {
   "date": "2026-12-24",
-  "tried": 20,
-  "decoded": 20,
-  "text": 19,
-  "story": 14
+  "tried": 21,
+  "decoded": 21,
+  "text": 20,
+  "story": 15
  },
- "ai_last_error": "12:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:09 gemini-3.8-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-24",
   "models": [
@@ -8688,14 +8693,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 81,
+   "fail": 82,
    "items": 10,
-   "fail_streak": 284,
+   "fail_streak": 285,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-24",
-   "ok": 69,
+   "ok": 70,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8703,7 +8708,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-24",
-   "ok": 70,
+   "ok": 71,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8711,7 +8716,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8719,7 +8724,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-24",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8727,7 +8732,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8736,14 +8741,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 81,
+   "fail": 82,
    "items": 10,
-   "fail_streak": 126,
+   "fail_streak": 127,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-24",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8902,14 +8907,14 @@
   "pakistan": 13
  },
  "report_acc": {
-  "posted": 2,
-  "found": 15,
-  "old": 15,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-24 12",
+ "report_hour": "2026-12-24 13",
  "kawish_upload_times": {
   "_date": "2026-12-24",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8992,18 +8997,16 @@
  "sindh_stream": {
   "date": "2026-12-24",
   "count": 6,
-  "last": 1798098101.8649545,
-  "city_i": 10,
-  "dry": 1798098103.0484881
+  "last": 1798099317.1551921,
+  "city_i": 14,
+  "dry": 1798099396.8388972
  },
  "gemini_day_dead": {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "models": [
-   "gemini-3.7-flash",
    "gemini-flash-latest",
-   "gemini-3.8-flash",
-   "gemini-3.6-flash",
-   "gemini-3.5-flash"
+   "gemini-3.7-flash",
+   "gemini-3.8-flash"
   ]
  },
  "tg_done": [
@@ -9637,13 +9640,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-24 06:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-24 06:40",
    "ok": true,
    "n": 0,
@@ -9911,6 +9907,13 @@
   },
   {
    "t": "12-24 12:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-24 13:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13617,11 +13620,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-21 14:01",
-   "new": "پاڪستان ويسٽ انڊيز خلاف سيريز کڻي ورتي",
-   "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
-  },
-  {
    "t": "12-21 18:31",
    "new": "پاڪستان عورتن ويس انڊيز خلاف سيريز کتي ورتي",
    "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
@@ -13765,6 +13763,11 @@
    "t": "12-24 11:22",
    "new": "موجودھ نظام تبديل ڪرڻ جو فيصلو، سياسي پارٽين کان تجويزون طلب",
    "old": "سنڌ ۾ نئون مڪاني نظام آڻڻ جون تياريون، پيپلز پارٽي جو ايم ڪيو ايم سان "
+  },
+  {
+   "t": "12-24 13:08",
+   "new": "پاڪستان ۾ سون جون نيون قيمتون جاري",
+   "old": "شام جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13785,6 +13788,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
- }
+  "repeat": 8
+ },
+ "_dup": true
 }
