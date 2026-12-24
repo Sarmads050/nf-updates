@@ -1,7 +1,5 @@
 {
  "seen": {
-  "420cccef441ef916": 1797487870.548971,
-  "9794023674c68b6f": 1797487870.5489738,
   "d453947879d5b5fa": 1797489062.1834974,
   "401e8edfa02ee272": 1797489673.9036825,
   "34e5abc779717ece": 1797489673.9036849,
@@ -1678,7 +1676,13 @@
   "c89739057ca4164d": 1798092128.4144263,
   "745ea3687089ec98": 1798092128.4144273,
   "1ef81cbb3af5dddb": 1798092128.4144282,
-  "040a6951cd620e03": 1798092128.4144297
+  "040a6951cd620e03": 1798092128.4144297,
+  "84e6edf05c194dd6": 1798093337.4361331,
+  "503685e6424539ac": 1798093337.4361358,
+  "eacaab96f333672f": 1798093344.8369734,
+  "35a002afb61435f3": 1798093344.8369765,
+  "e3c90910591dd4c7": 1798093344.8369784,
+  "7a521942474a12ea": 1798093344.8369796
  },
  "pending": {},
  "queue": [],
@@ -2633,12 +2637,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-24 11:11",
+  "time": "2026-12-24 11:22",
   "items": 23,
   "sample": [
-   "Bengal 212/4 * v Keralam",
-   "Karnataka 221/2 * v Puducherry",
-   "Tripura 223/4 * v Odisha"
+   "Bengal 258/5 * v Keralam",
+   "Karnataka 279/3 * v Puducherry",
+   "Tripura 244/4 * v Odisha"
   ]
  },
  "agri_news": {
@@ -8212,9 +8216,9 @@
  },
  "ai_usage": {
   "date": "2026-12-24",
-  "ok": 158,
-  "fail": 144,
-  "limit": 273
+  "ok": 161,
+  "fail": 147,
+  "limit": 279
  },
  "posted_heads": [
   {
@@ -8539,7 +8543,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-24 11:11",
+  "time": "2026-12-24 11:22",
   "steps": []
  },
  "roundup_am": "2026-12-24",
@@ -8647,7 +8651,7 @@
   "text": 18,
   "story": 14
  },
- "ai_last_error": "11:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:22 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-24",
   "models": [
@@ -8690,14 +8694,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 70,
+   "fail": 71,
    "items": 10,
-   "fail_streak": 273,
+   "fail_streak": 274,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-24",
-   "ok": 59,
+   "ok": 60,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8705,7 +8709,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-24",
-   "ok": 60,
+   "ok": 61,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8713,7 +8717,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 70,
+   "ok": 71,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8721,7 +8725,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-24",
-   "ok": 70,
+   "ok": 71,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8729,7 +8733,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 70,
+   "ok": 71,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8738,14 +8742,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 70,
+   "fail": 71,
    "items": 10,
-   "fail_streak": 115,
+   "fail_streak": 116,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-24",
-   "ok": 70,
+   "ok": 71,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8905,8 +8909,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8994,8 +8998,8 @@
  "sindh_stream": {
   "date": "2026-12-24",
   "count": 3,
-  "last": 1798092120.1536791,
-  "city_i": 12,
+  "last": 1798093331.7245283,
+  "city_i": 16,
   "dry": 1798091652.4209862
  },
  "gemini_day_dead": {
@@ -9647,13 +9651,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-24 04:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-24 05:00",
    "ok": true,
    "n": 0,
@@ -9921,6 +9918,13 @@
   },
   {
    "t": "12-24 11:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-24 11:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13733,11 +13737,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-21 13:52",
-   "new": "پاڪستان وومين ٽيم تاريخ رقم ڪري ڇڏي",
-   "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
-  },
-  {
    "t": "12-21 14:01",
    "new": "پاڪستان ويسٽ انڊيز خلاف سيريز کڻي ورتي",
    "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
@@ -13881,6 +13880,11 @@
    "t": "12-24 10:11",
    "new": "پنجاب ۾ برسات ۽ موسم بدلجڻ جو امڪان",
    "old": "پنجاب ۾ برسات ۽ مري ۾ برفباري جي اڳڪٿي"
+  },
+  {
+   "t": "12-24 11:22",
+   "new": "موجودھ نظام تبديل ڪرڻ جو فيصلو، سياسي پارٽين کان تجويزون طلب",
+   "old": "سنڌ ۾ نئون مڪاني نظام آڻڻ جون تياريون، پيپلز پارٽي جو ايم ڪيو ايم سان "
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13901,6 +13905,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
- }
+  "repeat": 7
+ },
+ "_dup": true
 }
