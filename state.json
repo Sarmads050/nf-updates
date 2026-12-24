@@ -1664,7 +1664,7 @@
  "tg_offset": 92058811,
  "daily": {
   "date": "2026-12-23",
-  "count": 3
+  "count": 4
  },
  "last_digest": "2026-12-23",
  "alert_day": "2026-12-14",
@@ -1885,7 +1885,7 @@
    "651dd80004316b2d"
   ]
  },
- "last_post_id": "1444130002106066_122131530405503839",
+ "last_post_id": "1444130002106066_122131537155503839",
  "shareable": [
   {
    "id": "1444130002106066_122131322013503839",
@@ -2606,7 +2606,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-24 07:51",
+  "time": "2026-12-24 08:02",
   "items": 23,
   "sample": [
    "Bengal v Keralam",
@@ -2621,8 +2621,8 @@
  },
  "all_posts": {
   "date": "2026-12-24",
-  "count": 10,
-  "last": 1798077801.6571786
+  "count": 11,
+  "last": 1798081347.8392415
  },
  "perf": {
   "posts": [
@@ -8209,9 +8209,9 @@
  },
  "ai_usage": {
   "date": "2026-12-24",
-  "ok": 93,
-  "fail": 85,
-  "limit": 157
+  "ok": 95,
+  "fail": 87,
+  "limit": 161
  },
  "posted_heads": [
   {
@@ -8536,10 +8536,10 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-24 07:51",
+  "time": "2026-12-24 08:02",
   "steps": []
  },
- "roundup_am": "2026-12-23",
+ "roundup_am": "2026-12-24",
  "group_shares": {
   "1": {
    "date": "2026-12-23",
@@ -8644,7 +8644,7 @@
   "text": 11,
   "story": 8
  },
- "ai_last_error": "07:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-24",
   "models": [
@@ -8687,14 +8687,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 50,
+   "fail": 51,
    "items": 10,
-   "fail_streak": 253,
+   "fail_streak": 254,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-24",
-   "ok": 41,
+   "ok": 42,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8702,7 +8702,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-24",
-   "ok": 41,
+   "ok": 42,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8710,7 +8710,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8718,7 +8718,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-24",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8726,7 +8726,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8735,14 +8735,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 50,
+   "fail": 51,
    "items": 10,
-   "fail_streak": 95,
+   "fail_streak": 96,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-24",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8897,18 +8897,18 @@
  "region_posts": {
   "date": "2026-12-24",
   "district": 0,
-  "sindh": 1,
+  "sindh": 2,
   "pakistan": 8
  },
  "report_acc": {
   "posted": 0,
-  "found": 15,
-  "old": 15,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-24 07",
+ "report_hour": "2026-12-24 08",
  "kawish_upload_times": {
   "_date": "2026-12-24",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9620,13 +9620,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-24 01:37",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-24 01:40",
    "ok": true,
    "n": 0,
@@ -9894,6 +9887,13 @@
   },
   {
    "t": "12-24 07:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-24 08:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13557,6 +13557,45 @@
     "گرمي",
     "گهٽ"
    ]
+  },
+  {
+   "t": 1798081347,
+   "h": "صبح جون سنڌ جون اهم خبرون",
+   "b": "24 ڊسمبر 2026 1️⃣ ڪراچي: مينهن ڪالوني ۾ جانورن جي باڙي کي باهه لڳي وئي ڪراچي جي علائقي مينهن ڪالوني روڊ نمبر",
+   "tt": [
+    "اهم",
+    "خبرون",
+    "سنڌ",
+    "صبح"
+   ],
+   "bt": [
+    "#24",
+    "اهم",
+    "اڻڻ",
+    "باهه",
+    "باڙي",
+    "برگيڊ",
+    "جانورن",
+    "خبرون",
+    "روانيون",
+    "روڊ",
+    "ريسڪيو",
+    "سنڌ",
+    "صبح",
+    "ضابطو",
+    "علائقي",
+    "فائر",
+    "لڳي",
+    "مينهن",
+    "نمبر",
+    "وئي،",
+    "ويون",
+    "ٽيمون",
+    "ڊسمبر",
+    "ڪالوني",
+    "ڪراچي",
+    "ڪيچانڪ"
+   ]
   }
  ],
  "repeat_log": [
@@ -13730,6 +13769,5 @@
   "kawish_crosschecked": 0,
   "wrong_place": 0,
   "repeat": 4
- },
- "_dup": true
+ }
 }
