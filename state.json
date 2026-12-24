@@ -1654,7 +1654,9 @@
   "ba8fbf35f53829fa": 1798078923.952133,
   "ecbd316d6b3e2397": 1798079523.7084467,
   "d15854bad1e57098": 1798080120.6260884,
-  "3b6f42c9b6042461": 1798080120.6260908
+  "3b6f42c9b6042461": 1798080120.6260908,
+  "e843c59ceabdb086": 1798080713.4459085,
+  "b09a408e42c7a86a": 1798080713.446007
  },
  "pending": {},
  "queue": [],
@@ -2604,8 +2606,8 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-24 07:42",
-  "items": 25,
+  "time": "2026-12-24 07:51",
+  "items": 23,
   "sample": [
    "Bengal v Keralam",
    "Karnataka v Puducherry",
@@ -8207,9 +8209,9 @@
  },
  "ai_usage": {
   "date": "2026-12-24",
-  "ok": 90,
-  "fail": 82,
-  "limit": 151
+  "ok": 93,
+  "fail": 85,
+  "limit": 157
  },
  "posted_heads": [
   {
@@ -8534,7 +8536,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-24 07:42",
+  "time": "2026-12-24 07:51",
   "steps": []
  },
  "roundup_am": "2026-12-23",
@@ -8637,12 +8639,12 @@
  },
  "article_diag": {
   "date": "2026-12-24",
-  "tried": 11,
-  "decoded": 11,
-  "text": 10,
+  "tried": 12,
+  "decoded": 12,
+  "text": 11,
   "story": 8
  },
- "ai_last_error": "07:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "07:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-24",
   "models": [
@@ -8685,14 +8687,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 49,
+   "fail": 50,
    "items": 10,
-   "fail_streak": 252,
+   "fail_streak": 253,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-24",
-   "ok": 40,
+   "ok": 41,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8700,7 +8702,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-24",
-   "ok": 40,
+   "ok": 41,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8708,7 +8710,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8716,7 +8718,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-24",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8724,7 +8726,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8733,14 +8735,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 49,
+   "fail": 50,
    "items": 10,
-   "fail_streak": 94,
+   "fail_streak": 95,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-24",
-   "ok": 49,
+   "ok": 50,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8900,8 +8902,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 12,
-  "old": 12,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8990,8 +8992,8 @@
   "date": "2026-12-24",
   "count": 1,
   "last": 1798053119.2539313,
-  "city_i": 12,
-  "dry": 1798080107.1917362
+  "city_i": 16,
+  "dry": 1798080703.8037617
  },
  "gemini_day_dead": {
   "day": "2026-12-23",
@@ -9618,13 +9620,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-24 01:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-24 01:37",
    "ok": true,
    "n": 0,
@@ -9892,6 +9887,13 @@
   },
   {
    "t": "12-24 07:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-24 07:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13559,11 +13561,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-21 11:31",
-   "new": "بلاول ڀٽو جو لاڙڪاڻي جو 7 ڏينهن وارو دورو",
-   "old": "صبح جون سنڌ جون اهم خبرون"
-  },
-  {
    "t": "12-21 11:54",
    "new": "پاڪستان عورتن جي ڪرڪيٽ ٽيم تاريخ رقم ڪري ڇڏي",
    "old": "ويس انڊيز خلاف پاڪستان جي سيريز ۾ شاندار فتح"
@@ -13707,6 +13704,11 @@
    "t": "12-24 06:55",
    "new": "ايف بي آر جو صنعتڪارن جي ٽيڪس مسئلن تي ترجيحي قدم جو واعدو",
    "old": "سنڌ | ايف بي آر پاران ٽيڪس وصولين ۾ واڌ ۽ صنعتڪارن لاءِ سهولتون"
+  },
+  {
+   "t": "12-24 07:51",
+   "new": "پاڪستان ۾ پيٽرول ۽ ڊيزل مهانگو ٿي ويو",
+   "old": "پيٽرول جي اگهه ۾ واڌ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13727,6 +13729,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
