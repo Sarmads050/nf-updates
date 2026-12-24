@@ -1,6 +1,5 @@
 {
  "seen": {
-  "d87e575a7e4cc59b": 1797496941.0399606,
   "7ef91cb93e92968e": 1797497534.6784759,
   "d3081ab14e623b7b": 1797498674.9946663,
   "98c206bedf25b368": 1797498674.994671,
@@ -1680,7 +1679,13 @@
   "c8a3128d95d66e3f": 1798099908.1694884,
   "4e40b2efaecccb05": 1798099908.1696484,
   "ea4d4b23fe47ae5e": 1798101137.9500542,
-  "22b825256ef6448c": 1798101137.9500575
+  "22b825256ef6448c": 1798101137.9500575,
+  "976765f185b9f09b": 1798102393.4059415,
+  "6548d79778694358": 1798102418.4718719,
+  "e0955f405c7ecaf1": 1798102418.4718742,
+  "cc5f523a7a0cb2fa": 1798102418.4718754,
+  "4bb301ab6459271a": 1798102418.4718769,
+  "98d8d0a1fea52318": 1798102418.4720254
  },
  "pending": {},
  "queue": [],
@@ -1698,7 +1703,7 @@
   "last_week": "",
   "last_check": "2026-12-24"
  },
- "gemini_model": "gemini-3.6-flash",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1910,20 +1915,8 @@
    "1678fcb148505104"
   ]
  },
- "last_post_id": "1444130002106066_122131592781503839",
+ "last_post_id": "1444130002106066_122131595703503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122131383759503839",
-   "title": "بلوچستان رستي سنڌ ۾ داخل ٿيندڙ 39 افغان شهري گرفتار",
-   "t": 1798021358.4917142,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122131383759503839"
-  },
   {
    "id": "1444130002106066_122131388271503839",
    "title": "ڪراچي ۾ يومِ عليؓ جو جلوس، ٽريفڪ پلان جاري",
@@ -2234,6 +2227,15 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122131592781503839"
+  },
+  {
+   "id": "1444130002106066_122131595703503839",
+   "title": "آءِ ايم ايف موجب مشرق وسطٰي واري جنگ سبب پاڪستان جي معاشي بحالي سست ٿي وئي آهي ۽ ملڪي",
+   "t": 1798102563.001667,
+   "tags": [
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122131595703503839"
   }
  ],
  "share_sent": {
@@ -2633,12 +2635,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-24 13:41",
+  "time": "2026-12-24 13:56",
   "items": 23,
   "sample": [
    "Bengal 424/8 v Keralam 34 *",
    "Karnataka 371/5 v Puducherry 47 *",
-   "Tripura 321/10 v Odisha 84/3 *"
+   "Tripura 321/10 v Odisha 110/3 *"
   ]
  },
  "agri_news": {
@@ -2648,17 +2650,11 @@
  },
  "all_posts": {
   "date": "2026-12-24",
-  "count": 24,
-  "last": 1798101312.963853
+  "count": 25,
+  "last": 1798102558.9721293
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122128820361503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797147196
-   },
    {
     "id": "1444130002106066_122128822557503839",
     "sec": "sindh_stream",
@@ -5052,13 +5048,19 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798101327
+   },
+   {
+    "id": "1444130002106066_122131595703503839",
+    "sec": "public_news",
+    "cat": "budget_tax_imf",
+    "t": 1798102563
    }
   ]
  },
  "public_news": {
   "date": "2026-12-24",
-  "count": 10,
-  "last": 1798100156.3238246
+  "count": 11,
+  "last": 1798102563.0016515
  },
  "trends": {
   "last": 1798096955.9956052,
@@ -8212,15 +8214,11 @@
  },
  "ai_usage": {
   "date": "2026-12-24",
-  "ok": 200,
-  "fail": 179,
-  "limit": 326
+  "ok": 211,
+  "fail": 184,
+  "limit": 339
  },
  "posted_heads": [
-  {
-   "h": "NDF Holds Quaid-e-Azam Anniversary Ceremony in Nawabshah - UrduPoint",
-   "t": 1797898918
-  },
   {
    "h": "Six Sukkur Barrage canals to close for repairs and inspection from Jan 6",
    "t": 1797901646
@@ -8536,10 +8534,14 @@
   {
    "h": "ڪراچي: فوتي ڪوٽا تحت يتيم ٻار کي نوڪري نه ڏيڻ تي چيف سيڪريٽري ۽ سيڪريٽري تعليم کي توهين عدالت جا نوٽيس جاري",
    "t": 1798101327
+  },
+  {
+   "h": "Middle East war slows Pakistan’s economic recovery, structural reforms critical to sustaining growth, says IMF official",
+   "t": 1798102563
   }
  ],
  "last_errors": {
-  "time": "2026-12-24 13:41",
+  "time": "2026-12-24 13:56",
   "steps": []
  },
  "roundup_am": "2026-12-24",
@@ -8642,12 +8644,12 @@
  },
  "article_diag": {
   "date": "2026-12-24",
-  "tried": 22,
-  "decoded": 22,
-  "text": 21,
+  "tried": 23,
+  "decoded": 23,
+  "text": 22,
   "story": 16
  },
- "ai_last_error": "13:09 gemini-3.8-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "13:54 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-24",
   "models": [
@@ -8661,13 +8663,13 @@
  },
  "img_diag": {
   "date": "2026-12-24",
-  "tried": 23,
+  "tried": 24,
   "gemini": 0,
-  "pollinations": 13,
+  "pollinations": 14,
   "skip": 4,
   "fail": 15,
-  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
-  "mismatch": 1505,
+  "last_note": "pakistani rupee banknotes and coins",
+  "mismatch": 1507,
   "unverified": 4
  },
  "gemini_img": {
@@ -8690,14 +8692,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 86,
+   "fail": 87,
    "items": 10,
-   "fail_streak": 289,
+   "fail_streak": 290,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-24",
-   "ok": 74,
+   "ok": 75,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8705,7 +8707,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-24",
-   "ok": 75,
+   "ok": 76,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8713,7 +8715,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8721,7 +8723,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-24",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8729,7 +8731,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8738,14 +8740,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 86,
+   "fail": 87,
    "items": 10,
-   "fail_streak": 131,
+   "fail_streak": 132,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-24",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8756,7 +8758,7 @@
   "last": "2026-12-18",
   "idx": 9
  },
- "ai_last_model": "google/gemma-4-31b-it:free",
+ "ai_last_model": "google/gemma-4-26b-a4b-it:free",
  "probe": {
   "date": "2026-10-18",
   "targets": [
@@ -8901,12 +8903,12 @@
   "date": "2026-12-24",
   "district": 0,
   "sindh": 9,
-  "pakistan": 14
+  "pakistan": 15
  },
  "report_acc": {
-  "posted": 2,
-  "found": 12,
-  "old": 12,
+  "posted": 3,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8994,16 +8996,18 @@
  "sindh_stream": {
   "date": "2026-12-24",
   "count": 7,
-  "last": 1798101109.2869961,
-  "city_i": 18,
-  "dry": 1798099396.8388972
+  "last": 1798102313.9071825,
+  "city_i": 22,
+  "dry": 1798102393.4059439
  },
  "gemini_day_dead": {
   "day": "2026-12-24",
   "models": [
    "gemini-flash-latest",
    "gemini-3.7-flash",
-   "gemini-3.8-flash"
+   "gemini-3.8-flash",
+   "gemini-3.6-flash",
+   "gemini-3.5-flash"
   ]
  },
  "tg_done": [
@@ -9080,14 +9084,6 @@
   92058810
  ],
  "reel_pool": [
-  {
-   "k": "09170bcef8bd8182",
-   "h": "گمبٽ: ڳوٺ وڏا لاکا ۾ گهر ڊاهڻ خلاف احتجاج",
-   "x": "گمبٽ لڳ ڳوٺ وڏا لاکا ۾ گلال برادري جي گهرن کي ڊاهڻ لاءِ روينيو انتظاميا ۽ پوليس جي وڏي نفري پهچي وئي، جنهن خلاف عورتن ۽ مردن گهرن ٻاهران پاڪ ڪتاب کڻي احتجاجي مظاهرو ڪيو. احتجاج ڪندڙن الزام هنيو ته سندن برادري جا گذريل 100 سالن کان ڳوٺ ۾ گهر آباد آهن ۽ گهرن جا ڪاغذ پڻ موجود آهن، جڏهن ته معاملو عدالت ۾ پڻ ٻڌڻي هيٺ آهي، ان باوجود سوڀوديرو جي روينيو انتظاميا گهر ڊاهڻ لاءِ پهتي آهي. هنن چيو ته ڪجهه ڏينهن اڳ احتجاجي ڪيمپ ختم ڪرائي وئي هئي، پر هاڻي ٻيهر نوٽيس موڪلي گهر ڊاهڻ جي ڪوشش ڪئي پئي وڃي.",
-   "t": 1797928889,
-   "s": true,
-   "r": 0
-  },
   {
    "k": "01ff571507ebd1c7",
    "h": "پنجاب جي ڪاليجن ۾ سياري جي موڪلن جو اعلان",
@@ -9623,6 +9619,14 @@
    "t": 1798101327,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "04b535d1d5e4be09",
+   "h": "مشرق وچڻي جنگ سبب پاڪستان جي معاشي بحالي متاثر: آءِ ايم ايف",
+   "x": "آءِ ايم ايف موجب مشرق وچڻي واري جنگ سبب پاڪستان جي معاشي بحالي سست ٿي وئي آهي ۽ ملڪي ترقي برقرار رکڻ لاءِ جوڙجڪي سڌارا لازمي آهن.",
+   "t": 1798102563,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9636,13 +9640,6 @@
   "last": 1798026211.0251098
  },
  "tg_debug": [
-  {
-   "t": "12-24 07:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-24 07:30",
    "ok": true,
@@ -9915,53 +9912,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-24 13:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-24",
  "recent_posts": [
-  {
-   "t": 1797928889,
-   "h": "گمبٽ: ڳوٺ وڏا لاکا ۾ گهر ڊاهڻ خلاف احتجاج",
-   "b": "گمبٽ لڳ ڳوٺ وڏا لاکا ۾ گلال برادري جي گهرن کي ڊاهڻ لاءِ روينيو انتظاميا ۽ پوليس جي وڏي نفري پهچي وئي، جنهن",
-   "tt": [
-    "احتجاج",
-    "خلاف",
-    "لاڪا",
-    "وڏا",
-    "ڊاهڻ",
-    "گمبٽ",
-    "گهر",
-    "ڳوٺ"
-   ],
-   "bt": [
-    "احتجاج",
-    "احتجاجي",
-    "انتظاميا",
-    "برادري",
-    "خلاف",
-    "روينيو",
-    "عورتن",
-    "لاڪا",
-    "مردن",
-    "مظاهرو",
-    "نفري",
-    "وئي،",
-    "وڏا",
-    "وڏي",
-    "ٻاهران",
-    "پاڪ",
-    "پهچي",
-    "پوليس",
-    "ڊاهڻ",
-    "ڪتاب",
-    "ڪڻي",
-    "گلال",
-    "گمبٽ",
-    "گهر",
-    "گهرن",
-    "ڳوٺ"
-   ]
-  },
   {
    "t": 1797930173,
    "h": "پنجاب جي ڪاليجن ۾ سياري جي موڪلن جو اعلان",
@@ -13613,6 +13574,46 @@
     "ڪورٽ",
     "ڪوٽا"
    ]
+  },
+  {
+   "t": 1798102563,
+   "h": "مشرق وچڻي جنگ سبب پاڪستان جي معاشي بحالي متاثر: آءِ ايم ايف",
+   "b": "آءِ ايم ايف موجب مشرق وچڻي واري جنگ سبب پاڪستان جي معاشي بحالي سست ٿي وئي آهي ۽ ملڪي ترقي برقرار رکڻ لاءِ",
+   "tt": [
+    "ايف",
+    "ايم",
+    "بحالي",
+    "جنگ",
+    "سبب",
+    "متاثر",
+    "مشرق",
+    "معاشي",
+    "وچڻي",
+    "پاڪستان"
+   ],
+   "bt": [
+    "اهن",
+    "اهي",
+    "ايف",
+    "ايم",
+    "بحالي",
+    "برقرار",
+    "ترقي",
+    "جنگ",
+    "جوڙجڪي",
+    "رڪڻ",
+    "سبب",
+    "سست",
+    "سڌارا",
+    "لازمي",
+    "متاثر",
+    "مشرق",
+    "معاشي",
+    "ملڪي",
+    "موجب",
+    "وچڻي",
+    "پاڪستان"
+   ]
   }
  ],
  "repeat_log": [
@@ -13780,7 +13781,7 @@
  },
  "quality": {
   "date": "2026-12-24",
-  "editor_fixed": 17,
+  "editor_fixed": 18,
   "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
