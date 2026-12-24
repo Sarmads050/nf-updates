@@ -1,8 +1,5 @@
 {
  "seen": {
-  "5e9b90b63650e286": 1797493262.6552682,
-  "075df05ce3b168f7": 1797493262.6552706,
-  "eb231c6fb11ef541": 1797493262.6552727,
   "3f16d482b6688732": 1797494026.425891,
   "f2fc0af488bb214f": 1797494461.1320975,
   "a59e97d909d9d306": 1797494724.952895,
@@ -2634,12 +2631,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-24 12:42",
+  "time": "2026-12-24 12:51",
   "items": 23,
   "sample": [
    "Bengal 424/8 * v Keralam",
-   "Karnataka 371/5 * v Puducherry",
-   "Tripura 321/10 v Odisha 7 *"
+   "Karnataka 371/5 v Puducherry 20 *",
+   "Tripura 321/10 v Odisha 20 *"
   ]
  },
  "agri_news": {
@@ -8540,7 +8537,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-24 12:42",
+  "time": "2026-12-24 12:51",
   "steps": []
  },
  "roundup_am": "2026-12-24",
@@ -8691,14 +8688,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 80,
+   "fail": 81,
    "items": 10,
-   "fail_streak": 283,
+   "fail_streak": 284,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-24",
-   "ok": 68,
+   "ok": 69,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8706,7 +8703,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-24",
-   "ok": 69,
+   "ok": 70,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8714,7 +8711,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8722,7 +8719,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-24",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8730,7 +8727,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8739,14 +8736,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 80,
+   "fail": 81,
    "items": 10,
-   "fail_streak": 125,
+   "fail_streak": 126,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-24",
-   "ok": 80,
+   "ok": 81,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8906,8 +8903,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 12,
-  "old": 12,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9640,13 +9637,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-24 06:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-24 06:30",
    "ok": true,
    "n": 0,
@@ -9914,6 +9904,13 @@
   },
   {
    "t": "12-24 12:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-24 12:50",
    "ok": true,
    "n": 0,
    "ids": [],
