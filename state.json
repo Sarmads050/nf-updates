@@ -1,15 +1,5 @@
 {
  "seen": {
-  "ada0737dc831ac05": 1797472282.8092513,
-  "26461c33fc0655f0": 1797472282.809254,
-  "e430fcf7d1aaa5e8": 1797472282.8092554,
-  "521395aac89d4b68": 1797472282.809256,
-  "de22903cc95e316a": 1797472282.809257,
-  "311481a60808c1c6": 1797472282.8092577,
-  "3eb786993911919b": 1797472282.8092582,
-  "05f123388b9a214c": 1797472282.8092592,
-  "ef54633202e17a7e": 1797472282.8092601,
-  "c1bba10b4f882325": 1797472282.809432,
   "d2c5a2431cee46d8": 1797474094.7528124,
   "a23382d337eab812": 1797474094.7528162,
   "a1a4495e5c94e34f": 1797474677.2373326,
@@ -1669,7 +1659,8 @@
   "d99389adbd46b163": 1798077310.3779752,
   "36cdde4769b69d96": 1798077310.3779762,
   "568eb779041b72a9": 1798077310.377977,
-  "50e081e4820ece07": 1798077310.3781545
+  "50e081e4820ece07": 1798077310.3781545,
+  "8c3156c792e68cd2": 1798077687.7816792
  },
  "pending": {},
  "queue": [],
@@ -1677,7 +1668,7 @@
  "tg_offset": 92058811,
  "daily": {
   "date": "2026-12-23",
-  "count": 2
+  "count": 3
  },
  "last_digest": "2026-12-23",
  "alert_day": "2026-12-14",
@@ -1734,7 +1725,7 @@
    "پڊعيدن ۾ ٽرانسفارمر چوري دوران مزاحمت ڪرڻ تي چوڪيدار کي قتل ڪيو ويو"
   ]
  },
- "last_daily": "2026-12-23",
+ "last_daily": "2026-12-24",
  "roundup_pm": "2026-12-23",
  "replied": [
   "122131190415503839_2132488727402538"
@@ -1898,7 +1889,7 @@
    "651dd80004316b2d"
   ]
  },
- "last_post_id": "1444130002106066_122131529733503839",
+ "last_post_id": "1444130002106066_122131530405503839",
  "shareable": [
   {
    "id": "1444130002106066_122131322013503839",
@@ -2619,7 +2610,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-24 06:55",
+  "time": "2026-12-24 07:03",
   "items": 25,
   "sample": [
    "Bengal v Keralam",
@@ -2634,8 +2625,8 @@
  },
  "all_posts": {
   "date": "2026-12-24",
-  "count": 9,
-  "last": 1798077351.935321
+  "count": 10,
+  "last": 1798077801.6571786
  },
  "perf": {
   "posts": [
@@ -8222,9 +8213,9 @@
  },
  "ai_usage": {
   "date": "2026-12-24",
-  "ok": 83,
-  "fail": 78,
-  "limit": 143
+  "ok": 87,
+  "fail": 79,
+  "limit": 145
  },
  "posted_heads": [
   {
@@ -8549,7 +8540,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-24 06:55",
+  "time": "2026-12-24 07:03",
   "steps": []
  },
  "roundup_am": "2026-12-23",
@@ -8657,7 +8648,7 @@
   "text": 10,
   "story": 8
  },
- "ai_last_error": "06:55 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "07:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-24",
   "models": [
@@ -8671,13 +8662,13 @@
  },
  "img_diag": {
   "date": "2026-12-24",
-  "tried": 9,
+  "tried": 10,
   "gemini": 0,
   "pollinations": 6,
   "skip": 1,
   "fail": 3,
-  "last_note": "pollinations 402 {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n",
-  "mismatch": 1499,
+  "last_note": "prayer times and weather board",
+  "mismatch": 1502,
   "unverified": 4
  },
  "gemini_img": {
@@ -8700,30 +8691,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 44,
+   "fail": 45,
    "items": 10,
-   "fail_streak": 247,
+   "fail_streak": 248,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-24",
-   "ok": 35,
+   "ok": 36,
    "fail": 9,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-24",
-   "ok": 35,
+   "ok": 36,
    "fail": 9,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 44,
+   "ok": 45,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8731,7 +8722,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-24",
-   "ok": 44,
+   "ok": 45,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8739,7 +8730,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 44,
+   "ok": 45,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8748,14 +8739,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 44,
+   "fail": 45,
    "items": 10,
-   "fail_streak": 89,
+   "fail_streak": 90,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-24",
-   "ok": 44,
+   "ok": 45,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8914,14 +8905,14 @@
   "pakistan": 8
  },
  "report_acc": {
-  "posted": 2,
-  "found": 15,
-  "old": 15,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-24 06",
+ "report_hour": "2026-12-24 07",
  "kawish_upload_times": {
   "_date": "2026-12-24",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9633,13 +9624,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-24 00:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-24 00:50",
    "ok": true,
    "n": 0,
@@ -9911,57 +9895,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-24 07:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-24",
  "recent_posts": [
-  {
-   "t": 1797904891,
-   "h": "نوشهروفيروز جو اڄ | 22-12-2026",
-   "b": "13 رَجَب 1448ھ نماز جا وقت: فجر 05:49 | ظهر 12:26 | عصر 16:03 مغرب 17:40 | عشا 19:03 سج اڀرڻ 07:12 اڄ جو",
-   "tt": [
-    "#12",
-    "#22",
-    "نوشهروفيروز"
-   ],
-   "bt": [
-    "#12",
-    "#13",
-    "#1448",
-    "#16",
-    "#17",
-    "#19",
-    "#22",
-    "#23",
-    "#26",
-    "#3",
-    "#40",
-    "#49",
-    "#5",
-    "#7",
-    "1448ه",
-    "اسمان",
-    "اوهان",
-    "اڀرڻ",
-    "رجب",
-    "سٺو",
-    "سڀني",
-    "صاف",
-    "ظهر",
-    "عشا",
-    "عصر",
-    "فجر",
-    "مغرب",
-    "موسم",
-    "نماز",
-    "نوشهروفيروز",
-    "وقت",
-    "ڏينهن",
-    "گذري",
-    "گرمي",
-    "گهٽ"
-   ]
-  },
   {
    "t": 1797908562,
    "h": "صبح جون سنڌ جون اهم خبرون",
@@ -13569,6 +13513,54 @@
     "ڪڻي",
     "ڪڻڪ"
    ]
+  },
+  {
+   "t": 1798077801,
+   "h": "نوشهروفيروز جو اڄ | 24-12-2026",
+   "b": "15 رَجَب 1448ھ نماز جا وقت: فجر 05:50 | ظهر 12:27 | عصر 16:04 مغرب 17:41 | عشا 19:04 سج اڀرڻ 07:13 اڄ جو",
+   "tt": [
+    "#12",
+    "#24",
+    "نوشهروفيروز"
+   ],
+   "bt": [
+    "#12",
+    "#13",
+    "#1448",
+    "#15",
+    "#16",
+    "#17",
+    "#19",
+    "#23",
+    "#24",
+    "#27",
+    "#4",
+    "#41",
+    "#5",
+    "#50",
+    "#7",
+    "1448ه",
+    "اسمان",
+    "اوهان",
+    "اڀرڻ",
+    "رجب",
+    "سٺو",
+    "سڀني",
+    "صاف",
+    "ظهر",
+    "عشا",
+    "عصر",
+    "فجر",
+    "مغرب",
+    "موسم",
+    "نماز",
+    "نوشهروفيروز",
+    "وقت",
+    "ڏينهن",
+    "گذري",
+    "گرمي",
+    "گهٽ"
+   ]
   }
  ],
  "repeat_log": [
@@ -13731,7 +13723,7 @@
  "approve_next": 1792771906.5617883,
  "approve_last": 1792771860.5720606,
  "groq_disc": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "model": "openai/gpt-oss-120b"
  },
  "quality": {
