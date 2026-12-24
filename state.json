@@ -1673,7 +1673,13 @@
   "8efaa7a2599eeaf1": 1798095730.3899295,
   "b3528e639feb2f31": 1798095730.3899314,
   "b63da99f0215d1c5": 1798095730.3899353,
-  "c4dad5f7804c28a8": 1798097064.8116322
+  "c4dad5f7804c28a8": 1798097064.8116322,
+  "3ba0106c86e460e9": 1798098103.0484815,
+  "5447708cf9c69031": 1798098103.0484838,
+  "42b779a0f62d9e30": 1798098103.0484848,
+  "79b1f2ad13b59f36": 1798098103.048486,
+  "ff73e60879264883": 1798098103.048487,
+  "39cc69df1b1f6dd9": 1798098107.3710697
  },
  "pending": {},
  "queue": [],
@@ -1903,20 +1909,8 @@
    "1678fcb148505104"
   ]
  },
- "last_post_id": "1444130002106066_122131578615503839",
+ "last_post_id": "1444130002106066_122131580751503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122131361019503839",
-   "title": "سال 2026: سنڌ لاءِ مزاحمتي سال رهيو",
-   "t": 1798013336.0592244,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122131361019503839"
-  },
   {
    "id": "1444130002106066_122131366473503839",
    "title": "سانگهڙ شوگر ملز جو مارڪيٽ ڪيپٽلائيزيشن جاري",
@@ -2231,6 +2225,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122131578615503839"
+  },
+  {
+   "id": "1444130002106066_122131580751503839",
+   "title": "پنجاب جي مختلف شهرن ۾ صبح جو ڪوهيڙو جاري آهي جڏهن ته لاهور ۽ سيالڪوٽ ۾ هوا جو معيار",
+   "t": 1798098174.8330305,
+   "tags": [
+    "general",
+    "local"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122131580751503839"
   }
  ],
  "share_sent": {
@@ -2630,12 +2634,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-24 12:31",
+  "time": "2026-12-24 12:42",
   "items": 23,
   "sample": [
    "Bengal 424/8 * v Keralam",
    "Karnataka 371/5 * v Puducherry",
-   "Tripura 321/10 * v Odisha"
+   "Tripura 321/10 v Odisha 7 *"
   ]
  },
  "agri_news": {
@@ -2645,17 +2649,11 @@
  },
  "all_posts": {
   "date": "2026-12-24",
-  "count": 21,
-  "last": 1798097181.667805
+  "count": 22,
+  "last": 1798098170.1786091
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122128799871503839",
-    "sec": "public_news",
-    "cat": "electricity_gas",
-    "t": 1797140599
-   },
    {
     "id": "1444130002106066_122128803525503839",
     "sec": "agri_news",
@@ -5049,13 +5047,19 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798097191
+   },
+   {
+    "id": "1444130002106066_122131580751503839",
+    "sec": "public_news",
+    "cat": "weather_disaster",
+    "t": 1798098174
    }
   ]
  },
  "public_news": {
   "date": "2026-12-24",
-  "count": 8,
-  "last": 1798087358.673753
+  "count": 9,
+  "last": 1798098174.8330102
  },
  "trends": {
   "last": 1798096955.9956052,
@@ -8209,15 +8213,11 @@
  },
  "ai_usage": {
   "date": "2026-12-24",
-  "ok": 176,
-  "fail": 161,
-  "limit": 307
+  "ok": 185,
+  "fail": 170,
+  "limit": 323
  },
  "posted_heads": [
-  {
-   "h": "Chill in Karachi, rain across Pakistan, weather takes a turn",
-   "t": 1797890197
-  },
   {
    "h": "16 sugar mills in Sindh start crushing as price dispute ends",
    "t": 1797893067
@@ -8533,10 +8533,14 @@
   {
    "h": "نئين سال ۾ سنڌ جي تعمير ۽ تبديليءَ لاءِ ڏهه بنيادي اوليتون",
    "t": 1798097192
+  },
+  {
+   "h": "Pakistan weather today: morning fog in Punjab, poor air in Lahore and Sialkot",
+   "t": 1798098174
   }
  ],
  "last_errors": {
-  "time": "2026-12-24 12:31",
+  "time": "2026-12-24 12:42",
   "steps": []
  },
  "roundup_am": "2026-12-24",
@@ -8639,12 +8643,12 @@
  },
  "article_diag": {
   "date": "2026-12-24",
-  "tried": 19,
-  "decoded": 19,
-  "text": 18,
+  "tried": 20,
+  "decoded": 20,
+  "text": 19,
   "story": 14
  },
- "ai_last_error": "12:24 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-24",
   "models": [
@@ -8658,9 +8662,9 @@
  },
  "img_diag": {
   "date": "2026-12-24",
-  "tried": 20,
+  "tried": 21,
   "gemini": 0,
-  "pollinations": 11,
+  "pollinations": 12,
   "skip": 4,
   "fail": 11,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
@@ -8687,14 +8691,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 79,
+   "fail": 80,
    "items": 10,
-   "fail_streak": 282,
+   "fail_streak": 283,
    "last_status": 522
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-24",
-   "ok": 67,
+   "ok": 68,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8702,7 +8706,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-24",
-   "ok": 68,
+   "ok": 69,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8710,7 +8714,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8718,7 +8722,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-24",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8726,7 +8730,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-24",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8735,14 +8739,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-24",
    "ok": 0,
-   "fail": 79,
+   "fail": 80,
    "items": 10,
-   "fail_streak": 124,
+   "fail_streak": 125,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-24",
-   "ok": 79,
+   "ok": 80,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8898,12 +8902,12 @@
   "date": "2026-12-24",
   "district": 0,
   "sindh": 8,
-  "pakistan": 12
+  "pakistan": 13
  },
  "report_acc": {
-  "posted": 1,
-  "found": 9,
-  "old": 9,
+  "posted": 2,
+  "found": 12,
+  "old": 12,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8991,9 +8995,9 @@
  "sindh_stream": {
   "date": "2026-12-24",
   "count": 6,
-  "last": 1798097062.57702,
-  "city_i": 6,
-  "dry": 1798091652.4209862
+  "last": 1798098101.8649545,
+  "city_i": 10,
+  "dry": 1798098103.0484881
  },
  "gemini_day_dead": {
   "day": "2026-12-23",
@@ -9614,6 +9618,14 @@
    "t": 1798097191,
    "s": true,
    "r": 0
+  },
+  {
+   "k": "43985b9765eb31bd",
+   "h": "پنجاب ۾ صبح جو ڪوهيڙو ۽ خراب موسم",
+   "x": "پنجاب جي مختلف شهرن ۾ صبح جو ڪوهيڙو جاري آهي جڏهن ته لاهور ۽ سيالڪوٽ ۾ هوا جو معيار انتهائي خراب رڪارڊ ڪيو ويو آهي.",
+   "t": 1798098174,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9627,13 +9639,6 @@
   "last": 1798026211.0251098
  },
  "tg_debug": [
-  {
-   "t": "12-24 06:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-24 06:20",
    "ok": true,
@@ -9902,6 +9907,13 @@
   },
   {
    "t": "12-24 12:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-24 12:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13575,6 +13587,35 @@
     "گهريء",
     "ڳنڍيل"
    ]
+  },
+  {
+   "t": 1798098174,
+   "h": "پنجاب ۾ صبح جو ڪوهيڙو ۽ خراب موسم",
+   "b": "پنجاب جي مختلف شهرن ۾ صبح جو ڪوهيڙو جاري آهي جڏهن ته لاهور ۽ سيالڪوٽ ۾ هوا جو معيار انتهائي خراب رڪارڊ ڪيو",
+   "tt": [
+    "خراب",
+    "صبح",
+    "موسم",
+    "پنجاب",
+    "ڪوهيڙو"
+   ],
+   "bt": [
+    "انتهائي",
+    "اهي",
+    "جاري",
+    "خراب",
+    "رڪارڊ",
+    "سيالڪوٽ",
+    "شهرن",
+    "صبح",
+    "لاهور",
+    "مختلف",
+    "معيار",
+    "موسم",
+    "هوا",
+    "پنجاب",
+    "ڪوهيڙو"
+   ]
   }
  ],
  "repeat_log": [
@@ -13742,7 +13783,7 @@
  },
  "quality": {
   "date": "2026-12-24",
-  "editor_fixed": 14,
+  "editor_fixed": 15,
   "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
