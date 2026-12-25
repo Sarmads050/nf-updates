@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a4d8e3e161d9a145": 1797573696.5641463,
   "ac7486e38baa3757": 1797574264.9030404,
   "f35e91bc687803b4": 1797574264.903043,
   "964f05c200439476": 1797574276.6532662,
@@ -1598,7 +1597,10 @@
   "8e2d64ad3138da60": 1798176714.6371112,
   "7a09172a475156b8": 1798177869.87991,
   "ea83e0cb4efc5a2d": 1798177869.879912,
-  "7445dc9968e4792c": 1798177869.8799148
+  "7445dc9968e4792c": 1798177869.8799148,
+  "eb2268decdabf16a": 1798179064.7064703,
+  "73a84be10c0dc7c4": 1798179064.7064724,
+  "d19bb1f471e08841": 1798179073.7133813
  },
  "pending": {
   "culture2026-12-25": {
@@ -2566,7 +2568,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-25 11:01",
+  "time": "2026-12-25 11:11",
   "items": 1,
   "sample": [
    "No Match in progress.."
@@ -8039,9 +8041,9 @@
  },
  "ai_usage": {
   "date": "2026-12-25",
-  "ok": 149,
-  "fail": 132,
-  "limit": 260
+  "ok": 155,
+  "fail": 139,
+  "limit": 272
  },
  "posted_heads": [
   {
@@ -8366,7 +8368,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-25 11:01",
+  "time": "2026-12-25 11:11",
   "steps": []
  },
  "roundup_am": "2026-12-25",
@@ -8469,12 +8471,12 @@
  },
  "article_diag": {
   "date": "2026-12-25",
-  "tried": 17,
-  "decoded": 16,
-  "text": 15,
+  "tried": 18,
+  "decoded": 17,
+  "text": 16,
   "story": 9
  },
- "ai_last_error": "10:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-25",
   "models": [
@@ -8517,14 +8519,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-25",
    "ok": 60,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-25",
-   "ok": 64,
+   "ok": 65,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8532,7 +8534,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-25",
-   "ok": 64,
+   "ok": 65,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8540,7 +8542,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-25",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8548,7 +8550,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-25",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8556,7 +8558,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-25",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8565,14 +8567,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-25",
    "ok": 0,
-   "fail": 69,
+   "fail": 70,
    "items": 10,
-   "fail_streak": 262,
+   "fail_streak": 263,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-25",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8732,8 +8734,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 1,
+  "old": 1,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8822,9 +8824,9 @@
  "sindh_stream": {
   "date": "2026-12-25",
   "count": 3,
-  "last": 1798177867.2623699,
-  "city_i": 4,
-  "dry": 1798173820.8406136
+  "last": 1798179063.2773273,
+  "city_i": 8,
+  "dry": 1798179064.7064743
  },
  "gemini_day_dead": {
   "day": "2026-12-24",
@@ -9443,13 +9445,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-25 04:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-25 04:50",
    "ok": true,
    "n": 0,
@@ -9717,6 +9712,13 @@
   },
   {
    "t": "12-25 11:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-25 11:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13437,11 +13439,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-22 09:32",
-   "new": "چيني مارڪيٽ ۾ ترجيحي رسائي لاءِ ڪوشش",
-   "old": "سي پيڪ 2.0 جو رخ تبديل"
-  },
-  {
    "t": "12-22 09:41",
    "new": "سوني جي قيمت ۾ گهٽتائي",
    "old": "شام جون سنڌ جون اهم خبرون"
@@ -13585,6 +13582,11 @@
    "t": "12-25 10:31",
    "new": "خيبر آپگهاتي حملي جا پيرا افغانستان سان ملن ٿا: تارڙ",
    "old": "باڙا ۾ جنازي نماز دوران آپگهاتي ڌماڪو، 27 شهيد"
+  },
+  {
+   "t": "12-25 11:11",
+   "new": "لاهور ۾ سخت دونھون ۽ اسموگ",
+   "old": "پنجاب ۾ صبح جو ڪوهيڙو ۽ خراب موسم"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13605,7 +13607,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
+  "repeat": 5
  },
  "_dup": true
 }
