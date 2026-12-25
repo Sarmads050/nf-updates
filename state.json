@@ -1,15 +1,5 @@
 {
  "seen": {
-  "15b1079a64535631": 1797572459.25087,
-  "ab09e4815db70986": 1797572463.6245933,
-  "53b6126a47ffb089": 1797572463.6245966,
-  "a6c698fd15741eea": 1797572463.6245973,
-  "fd7c34e1d2106b93": 1797572463.624598,
-  "88226f92cdba868c": 1797572463.624599,
-  "d4f9354aedccfa22": 1797572463.6246006,
-  "73ad9056cc46dba2": 1797572463.6246011,
-  "03d82516821c7086": 1797572463.624602,
-  "a0bb064a8c0232e4": 1797572463.6247773,
   "4370cb7fe1879c21": 1797573076.6466708,
   "6e77f11b32c45eb1": 1797573076.6466737,
   "2f296e439f5081fc": 1797573076.646675,
@@ -1613,7 +1603,10 @@
   "fa54508a37f92010": 1798171875.0393271,
   "c08cd842460336f5": 1798174270.7427025,
   "e42669b92cfd41a9": 1798175486.022625,
-  "8e2d64ad3138da60": 1798176714.6371112
+  "8e2d64ad3138da60": 1798176714.6371112,
+  "7a09172a475156b8": 1798177869.87991,
+  "ea83e0cb4efc5a2d": 1798177869.879912,
+  "7445dc9968e4792c": 1798177869.8799148
  },
  "pending": {
   "culture2026-12-25": {
@@ -2581,7 +2574,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-25 10:41",
+  "time": "2026-12-25 10:51",
   "items": 1,
   "sample": [
    "No Match in progress.."
@@ -8054,9 +8047,9 @@
  },
  "ai_usage": {
   "date": "2026-12-25",
-  "ok": 146,
-  "fail": 129,
-  "limit": 254
+  "ok": 149,
+  "fail": 132,
+  "limit": 260
  },
  "posted_heads": [
   {
@@ -8381,7 +8374,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-25 10:41",
+  "time": "2026-12-25 10:51",
   "steps": []
  },
  "roundup_am": "2026-12-25",
@@ -8489,7 +8482,7 @@
   "text": 15,
   "story": 9
  },
- "ai_last_error": "10:32 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-25",
   "models": [
@@ -8531,7 +8524,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-25",
-   "ok": 58,
+   "ok": 59,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8539,7 +8532,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-25",
-   "ok": 62,
+   "ok": 63,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8547,7 +8540,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-25",
-   "ok": 62,
+   "ok": 63,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8555,7 +8548,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-25",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8563,7 +8556,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-25",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8571,7 +8564,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-25",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8580,14 +8573,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-25",
    "ok": 0,
-   "fail": 67,
+   "fail": 68,
    "items": 10,
-   "fail_streak": 260,
+   "fail_streak": 261,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-25",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8747,8 +8740,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8837,8 +8830,8 @@
  "sindh_stream": {
   "date": "2026-12-25",
   "count": 3,
-  "last": 1798176712.8878083,
-  "city_i": 22,
+  "last": 1798177867.2623699,
+  "city_i": 4,
   "dry": 1798173820.8406136
  },
  "gemini_day_dead": {
@@ -9458,13 +9451,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-25 04:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-25 04:30",
    "ok": true,
    "n": 0,
@@ -9732,6 +9718,13 @@
   },
   {
    "t": "12-25 10:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-25 10:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13616,7 +13609,7 @@
  "quality": {
   "date": "2026-12-25",
   "editor_fixed": 11,
-  "editor_rejected": 3,
+  "editor_rejected": 4,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
