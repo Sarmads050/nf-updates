@@ -1,8 +1,5 @@
 {
  "seen": {
-  "ac7486e38baa3757": 1797574264.9030404,
-  "f35e91bc687803b4": 1797574264.903043,
-  "964f05c200439476": 1797574276.6532662,
   "8d6a74429573fef0": 1797575648.294261,
   "d14250efcf6d9499": 1797575653.4803019,
   "bfac3d332bada6b7": 1797575653.4803042,
@@ -1600,7 +1597,9 @@
   "7445dc9968e4792c": 1798177869.8799148,
   "eb2268decdabf16a": 1798179064.7064703,
   "73a84be10c0dc7c4": 1798179064.7064724,
-  "d19bb1f471e08841": 1798179073.7133813
+  "d19bb1f471e08841": 1798179073.7133813,
+  "94536cd201724d46": 1798179671.7934809,
+  "d0195337675235b0": 1798179671.7936661
  },
  "pending": {
   "culture2026-12-25": {
@@ -2568,7 +2567,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-25 11:11",
+  "time": "2026-12-25 11:21",
   "items": 1,
   "sample": [
    "No Match in progress.."
@@ -8041,9 +8040,9 @@
  },
  "ai_usage": {
   "date": "2026-12-25",
-  "ok": 155,
-  "fail": 139,
-  "limit": 272
+  "ok": 159,
+  "fail": 143,
+  "limit": 280
  },
  "posted_heads": [
   {
@@ -8368,7 +8367,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-25 11:11",
+  "time": "2026-12-25 11:21",
   "steps": []
  },
  "roundup_am": "2026-12-25",
@@ -8471,12 +8470,12 @@
  },
  "article_diag": {
   "date": "2026-12-25",
-  "tried": 18,
-  "decoded": 17,
-  "text": 16,
-  "story": 9
+  "tried": 19,
+  "decoded": 18,
+  "text": 17,
+  "story": 10
  },
- "ai_last_error": "11:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-25",
   "models": [
@@ -8518,15 +8517,15 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-25",
-   "ok": 60,
+   "ok": 61,
    "fail": 10,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-25",
-   "ok": 65,
+   "ok": 66,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8534,7 +8533,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-25",
-   "ok": 65,
+   "ok": 66,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8542,7 +8541,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-25",
-   "ok": 70,
+   "ok": 71,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8550,7 +8549,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-25",
-   "ok": 70,
+   "ok": 71,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8558,7 +8557,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-25",
-   "ok": 70,
+   "ok": 71,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8567,14 +8566,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-25",
    "ok": 0,
-   "fail": 70,
+   "fail": 71,
    "items": 10,
-   "fail_streak": 263,
+   "fail_streak": 264,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-25",
-   "ok": 70,
+   "ok": 71,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8734,8 +8733,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 1,
-  "old": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9445,13 +9444,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-25 04:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-25 05:00",
    "ok": true,
    "n": 0,
@@ -9719,6 +9711,13 @@
   },
   {
    "t": "12-25 11:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-25 11:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13439,11 +13438,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-22 09:41",
-   "new": "سوني جي قيمت ۾ گهٽتائي",
-   "old": "شام جون سنڌ جون اهم خبرون"
-  },
-  {
    "t": "12-22 11:34",
    "new": "ايم پي سي پاران کنڊ جي برآمد ۽ مقامي خريداري جي منظوري",
    "old": "سنڌ | گني جي کاشتڪارن لاءَ پنج لک ميٽرڪ ٽن اضافي چيني جي برآمد جي منظو"
@@ -13587,6 +13581,11 @@
    "t": "12-25 11:11",
    "new": "لاهور ۾ سخت دونھون ۽ اسموگ",
    "old": "پنجاب ۾ صبح جو ڪوهيڙو ۽ خراب موسم"
+  },
+  {
+   "t": "12-25 11:21",
+   "new": "ملڪ جي مختلف شهرن ۾ سخت ڌند سبب موٽر وي بند",
+   "old": "ملڪ جي مختلف شهرن ۾ برسات ۽ ٿڌ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13607,7 +13606,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
+  "repeat": 6
  },
  "_dup": true
 }
