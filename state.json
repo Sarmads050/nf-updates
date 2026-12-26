@@ -1,9 +1,5 @@
 {
  "seen": {
-  "94e2841113f7650f": 1797657167.5023582,
-  "fcfef13aa2cfac38": 1797657167.5023603,
-  "bfd22cfad37e5704": 1797657167.502362,
-  "d1458eeee1582b69": 1797657167.502525,
   "423784746f8351ad": 1797658292.3564007,
   "9c3274630983db2d": 1797658292.3564024,
   "148202be89e69d6a": 1797658892.0139117,
@@ -1507,7 +1503,8 @@
   "2a61b124139abc1f": 1798261287.9505343,
   "b23703764b747ff2": 1798261287.9505363,
   "73ae893a881e5c28": 1798261287.9505386,
-  "7f30f5b36d3a563e": 1798261855.5628572
+  "7f30f5b36d3a563e": 1798261855.5628572,
+  "f69d70b3337f425c": 1798262650.6160798
  },
  "pending": {},
  "queue": [],
@@ -1582,7 +1579,7 @@
  "sindh_single": {
   "date": "2026-12-26",
   "count": 1,
-  "last": 1798255322.311093,
+  "last": 1798262748.4310687,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2461,7 +2458,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-26 10:11",
+  "time": "2026-12-26 10:25",
   "items": 7,
   "sample": [
    "Australia 81/3 * v New Zealand",
@@ -7920,9 +7917,9 @@
  },
  "ai_usage": {
   "date": "2026-12-26",
-  "ok": 144,
-  "fail": 116,
-  "limit": 230
+  "ok": 146,
+  "fail": 118,
+  "limit": 234
  },
  "posted_heads": [
   {
@@ -8247,7 +8244,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-26 10:11",
+  "time": "2026-12-26 10:25",
   "steps": []
  },
  "roundup_am": "2026-12-26",
@@ -8355,7 +8352,7 @@
   "text": 17,
   "story": 14
  },
- "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:25 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-26",
   "models": [
@@ -8398,30 +8395,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-26",
    "ok": 59,
-   "fail": 6,
+   "fail": 7,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-26",
    "ok": 59,
-   "fail": 6,
+   "fail": 7,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-26",
    "ok": 59,
-   "fail": 6,
+   "fail": 7,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8429,7 +8426,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-26",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8437,7 +8434,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8446,14 +8443,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-26",
    "ok": 0,
-   "fail": 65,
+   "fail": 66,
    "items": 10,
-   "fail_streak": 406,
+   "fail_streak": 407,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-26",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8634,8 +8631,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 1,
-  "old": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8726,8 +8723,8 @@
   "date": "2026-12-26",
   "count": 2,
   "last": 1798261284.8989146,
-  "city_i": 24,
-  "dry": 1798260731.8938096
+  "city_i": 6,
+  "dry": 1798262642.7969131
  },
  "gemini_day_dead": {
   "day": "2026-12-25",
@@ -9338,13 +9335,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-26 04:01",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-26 04:10",
    "ok": true,
    "n": 0,
@@ -9612,6 +9602,13 @@
   },
   {
    "t": "12-26 10:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-26 10:20",
    "ok": true,
    "n": 0,
    "ids": [],
