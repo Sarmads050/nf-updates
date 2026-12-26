@@ -1538,7 +1538,8 @@
   "c4b0b67ce89a2b4e": 1798315281.7132802,
   "56bef4b1aea40f5b": 1798315281.7132807,
   "ed92c640c4fdc56b": 1798315281.7134457,
-  "eabf1467c89f5790": 1798317791.6163204
+  "eabf1467c89f5790": 1798317791.6163204,
+  "671c28ae64953bff": 1798318269.710783
  },
  "pending": {},
  "queue": [],
@@ -1775,20 +1776,8 @@
    "0eec88a644e95d6d"
   ]
  },
- "last_post_id": "1444130002106066_122132189073503839",
+ "last_post_id": "1444130002106066_122132194551503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132033319503839",
-   "title": "ناظم آباد ۾ تيز رفتار ٽرالر جو ٽڪر، زال مڙس فوت",
-   "t": 1798263118.4571285,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132033319503839"
-  },
   {
    "id": "1444130002106066_122132037063503839",
    "title": "انتظاميا پاران ڊسمبر جي آخر تائين اسلام آباد، راولپنڊي، اٹک ۽ جهلم ۾ بجلي جي لوڊشيڊنگ جو",
@@ -2117,6 +2106,16 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132189073503839"
+  },
+  {
+   "id": "1444130002106066_122132194551503839",
+   "title": "سڪرنڊ شوگر ملز لميٽيڊ جو مارڪيٽ ڪيپ ٽريڊنگ ويو تي جاري",
+   "t": 1798318303.9948874,
+   "tags": [
+    "local",
+    "padidan"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132194551503839"
   }
  ],
  "share_sent": {
@@ -2516,7 +2515,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 01:43",
+  "time": "2026-12-27 01:51",
   "items": 31,
   "sample": [
    "Australia 81/3 * v New Zealand",
@@ -2531,17 +2530,11 @@
  },
  "all_posts": {
   "date": "2026-12-27",
-  "count": 2,
-  "last": 1798315423.0409567
+  "count": 3,
+  "last": 1798318296.6026924
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122129522445503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797367324
-   },
    {
     "id": "1444130002106066_122129542833503839",
     "sec": "public_news",
@@ -4935,6 +4928,12 @@
     "sec": "public_news",
     "cat": "inflation",
     "t": 1798315428
+   },
+   {
+    "id": "1444130002106066_122132194551503839",
+    "sec": "sindh_stream",
+    "cat": "district",
+    "t": 1798318303
    }
   ]
  },
@@ -7983,15 +7982,11 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 21,
-  "fail": 21,
-  "limit": 40
+  "ok": 29,
+  "fail": 28,
+  "limit": 54
  },
  "posted_heads": [
-  {
-   "h": "پاڪستان تاريخ جي ڏکين حالتن مان گذري رهيو آهي، عدليا ۽ پارليامينٽ ڪمزور ٿينديون ته ملڪ به ڪمزور ٿيندو: بلاول ڀٽو زرداري",
-   "t": 1798113784
-  },
   {
    "h": "Sanghar DC Orders Action Against Overcharging, Overloading and Unfit Vehicles - UrduPoint",
    "t": 1798116801
@@ -8307,10 +8302,14 @@
   {
    "h": "Karachi Flour Prices Rise by Up to Rs20 Per Kilogram",
    "t": 1798315429
+  },
+  {
+   "h": "Sakrand Sugar Mills Ltd. Market Cap – PSX:SKRS - TradingView",
+   "t": 1798318304
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 01:43",
+  "time": "2026-12-27 01:51",
   "steps": []
  },
  "roundup_am": "2026-12-26",
@@ -8413,12 +8412,12 @@
  },
  "article_diag": {
   "date": "2026-12-27",
-  "tried": 4,
-  "decoded": 4,
-  "text": 3,
-  "story": 2
+  "tried": 5,
+  "decoded": 5,
+  "text": 4,
+  "story": 3
  },
- "ai_last_error": "01:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "01:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8432,9 +8431,9 @@
  },
  "img_diag": {
   "date": "2026-12-27",
-  "tried": 2,
+  "tried": 3,
   "gemini": 0,
-  "pollinations": 1,
+  "pollinations": 2,
   "skip": 0,
   "fail": 3,
   "last_note": "pollinations 402 {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n",
@@ -8460,7 +8459,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
-   "ok": 10,
+   "ok": 11,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8468,7 +8467,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
-   "ok": 11,
+   "ok": 12,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8476,7 +8475,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 11,
+   "ok": 12,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8484,7 +8483,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 12,
+   "ok": 13,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8492,7 +8491,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 12,
+   "ok": 13,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8500,7 +8499,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 12,
+   "ok": 13,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8509,14 +8508,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 12,
+   "fail": 13,
    "items": 10,
-   "fail_streak": 501,
+   "fail_streak": 502,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 12,
+   "ok": 13,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8814,14 +8813,14 @@
  "gemini_off_alert": "2026-10-19",
  "region_posts": {
   "date": "2026-12-27",
-  "district": 0,
+  "district": 1,
   "sindh": 0,
   "pakistan": 2
  },
  "report_acc": {
-  "posted": 0,
-  "found": 12,
-  "old": 12,
+  "posted": 1,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8911,9 +8910,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-27",
-  "count": 0,
-  "last": 1798303382.350087,
-  "city_i": 8,
+  "count": 1,
+  "last": 1798318265.6775875,
+  "city_i": 12,
   "dry": 1798315277.2502446
  },
  "gemini_day_dead": {
@@ -9559,6 +9558,14 @@
    "t": 1798315428,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "cd2e3fa7717eeda4",
+   "h": "سڪرنڊ شوگر ملز لميٽيڊ جو مارڪيٽ ڪئپ ٽريڊنگ ويو تي جاري",
+   "x": "ٽريڊنگ ويو جي انگن اکرن موجب 26 ڊسمبر 2026 تائين سڪرنڊ شوگر ملز لميٽڊ جو مارڪيٽ ڪئپ 980.66 ملين پاڪستاني رپيا آهي. هي مارڪيٽ ڪئپ ايس ڪاي آر ايس اسٽاڪ جي قيمت ۽ حصيدارين جي تعداد سان گڏ تبديل ٿئي ٿو، جنهن جي ذريعي ڪمپني جي ماليت جو اندازو لڳايو وڃي ٿو. آرٽيڪل ۾ ڏنل انگن اکرن ۽ ڊيٽا مطابق سال 2006 کان 2025 تائين جي مختلف سالن لاءِ مارڪيٽ ڪئپ، قيمت، سالانه تبديلي سيڪڙو، رينڪ ۽ شيئرز جي انگن بابت تفصيل پڻ شامل آهن، جيتوڻيڪ ڪجهه سالن لاءِ اهي انگ اکر خالي يا ظاهر نه ٿيل آهن. آرٽيڪل ۾ اهو پڻ ڄاڻايو ويو آهي ته هن وقت ڪمپني جي اسٽاڪ ۾ ڪو به ڪاروبار يا ٽريڊنگ نٿو ٿئي.",
+   "t": 1798318303,
+   "s": false,
+   "r": 9
   }
  ],
  "reels": {
@@ -9572,13 +9579,6 @@
   "last": 1798300277.1171188
  },
  "tg_debug": [
-  {
-   "t": "12-26 19:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-26 19:40",
    "ok": true,
@@ -9847,6 +9847,13 @@
   },
   {
    "t": "12-27 01:42",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 01:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13775,6 +13782,57 @@
     "وڌي",
     "ڪراچي"
    ]
+  },
+  {
+   "t": 1798318303,
+   "h": "سڪرنڊ شوگر ملز لميٽيڊ جو مارڪيٽ ڪئپ ٽريڊنگ ويو تي جاري",
+   "b": "ٽريڊنگ ويو جي انگن اکرن موجب 26 ڊسمبر 2026 تائين سڪرنڊ شوگر ملز لميٽڊ جو مارڪيٽ ڪئپ 980.66 ملين پاڪستاني رپيا",
+   "tt": [
+    "جاري",
+    "سڪرنڊ",
+    "شوگر",
+    "لميٽيڊ",
+    "مارڪيٽ",
+    "ملز",
+    "ٽريڊنگ",
+    "ڪئپ"
+   ],
+   "bt": [
+    "#26",
+    "#980.66",
+    "اسٽاڪ",
+    "اندازو",
+    "انگن",
+    "اهي",
+    "ايس",
+    "اڪرن",
+    "تائين",
+    "تبديل",
+    "تعداد",
+    "جاري",
+    "حصيدارين",
+    "ذريعي",
+    "رپيا",
+    "سڪرنڊ",
+    "شوگر",
+    "قيمت",
+    "لميٽيڊ",
+    "لميٽڊ",
+    "لڳايو",
+    "مارڪيٽ",
+    "ماليت",
+    "ملز",
+    "ملين",
+    "موجب",
+    "ٽريڊنگ",
+    "پاڪستاني",
+    "ٿئي",
+    "ٿو،",
+    "ڊسمبر",
+    "ڪئپ",
+    "ڪاي",
+    "ڪمپني"
+   ]
   }
  ],
  "repeat_log": [
@@ -13942,7 +14000,7 @@
  },
  "quality": {
   "date": "2026-12-27",
-  "editor_fixed": 2,
+  "editor_fixed": 3,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
