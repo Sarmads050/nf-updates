@@ -1,11 +1,5 @@
 {
  "seen": {
-  "148202be89e69d6a": 1797658892.0139117,
-  "69ca4dbd9c482f8f": 1797658892.0139146,
-  "e21b1002da02b0b7": 1797658892.0139167,
-  "6d77891ef1080300": 1797658892.0139174,
-  "7c12f562fe3beae4": 1797658892.013918,
-  "4399dbe90d2514b4": 1797658892.0141575,
   "a4b303a58f8fe15a": 1797660082.1299915,
   "1ffc258a150402c2": 1797660082.1299934,
   "28a6fcc09cae1fa0": 1797660082.129995,
@@ -1511,7 +1505,9 @@
   "0c8fe0948542fb9e": 1798263666.434604,
   "d90eb8863f138f8e": 1798263666.4346054,
   "cd990cfe5f1545c2": 1798263666.434606,
-  "7e0b0da5330e1990": 1798263666.4348443
+  "7e0b0da5330e1990": 1798263666.4348443,
+  "5304c71d477dad9f": 1798264280.8545983,
+  "c756dad46c82ed2f": 1798264280.8546007
  },
  "pending": {},
  "queue": [],
@@ -2467,7 +2463,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-26 10:41",
+  "time": "2026-12-26 10:51",
   "items": 7,
   "sample": [
    "Australia 81/3 * v New Zealand",
@@ -7926,9 +7922,9 @@
  },
  "ai_usage": {
   "date": "2026-12-26",
-  "ok": 155,
-  "fail": 128,
-  "limit": 252
+  "ok": 156,
+  "fail": 129,
+  "limit": 254
  },
  "posted_heads": [
   {
@@ -8253,7 +8249,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-26 10:41",
+  "time": "2026-12-26 10:51",
   "steps": []
  },
  "roundup_am": "2026-12-26",
@@ -8361,7 +8357,7 @@
   "text": 18,
   "story": 15
  },
- "ai_last_error": "10:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-26",
   "models": [
@@ -8404,14 +8400,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-26",
    "ok": 61,
-   "fail": 7,
+   "fail": 8,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-26",
-   "ok": 61,
+   "ok": 62,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8419,7 +8415,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-26",
-   "ok": 61,
+   "ok": 62,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8427,7 +8423,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8435,7 +8431,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-26",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8443,7 +8439,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8452,14 +8448,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-26",
    "ok": 0,
-   "fail": 68,
+   "fail": 69,
    "items": 10,
-   "fail_streak": 409,
+   "fail_streak": 410,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-26",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8640,8 +8636,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8731,9 +8727,9 @@
  "sindh_stream": {
   "date": "2026-12-26",
   "count": 3,
-  "last": 1798263093.839405,
-  "city_i": 10,
-  "dry": 1798262642.7969131
+  "last": 1798264278.9456885,
+  "city_i": 14,
+  "dry": 1798264280.8546026
  },
  "gemini_day_dead": {
   "day": "2026-12-25",
@@ -9344,13 +9340,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-26 04:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-26 04:40",
    "ok": true,
    "n": 0,
@@ -9618,6 +9607,13 @@
   },
   {
    "t": "12-26 10:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-26 10:50",
    "ok": true,
    "n": 0,
    "ids": [],
