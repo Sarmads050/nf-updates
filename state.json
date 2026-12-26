@@ -1,7 +1,5 @@
 {
  "seen": {
-  "be18090b1d1d42ff": 1797672657.2727652,
-  "71418ffb7935822f": 1797672853.3293223,
   "3971c1c8ad42bb7e": 1797673898.2698584,
   "85f25e58004cdde0": 1797675921.2905889,
   "75f36d16997df170": 1797676273.1411786,
@@ -1506,7 +1504,8 @@
   "38dce39a46412db5": 1798276378.5768607,
   "bda2872e2c903364": 1798276378.5768616,
   "1581389dc54064ef": 1798276378.576862,
-  "29a0f23b9164a3b5": 1798276378.5769773
+  "29a0f23b9164a3b5": 1798276378.5769773,
+  "6deead878fa8a801": 1798278073.121498
  },
  "pending": {},
  "queue": [],
@@ -1742,20 +1741,8 @@
    "2a7750f59ac96809"
   ]
  },
- "last_post_id": "1444130002106066_122132063091503839",
+ "last_post_id": "1444130002106066_122132068029503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122131865187503839",
-   "title": "قائداعظم جي 150 هين جنم ڏينھن تي اڳواڻن جا پيغام",
-   "t": 1798201509.0619872,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122131865187503839"
-  },
   {
    "id": "1444130002106066_122131868217503839",
    "title": "سنڌ جي ٻيتا جو سوال ۽ هاڻوڪي صورتحال",
@@ -2065,6 +2052,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132063091503839"
+  },
+  {
+   "id": "1444130002106066_122132068029503839",
+   "title": "لاهور ۾ غيرقانوني ڪال سينٽر تي ڇاپو، 40 ڄڻا گرفتار",
+   "t": 1798278100.838494,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132068029503839"
   }
  ],
  "share_sent": {
@@ -2464,12 +2463,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-26 14:31",
+  "time": "2026-12-26 14:41",
   "items": 7,
   "sample": [
    "Australia 81/3 * v New Zealand",
-   "Sydney Sixers 169/7 v Brisbane Heat 60/2 *",
-   "South Africa 53/3 * v England"
+   "Sydney Sixers 169/7 v Brisbane Heat 72/3 *",
+   "South Africa 55/4 * v England"
   ]
  },
  "agri_news": {
@@ -2479,17 +2478,11 @@
  },
  "all_posts": {
   "date": "2026-12-26",
-  "count": 24,
-  "last": 1798276406.0794606
+  "count": 25,
+  "last": 1798278096.2909393
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122129377803503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797320490
-   },
    {
     "id": "1444130002106066_122129381985503839",
     "sec": "public_news",
@@ -4883,6 +4876,12 @@
     "sec": "public_news",
     "cat": "dollar_gold_business",
     "t": 1798276411
+   },
+   {
+    "id": "1444130002106066_122132068029503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1798278100
    }
   ]
  },
@@ -7907,15 +7906,11 @@
  },
  "ai_usage": {
   "date": "2026-12-26",
-  "ok": 205,
-  "fail": 170,
-  "limit": 329
+  "ok": 209,
+  "fail": 174,
+  "limit": 337
  },
  "posted_heads": [
-  {
-   "h": "Sugar Prices Rise by Rs 10 per Kg in Lahore - Aaj News",
-   "t": 1798069347
-  },
   {
    "h": "Oil prices falling gradually after US-Iran tensions, says Ahsan Iqbal",
    "t": 1798073254
@@ -8231,10 +8226,14 @@
   {
    "h": "Gold price drops by Rs1,000 per tola in Pakistan",
    "t": 1798276411
+  },
+  {
+   "h": "آمريڪي ڪمپنين جي نالي تي فراڊ، ڪال سينٽر تي ڇاپو، 40 ڄڻا گرفتار",
+   "t": 1798278100
   }
  ],
  "last_errors": {
-  "time": "2026-12-26 14:31",
+  "time": "2026-12-26 14:41",
   "steps": []
  },
  "roundup_am": "2026-12-26",
@@ -8342,7 +8341,7 @@
   "text": 20,
   "story": 17
  },
- "ai_last_error": "14:13 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-26",
   "models": [
@@ -8356,10 +8355,10 @@
  },
  "img_diag": {
   "date": "2026-12-26",
-  "tried": 23,
+  "tried": 24,
   "gemini": 0,
   "pollinations": 16,
-  "skip": 3,
+  "skip": 4,
   "fail": 4,
   "last_note": "map of Pakistan",
   "mismatch": 1541,
@@ -8384,7 +8383,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-26",
-   "ok": 76,
+   "ok": 77,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8392,7 +8391,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-26",
-   "ok": 79,
+   "ok": 80,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8400,7 +8399,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-26",
-   "ok": 79,
+   "ok": 80,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8408,7 +8407,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 89,
+   "ok": 90,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8416,7 +8415,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-26",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8424,7 +8423,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8433,14 +8432,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-26",
    "ok": 0,
-   "fail": 91,
+   "fail": 92,
    "items": 10,
-   "fail_streak": 432,
+   "fail_streak": 433,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-26",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8616,13 +8615,13 @@
  "region_posts": {
   "date": "2026-12-26",
   "district": 1,
-  "sindh": 8,
+  "sindh": 9,
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 1,
-  "found": 6,
-  "old": 6,
+  "posted": 2,
+  "found": 8,
+  "old": 8,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8711,9 +8710,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-26",
-  "count": 7,
-  "last": 1798272659.3660681,
-  "city_i": 18,
+  "count": 8,
+  "last": 1798278071.4228027,
+  "city_i": 22,
   "dry": 1798277469.1551123
  },
  "gemini_day_dead": {
@@ -9303,6 +9302,14 @@
    "t": 1798276411,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "f4c904d47a7552ca",
+   "h": "لاهور ۾ غيرقانوني ڪال سينٽر تي ڇاپو، 40 ڄڻا گرفتار",
+   "x": "آمريڪي ڪمپنين جا نمائندا بڻجي شهرين کي جعلي آڇن ۽ رعايتن جو لالچ ڏئي ذاتي توڙي مالي معلومات چوري ڪرڻ جو انڪشاف ٿيو آهي. لاهور ۾ نيشنل سائبر ڪرائم انويسٽيگيشن ايجنسي (اين سي سي آءِ اي) غيرقانوني ڪال سينٽر تي ڇاپو هڻي 40 ڄڻن کي گرفتار ڪري ورتو آهي. اين سي سي آءِ اي اختيارين موجب لاهور زون جي ايڊيشنل ڊائريڪٽر عاطف امير جي نگرانيءَ ۾ فيروزپور روڊ تي قائم ’زيڊ ايڇ آءِ ٽي سوليوشنز‘ نالي ڪال سينٽر خلاف ڪارروائي ڪئي وئي. ڳجهي اطلاع تي سرچ وارنٽ حاصل ڪرڻ کانپوءِ ڇاپو هنيو ويو.",
+   "t": 1798278100,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9318,13 +9325,6 @@
   "last": 1798202498.34221
  },
  "tg_debug": [
-  {
-   "t": "12-26 08:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-26 08:20",
    "ok": true,
@@ -9593,6 +9593,13 @@
   },
   {
    "t": "12-26 14:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-26 14:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13236,6 +13243,59 @@
     "گهٽتائي",
     "گهٽجڻ"
    ]
+  },
+  {
+   "t": 1798278100,
+   "h": "لاهور ۾ غيرقانوني ڪال سينٽر تي ڇاپو، 40 ڄڻا گرفتار",
+   "b": "آمريڪي ڪمپنين جا نمائندا بڻجي شهرين کي جعلي آڇن ۽ رعايتن جو لالچ ڏئي ذاتي توڙي مالي معلومات چوري ڪرڻ جو",
+   "tt": [
+    "#40",
+    "سينٽر",
+    "غيرقانوني",
+    "لاهور",
+    "ڄڻا",
+    "ڇاپو،",
+    "ڪال",
+    "گرفتار"
+   ],
+   "bt": [
+    "#40",
+    "امريڪي",
+    "انويسٽيگيشن",
+    "انڪشاف",
+    "اهي",
+    "ايجنسي",
+    "اين",
+    "اڇن",
+    "بڻجي",
+    "توڙي",
+    "جعلي",
+    "ذاتي",
+    "رعايتن",
+    "سائبر",
+    "سينٽر",
+    "شهرين",
+    "غيرقانوني",
+    "لالچ",
+    "لاهور",
+    "مالي",
+    "معلومات",
+    "نمائندا",
+    "نيشنل",
+    "هڻي",
+    "ورتو",
+    "ڄڻا",
+    "ڄڻن",
+    "چوري",
+    "ڇاپو",
+    "ڇاپو،",
+    "ڏئي",
+    "ڪال",
+    "ڪرائم",
+    "ڪرڻ",
+    "ڪمپنين",
+    "گرفتار"
+   ]
   }
  ],
  "repeat_log": [
@@ -13403,7 +13463,7 @@
  },
  "quality": {
   "date": "2026-12-26",
-  "editor_fixed": 21,
+  "editor_fixed": 22,
   "editor_rejected": 4,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
