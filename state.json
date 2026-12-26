@@ -1519,7 +1519,11 @@
   "1ac7b981cbb1019e": 1798284547.944043,
   "0dae95eecb80bb75": 1798284547.9440444,
   "84f331435dfa5dbd": 1798284547.944229,
-  "6e0d43623eb6c837": 1798284679.6188235
+  "6e0d43623eb6c837": 1798284679.6188235,
+  "043c9b48949b5a68": 1798285271.9100971,
+  "17507bd7f7900ae2": 1798285271.9100995,
+  "4febcf56dcbdc176": 1798285271.9101007,
+  "da4aa6540edf1809": 1798285271.910298
  },
  "pending": {},
  "queue": [],
@@ -2476,12 +2480,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-26 16:31",
+  "time": "2026-12-26 16:41",
   "items": 7,
   "sample": [
    "Australia 81/3 * v New Zealand",
    "Sydney Sixers 169/7 v Brisbane Heat 142/6 *",
-   "South Africa 97/4 * v England"
+   "South Africa 109/4 * v England"
   ]
  },
  "agri_news": {
@@ -7919,9 +7923,9 @@
  },
  "ai_usage": {
   "date": "2026-12-26",
-  "ok": 242,
-  "fail": 204,
-  "limit": 397
+  "ok": 248,
+  "fail": 209,
+  "limit": 407
  },
  "posted_heads": [
   {
@@ -8246,7 +8250,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-26 16:31",
+  "time": "2026-12-26 16:41",
   "steps": []
  },
  "roundup_am": "2026-12-26",
@@ -8349,12 +8353,12 @@
  },
  "article_diag": {
   "date": "2026-12-26",
-  "tried": 25,
-  "decoded": 25,
-  "text": 23,
-  "story": 20
+  "tried": 26,
+  "decoded": 26,
+  "text": 24,
+  "story": 21
  },
- "ai_last_error": "16:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-26",
   "models": [
@@ -8396,7 +8400,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-26",
-   "ok": 87,
+   "ok": 88,
    "fail": 16,
    "items": 10,
    "fail_streak": 0,
@@ -8404,7 +8408,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-26",
-   "ok": 90,
+   "ok": 91,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8412,7 +8416,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-26",
-   "ok": 90,
+   "ok": 91,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8424,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 101,
+   "ok": 102,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8428,7 +8432,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-26",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8436,7 +8440,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8445,14 +8449,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-26",
    "ok": 0,
-   "fail": 103,
+   "fail": 104,
    "items": 10,
-   "fail_streak": 444,
+   "fail_streak": 445,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-26",
-   "ok": 103,
+   "ok": 104,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8633,8 +8637,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 4,
-  "old": 4,
+  "found": 6,
+  "old": 6,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8725,8 +8729,8 @@
   "date": "2026-12-26",
   "count": 10,
   "last": 1798283479.7555957,
-  "city_i": 24,
-  "dry": 1798284675.1528456
+  "city_i": 6,
+  "dry": 1798285263.6441197
  },
  "gemini_day_dead": {
   "day": "2026-12-26",
@@ -9355,13 +9359,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-26 10:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-26 10:10",
    "ok": true,
    "n": 0,
@@ -9629,6 +9626,13 @@
   },
   {
    "t": "12-26 16:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-26 16:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13510,7 +13514,7 @@
  "quality": {
   "date": "2026-12-26",
   "editor_fixed": 25,
-  "editor_rejected": 5,
+  "editor_rejected": 6,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
