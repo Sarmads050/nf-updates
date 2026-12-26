@@ -1,15 +1,5 @@
 {
  "seen": {
-  "21d11034bf55d877": 1797642110.1320624,
-  "a321449cea955561": 1797642110.1320655,
-  "a5de84b2a03c464d": 1797642110.132067,
-  "c363734900d58897": 1797642110.1320682,
-  "3a89120b57ecbce1": 1797642110.1320689,
-  "2b70242284736317": 1797642110.1320693,
-  "c59e4d0a204296e3": 1797642110.13207,
-  "04d9dd4bed87e3fa": 1797642110.1320713,
-  "20814503bb7859fc": 1797642110.1320722,
-  "0fbbec68dcd2bd91": 1797642110.132246,
   "2d417442b1a837be": 1797645096.7056153,
   "1d40b5cae8954964": 1797645096.7056174,
   "9eee45c93dc40826": 1797645096.7056186,
@@ -1528,7 +1518,11 @@
   "068df7cc2badad69": 1798245681.9658604,
   "9077ccfdc7f560a7": 1798245681.965862,
   "93bae44ed144ecb5": 1798245681.9658628,
-  "eceeee73b31aaf8b": 1798245681.9660826
+  "eceeee73b31aaf8b": 1798245681.9660826,
+  "9a1b4b440238f6a3": 1798247480.2593517,
+  "6ab8025a98f04fa6": 1798247480.259355,
+  "eb228e4fd7f3bec9": 1798247480.2593565,
+  "415d69ffa84557f4": 1798247480.2595239
  },
  "pending": {
   "culture2026-12-25": {
@@ -2507,7 +2501,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-26 06:01",
+  "time": "2026-12-26 06:11",
   "items": 7,
   "sample": [
    "Australia 50/2 * v New Zealand",
@@ -7950,9 +7944,9 @@
  },
  "ai_usage": {
   "date": "2026-12-26",
-  "ok": 63,
-  "fail": 48,
-  "limit": 96
+  "ok": 69,
+  "fail": 54,
+  "limit": 108
  },
  "posted_heads": [
   {
@@ -8277,7 +8271,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-26 06:01",
+  "time": "2026-12-26 06:11",
   "steps": []
  },
  "roundup_am": "2026-12-25",
@@ -8380,12 +8374,12 @@
  },
  "article_diag": {
   "date": "2026-12-26",
-  "tried": 7,
-  "decoded": 7,
-  "text": 7,
-  "story": 5
+  "tried": 8,
+  "decoded": 8,
+  "text": 8,
+  "story": 6
  },
- "ai_last_error": "05:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-26",
   "models": [
@@ -8427,7 +8421,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-26",
-   "ok": 34,
+   "ok": 35,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8435,7 +8429,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-26",
-   "ok": 34,
+   "ok": 35,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8443,7 +8437,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-26",
-   "ok": 34,
+   "ok": 35,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8451,7 +8445,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8459,7 +8453,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-26",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8467,7 +8461,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8476,14 +8470,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-26",
    "ok": 0,
-   "fail": 39,
+   "fail": 40,
    "items": 10,
-   "fail_streak": 380,
+   "fail_streak": 381,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-26",
-   "ok": 39,
+   "ok": 40,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8664,8 +8658,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 1,
+  "old": 1,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8756,8 +8750,8 @@
   "date": "2026-12-26",
   "count": 1,
   "last": 1798225443.3875237,
-  "city_i": 4,
-  "dry": 1798245671.990317
+  "city_i": 8,
+  "dry": 1798247469.2267425
  },
  "gemini_day_dead": {
   "day": "2026-12-25",
@@ -9376,13 +9370,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-25 23:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-26 00:01",
    "ok": true,
    "n": 0,
@@ -9650,6 +9637,13 @@
   },
   {
    "t": "12-26 06:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-26 06:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13559,7 +13553,7 @@
  "quality": {
   "date": "2026-12-26",
   "editor_fixed": 6,
-  "editor_rejected": 1,
+  "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
