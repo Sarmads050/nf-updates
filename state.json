@@ -1512,7 +1512,11 @@
   "f838a0085df868e6": 1798283480.796549,
   "3d1d29882d3b5af7": 1798283480.7965517,
   "34082ae0e13c7524": 1798283480.796553,
-  "b45019e643d4f535": 1798283490.6652253
+  "b45019e643d4f535": 1798283490.6652253,
+  "bad1ae991571cdb4": 1798284063.7227747,
+  "dcb3664301929ed6": 1798284063.7227771,
+  "b4ac2c4b1c7aa48b": 1798284063.722778,
+  "aabe202bbc50b726": 1798284063.7229438
  },
  "pending": {},
  "queue": [],
@@ -2469,12 +2473,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-26 16:11",
+  "time": "2026-12-26 16:21",
   "items": 7,
   "sample": [
    "Australia 81/3 * v New Zealand",
    "Sydney Sixers 169/7 v Brisbane Heat 142/6 *",
-   "South Africa 85/4 * v England"
+   "South Africa 92/4 * v England"
   ]
  },
  "agri_news": {
@@ -7912,9 +7916,9 @@
  },
  "ai_usage": {
   "date": "2026-12-26",
-  "ok": 232,
-  "fail": 194,
-  "limit": 377
+  "ok": 237,
+  "fail": 199,
+  "limit": 387
  },
  "posted_heads": [
   {
@@ -8239,7 +8243,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-26 16:11",
+  "time": "2026-12-26 16:21",
   "steps": []
  },
  "roundup_am": "2026-12-26",
@@ -8342,12 +8346,12 @@
  },
  "article_diag": {
   "date": "2026-12-26",
-  "tried": 23,
-  "decoded": 23,
-  "text": 21,
-  "story": 18
+  "tried": 24,
+  "decoded": 24,
+  "text": 22,
+  "story": 19
  },
- "ai_last_error": "16:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-26",
   "models": [
@@ -8389,7 +8393,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-26",
-   "ok": 84,
+   "ok": 85,
    "fail": 16,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8401,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-26",
-   "ok": 87,
+   "ok": 88,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8409,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-26",
-   "ok": 87,
+   "ok": 88,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8413,7 +8417,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 98,
+   "ok": 99,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8421,7 +8425,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-26",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8429,7 +8433,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-26",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8438,14 +8442,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-26",
    "ok": 0,
-   "fail": 100,
+   "fail": 101,
    "items": 10,
-   "fail_streak": 441,
+   "fail_streak": 442,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-26",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8626,8 +8630,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9348,13 +9352,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-26 09:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-26 09:50",
    "ok": true,
    "n": 0,
@@ -9622,6 +9619,13 @@
   },
   {
    "t": "12-26 16:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-26 16:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13339,11 +13343,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-23 03:53",
-   "new": "پنجاب ۾ ڪمند جو اگهه، هارين جو احتجاج",
-   "old": "پنجاب ۾ ڪمند جو اگهه مقرر ڪرڻ جو مطالبو"
-  },
-  {
    "t": "12-23 05:51",
    "new": "پيٽرل اگهه ۾ واڌ، هاءِ اسپيڊڊيزل برقرار",
    "old": "پيٽرل اگهه برقرار، ڊيزل هڪ رپيو سستو"
@@ -13487,6 +13486,11 @@
    "t": "12-26 15:41",
    "new": "ملڪ ۾ سون جي قيمت ۾ گهٽتائي، في تولو سستو",
    "old": "پاڪستان ۾ سون 1000 رپيا في توله سستو"
+  },
+  {
+   "t": "12-26 16:21",
+   "new": "مهانگائي ۾ واڌ، 18 ضروري شيون مهانگيون ٿي ويون",
+   "old": "ملڪ ۾ مهانگائي جي شرح ۾ واڌ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13507,6 +13511,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
