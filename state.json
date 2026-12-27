@@ -1534,7 +1534,9 @@
   "f49fe7baebdf6f17": 1798374079.4120462,
   "2b8d06a300834105": 1798374079.412048,
   "aa3496733cf282b0": 1798375886.1808338,
-  "f6b32d4c47581fac": 1798375886.1808379
+  "f6b32d4c47581fac": 1798375886.1808379,
+  "a499039ad799d2bf": 1798377710.6336029,
+  "441b0fb9868cc6c1": 1798377710.6336055
  },
  "pending": {},
  "queue": [],
@@ -2501,11 +2503,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 18:11",
+  "time": "2026-12-27 18:21",
   "items": 29,
   "sample": [
    "Australia 228/10 v New Zealand 109/3 *",
-   "South Africa 247/10 v England 254/8 *",
+   "South Africa 247/10 v England 261/8 *",
    "Karnataka 268/6 * v Uttar Pradesh 263/10"
   ]
  },
@@ -4929,56 +4931,8 @@
   "last": 1798364542.1849792
  },
  "trends": {
-  "last": 1798366563.199475,
+  "last": 1798377669.781481,
   "terms": [
-   {
-    "term": "lol",
-    "traffic": 100,
-    "news": "AI plays League of Legends as Riot cites anti-cheat defenses",
-    "t": 1797762056,
-    "cat": "technology",
-    "sindh": false
-   },
-   {
-    "term": "lhuan-dre pretorius",
-    "traffic": 500,
-    "news": "Lhuan-dre Pretorius' injury adds to Proteas' growing Wanderers woes",
-    "t": 1797762056,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "hobart hurricanes vs perth scorchers",
-    "traffic": 2000,
-    "news": "Match Predictions: Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes - December 20th",
-    "t": 1797762056,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "وراٹ کوہلی",
-    "traffic": 200,
-    "news": "Article",
-    "t": 1797762056,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "bank",
-    "traffic": 200,
-    "news": "BCCI targeted, money routed via 57 accounts: Inside the Rs 92.5-crore Bank of Maharashtra cyberattack",
-    "t": 1797762056,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "cold moon full moon",
-    "traffic": 2000,
-    "news": "Astro Bob: Celebrate the cold-solstice-perigee-supermoon!",
-    "t": 1797762056,
-    "cat": "weather_disaster",
-    "sindh": false
-   },
    {
     "term": "international student",
     "traffic": 200,
@@ -7930,15 +7884,71 @@
     "t": 1798366563,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "savings",
+    "traffic": 500,
+    "news": "HCP Warns Morocco’s High Savings Have Failed to Accelerate Economic Growth",
+    "t": 1798377670,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "earthquake today",
+    "traffic": 500,
+    "news": "Licensable picture: Tourist Visits To The Tsunami Museum Surged During The 22nd-Anniversary Commemoration Of The Tsunami In Aceh, Indonesia.",
+    "t": 1798377670,
+    "cat": "weather_disaster",
+    "sindh": false
+   },
+   {
+    "term": "earthquake",
+    "traffic": 500,
+    "news": "Minor mag. 0.7 earthquake - San Bernardino County, 10.1 mi east of Ridgecrest, Kern County, California, United States, on Friday, Dec 25, 2026, at 07:14 pm (GMT -8)",
+    "t": 1798377670,
+    "cat": "weather_disaster",
+    "sindh": false
+   },
+   {
+    "term": "sydney thunder vs melbourne renegades",
+    "traffic": 200,
+    "news": "Big Bash Tips Matches 15 and 16: The big Short to deliver at 5/2",
+    "t": 1798377670,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "gold price in pakistan today",
+    "traffic": 200,
+    "news": "Gold, silver prices decline in Pakistan amid global market uncertainty",
+    "t": 1798377670,
+    "cat": "dollar_gold_business",
+    "sindh": false
+   },
+   {
+    "term": "jordan cox",
+    "traffic": 200,
+    "news": "England have finally fixed their problem position",
+    "t": 1798377670,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "will sutherland",
+    "traffic": 200,
+    "news": "Multan Sultans confirm Steve Smith as third direct signing for PSL 12",
+    "t": 1798377670,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 298,
-  "fail": 233,
-  "limit": 454
+  "ok": 301,
+  "fail": 236,
+  "limit": 460
  },
  "posted_heads": [
   {
@@ -8267,7 +8277,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 18:11",
+  "time": "2026-12-27 18:21",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8375,7 +8385,7 @@
   "text": 28,
   "story": 18
  },
- "ai_last_error": "18:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "18:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8417,7 +8427,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
-   "ok": 88,
+   "ok": 89,
    "fail": 25,
    "items": 10,
    "fail_streak": 0,
@@ -8425,7 +8435,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
-   "ok": 102,
+   "ok": 103,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8433,7 +8443,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 103,
+   "ok": 104,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8441,7 +8451,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8449,7 +8459,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8457,7 +8467,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 43,
+   "ok": 44,
    "fail": 70,
    "items": 50,
    "fail_streak": 0,
@@ -8466,14 +8476,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 113,
+   "fail": 114,
    "items": 10,
-   "fail_streak": 602,
+   "fail_streak": 603,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 113,
+   "ok": 114,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8763,8 +8773,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 4,
-  "old": 4,
+  "found": 8,
+  "old": 8,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8855,8 +8865,8 @@
  "sindh_stream": {
   "date": "2026-12-27",
   "count": 5,
-  "last": 1798375884.3140802,
-  "city_i": 22,
+  "last": 1798377708.74112,
+  "city_i": 4,
   "dry": 1798368070.2695498
  },
  "gemini_day_dead": {
@@ -9536,13 +9546,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-27 11:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-27 11:50",
    "ok": true,
    "n": 0,
@@ -9810,6 +9813,13 @@
   },
   {
    "t": "12-27 18:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 18:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13528,11 +13538,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-25 06:01",
-   "new": "ملڪي معيشت ۾ بهتري جا امڪان ظاهر",
-   "old": "برآمدات ۾ 13 سيڪڙو کان وڌيڪ واڌ"
-  },
-  {
    "t": "12-25 06:44",
    "new": "پنجاب ۾ ڪرسمس ۽ قائداعظم ڏينھن جا سيڪيورٽي والھار جاري",
    "old": "پنجاب ۾ ڪرسمس ۽ قائداعظم ڏينهن تي سيڪيورٽي سخت"
@@ -13676,6 +13681,11 @@
    "t": "12-27 17:51",
    "new": "آصف علي زرداري جو قائد اعظم جي 150 هين جنم ڏينهن تي پيغام",
    "old": "وفاقی وزير محسن نقوي جي صدارت ۾ قائد اعظم جي 150 هين سالگره جي سلسلي ۾"
+  },
+  {
+   "t": "12-27 18:21",
+   "new": "آصفه ڀٽو پاران امڙ بيبي بينظير کي ياد",
+   "old": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13696,6 +13706,7 @@
   "kawish_rejected": 6,
   "kawish_crosschecked": 3,
   "wrong_place": 0,
-  "repeat": 14
- }
+  "repeat": 15
+ },
+ "_dup": true
 }
