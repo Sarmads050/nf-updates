@@ -1525,7 +1525,8 @@
   "a3d659e8476f82a0": 1798364456.5680788,
   "0f9e84962d8c7739": 1798364471.4685156,
   "cb2580f45d8db0be": 1798364471.4685185,
-  "7dc257bca1cb7165": 1798364471.4687169
+  "7dc257bca1cb7165": 1798364471.4687169,
+  "582948004d430853": 1798368693.1200979
  },
  "pending": {},
  "queue": [],
@@ -2492,11 +2493,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 15:41",
+  "time": "2026-12-27 15:51",
   "items": 32,
   "sample": [
    "Australia 228/10 v New Zealand 109/3 *",
-   "South Africa 247/10 v England 106/4 *",
+   "South Africa 247/10 v England 115/4 *",
    "Central Districts 194/6 v Wellington 67/10 *"
   ]
  },
@@ -7927,9 +7928,9 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 220,
-  "fail": 193,
-  "limit": 378
+  "ok": 222,
+  "fail": 195,
+  "limit": 382
  },
  "posted_heads": [
   {
@@ -8254,7 +8255,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 15:41",
+  "time": "2026-12-27 15:51",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8362,7 +8363,7 @@
   "text": 27,
   "story": 17
  },
- "ai_last_error": "15:16 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8405,14 +8406,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
    "ok": 77,
-   "fail": 20,
+   "fail": 21,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
-   "ok": 88,
+   "ok": 89,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8421,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 89,
+   "ok": 90,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8428,7 +8429,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8436,7 +8437,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8444,7 +8445,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 27,
+   "ok": 28,
    "fail": 70,
    "items": 50,
    "fail_streak": 0,
@@ -8453,14 +8454,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 97,
+   "fail": 98,
    "items": 10,
-   "fail_streak": 586,
+   "fail_streak": 587,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 97,
+   "ok": 98,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8764,8 +8765,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 12,
-  "old": 12,
+  "found": 16,
+  "old": 16,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8856,8 +8857,8 @@
  "sindh_stream": {
   "date": "2026-12-27",
   "count": 3,
-  "last": 1798359989.4324296,
-  "city_i": 24,
+  "last": 1798368691.1642208,
+  "city_i": 6,
   "dry": 1798368070.2695498
  },
  "gemini_day_dead": {
@@ -9511,13 +9512,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-27 09:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-27 09:20",
    "ok": true,
    "n": 0,
@@ -9785,6 +9779,13 @@
   },
   {
    "t": "12-27 15:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 15:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13694,11 +13695,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-24 10:11",
-   "new": "پنجاب ۾ برسات ۽ موسم بدلجڻ جو امڪان",
-   "old": "پنجاب ۾ برسات ۽ مري ۾ برفباري جي اڳڪٿي"
-  },
-  {
    "t": "12-24 11:22",
    "new": "موجودھ نظام تبديل ڪرڻ جو فيصلو، سياسي پارٽين کان تجويزون طلب",
    "old": "سنڌ ۾ نئون مڪاني نظام آڻڻ جون تياريون، پيپلز پارٽي جو ايم ڪيو ايم سان "
@@ -13842,6 +13838,11 @@
    "t": "12-27 14:32",
    "new": "پيٽرول اگهه ۾ واڌ جو امڪان",
    "old": "پيٽرول ۽ ڊيزل جي اگهن ۾ وڏو واڌارو"
+  },
+  {
+   "t": "12-27 15:51",
+   "new": "شهيد بينظير ڀٽو جي 19هين ورسي، ڳڙهي خدابخش ۾ تياريون ممل",
+   "old": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13862,6 +13863,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 10
- }
+  "repeat": 11
+ },
+ "_dup": true
 }
