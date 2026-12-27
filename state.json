@@ -1524,7 +1524,9 @@
   "141fee08da7d6280": 1798350071.1869085,
   "33aec5903ec5e75b": 1798350071.1869102,
   "c7dbfc75baff7b07": 1798350071.1869109,
-  "87c6c9fbee1b3ca2": 1798350071.1870303
+  "87c6c9fbee1b3ca2": 1798350071.1870303,
+  "dbde2cdc018dad53": 1798350844.7042994,
+  "dc495894b77e2745": 1798350849.2323391
  },
  "pending": {},
  "queue": [],
@@ -1542,7 +1544,7 @@
   "last_week": "",
   "last_check": "2026-12-27"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.1-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1763,18 +1765,8 @@
    "95e32e7d2b9cc74f"
   ]
  },
- "last_post_id": "1444130002106066_122132264151503839",
+ "last_post_id": "1444130002106066_122132286867503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132075865503839",
-   "title": "صدر مملکت ولان پاران سيڊ ترميمي بل 2026 جي منظوري صدر مملکت آصف علي زرداری سيڊ ترميمي بل",
-   "t": 1798281818.0236282,
-   "tags": [
-    "general",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132075865503839"
-  },
   {
    "id": "1444130002106066_122132088759503839",
    "title": "صدر آصف علي زرداري پاران ملير ۾ حسن سليمان ميموريال اسپتال جو باضابطا افتتاح ڪيو ويو آهي،",
@@ -2090,6 +2082,15 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132264151503839"
+  },
+  {
+   "id": "1444130002106066_122132286867503839",
+   "title": "ملڪ ۾ ٽيڪس گڏ ڪرڻ جو عمل ڊسمبر ۽ جون جي مهينن ۾ وڌي ويندو آهي جڏهن ته هدف پورو نه ٿيڻ تي",
+   "t": 1798350894.802709,
+   "tags": [
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132286867503839"
   }
  ],
  "share_sent": {
@@ -2489,10 +2490,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 10:44",
+  "time": "2026-12-27 10:54",
   "items": 32,
   "sample": [
-   "Australia 228/10 v New Zealand 65/1 *",
+   "Australia 228/10 v New Zealand 67/2 *",
    "South Africa 247/10 v England 8 *",
    "Central Districts 194/6 v Wellington 67/10 *"
   ]
@@ -2504,17 +2505,11 @@
  },
  "all_posts": {
   "date": "2026-12-27",
-  "count": 14,
-  "last": 1798348438.7628303
+  "count": 15,
+  "last": 1798350890.4376538
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122129609331503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797402102
-   },
    {
     "id": "1444130002106066_122129610819503839",
     "sec": "public_news",
@@ -4908,13 +4903,19 @@
     "sec": "sindh_single",
     "cat": "sindh",
     "t": 1798348438
+   },
+   {
+    "id": "1444130002106066_122132286867503839",
+    "sec": "public_news",
+    "cat": "budget_tax_imf",
+    "t": 1798350894
    }
   ]
  },
  "public_news": {
   "date": "2026-12-27",
-  "count": 7,
-  "last": 1798342913.5886412
+  "count": 8,
+  "last": 1798350894.8026924
  },
  "trends": {
   "last": 1798343451.29399,
@@ -7940,15 +7941,11 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 156,
-  "fail": 145,
-  "limit": 277
+  "ok": 169,
+  "fail": 156,
+  "limit": 301
  },
  "posted_heads": [
-  {
-   "h": "صدر پاران ڪيڊٽ ڪاليج پيٽارو لاءِ رهائشي اسڪيم ۽ فنڊن جو اعلان",
-   "t": 1798141888
-  },
   {
    "h": "How to Check SIMs Registered Against Your CNIC Before PTA’s December 31 Deadline",
    "t": 1798145624
@@ -8264,10 +8261,14 @@
   {
    "h": "Price magistrates fail to rein in inflation",
    "t": 1798342913
+  },
+  {
+   "h": "Why Pakistan's Tax Collection Bunches Up in December and June, and What Happens If the FBR Misses Its Half-Year Target",
+   "t": 1798350894
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 10:44",
+  "time": "2026-12-27 10:54",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8370,12 +8371,12 @@
  },
  "article_diag": {
   "date": "2026-12-27",
-  "tried": 22,
-  "decoded": 22,
-  "text": 21,
+  "tried": 23,
+  "decoded": 23,
+  "text": 22,
   "story": 13
  },
- "ai_last_error": "10:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:54 gemini-3.5-flash-lite 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8389,9 +8390,9 @@
  },
  "img_diag": {
   "date": "2026-12-27",
-  "tried": 14,
+  "tried": 15,
   "gemini": 0,
-  "pollinations": 11,
+  "pollinations": 12,
   "skip": 0,
   "fail": 3,
   "last_note": "Pakistani rupee currency notes",
@@ -8418,30 +8419,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
    "ok": 58,
-   "fail": 10,
+   "fail": 11,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
    "ok": 65,
-   "fail": 3,
+   "fail": 4,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
    "ok": 65,
-   "fail": 3,
+   "fail": 4,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8449,7 +8450,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8458,22 +8459,22 @@
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
    "ok": 17,
-   "fail": 51,
+   "fail": 52,
    "items": 50,
-   "fail_streak": 51,
+   "fail_streak": 52,
    "last_status": 200
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 68,
+   "fail": 69,
    "items": 10,
-   "fail_streak": 557,
+   "fail_streak": 558,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8773,12 +8774,12 @@
   "date": "2026-12-27",
   "district": 1,
   "sindh": 2,
-  "pakistan": 10
+  "pakistan": 11
  },
  "report_acc": {
-  "posted": 1,
-  "found": 16,
-  "old": 16,
+  "posted": 2,
+  "found": 20,
+  "old": 20,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8869,8 +8870,8 @@
  "sindh_stream": {
   "date": "2026-12-27",
   "count": 1,
-  "last": 1798318265.6775875,
-  "city_i": 6,
+  "last": 1798350823.4083862,
+  "city_i": 10,
   "dry": 1798350244.8764195
  },
  "gemini_day_dead": {
@@ -8957,30 +8958,6 @@
   92058810
  ],
  "reel_pool": [
-  {
-   "k": "12f7d96aeabdc2d3",
-   "h": "فاٽا ۽ پاٽا ۾ ٽيڪس چوري جو مامرو",
-   "x": "سينٽ ڪميٽي فاٽا ۽ پاٽا ۾ اربين روپين جي مبينا ٽيڪس چوري وصول نه ٿيڻ تي سمورن بئنڪن جي صدرن کي طلب ڪري ورتو.",
-   "t": 1798171922,
-   "s": false,
-   "r": 0
-  },
-  {
-   "k": "816d5efb1f842bcd",
-   "h": "ايراني عھديدار جو آمريڪي وزير تي طنز، خزاني بابت سوال",
-   "x": "آمريڪا ۽ ايران وچ ۾ بيانن جي جنگ وڌيڪ تيز ٿي وئي آهي، جنهن ۾ ايران جي اعليٰ عهديدار آمريڪي ناڻي واري وزير جي تيل بابت تنقيد جو طنزيه جواب ڏيندي آمريڪا جي وڌندڙ قومي قرضن ۽ غربت کي به نشانو بڻائي ڇڏيو آهي. ايران جي نائب صدر جي پهرئين آفيس جي اطلاعات ۽ رابطن واري نائب سربراهه عباس پازوڪي، آمريڪي ناڻي واري وزير اسڪاٽ بيسنٽ جي بيان تي سخت طنزيه ردعمل ڏنو آهي. آمريڪي ناڻي واري وزير اسڪاٽ بيسنٽ خميس ڏينهن سماجي رابطن جي ويب سائيٽ ايڪس تي پنهنجي بيان ۾ سوال اٿاريو هو ته ايران کي تيل وارو وزير رکڻ جي ڪهڙي ضرورت آهي. ايراني عهديدار عباس پازوڪي ان بيان جي جواب ۾ آمريڪي ناڻي واري وزير کي مخاطب ڪندي چيو ته اوھان وٽ خزانو بہ آھي؟ بيان: عباس پازوڪي، ايران جي نائب صدر جي آفيس جو نائب سربراهه",
-   "t": 1798174393,
-   "s": false,
-   "r": 0
-  },
-  {
-   "k": "f6635aab03653833",
-   "h": "سڄي دنيا سميت پاڪستان ۾ ڪرسمس جو جشن",
-   "x": "پاڪستان سميت سڄي دنيا ۾ مسيحي برادري اڄ حضرت عيسيٰ عليه السلام جي ولادت جو ڏهاڙو ڪرسمس مذهبي عقيدت ۽ جوش جذبي سان ملهائي رهي آهي. ملڪ جي مختلف شهرن ۾ گرجا گهرن کي رنگ برنگين روشنين سان سينگاريو ويو آهي، جڏهن ته خاص عبادتون، دعائن ۽ خوشين جون تقريبون جاري آهن. ڪراچي سميت ملڪ جي مختلف شهرن ۾ مسيحي برادري ڪرسمس جون خوشيون ملهائي رهي آهي. ڪراچي ۾ گرجا گهرن، مسيحي برادري جي گهرن ۽ پاڙن کي ڪرسمس ٽرين، تارن ۽ رنگ برنگين روشنين سان سينگاريو ويو آهي. شهر جي سينٽ پيٽرڪ ۽ هولي ٽرينٽي سميت مختلف گرجا گهرن ۾ خاص عبادتون ڪيون پيون وڃن.",
-   "t": 1798175503,
-   "s": false,
-   "r": 0
-  },
   {
    "k": "21a26eacbe4acc28",
    "h": "تلهار جي تاريخي ريلوي اسٽيشن ويران، عمارت تباهه",
@@ -9516,6 +9493,14 @@
    "t": 1798342913,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "b7a1a07bfc2ea3a2",
+   "h": "ايف بي آر جا ٽيڪس هڙاپ هدف",
+   "x": "ملڪ ۾ ٽيڪس گڏ ڪرڻ جو عمل ڊسمبر ۽ جون جي مهينن ۾ وڌي ويندو آهي جڏهن ته هدف پورو نه ٿيڻ تي ڏکيا هاڃا سامهون ايندا آهن!",
+   "t": 1798350894,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9529,13 +9514,6 @@
   "last": 1798300277.1171188
  },
  "tg_debug": [
-  {
-   "t": "12-27 04:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-27 04:40",
    "ok": true,
@@ -9804,6 +9782,13 @@
   },
   {
    "t": "12-27 10:43",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 10:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13624,6 +13609,38 @@
     "ڏينهن",
     "ڪرڻو"
    ]
+  },
+  {
+   "t": 1798350894,
+   "h": "ايف بي آر جا ٽيڪس هڙاپ هدف",
+   "b": "ملڪ ۾ ٽيڪس گڏ ڪرڻ جو عمل ڊسمبر ۽ جون جي مهينن ۾ وڌي ويندو آهي جڏهن ته هدف پورو نه ٿيڻ تي ڏکيا هاڃا سامهون",
+   "tt": [
+    "ايف",
+    "هدف",
+    "هڙاپ",
+    "ٽيڪس"
+   ],
+   "bt": [
+    "اهن",
+    "اهي",
+    "ايف",
+    "ايندا",
+    "سامهون",
+    "عمل",
+    "ملڪ",
+    "مهينن",
+    "هاڃا",
+    "هدف",
+    "هڙاپ",
+    "ويندو",
+    "وڌي",
+    "ٽيڪس",
+    "پورو",
+    "ٿيڻ",
+    "ڊسمبر",
+    "ڏڪيا",
+    "ڪرڻ"
+   ]
   }
  ],
  "repeat_log": [
@@ -13797,6 +13814,5 @@
   "kawish_crosschecked": 0,
   "wrong_place": 0,
   "repeat": 9
- },
- "_dup": true
+ }
 }
