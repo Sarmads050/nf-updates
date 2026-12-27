@@ -1,6 +1,5 @@
 {
  "seen": {
-  "5ad8f78f72370188": 1797744719.8245244,
   "a1f4093cebba542f": 1797745873.456079,
   "2cf8ce7e9d1ee516": 1797745873.4560812,
   "c19807ca6655a3d6": 1797745877.615819,
@@ -1519,7 +1518,13 @@
   "ca19de01e8f46198": 1798347074.88924,
   "759870f827e6f2ea": 1798347162.0950353,
   "95e32e7d2b9cc74f": 1798348312.7119026,
-  "9e1bf3ba262eac0a": 1798349482.2476153
+  "9e1bf3ba262eac0a": 1798349482.2476153,
+  "cfd38c88fc7fa261": 1798350071.1869051,
+  "48904eec61cf74aa": 1798350071.1869073,
+  "141fee08da7d6280": 1798350071.1869085,
+  "33aec5903ec5e75b": 1798350071.1869102,
+  "c7dbfc75baff7b07": 1798350071.1869109,
+  "87c6c9fbee1b3ca2": 1798350071.1870303
  },
  "pending": {},
  "queue": [],
@@ -2484,10 +2489,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 10:31",
+  "time": "2026-12-27 10:41",
   "items": 32,
   "sample": [
-   "Australia 228/10 v New Zealand 59/1 *",
+   "Australia 228/10 v New Zealand 61/1 *",
    "South Africa 247/10 v England 8 *",
    "Central Districts 194/6 v Wellington 67/10 *"
   ]
@@ -7935,9 +7940,9 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 151,
-  "fail": 140,
-  "limit": 267
+  "ok": 156,
+  "fail": 145,
+  "limit": 277
  },
  "posted_heads": [
   {
@@ -8262,7 +8267,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 10:31",
+  "time": "2026-12-27 10:41",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8365,12 +8370,12 @@
  },
  "article_diag": {
   "date": "2026-12-27",
-  "tried": 21,
-  "decoded": 21,
-  "text": 20,
+  "tried": 22,
+  "decoded": 22,
+  "text": 21,
   "story": 13
  },
- "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8412,7 +8417,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
-   "ok": 56,
+   "ok": 57,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8425,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
-   "ok": 63,
+   "ok": 64,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8428,7 +8433,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 63,
+   "ok": 64,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8436,7 +8441,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8444,7 +8449,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8453,22 +8458,22 @@
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
    "ok": 17,
-   "fail": 49,
+   "fail": 50,
    "items": 50,
-   "fail_streak": 49,
+   "fail_streak": 50,
    "last_status": 200
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 66,
+   "fail": 67,
    "items": 10,
-   "fail_streak": 555,
+   "fail_streak": 556,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8772,8 +8777,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 12,
-  "old": 12,
+  "found": 16,
+  "old": 16,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8865,8 +8870,8 @@
   "date": "2026-12-27",
   "count": 1,
   "last": 1798318265.6775875,
-  "city_i": 20,
-  "dry": 1798349471.8625932
+  "city_i": 24,
+  "dry": 1798350067.05945
  },
  "gemini_day_dead": {
   "day": "2026-12-26",
@@ -9525,13 +9530,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-27 04:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-27 04:20",
    "ok": true,
    "n": 0,
@@ -9799,6 +9797,13 @@
   },
   {
    "t": "12-27 10:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 10:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13623,11 +13628,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-24 07:51",
-   "new": "پاڪستان ۾ پيٽرول ۽ ڊيزل مهانگو ٿي ويو",
-   "old": "پيٽرول جي اگهه ۾ واڌ"
-  },
-  {
    "t": "12-24 10:02",
    "new": "آءِ ايم ايف پاران پاڪستان ۾ معاشي سڌارن تي زور",
    "old": "آءِ ايم ايف پاران پاڪستان کي واڌاري لاءِ سهولتون ڏيڻ جي هدايت"
@@ -13771,6 +13771,11 @@
    "t": "12-27 09:52",
    "new": "ڪراچي ۾ سياري جو گھٽ ۾ گھٽ گرمي پد 11 ڊگري سينٽي گريڊ رڪارڊ",
    "old": "ڪراچي ۾ سخت سردي جي لهر"
+  },
+  {
+   "t": "12-27 10:41",
+   "new": "لوهي اگهن ۾ واڌ سبب ڪڻڪ جي درآمد جو فيصلو",
+   "old": "ڪڻڪ درآمد باوجود اٽو مھانگو ٿي ويو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13791,6 +13796,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
- }
+  "repeat": 9
+ },
+ "_dup": true
 }
