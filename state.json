@@ -1,7 +1,5 @@
 {
  "seen": {
-  "78a365146554f7b5": 1797764641.1720266,
-  "9416bd00ce8e89d6": 1797764641.17203,
   "6913787a9820b4d0": 1797765676.8138137,
   "6ea7416e9e3d992e": 1797765676.8138158,
   "79b861ad7c16b76b": 1797766854.8853645,
@@ -1526,7 +1524,9 @@
   "0f9e84962d8c7739": 1798364471.4685156,
   "cb2580f45d8db0be": 1798364471.4685185,
   "7dc257bca1cb7165": 1798364471.4687169,
-  "582948004d430853": 1798368693.1200979
+  "582948004d430853": 1798368693.1200979,
+  "9c0a7280a6e36331": 1798370316.560689,
+  "3f62c3b58491700f": 1798370316.5606923
  },
  "pending": {},
  "queue": [],
@@ -2493,12 +2493,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 16:01",
-  "items": 32,
+  "time": "2026-12-27 16:18",
+  "items": 29,
   "sample": [
    "Australia 228/10 v New Zealand 109/3 *",
-   "South Africa 247/10 v England 120/5 *",
-   "Central Districts 194/6 v Wellington 67/10"
+   "South Africa 247/10 v England 147/6 *",
+   "Karnataka 268/6 * v Uttar Pradesh 263/10"
   ]
  },
  "agri_news": {
@@ -7928,9 +7928,9 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 222,
-  "fail": 195,
-  "limit": 382
+  "ok": 224,
+  "fail": 197,
+  "limit": 386
  },
  "posted_heads": [
   {
@@ -8255,7 +8255,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 16:01",
+  "time": "2026-12-27 16:18",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8363,7 +8363,7 @@
   "text": 27,
   "story": 17
  },
- "ai_last_error": "15:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:18 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8406,30 +8406,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
    "ok": 78,
-   "fail": 21,
+   "fail": 22,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
    "ok": 90,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
    "ok": 91,
-   "fail": 8,
+   "fail": 9,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8437,7 +8437,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8445,7 +8445,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 29,
+   "ok": 30,
    "fail": 70,
    "items": 50,
    "fail_streak": 0,
@@ -8454,14 +8454,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 99,
+   "fail": 100,
    "items": 10,
-   "fail_streak": 588,
+   "fail_streak": 589,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 99,
+   "ok": 100,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8857,8 +8857,8 @@
  "sindh_stream": {
   "date": "2026-12-27",
   "count": 3,
-  "last": 1798368691.1642208,
-  "city_i": 6,
+  "last": 1798370314.683256,
+  "city_i": 10,
   "dry": 1798368070.2695498
  },
  "gemini_day_dead": {
@@ -9512,13 +9512,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-27 09:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-27 09:40",
    "ok": true,
    "n": 0,
@@ -9786,6 +9779,13 @@
   },
   {
    "t": "12-27 16:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 16:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13695,11 +13695,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-24 11:22",
-   "new": "موجودھ نظام تبديل ڪرڻ جو فيصلو، سياسي پارٽين کان تجويزون طلب",
-   "old": "سنڌ ۾ نئون مڪاني نظام آڻڻ جون تياريون، پيپلز پارٽي جو ايم ڪيو ايم سان "
-  },
-  {
    "t": "12-24 13:08",
    "new": "پاڪستان ۾ سون جون نيون قيمتون جاري",
    "old": "شام جون سنڌ جون اهم خبرون"
@@ -13843,6 +13838,11 @@
    "t": "12-27 15:51",
    "new": "شهيد بينظير ڀٽو جي 19هين ورسي، ڳڙهي خدابخش ۾ تياريون ممل",
    "old": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل"
+  },
+  {
+   "t": "12-27 16:18",
+   "new": "ڳڙهي خدابخش ۾ شهيد بينظير ڀٽو جي ورسي جون تياريون مڪمل",
+   "old": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13863,7 +13863,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 11
+  "repeat": 12
  },
  "_dup": true
 }
