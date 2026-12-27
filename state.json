@@ -2496,11 +2496,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 22:51",
+  "time": "2026-12-27 23:02",
   "items": 29,
   "sample": [
    "Australia 228/10 v New Zealand 109/3 *",
-   "South Africa 247/10 & 83/2 * v England 267/10",
+   "South Africa 83/2 & 247/10 * v England 267/10",
    "Karnataka 268/6 * v Uttar Pradesh 263/10"
   ]
  },
@@ -8306,7 +8306,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 22:51",
+  "time": "2026-12-27 23:02",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8457,30 +8457,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
    "ok": 114,
-   "fail": 27,
+   "fail": 28,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
    "ok": 128,
-   "fail": 13,
+   "fail": 14,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
    "ok": 129,
-   "fail": 12,
+   "fail": 13,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 141,
+   "ok": 142,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8488,7 +8488,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 141,
+   "ok": 142,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8496,7 +8496,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 71,
+   "ok": 72,
    "fail": 70,
    "items": 50,
    "fail_streak": 0,
@@ -8505,14 +8505,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 141,
+   "fail": 142,
    "items": 10,
-   "fail_streak": 630,
+   "fail_streak": 631,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 141,
+   "ok": 142,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8802,13 +8802,13 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 17,
-  "old": 17,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-27 22",
+ "report_hour": "2026-12-27 23",
  "kawish_upload_times": {
   "_date": "2026-12-27",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9559,13 +9559,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-27 16:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-27 16:40",
    "ok": true,
    "n": 0,
@@ -9833,6 +9826,13 @@
   },
   {
    "t": "12-27 22:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 23:00",
    "ok": true,
    "n": 0,
    "ids": [],
