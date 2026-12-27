@@ -1,7 +1,5 @@
 {
  "seen": {
-  "a782448a6f2a4e0e": 1797741679.2338986,
-  "3164df92eef38a5b": 1797741679.2340922,
   "d0505f740f3ec9cc": 1797742445.1640089,
   "f07191d12eb20d06": 1797742445.1640115,
   "ab5916cfa116612c": 1797742445.1640124,
@@ -1520,7 +1518,18 @@
   "d49022dae90ca0de": 1798340500.3478057,
   "80be0da9fe602917": 1798340546.783382,
   "af78379f13addf1e": 1798342285.843562,
-  "971e021f607134e2": 1798342873.7756996
+  "971e021f607134e2": 1798342873.7756996,
+  "ddfe682ad6743b29": 1798347074.8890476,
+  "fdbdf6d9098e97c4": 1798347074.8890507,
+  "5c717af77d12c7a1": 1798347074.889052,
+  "d6a5218a15d38e71": 1798347074.8890526,
+  "fa17aa2e37b9dc3a": 1798347074.8890536,
+  "778e283612b10382": 1798347074.8890548,
+  "9128bb21ef8dd009": 1798347074.8890555,
+  "addcfad9918ee1fc": 1798347074.8890567,
+  "8b010078c8de1ac4": 1798347074.8890574,
+  "ca19de01e8f46198": 1798347074.88924,
+  "759870f827e6f2ea": 1798347162.0950353
  },
  "pending": {},
  "queue": [],
@@ -2486,12 +2495,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 09:41",
+  "time": "2026-12-27 09:52",
   "items": 32,
   "sample": [
-   "Australia 228/10 v New Zealand 32 *",
+   "Australia 228/10 v New Zealand 38 *",
    "South Africa 247/10 v England 8 *",
-   "Central Districts 194/6 v Wellington 25/3 *"
+   "Central Districts 194/6 v Wellington 38/4 *"
   ]
  },
  "agri_news": {
@@ -7937,9 +7946,9 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 137,
-  "fail": 128,
-  "limit": 245
+  "ok": 143,
+  "fail": 134,
+  "limit": 257
  },
  "posted_heads": [
   {
@@ -8264,7 +8273,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 09:41",
+  "time": "2026-12-27 09:52",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8367,12 +8376,12 @@
  },
  "article_diag": {
   "date": "2026-12-27",
-  "tried": 20,
-  "decoded": 20,
-  "text": 19,
+  "tried": 21,
+  "decoded": 21,
+  "text": 20,
   "story": 13
  },
- "ai_last_error": "08:50 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:52 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8414,7 +8423,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
-   "ok": 52,
+   "ok": 53,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8422,7 +8431,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
-   "ok": 58,
+   "ok": 59,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8430,7 +8439,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 58,
+   "ok": 59,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8438,7 +8447,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8446,7 +8455,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8455,22 +8464,22 @@
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
    "ok": 17,
-   "fail": 44,
+   "fail": 45,
    "items": 50,
-   "fail_streak": 44,
+   "fail_streak": 45,
    "last_status": 200
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 61,
+   "fail": 62,
    "items": 10,
-   "fail_streak": 550,
+   "fail_streak": 551,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8774,8 +8783,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 16,
-  "old": 16,
+  "found": 20,
+  "old": 20,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8867,8 +8876,8 @@
   "date": "2026-12-27",
   "count": 1,
   "last": 1798318265.6775875,
-  "city_i": 4,
-  "dry": 1798346463.2506063
+  "city_i": 8,
+  "dry": 1798347070.6862242
  },
  "gemini_day_dead": {
   "day": "2026-12-26",
@@ -9527,13 +9536,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-27 03:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-27 03:31",
    "ok": true,
    "n": 0,
@@ -9801,6 +9803,13 @@
   },
   {
    "t": "12-27 09:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 09:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13716,11 +13725,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-24 06:55",
-   "new": "ايف بي آر جو صنعتڪارن جي ٽيڪس مسئلن تي ترجيحي قدم جو واعدو",
-   "old": "سنڌ | ايف بي آر پاران ٽيڪس وصولين ۾ واڌ ۽ صنعتڪارن لاءِ سهولتون"
-  },
-  {
    "t": "12-24 07:51",
    "new": "پاڪستان ۾ پيٽرول ۽ ڊيزل مهانگو ٿي ويو",
    "old": "پيٽرول جي اگهه ۾ واڌ"
@@ -13864,6 +13868,11 @@
    "t": "12-27 08:01",
    "new": "ملڪ ۾ سردي جي لهر، برفباري ۽ برسات جو چتاءُ",
    "old": "سنڌ ۾ موسم خشڪ ۽ ٿڌي رهندي"
+  },
+  {
+   "t": "12-27 09:52",
+   "new": "ڪراچي ۾ سياري جو گھٽ ۾ گھٽ گرمي پد 11 ڊگري سينٽي گريڊ رڪارڊ",
+   "old": "ڪراچي ۾ سخت سردي جي لهر"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13884,6 +13893,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
- }
+  "repeat": 8
+ },
+ "_dup": true
 }
