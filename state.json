@@ -1519,7 +1519,8 @@
   "9288203eb660880b": 1798357873.5987833,
   "cbb25f28481ba020": 1798357882.8317122,
   "af68ee3671b9c27d": 1798358866.8946617,
-  "bb03efaf48e8c685": 1798360223.2656467
+  "bb03efaf48e8c685": 1798360223.2656467,
+  "809208a78ed59fb0": 1798361500.2411606
  },
  "pending": {},
  "queue": [],
@@ -1537,7 +1538,7 @@
   "last_week": "",
   "last_check": "2026-12-27"
  },
- "gemini_model": "gemini-3.6-flash",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1758,20 +1759,8 @@
    "95e32e7d2b9cc74f"
   ]
  },
- "last_post_id": "1444130002106066_122132316825503839",
+ "last_post_id": "1444130002106066_122132319495503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132106627503839",
-   "title": "سنڌ جي درياءَ ۽ ٻيلي تي قبضا",
-   "t": 1798291314.4201999,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132106627503839"
-  },
   {
    "id": "1444130002106066_122132109867503839",
    "title": "سنڌو درياءَ کي زھريلو ڪرڻ",
@@ -2081,6 +2070,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132316825503839"
+  },
+  {
+   "id": "1444130002106066_122132319495503839",
+   "title": "آمريڪي ڊالر جي مضبوطي پاڪستان ۾ تيل جي قيمتن، پرڏيهي قرضن ۽ پرڏيهه مان موڪليل رقم تي",
+   "t": 1798361684.030866,
+   "tags": [
+    "business",
+    "general"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132319495503839"
   }
  ],
  "share_sent": {
@@ -2480,11 +2479,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 13:40",
+  "time": "2026-12-27 13:54",
   "items": 32,
   "sample": [
    "Australia 228/10 v New Zealand 109/3 *",
-   "South Africa 247/10 v England 37/3 *",
+   "South Africa 247/10 v England 52/3 *",
    "Central Districts 194/6 v Wellington 67/10 *"
   ]
  },
@@ -2495,17 +2494,11 @@
  },
  "all_posts": {
   "date": "2026-12-27",
-  "count": 19,
-  "last": 1798360424.6254616
+  "count": 20,
+  "last": 1798361679.0844028
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122129624475503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797407603
-   },
    {
     "id": "1444130002106066_122129628519503839",
     "sec": "sindh_stream",
@@ -4899,13 +4892,19 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798360431
+   },
+   {
+    "id": "1444130002106066_122132319495503839",
+    "sec": "public_news",
+    "cat": "dollar_gold_business",
+    "t": 1798361684
    }
   ]
  },
  "public_news": {
   "date": "2026-12-27",
-  "count": 10,
-  "last": 1798357320.5113523
+  "count": 11,
+  "last": 1798361684.0308492
  },
  "trends": {
   "last": 1798354877.9390218,
@@ -7907,15 +7906,11 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 199,
+  "ok": 206,
   "fail": 179,
-  "limit": 352
+  "limit": 354
  },
  "posted_heads": [
-  {
-   "h": "Punjab deploys 30,000 police personnel for Christmas, Quaid-e-Azam Day security",
-   "t": 1798157498
-  },
   {
    "h": "Punjab Livestock Department urges cattle protection ahead of rain and hail",
    "t": 1798160601
@@ -8231,10 +8226,14 @@
   {
    "h": "سرمد سنڌي: ڌرتيءَ جي درد کي آواز ڏيندڙ امر راڳي",
    "t": 1798360432
+  },
+  {
+   "h": "What the Dollar Index Is, and How a Stronger US Dollar Reaches Pakistan Through Oil, Loans and Money Sent Home",
+   "t": 1798361684
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 13:40",
+  "time": "2026-12-27 13:54",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8337,12 +8336,12 @@
  },
  "article_diag": {
   "date": "2026-12-27",
-  "tried": 25,
-  "decoded": 25,
-  "text": 24,
-  "story": 15
+  "tried": 26,
+  "decoded": 26,
+  "text": 25,
+  "story": 16
  },
- "ai_last_error": "13:31 gemini-3.8-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "13:54 gemini-3.5-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8356,13 +8355,13 @@
  },
  "img_diag": {
   "date": "2026-12-27",
-  "tried": 19,
+  "tried": 20,
   "gemini": 0,
-  "pollinations": 14,
+  "pollinations": 15,
   "skip": 1,
   "fail": 5,
-  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
-  "mismatch": 1559,
+  "last_note": "US dollar and rupee banknotes",
+  "mismatch": 1560,
   "unverified": 4
  },
  "gemini_img": {
@@ -8385,14 +8384,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
    "ok": 69,
-   "fail": 16,
+   "fail": 17,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
-   "ok": 78,
+   "ok": 79,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8400,7 +8399,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 79,
+   "ok": 80,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8408,7 +8407,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8416,7 +8415,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8425,22 +8424,22 @@
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
    "ok": 17,
-   "fail": 68,
+   "fail": 69,
    "items": 50,
-   "fail_streak": 68,
+   "fail_streak": 69,
    "last_status": 200
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 85,
+   "fail": 86,
    "items": 10,
-   "fail_streak": 574,
+   "fail_streak": 575,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 85,
+   "ok": 86,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8740,12 +8739,12 @@
   "date": "2026-12-27",
   "district": 1,
   "sindh": 4,
-  "pakistan": 13
+  "pakistan": 14
  },
  "report_acc": {
-  "posted": 1,
-  "found": 11,
-  "old": 11,
+  "posted": 2,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8837,15 +8836,17 @@
   "date": "2026-12-27",
   "count": 3,
   "last": 1798359989.4324296,
-  "city_i": 6,
-  "dry": 1798357873.5987859
+  "city_i": 10,
+  "dry": 1798361482.7312806
  },
  "gemini_day_dead": {
   "day": "2026-12-27",
   "models": [
    "gemini-3.7-flash",
    "gemini-flash-latest",
-   "gemini-3.8-flash"
+   "gemini-3.8-flash",
+   "gemini-3.6-flash",
+   "gemini-3.5-flash"
   ]
  },
  "tg_done": [
@@ -9465,6 +9466,14 @@
    "t": 1798360431,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "9b33c33ab6464aff",
+   "h": "ڊالر انڊيڪس ۽ پاڪستان تي ان جا اثر",
+   "x": "ڊالر انڊيڪس آمريڪي ڊالر جي قيمت کي ڇهن وڏين ڪرنسين يورو، جاپاني ين، برطانوي پائونڊ، ڪئناڊين ڊالر، سويڊش ڪرونا ۽ سوئس فرانڪ جي مقابلي ۾ ماپيندو آهي، جنهن ۾ پاڪستاني رپيو شامل ناهي. هي انڊيڪس انٽرڪانٽينينٽل ايڪسچينج (ICE) پاران هلائي ويندي آهي جيڪا مارچ 1973ع ۾ 100 جي سطح تان شروع ٿي هئي. جڏهن ڊالر انڊيڪس وڌندو آهي ته پاڪستان تي ان جو اڻ سڌي طرح اثر تيل ۽ خوراڪ جي درآمدات، غير ملڪي قرضن ۽ ٻاهرين ملڪن مان ايندڙ رقم تي پوي ٿو. 24 ڊسمبر 2026 تي اسٽيٽ بئنڪ جي انٽر بئنڪ مارڪيٽ ۾ ڊالر جي قيمت لڳ ڀڳ 276 رپيا هئي. عالمي مارڪيٽ ۾ تيل ۽ ٻيون جنسون ڊالر ۾ خريد ڪيون وينديون آهن، تنهنڪري ڊالر مضبوط ٿيڻ سان مقامي سطح تي پيٽرول ۽ خوراڪ جي قيمتن تي اثر پوي ٿو. يورپ ۽ برطانيا مان موڪليل پئسا ڊالر جي مضبوطيءَ سان گھٽجي وڃن ٿا؛ مثال طور مانچسٽر مان 500 پائونڊ موڪليندڙ خاندان کي پائونڊ ڪمزور ٿيڻ تي لڳ ڀڳ 13,800 رپيا گھٽ ملندا. ٻئي طرف سعودي عرب جو ريال 3.75 ۽ يو اي اي جو درهم 3.6725 تي ڊالر سان فڪس ٿيل آهن، تنهنڪري رياض مان 1,350 ريال موڪليندڙ خاندان تي ڊالر انڊيڪس جي گھٽ وڌائيءَ جو سڌوسنئون اثر نٿو ٿئي.",
+   "t": 1798361684,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9478,13 +9487,6 @@
   "last": 1798300277.1171188
  },
  "tg_debug": [
-  {
-   "t": "12-27 07:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-27 07:20",
    "ok": true,
@@ -9753,6 +9755,13 @@
   },
   {
    "t": "12-27 13:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 13:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13623,6 +13632,60 @@
     "ڪرڻ",
     "ڪيائين"
    ]
+  },
+  {
+   "t": 1798361684,
+   "h": "ڊالر انڊيڪس ۽ پاڪستان تي ان جا اثر",
+   "b": "ڊالر انڊيڪس آمريڪي ڊالر جي قيمت کي ڇهن وڏين ڪرنسين يورو، جاپاني ين، برطانوي پائونڊ، ڪئناڊين ڊالر، سويڊش ڪرونا",
+   "tt": [
+    "اثر",
+    "انڊيڪس",
+    "پاڪستان",
+    "ڊالر"
+   ],
+   "bt": [
+    "#100",
+    "#1973",
+    "1973ع",
+    "ice",
+    "اثر",
+    "امريڪي",
+    "انٽرڪانٽينينٽل",
+    "انڊيڪس",
+    "اهي",
+    "اهي،",
+    "ايڪسچينج",
+    "برطانوي",
+    "تان",
+    "جاپاني",
+    "جيڪا",
+    "رپيو",
+    "سطح",
+    "سوئس",
+    "سويڊش",
+    "شامل",
+    "شروع",
+    "فرانڪ",
+    "قيمت",
+    "مارچ",
+    "ماپيندو",
+    "مقابلي",
+    "ناهي",
+    "هلائي",
+    "وڏين",
+    "ين،",
+    "يورو،",
+    "پائونڊ،",
+    "پاران",
+    "پاڪستان",
+    "پاڪستاني",
+    "ڇهن",
+    "ڊالر",
+    "ڊالر،",
+    "ڪئناڊين",
+    "ڪرنسين",
+    "ڪرونا"
+   ]
   }
  ],
  "repeat_log": [
@@ -13790,7 +13853,7 @@
  },
  "quality": {
   "date": "2026-12-27",
-  "editor_fixed": 16,
+  "editor_fixed": 17,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
