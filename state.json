@@ -1525,7 +1525,11 @@
   "50b378e122211a81": 1798383683.3117352,
   "9c3c90df28e46f69": 1798384868.1310582,
   "803c33e267f3d8a3": 1798388499.3373876,
-  "cc0e3014a86c1022": 1798392684.019323
+  "cc0e3014a86c1022": 1798392684.019323,
+  "15d9bb0714047f82": 1798393883.7335556,
+  "e1ee0ddeb1e68410": 1798393883.7335577,
+  "51b500b572616693": 1798393883.7335596,
+  "65f93a29ea11e7d5": 1798393883.7335615
  },
  "pending": {},
  "queue": [],
@@ -2492,11 +2496,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 22:42",
+  "time": "2026-12-27 22:51",
   "items": 29,
   "sample": [
    "Australia 228/10 v New Zealand 109/3 *",
-   "South Africa 83/2 & 247/10 * v England 267/10",
+   "South Africa 247/10 & 83/2 * v England 267/10",
    "Karnataka 268/6 * v Uttar Pradesh 263/10"
   ]
  },
@@ -7975,9 +7979,9 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 329,
-  "fail": 260,
-  "limit": 508
+  "ok": 331,
+  "fail": 262,
+  "limit": 512
  },
  "posted_heads": [
   {
@@ -8302,7 +8306,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 22:42",
+  "time": "2026-12-27 22:51",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8410,7 +8414,7 @@
   "text": 29,
   "story": 19
  },
- "ai_last_error": "22:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "22:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8452,31 +8456,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
-   "ok": 113,
+   "ok": 114,
    "fail": 27,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
-   "ok": 127,
+   "ok": 128,
    "fail": 13,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 128,
+   "ok": 129,
    "fail": 12,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 140,
+   "ok": 141,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8484,7 +8488,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 140,
+   "ok": 141,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8492,7 +8496,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 70,
+   "ok": 71,
    "fail": 70,
    "items": 50,
    "fail_streak": 0,
@@ -8501,14 +8505,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 140,
+   "fail": 141,
    "items": 10,
-   "fail_streak": 629,
+   "fail_streak": 630,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 140,
+   "ok": 141,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8798,8 +8802,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 14,
-  "old": 14,
+  "found": 17,
+  "old": 17,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8890,8 +8894,8 @@
  "sindh_stream": {
   "date": "2026-12-27",
   "count": 10,
-  "last": 1798392681.6398635,
-  "city_i": 14,
+  "last": 1798393880.4441957,
+  "city_i": 18,
   "dry": 1798392684.019326
  },
  "gemini_day_dead": {
@@ -9555,13 +9559,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-27 16:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-27 16:30",
    "ok": true,
    "n": 0,
@@ -9829,6 +9826,13 @@
   },
   {
    "t": "12-27 22:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 22:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13567,11 +13571,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-25 11:11",
-   "new": "لاهور ۾ سخت دونھون ۽ اسموگ",
-   "old": "پنجاب ۾ صبح جو ڪوهيڙو ۽ خراب موسم"
-  },
-  {
    "t": "12-25 11:21",
    "new": "ملڪ جي مختلف شهرن ۾ سخت ڌند سبب موٽر وي بند",
    "old": "ملڪ جي مختلف شهرن ۾ برسات ۽ ٿڌ"
@@ -13715,6 +13714,11 @@
    "t": "12-27 18:40",
    "new": "عطاالله تارڙ جو قائد اعظم جي جنم ڏينهن تي خراج تحسين",
    "old": "وفاقی وزير محسن نقوي جي صدارت ۾ قائد اعظم جي 150 هين سالگره جي سلسلي ۾"
+  },
+  {
+   "t": "12-27 22:51",
+   "new": "سنڌ جي وحدت تي ڪوبه ٺاهه نه ٿيندو: صدر زرداري",
+   "old": "ڪراچي سنڌ جي شهه رڳ آهي: صدر آصف علي زرداري"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13735,6 +13739,7 @@
   "kawish_rejected": 6,
   "kawish_crosschecked": 3,
   "wrong_place": 0,
-  "repeat": 17
- }
+  "repeat": 18
+ },
+ "_dup": true
 }
