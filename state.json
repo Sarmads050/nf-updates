@@ -1519,7 +1519,9 @@
   "c7dbfc75baff7b07": 1798350071.1869109,
   "87c6c9fbee1b3ca2": 1798350071.1870303,
   "dbde2cdc018dad53": 1798350844.7042994,
-  "dc495894b77e2745": 1798350849.2323391
+  "dc495894b77e2745": 1798350849.2323391,
+  "76c7b1ade262c13a": 1798353099.6524312,
+  "7fd923e9a6e16ed6": 1798353099.6524355
  },
  "pending": {},
  "queue": [],
@@ -1537,7 +1539,7 @@
   "last_week": "",
   "last_check": "2026-12-27"
  },
- "gemini_model": "gemini-3.1-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2483,10 +2485,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 11:21",
+  "time": "2026-12-27 11:31",
   "items": 32,
   "sample": [
-   "Australia 228/10 v New Zealand 82/2 *",
+   "Australia 228/10 v New Zealand 94/2 *",
    "South Africa 247/10 v England 8 *",
    "Central Districts 194/6 v Wellington 67/10 *"
   ]
@@ -7934,9 +7936,9 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 169,
-  "fail": 156,
-  "limit": 301
+  "ok": 170,
+  "fail": 157,
+  "limit": 303
  },
  "posted_heads": [
   {
@@ -8261,7 +8263,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 11:21",
+  "time": "2026-12-27 11:31",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8369,7 +8371,7 @@
   "text": 22,
   "story": 13
  },
- "ai_last_error": "10:54 gemini-3.5-flash-lite 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
+ "ai_last_error": "11:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8412,22 +8414,22 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
    "ok": 60,
-   "fail": 12,
+   "fail": 13,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
    "ok": 68,
-   "fail": 4,
+   "fail": 5,
    "items": 10,
-   "fail_streak": 0,
-   "last_status": 0
+   "fail_streak": 1,
+   "last_status": 403
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 68,
+   "ok": 69,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8435,7 +8437,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8443,7 +8445,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8452,22 +8454,22 @@
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
    "ok": 17,
-   "fail": 55,
+   "fail": 56,
    "items": 50,
-   "fail_streak": 55,
+   "fail_streak": 56,
    "last_status": 200
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 72,
+   "fail": 73,
    "items": 10,
-   "fail_streak": 561,
+   "fail_streak": 562,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8771,8 +8773,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 4,
-  "old": 4,
+  "found": 8,
+  "old": 8,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8864,8 +8866,8 @@
   "date": "2026-12-27",
   "count": 1,
   "last": 1798350823.4083862,
-  "city_i": 18,
-  "dry": 1798352475.8590586
+  "city_i": 22,
+  "dry": 1798353096.0968044
  },
  "gemini_day_dead": {
   "day": "2026-12-26",
@@ -9508,13 +9510,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-27 05:09",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-27 05:10",
    "ok": true,
    "n": 0,
@@ -9782,6 +9777,13 @@
   },
   {
    "t": "12-27 11:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 11:31",
    "ok": true,
    "n": 0,
    "ids": [],
