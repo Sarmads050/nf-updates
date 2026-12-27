@@ -1,6 +1,5 @@
 {
  "seen": {
-  "803c33e267f3d8a3": 1797783155.2135444,
   "bc20874bb91e2c04": 1797784880.7764137,
   "412cae5f980a3049": 1797790262.2310703,
   "dcff5a9d2acb9f48": 1797790262.2312982,
@@ -1525,7 +1524,8 @@
   "6f8c8284e4c43e83": 1798382469.372558,
   "c3e0172f9dc77394": 1798383683.3117323,
   "50b378e122211a81": 1798383683.3117352,
-  "9c3c90df28e46f69": 1798384868.1310582
+  "9c3c90df28e46f69": 1798384868.1310582,
+  "803c33e267f3d8a3": 1798388499.3373876
  },
  "pending": {},
  "queue": [],
@@ -2492,11 +2492,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 21:13",
+  "time": "2026-12-27 21:21",
   "items": 29,
   "sample": [
    "Australia 228/10 v New Zealand 109/3 *",
-   "South Africa 247/10 & 83/2 * v England 267/10",
+   "South Africa 83/2 & 247/10 * v England 267/10",
    "Karnataka 268/6 * v Uttar Pradesh 263/10"
   ]
  },
@@ -4920,40 +4920,8 @@
   "last": 1798364542.1849792
  },
  "trends": {
-  "last": 1798377669.781481,
+  "last": 1798388499.3377323,
   "terms": [
-   {
-    "term": "international student",
-    "traffic": 200,
-    "news": "Court deals Trump setback in effort to ban foreign students at Harvard",
-    "t": 1797772931,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "tariq fazal chaudhry",
-    "traffic": 100,
-    "news": "Governor's rule could last for six months, says Kundi",
-    "t": 1797772931,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "australia",
-    "traffic": 200,
-    "news": "Cyberattack forces temporary closure of Australian government portals",
-    "t": 1797772931,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "industry",
-    "traffic": 200,
-    "news": "Aviation Industry Technology Exhibition set for January",
-    "t": 1797772931,
-    "cat": "technology",
-    "sindh": false
-   },
    {
     "term": "azmatullah omarzai",
     "traffic": 500,
@@ -7929,15 +7897,87 @@
     "t": 1798377670,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "gold price in pakistan",
+    "traffic": 1000,
+    "news": "Gold, silver prices decline in Pakistan amid global market uncertainty",
+    "t": 1798388499,
+    "cat": "dollar_gold_business",
+    "sindh": false
+   },
+   {
+    "term": "man utd vs nottm forest",
+    "traffic": 2000,
+    "news": "Man United vs Forest LIVE: Latest Premier League team news and updates",
+    "t": 1798388499,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "mirra andreeva",
+    "traffic": 100,
+    "news": "Mirra Andreeva defeats Swiatek 2-0 to reach final",
+    "t": 1798388499,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "al-nassr vs al wasl",
+    "traffic": 5000,
+    "news": "Al Nassr vs Al Wasl - Confirmed starting lineups for AFC Champions League Elite 2026-27 clash",
+    "t": 1798388499,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "varun chakaravarthy",
+    "traffic": 200,
+    "news": "3rd T20I: ‘2027 ODI World Cup Is The Ultimate Goal For Me,’ Says Varun Chakaravarthy",
+    "t": 1798388499,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "kendall jenner",
+    "traffic": 100,
+    "news": "Kendall Jenner Invokes One of Winter 2026's Biggest Holiday Trends in a Schiaparelli Matching Set",
+    "t": 1798388499,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "david bedingham",
+    "traffic": 1000,
+    "news": "Israel kills Hezbollah military chief in first major attack in Lebanon since Eisenkot took office",
+    "t": 1798388499,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "eshan malinga",
+    "traffic": 200,
+    "news": "Licensable picture: Holiday Decorations In Istanbul",
+    "t": 1798388499,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "aiden markram",
+    "traffic": 200,
+    "news": "Aiden Markram registers his 8th duck in Test cricket: Stats",
+    "t": 1798388499,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 326,
-  "fail": 257,
-  "limit": 502
+  "ok": 327,
+  "fail": 258,
+  "limit": 504
  },
  "posted_heads": [
   {
@@ -8262,7 +8302,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 21:13",
+  "time": "2026-12-27 21:21",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8370,7 +8410,7 @@
   "text": 29,
   "story": 19
  },
- "ai_last_error": "20:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "21:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8412,31 +8452,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
-   "ok": 105,
+   "ok": 106,
    "fail": 26,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
-   "ok": 119,
+   "ok": 120,
    "fail": 12,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 120,
+   "ok": 121,
    "fail": 11,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 131,
+   "ok": 132,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8444,7 +8484,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 131,
+   "ok": 132,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8452,7 +8492,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 61,
+   "ok": 62,
    "fail": 70,
    "items": 50,
    "fail_streak": 0,
@@ -8461,14 +8501,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 131,
+   "fail": 132,
    "items": 10,
-   "fail_streak": 620,
+   "fail_streak": 621,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 131,
+   "ok": 132,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8758,8 +8798,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 4,
-  "old": 4,
+  "found": 8,
+  "old": 8,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8851,8 +8891,8 @@
   "date": "2026-12-27",
   "count": 10,
   "last": 1798384862.7795498,
-  "city_i": 4,
-  "dry": 1798388020.471247
+  "city_i": 8,
+  "dry": 1798388513.118155
  },
  "gemini_day_dead": {
   "day": "2026-12-27",
@@ -9515,13 +9555,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-27 14:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-27 15:00",
    "ok": true,
    "n": 0,
@@ -9789,6 +9822,13 @@
   },
   {
    "t": "12-27 21:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 21:20",
    "ok": true,
    "n": 0,
    "ids": [],
