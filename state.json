@@ -1530,7 +1530,10 @@
   "e3067a9ba88d008f": 1798371903.4101648,
   "62c3d9d743fef849": 1798371903.4128356,
   "e1eda3a68af3ea86": 1798371903.4153595,
-  "8b0b3a640935665d": 1798372152.672206
+  "8b0b3a640935665d": 1798372152.672206,
+  "a9ebda7f45c21908": 1798374079.412044,
+  "f49fe7baebdf6f17": 1798374079.4120462,
+  "2b8d06a300834105": 1798374079.412048
  },
  "pending": {},
  "queue": [],
@@ -1558,7 +1561,7 @@
   "last_week": "",
   "last_check": "2026-12-27"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1615,7 +1618,7 @@
  "sindh_single": {
   "date": "2026-12-27",
   "count": 2,
-  "last": 1798363872.8451772,
+  "last": 1798374107.0347586,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2497,11 +2500,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-27 17:11",
+  "time": "2026-12-27 17:21",
   "items": 29,
   "sample": [
    "Australia 228/10 v New Zealand 109/3 *",
-   "South Africa 247/10 v England 198/7 *",
+   "South Africa 247/10 v England 216/7 *",
    "Karnataka 268/6 * v Uttar Pradesh 263/10"
   ]
  },
@@ -7932,9 +7935,9 @@
  },
  "ai_usage": {
   "date": "2026-12-27",
-  "ok": 274,
-  "fail": 213,
-  "limit": 416
+  "ok": 281,
+  "fail": 221,
+  "limit": 430
  },
  "posted_heads": [
   {
@@ -8263,7 +8266,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-27 17:11",
+  "time": "2026-12-27 17:21",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8366,12 +8369,12 @@
  },
  "article_diag": {
   "date": "2026-12-27",
-  "tried": 28,
-  "decoded": 28,
-  "text": 27,
-  "story": 17
+  "tried": 29,
+  "decoded": 29,
+  "text": 28,
+  "story": 18
  },
- "ai_last_error": "17:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:21 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2026-12-27",
   "models": [
@@ -8413,7 +8416,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-27",
-   "ok": 83,
+   "ok": 84,
    "fail": 24,
    "items": 10,
    "fail_streak": 0,
@@ -8421,7 +8424,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-27",
-   "ok": 96,
+   "ok": 97,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8429,7 +8432,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-27",
-   "ok": 97,
+   "ok": 98,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8437,7 +8440,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8445,7 +8448,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-27",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8453,7 +8456,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-27",
-   "ok": 37,
+   "ok": 38,
    "fail": 70,
    "items": 50,
    "fail_streak": 0,
@@ -8462,14 +8465,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-27",
    "ok": 0,
-   "fail": 107,
+   "fail": 108,
    "items": 10,
-   "fail_streak": 596,
+   "fail_streak": 597,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-27",
-   "ok": 107,
+   "ok": 108,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8759,8 +8762,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 4,
-  "old": 4,
+  "found": 8,
+  "old": 8,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8851,8 +8854,8 @@
  "sindh_stream": {
   "date": "2026-12-27",
   "count": 4,
-  "last": 1798372150.6980662,
-  "city_i": 14,
+  "last": 1798374077.4194524,
+  "city_i": 18,
   "dry": 1798368070.2695498
  },
  "gemini_day_dead": {
@@ -9492,27 +9495,6 @@
  },
  "kawish_queue": [
   {
-   "key": "f294a9fc7a0d3689",
-   "page": 1,
-   "head": "پارليامينٽ ۽ اپوزيشن ڏوڪري",
-   "summary": "اسلام آباد (سنڌو رپورٽ) پارليامينٽ ۽ اپوزيشن بابت اهم مامرا سامهون آيا آهن. نئين صوبن سميت سڀني معاملن جو فيصلو پارليامينٽ کي ڪرڻو آهي. حيدرآباد ۽ ٻين علائقن جي حوالي سان پارليامينٽ جي اندر ۽ ٻاهر رايا ڏنا پيا وڃن. ان سلسلي ۾ سياسي حلقن ۾ بحث جاري آهي.",
-   "card": "پارليامينٽ ۽ اپوزيشن بابت نئين صوبن ۽ معاملن جو فيصلو پارليامينٽ کي ڪرڻ جو چيو ويو آهي.",
-   "printed": "خوشحال جي پياڪشن آءِ آر جي هاڻي ڪيا آهن پارليامينٽ ۽ اپوزيشن ڏوڪري اسلام آباد (سنڌو رپورٽ)",
-   "search_en": "Mohsin Naqvi statement Islamabad",
-   "search_ur": "محسن نقوی بیان اسلام آباد",
-   "district": false,
-   "sensitive": false,
-   "confidence": "high",
-   "link": "https://www.thekawish.com/beta/index.php?date=2026-12-27&pageno=1",
-   "message": "📰 پارليامينٽ ۽ اپوزيشن ڏوڪري\n\nاسلام آباد (سنڌو رپورٽ) پارليامينٽ ۽ اپوزيشن بابت اهم مامرا سامهون آيا آهن. نئين صوبن سميت سڀني معاملن جو فيصلو پارليامينٽ کي ڪرڻو آهي. حيدرآباد ۽ ٻين علائقن جي حوالي سان پارليامينٽ جي اندر ۽ ٻاهر رايا ڏنا پيا وڃن. ان سلسلي ۾ سياسي حلقن ۾ بحث جاري آهي!\n\n📌 ذريعو: روزاني ڪاوش (صفحو 1) + Geo News\n\n📲 Naushahro Feroze Updates | نوشهروفيروز جون تازيون خبرون سڀ کان پهرين ڏسڻ لاءِ پيج کي Follow ڪريو ۽ دوستن سان Share ڪريو!\n\n#NaushahroFerozeUpdates #NaushahroFeroze #NausheroFeroz #Padidan #نوشهروفيروز #نوشہروفیروز #پڊعيدن",
-   "verify_problem": "The text extracted mixes unrelated fragments and does not accurately reflect the printed news.",
-   "extra_sources": [
-    "Geo News"
-   ],
-   "crosschecked": true,
-   "added_day": "2026-12-27"
-  },
-  {
    "key": "07f25ffab0072a83",
    "page": 1,
    "head": "ڪنهن جي نيت تي شڪ نٿا ڪيون، ڪوشش ڪنداسين ته صون بابت اهو حل ڪجي جنهن سان بهتري اچي نه پچي: بلاول لاڙکاڻو",
@@ -9605,13 +9587,6 @@
   "last": 1798373009.1142108
  },
  "tg_debug": [
-  {
-   "t": "12-27 10:43",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-27 10:50",
    "ok": true,
@@ -9880,6 +9855,13 @@
   },
   {
    "t": "12-27 17:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-27 17:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13833,7 +13815,7 @@
  "quality": {
   "date": "2026-12-27",
   "editor_fixed": 18,
-  "editor_rejected": 2,
+  "editor_rejected": 4,
   "kawish_rejected": 6,
   "kawish_crosschecked": 3,
   "wrong_place": 0,
