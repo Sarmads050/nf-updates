@@ -2503,12 +2503,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 15:11",
+  "time": "2026-12-28 15:22",
   "items": 13,
   "sample": [
    "Australia 228/10 v New Zealand 346/7 *",
-   "South Africa 247/10 & 200/2 * v England 267/10",
-   "Burgher Recreation Club 76/3 & 142/10 * v Badureliya Sports Club 179/10"
+   "South Africa 200/2 & 247/10 * v England 267/10",
+   "Burgher Recreation Club 142/10 & 91/3 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -8297,7 +8297,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 15:11",
+  "time": "2026-12-28 15:22",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8448,30 +8448,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
    "ok": 76,
-   "fail": 19,
+   "fail": 20,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
    "ok": 86,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
    "ok": 86,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 95,
+   "ok": 96,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8479,7 +8479,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 95,
+   "ok": 96,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8487,7 +8487,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 95,
+   "ok": 96,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8496,14 +8496,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 95,
+   "fail": 96,
    "items": 10,
-   "fail_streak": 732,
+   "fail_streak": 733,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 95,
+   "ok": 96,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8793,8 +8793,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 2,
-  "old": 2,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9541,13 +9541,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 08:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 09:00",
    "ok": true,
    "n": 0,
@@ -9815,6 +9808,13 @@
   },
   {
    "t": "12-28 15:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-28 15:20",
    "ok": true,
    "n": 0,
    "ids": [],
