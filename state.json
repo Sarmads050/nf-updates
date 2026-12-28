@@ -1,8 +1,5 @@
 {
  "seen": {
-  "821e5b92d5be3578": 1797840269.222804,
-  "48ba0c49080b93f1": 1797840269.2228065,
-  "78f726d9c8ec1cc3": 1797840269.2228086,
   "85970e8f5a27466d": 1797841911.4512897,
   "621929d8527a74e8": 1797841911.4512923,
   "badf3ecb537bf36f": 1797841936.6197145,
@@ -1566,7 +1563,8 @@
   "11e3eeccdad27076": 1798444300.6075928,
   "9accb112704b8324": 1798444300.6075933,
   "14d1ff079585bbd5": 1798444300.607594,
-  "674e6f809d65dda9": 1798444300.6075954
+  "674e6f809d65dda9": 1798444300.6075954,
+  "abad1d442942ebea": 1798445668.099617
  },
  "pending": {},
  "queue": [],
@@ -1807,20 +1805,8 @@
    "c32d0013898aece5"
   ]
  },
- "last_post_id": "1444130002106066_122132549463503839",
+ "last_post_id": "1444130002106066_122132552895503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132351793503839",
-   "title": "ڪنهن جي نيت تي شڪ نٿا ڪيون، ڪوشش ڪنداسين ته صون بابت اهو حل ڪجي جنهن سان بهتري اچي نه",
-   "t": 1798374746.2566013,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132351793503839"
-  },
   {
    "id": "1444130002106066_122132355603503839",
    "title": "ويرات ڪوهلي پنهنجي ئي ملڪ ۾ محفوظ نه رهيو",
@@ -2127,6 +2113,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132549463503839"
+  },
+  {
+   "id": "1444130002106066_122132552895503839",
+   "title": "صوبو نٿا ٺاهڻ ڏيو ته استعيفيٰ ڏيو“: خالد مقبول صديقي جو صدر زرداريءَ کان مطالبو",
+   "t": 1798446039.9973905,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132552895503839"
   }
  ],
  "share_sent": {
@@ -2526,12 +2524,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 13:03",
+  "time": "2026-12-28 13:20",
   "items": 13,
   "sample": [
    "Australia 228/10 v New Zealand 346/7 *",
-   "South Africa 247/10 & 86/2 * v England 267/10",
-   "Burgher Recreation Club 142/10 v Badureliya Sports Club 175/9 *"
+   "South Africa 247/10 & 102/2 * v England 267/10",
+   "Burgher Recreation Club 142/10 v Badureliya Sports Club 179/10 *"
   ]
  },
  "agri_news": {
@@ -2541,17 +2539,11 @@
  },
  "all_posts": {
   "date": "2026-12-28",
-  "count": 24,
-  "last": 1798444424.9635181
+  "count": 25,
+  "last": 1798446034.4045985
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122129837979503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797483702
-   },
    {
     "id": "1444130002106066_122129839659503839",
     "sec": "public_news",
@@ -4945,6 +4937,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798444432
+   },
+   {
+    "id": "1444130002106066_122132552895503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1798446039
    }
   ]
  },
@@ -7993,15 +7991,11 @@
  },
  "ai_usage": {
   "date": "2026-12-28",
-  "ok": 177,
-  "fail": 156,
-  "limit": 302
+  "ok": 184,
+  "fail": 159,
+  "limit": 305
  },
  "posted_heads": [
-  {
-   "h": "Murree on high alert for snowfall",
-   "t": 1798253600
-  },
   {
    "h": "Trade gap with seven Mideast countries narrows",
    "t": 1798257088
@@ -8317,10 +8311,14 @@
   {
    "h": "ڪراچي ۾ گرمي پد 8.5 ڊگري تائين ڪري پيو، سيءُ جي شدت ۾ واڌ",
    "t": 1798444433
+  },
+  {
+   "h": "”صوبو نٿا ٺاهڻ ڏيو تہ استعيفيٰ ڏيو“، خالد مقبول جو زرداري کان مطالبو",
+   "t": 1798446040
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 13:03",
+  "time": "2026-12-28 13:20",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8428,7 +8426,7 @@
   "text": 17,
   "story": 13
  },
- "ai_last_error": "13:03 gemini-3.7-flash 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "13:17 gemini-3.8-flash 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2026-12-28",
   "models": [
@@ -8442,13 +8440,13 @@
  },
  "img_diag": {
   "date": "2026-12-28",
-  "tried": 23,
+  "tried": 24,
   "gemini": 0,
   "pollinations": 12,
   "skip": 8,
   "fail": 4,
-  "last_note": "winter clothes and thermometer",
-  "mismatch": 1581,
+  "last_note": "press conference microphones and podium",
+  "mismatch": 1584,
   "unverified": 4
  },
  "gemini_img": {
@@ -8470,7 +8468,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
-   "ok": 66,
+   "ok": 67,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8478,7 +8476,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
-   "ok": 74,
+   "ok": 75,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8486,7 +8484,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
-   "ok": 74,
+   "ok": 75,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8494,7 +8492,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8502,7 +8500,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8510,7 +8508,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8519,14 +8517,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 81,
+   "fail": 82,
    "items": 10,
-   "fail_streak": 718,
+   "fail_streak": 719,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 81,
+   "ok": 82,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8811,13 +8809,13 @@
  "region_posts": {
   "date": "2026-12-28",
   "district": 0,
-  "sindh": 8,
+  "sindh": 9,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 0,
-  "found": 0,
-  "old": 0,
+  "posted": 1,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8908,14 +8906,18 @@
  },
  "sindh_stream": {
   "date": "2026-12-28",
-  "count": 5,
-  "last": 1798444295.077982,
-  "city_i": 4,
+  "count": 6,
+  "last": 1798445463.2002556,
+  "city_i": 8,
   "dry": 1798437074.3157992
  },
  "gemini_day_dead": {
   "day": "2026-12-28",
-  "models": []
+  "models": [
+   "gemini-3.7-flash",
+   "gemini-flash-latest",
+   "gemini-3.8-flash"
+  ]
  },
  "tg_done": [
   92058696,
@@ -9542,6 +9544,14 @@
    "t": 1798444432,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "2162ab86b4fc5654",
+   "h": "صوبو نٿا ٺاهڻ ڏيو ته استعيفيٰ ڏيو“: خالد مقبول صديقي جو صدر زرداريءَ کان مطالبو",
+   "x": "ايم ڪيو ايم پاڪستان جي چيئرمين ڊاڪٽر خالد مقبول صديقي صدر آصف علي زرداريءَ کي مخاطب ٿيندي چيو آهي ته جيڪڏهن هو نئين صوبي جي قيام بابت بل تي صحيح ڪرڻ لاءِ تيار ناهن ته پوءِ صدر جي عهدي تان استعيفيٰ ڇو نٿا ڏين؟ ڪراچي ۾ پريس ڪانفرنس ڪندي خالد مقبول صديقي چيو ته صدر رهڻ به چاهين ٿا ۽ رياست ڪنهن فيصلي تي پهچي ته اهو مڃڻ لاءِ به تيار ناهن. سندس چوڻ هو ته صدر زرداريءَ چيو آهي ته صوبي جي قيام بابت بل آيو ته هٿ ڪٽجي ويندا پر صحيح نه ڪندس! بيان: ايم ڪيو ايم پاڪستان جو چيئرمين ڊاڪٽر خالد مقبول صديقي",
+   "t": 1798446039,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9555,13 +9565,6 @@
   "last": 1798377094.1246722
  },
  "tg_debug": [
-  {
-   "t": "12-28 06:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-28 06:50",
    "ok": true,
@@ -9830,6 +9833,13 @@
   },
   {
    "t": "12-28 13:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-28 13:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13733,6 +13743,60 @@
     "گهم",
     "گهٽ"
    ]
+  },
+  {
+   "t": 1798446039,
+   "h": "صوبو نٿا ٺاهڻ ڏيو ته استعيفيٰ ڏيو“: خالد مقبول صديقي جو صدر زرداريءَ کان مطالبو",
+   "b": "ايم ڪيو ايم پاڪستان جي چيئرمين ڊاڪٽر خالد مقبول صديقي صدر آصف علي زرداريءَ کي مخاطب ٿيندي چيو آهي ته جيڪڏهن",
+   "tt": [
+    "استعيفي",
+    "خالد",
+    "زرداريء",
+    "صدر",
+    "صديقي",
+    "صوبو",
+    "مطالبو",
+    "مقبول",
+    "نٿا",
+    "ٺاهڻ",
+    "ڏيو",
+    "ڪان"
+   ],
+   "bt": [
+    "استعيفي",
+    "اصف",
+    "اهي",
+    "ايم",
+    "بابت",
+    "تان",
+    "تيار",
+    "جيڪڏهن",
+    "خالد",
+    "زرداريء",
+    "صحيح",
+    "صدر",
+    "صديقي",
+    "صوبو",
+    "صوبي",
+    "علي",
+    "عهدي",
+    "قيام",
+    "مخاطب",
+    "مطالبو",
+    "مقبول",
+    "نئين",
+    "ناهن",
+    "نٿا",
+    "ٺاهڻ",
+    "پاڪستان",
+    "پوء",
+    "چيئرمين",
+    "ڊاڪٽر",
+    "ڏين؟",
+    "ڏيو",
+    "ڪان",
+    "ڪرڻ"
+   ]
   }
  ],
  "repeat_log": [
@@ -13900,7 +13964,7 @@
  },
  "quality": {
   "date": "2026-12-28",
-  "editor_fixed": 19,
+  "editor_fixed": 20,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
