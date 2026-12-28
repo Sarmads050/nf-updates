@@ -1,7 +1,5 @@
 {
  "seen": {
-  "92ad892f8fb3f350": 1797830486.7353842,
-  "414e43c2f2648dfe": 1797830486.7355704,
   "2269af18a9bce29a": 1797831127.158282,
   "242fd65d580d6b26": 1797831127.1582842,
   "362ae3948d7a9364": 1797831127.158286,
@@ -1582,7 +1580,9 @@
   "34a8987c0612138c": 1798435274.3348193,
   "5e1c08726dcb05ff": 1798435274.3348205,
   "7a77211a5d70dcfa": 1798435274.3348215,
-  "486ed23eb5373de5": 1798435274.3350089
+  "486ed23eb5373de5": 1798435274.3350089,
+  "1fff07344be6a2b5": 1798435888.4752548,
+  "c32d0013898aece5": 1798435913.059284
  },
  "pending": {},
  "queue": [],
@@ -1656,8 +1656,8 @@
  "last_question": "2026-12-25",
  "sindh_single": {
   "date": "2026-12-28",
-  "count": 1,
-  "last": 1798428086.2908714,
+  "count": 2,
+  "last": 1798435911.545813,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1819,23 +1819,12 @@
    "0eec88a644e95d6d",
    "80be0da9fe602917",
    "95e32e7d2b9cc74f",
-   "607fa20fb18e8d6c"
+   "607fa20fb18e8d6c",
+   "c32d0013898aece5"
   ]
  },
- "last_post_id": "1444130002106066_122132528445503839",
+ "last_post_id": "1444130002106066_122132530179503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132304345503839",
-   "title": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل",
-   "t": 1798356703.0081432,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132304345503839"
-  },
   {
    "id": "1444130002106066_122132305743503839",
    "title": "ملڪ ۾ نئين توانائي بحران دوران پيٽرول جو اگهه 458 رپيا ۽ ڊيزل 520 رپيا في لٽر تս پهچي ويو",
@@ -2142,6 +2131,16 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132528445503839"
+  },
+  {
+   "id": "1444130002106066_122132530179503839",
+   "title": "چين ۾ پاڪستاني چاول جي برآمدات ۾ واڌ چين ۾ پاڪستاني چاول جي برآمدات ۾ لڳ ڀڳ ٽہ دفعا واڌ",
+   "t": 1798435932.9648015,
+   "tags": [
+    "general",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132530179503839"
   }
  ],
  "share_sent": {
@@ -2541,12 +2540,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 10:22",
+  "time": "2026-12-28 10:32",
   "items": 13,
   "sample": [
-   "Australia 228/10 v New Zealand 282/6 *",
-   "South Africa 83/2 & 247/10 * v England 267/10",
-   "Burgher Recreation Club 142/10 v Badureliya Sports Club 101/6 *"
+   "Australia 228/10 v New Zealand 282/7 *",
+   "South Africa 247/10 & 83/2 * v England 267/10",
+   "Burgher Recreation Club 142/10 v Badureliya Sports Club 108/6 *"
   ]
  },
  "agri_news": {
@@ -2556,17 +2555,11 @@
  },
  "all_posts": {
   "date": "2026-12-28",
-  "count": 17,
-  "last": 1798435316.4731266
+  "count": 18,
+  "last": 1798435927.131975
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122129813883503839",
-    "sec": "public_news",
-    "cat": "dollar_gold_business",
-    "t": 1797472415
-   },
    {
     "id": "1444130002106066_122129818887503839",
     "sec": "public_news",
@@ -4960,6 +4953,12 @@
     "sec": "public_news",
     "cat": "transport_trade",
     "t": 1798435322
+   },
+   {
+    "id": "1444130002106066_122132530179503839",
+    "sec": "sindh_single",
+    "cat": "sindh",
+    "t": 1798435927
    }
   ]
  },
@@ -8016,9 +8015,9 @@
  },
  "ai_usage": {
   "date": "2026-12-28",
-  "ok": 127,
-  "fail": 109,
-  "limit": 214
+  "ok": 133,
+  "fail": 114,
+  "limit": 224
  },
  "posted_heads": [
   {
@@ -8343,7 +8342,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 10:22",
+  "time": "2026-12-28 10:32",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8451,7 +8450,7 @@
   "text": 15,
   "story": 13
  },
- "ai_last_error": "10:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-28",
   "models": [
@@ -8465,9 +8464,9 @@
  },
  "img_diag": {
   "date": "2026-12-28",
-  "tried": 16,
+  "tried": 17,
   "gemini": 0,
-  "pollinations": 11,
+  "pollinations": 12,
   "skip": 4,
   "fail": 2,
   "last_note": "snow removal machinery",
@@ -8493,7 +8492,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
-   "ok": 52,
+   "ok": 53,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8501,7 +8500,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
-   "ok": 59,
+   "ok": 60,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8509,7 +8508,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
-   "ok": 59,
+   "ok": 60,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8517,7 +8516,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8525,7 +8524,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8533,7 +8532,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8542,14 +8541,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 65,
+   "fail": 66,
    "items": 10,
-   "fail_streak": 702,
+   "fail_streak": 703,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8834,13 +8833,13 @@
  "region_posts": {
   "date": "2026-12-28",
   "district": 0,
-  "sindh": 3,
+  "sindh": 4,
   "pakistan": 13
  },
  "report_acc": {
-  "posted": 1,
-  "found": 6,
-  "old": 6,
+  "posted": 2,
+  "found": 9,
+  "old": 9,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9585,13 +9584,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 04:01",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 04:10",
    "ok": true,
    "n": 0,
@@ -9863,60 +9855,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-28 10:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-28",
  "recent_posts": [
-  {
-   "t": 1798263118,
-   "h": "ناظم آباد ۾ تيز رفتار ٽرالر جو ٽڪر، زال مڙس فوت",
-   "b": "ڪراچيءَ ۾ تيز رفتار ٽرالر هڪ ٻيو گهر اجاڙي ڇڏيو، ناظم آباد عيدگاهه ويجهو انڊر پاس تي ڪارگو ٽرالر جي",
-   "tt": [
-    "اباد",
-    "تيز",
-    "رفتار",
-    "زال",
-    "فوت",
-    "مڙس",
-    "ناظم",
-    "ٽرالر",
-    "ٽڪر،"
-   ],
-   "bt": [
-    "اباد",
-    "اجاڙي",
-    "انڊر",
-    "اهي",
-    "بزرگ",
-    "تحويل",
-    "تيز",
-    "رفتار",
-    "زال",
-    "زوردار",
-    "عيدگاهه",
-    "فوت",
-    "موٽرسائيڪل",
-    "مڙس",
-    "ناظم",
-    "نتيجي",
-    "ورتو",
-    "ويا،",
-    "ويجهو",
-    "وٺي",
-    "ٻيو",
-    "ٽرالر",
-    "ٽڪر",
-    "ٽڪر،",
-    "پاس",
-    "پوليس",
-    "ڇڏيو،",
-    "ڊرائيور",
-    "ڪارگو",
-    "ڪراچيء",
-    "گرفتار",
-    "گهر"
-   ]
-  },
   {
    "t": 1798265040,
    "h": "اسلام آباد ۽ راولپنڊي ۾ بجلي جي لوڊشيڊنگ جو شيڊول جاري",
@@ -13718,6 +13667,41 @@
     "ڪيترائي",
     "ڳالهيون"
    ]
+  },
+  {
+   "t": 1798435927,
+   "h": "سنڌ | چين ۾ پاڪستاني چاول جي برآمدات ۾ واڌ",
+   "b": "چين ۾ پاڪستاني چاول جي برآمدات ۾ لڳ ڀڳ ٽه دفعا واڌ رڪارڊ ڪئي وئي آهي، روان سال چاول جي برآمدات گذريل سال جي",
+   "tt": [
+    "برامدات",
+    "سنڌ",
+    "واڌ",
+    "پاڪستاني",
+    "چاول",
+    "چين"
+   ],
+   "bt": [
+    "امدني",
+    "اهي،",
+    "برامدات",
+    "دفعا",
+    "روان",
+    "رڪارڊ",
+    "زرعي",
+    "سال",
+    "سنڌ",
+    "شعبي",
+    "فروغ",
+    "مقابلي",
+    "ملندو",
+    "واڌ",
+    "وڌي",
+    "پاڪستاني",
+    "چاول",
+    "چين",
+    "ڪسانن",
+    "گذريل"
+   ]
   }
  ],
  "repeat_log": [
@@ -13885,7 +13869,7 @@
  },
  "quality": {
   "date": "2026-12-28",
-  "editor_fixed": 13,
+  "editor_fixed": 14,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
