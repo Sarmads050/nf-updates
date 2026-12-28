@@ -1,7 +1,5 @@
 {
  "seen": {
-  "9e6024eedb29df03": 1797850901.975887,
-  "113be9fa437eb71a": 1797850901.9758909,
   "78b2c5e2436fe158": 1797852095.920704,
   "917874d4d660499c": 1797852095.9207056,
   "44120d7ebb799ef4": 1797852095.9207072,
@@ -1538,7 +1536,9 @@
   "42e42caa1e6b3919": 1798453879.6020324,
   "8e7e8f897dedfb73": 1798455054.0060241,
   "338ee6873acb781a": 1798455068.0755506,
-  "43e13246d6ff3fe9": 1798455068.075553
+  "43e13246d6ff3fe9": 1798455068.075553,
+  "03e5ae6bd1c664f9": 1798456298.236039,
+  "b66cb672f6cb4e20": 1798456298.2360404
  },
  "pending": {},
  "queue": [],
@@ -1613,7 +1613,7 @@
  "sindh_single": {
   "date": "2026-12-28",
   "count": 2,
-  "last": 1798448717.84876,
+  "last": 1798456322.8067217,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2498,12 +2498,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 16:01",
+  "time": "2026-12-28 16:12",
   "items": 13,
   "sample": [
    "Australia 228/10 v New Zealand 346/7 *",
-   "South Africa 215/3 & 247/10 * v England 267/10",
-   "Burgher Recreation Club 142/10 & 110/3 * v Badureliya Sports Club 179/10"
+   "South Africa 247/10 & 225/3 * v England 267/10",
+   "Burgher Recreation Club 142/10 & 111/4 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -4926,72 +4926,8 @@
   "last": 1798438927.768327
  },
  "trends": {
-  "last": 1798444875.6636872,
+  "last": 1798456267.6514862,
   "terms": [
-   {
-    "term": "aus vs nz scorecard",
-    "traffic": 100,
-    "news": "Boland strikes with the first ball after lunch",
-    "t": 1797840756,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "melbourne stars vs brisbane heat match scorecard",
-    "traffic": 1000,
-    "news": "Fresh twist for Nathan Lyon as second Aussie spinner goes down before Boxing Day cricket Test",
-    "t": 1797840756,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "thailand vs philippines",
-    "traffic": 100,
-    "news": "December 14, 2026: Victorian Royals vs Melbourne Pirates Cricket Prediction Market",
-    "t": 1797840756,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "melbourne stars vs brisbane heat",
-    "traffic": 500,
-    "news": "Cricket betting tips: Big Bash daily preview - Melbourne Stars v Brisbane Heat",
-    "t": 1797840756,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "gta6 pc",
-    "traffic": 500,
-    "news": "Unofficial GTA VI PC layer Vodka 0.8 adds PS5 Pro profile and fixes",
-    "t": 1797840756,
-    "cat": "technology",
-    "sindh": false
-   },
-   {
-    "term": "google deepmind neel nanda",
-    "traffic": 1000,
-    "news": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.",
-    "t": 1797840756,
-    "cat": "technology",
-    "sindh": false
-   },
-   {
-    "term": "tax",
-    "traffic": 200,
-    "news": "Pakistan after the IMF",
-    "t": 1797840756,
-    "cat": "budget_tax_imf",
-    "sindh": false
-   },
-   {
-    "term": "2025–2027 world test championship",
-    "traffic": 500,
-    "news": "Jonsson Workwear backs the Proteas as they target a historic series win",
-    "t": 1797840756,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "pakistan women's national cricket team vs west indies women",
     "traffic": 5000,
@@ -7959,15 +7895,95 @@
     "t": 1798444875,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "gold rate in pakistan today per tola",
+    "traffic": 5000,
+    "news": "Gold price declines by Rs1,000 per tola",
+    "t": 1798456267,
+    "cat": "dollar_gold_business",
+    "sindh": false
+   },
+   {
+    "term": "ben stokes",
+    "traffic": 200,
+    "news": "AB De Villiers Compares KKR's New Signing To Shane Warne Ahead Of IPL 2027",
+    "t": 1798456267,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "melbourne renegades",
+    "traffic": 100,
+    "news": "'Nobody watches without Indian stars' - Rashid Latif drops truth bomb on BBL amid SRH's interest in acquiring Melbourne Renegades",
+    "t": 1798456267,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "xoxo kitty season 4 netflix",
+    "traffic": 200,
+    "news": "Netflix Cancels Two Big Shows To Ring In 2027",
+    "t": 1798456267,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "dubai international airport",
+    "traffic": 100,
+    "news": "Dubai’s Al Maktoum International Airport Expansion Targets 260 Million Passengers a Year",
+    "t": 1798456267,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "شہریار منور",
+    "traffic": 500,
+    "news": "’درِ نجات‘ میں زریاب کی ہمنہ سے ملاقات، زمیل کے جذبات نے ناظرین کو الجھا دیا",
+    "t": 1798456267,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "punjab police",
+    "traffic": 100,
+    "news": "Punjab police claim 75% drop in crime",
+    "t": 1798456267,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "brisbane heat vs adelaide strikers",
+    "traffic": 2000,
+    "news": "Xavier Bartlett set to return for the Heat",
+    "t": 1798456267,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "پرواز",
+    "traffic": 100,
+    "news": "",
+    "t": 1798456267,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "umar gul",
+    "traffic": 500,
+    "news": "Rawalpindiz land Umar Gul for major PSL 12 boost",
+    "t": 1798456267,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-28",
-  "ok": 205,
-  "fail": 170,
-  "limit": 329
+  "ok": 208,
+  "fail": 173,
+  "limit": 335
  },
  "posted_heads": [
   {
@@ -8292,7 +8308,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 16:01",
+  "time": "2026-12-28 16:12",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8400,7 +8416,7 @@
   "text": 18,
   "story": 14
  },
- "ai_last_error": "15:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:12 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-28",
   "models": [
@@ -8442,7 +8458,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
-   "ok": 80,
+   "ok": 81,
    "fail": 20,
    "items": 10,
    "fail_streak": 0,
@@ -8450,7 +8466,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
-   "ok": 90,
+   "ok": 91,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8458,7 +8474,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
-   "ok": 90,
+   "ok": 91,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8466,7 +8482,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8474,7 +8490,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8482,7 +8498,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8491,14 +8507,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 100,
+   "fail": 101,
    "items": 10,
-   "fail_streak": 737,
+   "fail_streak": 738,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8757,8 +8773,8 @@
    "26-12-2026",
    "27-12-2026"
   ],
-  "last_try": 1798454467.9296706,
-  "last_try_note": "15:41 abhi nahi mila",
+  "last_try": 1798456269.5762553,
+  "last_try_note": "16:11 abhi nahi mila",
   "paper": {
    "date": "27-12-2026",
    "read": [
@@ -8788,8 +8804,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8881,9 +8897,9 @@
  "sindh_stream": {
   "date": "2026-12-28",
   "count": 10,
-  "last": 1798455066.9679067,
-  "city_i": 4,
-  "dry": 1798455068.075555
+  "last": 1798456297.1732554,
+  "city_i": 8,
+  "dry": 1798456298.236043
  },
  "gemini_day_dead": {
   "day": "2026-12-28",
@@ -9536,13 +9552,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 09:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 09:50",
    "ok": true,
    "n": 0,
@@ -9810,6 +9819,13 @@
   },
   {
    "t": "12-28 16:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-28 16:10",
    "ok": true,
    "n": 0,
    "ids": [],
