@@ -1577,7 +1577,8 @@
   "7056531227113a43": 1798437074.3157961,
   "00592df1d4083bae": 1798437074.3157976,
   "fed1fa8993de2419": 1798437074.3157983,
-  "bf541be6b387a3a7": 1798437078.0656397
+  "bf541be6b387a3a7": 1798437078.0656397,
+  "41f7303057b3c845": 1798438275.4065487
  },
  "pending": {},
  "queue": [],
@@ -2535,12 +2536,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 11:01",
+  "time": "2026-12-28 11:11",
   "items": 13,
   "sample": [
-   "Australia 228/10 v New Zealand 292/7 *",
-   "South Africa 247/10 & 83/2 * v England 267/10",
-   "Burgher Recreation Club 142/10 v Badureliya Sports Club 118/6 *"
+   "Australia 228/10 v New Zealand 297/7 *",
+   "South Africa 83/2 & 247/10 * v England 267/10",
+   "Burgher Recreation Club 142/10 v Badureliya Sports Club 126/6 *"
   ]
  },
  "agri_news": {
@@ -8010,9 +8011,9 @@
  },
  "ai_usage": {
   "date": "2026-12-28",
-  "ok": 143,
-  "fail": 122,
-  "limit": 240
+  "ok": 145,
+  "fail": 124,
+  "limit": 244
  },
  "posted_heads": [
   {
@@ -8337,7 +8338,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 11:01",
+  "time": "2026-12-28 11:11",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8445,7 +8446,7 @@
   "text": 16,
   "story": 13
  },
- "ai_last_error": "10:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-28",
   "models": [
@@ -8487,7 +8488,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
-   "ok": 56,
+   "ok": 57,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8495,7 +8496,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
-   "ok": 63,
+   "ok": 64,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8503,7 +8504,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
-   "ok": 63,
+   "ok": 64,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8511,7 +8512,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8519,7 +8520,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8527,7 +8528,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8536,14 +8537,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 69,
+   "fail": 70,
    "items": 10,
-   "fail_streak": 706,
+   "fail_streak": 707,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8833,8 +8834,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8926,8 +8927,8 @@
  "sindh_stream": {
   "date": "2026-12-28",
   "count": 1,
-  "last": 1798437072.7198615,
-  "city_i": 24,
+  "last": 1798438268.4735122,
+  "city_i": 6,
   "dry": 1798437074.3157992
  },
  "gemini_day_dead": {
@@ -9579,13 +9580,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 04:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 04:50",
    "ok": true,
    "n": 0,
@@ -9853,6 +9847,13 @@
   },
   {
    "t": "12-28 11:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-28 11:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13732,11 +13733,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-25 15:53",
-   "new": "پاڪستان سميت سڄي دنيا ۾ ڪرسمس تقريبون، پوپ ليو جي اپيل",
-   "old": "سڄي دنيا سميت پاڪستان ۾ ڪرسمس جو جشن"
-  },
-  {
    "t": "12-25 16:13",
    "new": "سنڌ ورهائڻ جو خواب ڌوڙ ڪري ڇڏينداسين: زين شاهه",
    "old": "سنڌ انتظامي يونٽ نه پر اسان جو وطن آهي: زين شاهه"
@@ -13880,6 +13876,11 @@
    "t": "12-28 10:11",
    "new": "پاڪستان ۾ سوني اگهه جو تفصيل سامهون اچي ويو",
    "old": "مقامي ۽ عالمي مارڪيٽ ۾ سون ۽ چاندي مهانگي ٿي وئي"
+  },
+  {
+   "t": "12-28 11:11",
+   "new": "سنڌ جي ورھاڱي تي صحيح ڪرڻ بدران ھٿ ڪٽرائي ڇڏيندس: آصف زرداري",
+   "old": "ڪراچي سنڌ جي شهه رڳ آهي: صدر آصف علي زرداري"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13900,6 +13901,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
