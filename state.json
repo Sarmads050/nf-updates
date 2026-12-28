@@ -1,7 +1,5 @@
 {
  "seen": {
-  "41d22add2010665f": 1797849673.3580794,
-  "b3b15f96a2a8f76c": 1797849673.3580818,
   "beb64c7535e1c7e4": 1797850268.3692007,
   "b69a13dedab74e4a": 1797850277.4988043,
   "d58b91e9690718a8": 1797850277.4988067,
@@ -1543,7 +1541,10 @@
   "008d624b8299bdd7": 1798452656.224731,
   "1475b7ff798d97df": 1798452672.5604575,
   "70940de6ebb54708": 1798452672.5604603,
-  "42e42caa1e6b3919": 1798453879.6020324
+  "42e42caa1e6b3919": 1798453879.6020324,
+  "8e7e8f897dedfb73": 1798455054.0060241,
+  "338ee6873acb781a": 1798455068.0755506,
+  "43e13246d6ff3fe9": 1798455068.075553
  },
  "pending": {},
  "queue": [],
@@ -2503,12 +2504,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 15:41",
+  "time": "2026-12-28 15:51",
   "items": 13,
   "sample": [
    "Australia 228/10 v New Zealand 346/7 *",
-   "South Africa 200/2 & 247/10 * v England 267/10",
-   "Burgher Recreation Club 99/3 & 142/10 * v Badureliya Sports Club 179/10"
+   "South Africa 212/3 & 247/10 * v England 267/10",
+   "Burgher Recreation Club 142/10 & 107/3 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -7970,9 +7971,9 @@
  },
  "ai_usage": {
   "date": "2026-12-28",
-  "ok": 204,
-  "fail": 169,
-  "limit": 327
+  "ok": 205,
+  "fail": 170,
+  "limit": 329
  },
  "posted_heads": [
   {
@@ -8297,7 +8298,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 15:41",
+  "time": "2026-12-28 15:51",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8405,7 +8406,7 @@
   "text": 18,
   "story": 14
  },
- "ai_last_error": "15:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-28",
   "models": [
@@ -8447,7 +8448,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
-   "ok": 78,
+   "ok": 79,
    "fail": 20,
    "items": 10,
    "fail_streak": 0,
@@ -8455,7 +8456,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
-   "ok": 88,
+   "ok": 89,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8463,7 +8464,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
-   "ok": 88,
+   "ok": 89,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8471,7 +8472,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8479,7 +8480,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8487,7 +8488,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8496,14 +8497,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 98,
+   "fail": 99,
    "items": 10,
-   "fail_streak": 735,
+   "fail_streak": 736,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 98,
+   "ok": 99,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8793,8 +8794,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 8,
-  "old": 8,
+  "found": 10,
+  "old": 10,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8886,9 +8887,9 @@
  "sindh_stream": {
   "date": "2026-12-28",
   "count": 10,
-  "last": 1798453877.0254607,
-  "city_i": 22,
-  "dry": 1798450868.45366
+  "last": 1798455066.9679067,
+  "city_i": 4,
+  "dry": 1798455068.075555
  },
  "gemini_day_dead": {
   "day": "2026-12-28",
@@ -9541,13 +9542,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 09:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 09:30",
    "ok": true,
    "n": 0,
@@ -9815,6 +9809,13 @@
   },
   {
    "t": "12-28 15:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-28 15:50",
    "ok": true,
    "n": 0,
    "ids": [],
