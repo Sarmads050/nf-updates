@@ -1,17 +1,5 @@
 {
  "seen": {
-  "57398f5105afab8b": 1797816686.755714,
-  "b498d3436e50556c": 1797816697.9183342,
-  "bcfb8ab7ea9c9347": 1797816710.3279834,
-  "5194f1f4a6300fa7": 1797816710.3279865,
-  "74d7cc7dbb54fd39": 1797816710.3279881,
-  "0b36439c942dbad1": 1797816710.327989,
-  "b4b436701b074699": 1797816710.3279903,
-  "34a07c71657f7db3": 1797816710.327991,
-  "556f1cfeba3ae35d": 1797816710.327992,
-  "601f5db59b54e4cb": 1797816710.3279934,
-  "bf02f4864c2adb07": 1797816710.3279943,
-  "7fe726be0348f9ee": 1797816710.3282192,
   "d0ffd939202fe77f": 1797819673.3564847,
   "42096cebdc4319a4": 1797819673.3564863,
   "c3209a6c4aacc270": 1797819673.3566864,
@@ -2559,11 +2547,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 06:31",
+  "time": "2026-12-28 06:41",
   "items": 13,
   "sample": [
    "Australia 228/10 v New Zealand 174/5 *",
-   "South Africa 247/10 & 83/2 * v England 267/10",
+   "South Africa 83/2 & 247/10 * v England 267/10",
    "Burgher Recreation Club 142/10 v Badureliya Sports Club 77/6 *"
   ]
  },
@@ -4987,40 +4975,8 @@
   "last": 1798420930.7973075
  },
  "trends": {
-  "last": 1798410667.088565,
+  "last": 1798422077.533338,
   "terms": [
-   {
-    "term": "deportivo de la coruna vs real madrid standings",
-    "traffic": 2000,
-    "news": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
-    "t": 1797807062,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "atalanta vs napoli",
-    "traffic": 200,
-    "news": "Atalanta-Napoli, piccolo giallo sul gol di McTominay: controllo VAR lunghissimo, moviola inappuntabile",
-    "t": 1797807062,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "alavés vs elche",
-    "traffic": 100,
-    "news": "Lucas Boyé se venga de sus amigos ilicitanos",
-    "t": 1797807062,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "premier league standings",
-    "traffic": 100,
-    "news": "Arsenal opponents sack manager ahead of huge clash",
-    "t": 1797807062,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "carlos tevez farewell match",
     "traffic": 100,
@@ -8020,15 +7976,23 @@
     "t": 1798410667,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "shehzad ghias",
+    "traffic": 100,
+    "news": "Shehzad Ghias apologizes, announces Break amid Dark Comedy backlash",
+    "t": 1798422077,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-28",
-  "ok": 61,
-  "fail": 55,
-  "limit": 106
+  "ok": 62,
+  "fail": 56,
+  "limit": 108
  },
  "posted_heads": [
   {
@@ -8353,7 +8317,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 06:31",
+  "time": "2026-12-28 06:41",
   "steps": []
  },
  "roundup_am": "2026-12-27",
@@ -8461,7 +8425,7 @@
   "text": 8,
   "story": 7
  },
- "ai_last_error": "06:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-28",
   "models": [
@@ -8504,14 +8468,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
    "ok": 32,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
-   "ok": 36,
+   "ok": 37,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8519,7 +8483,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
-   "ok": 36,
+   "ok": 37,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8527,7 +8491,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 41,
+   "ok": 42,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8535,7 +8499,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 41,
+   "ok": 42,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8543,7 +8507,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 41,
+   "ok": 42,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8552,14 +8516,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 41,
+   "fail": 42,
    "items": 10,
-   "fail_streak": 678,
+   "fail_streak": 679,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 41,
+   "ok": 42,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8849,8 +8813,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 9,
-  "old": 9,
+  "found": 12,
+  "old": 12,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9587,13 +9551,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 00:15",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 00:20",
    "ok": true,
    "n": 0,
@@ -9861,6 +9818,13 @@
   },
   {
    "t": "12-28 06:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-28 06:40",
    "ok": true,
    "n": 0,
    "ids": [],
