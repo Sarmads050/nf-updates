@@ -1483,7 +1483,27 @@
   "b4c1b9dceb407c66": 1798491706.088981,
   "e7dc4ff9462bc9be": 1798491706.0889819,
   "056d83c876da4687": 1798491706.0889828,
-  "b096ce532facfdca": 1798491706.0891366
+  "b096ce532facfdca": 1798491706.0891366,
+  "58303fe1e9bc9ece": 1798494675.0452137,
+  "6be42d0612a37fdf": 1798494675.0452175,
+  "3cfd459cca0014e2": 1798494675.0452187,
+  "6842b1f2498873bc": 1798494675.0452194,
+  "864c8de38eac0caa": 1798494675.0452201,
+  "66cbf4214052a235": 1798494675.0452209,
+  "3f4c22d38db1ae71": 1798494675.0452213,
+  "9e29c8ec9174e5dc": 1798494675.045222,
+  "05757b5169cbbe59": 1798494675.0452228,
+  "a8d85508b641c529": 1798494675.0454154,
+  "db891d8298b4d7e9": 1798494692.5423808,
+  "f1324acefadef62a": 1798494692.5423825,
+  "487d078b1b31c4f9": 1798494692.5423841,
+  "da69e95235108ac0": 1798494692.5423849,
+  "1fd1df35aa476d99": 1798494692.5423858,
+  "3209726572e71e01": 1798494692.5423868,
+  "9a7cda98bb19f7ff": 1798494692.5423875,
+  "92ac9cf96781fbbf": 1798494692.5423887,
+  "2ecdef097f0fee61": 1798494692.5423892,
+  "96c99be2dbb9f4a4": 1798494692.542621
  },
  "pending": {},
  "queue": [],
@@ -2465,12 +2485,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 02:40",
+  "time": "2026-12-29 02:51",
   "items": 28,
   "sample": [
    "Australia 228/10 v New Zealand 346/7 *",
    "South Africa 405/9 & 247/10 * v England 267/10",
-   "Burgher Recreation Club 142/10 & 111/4 * v Badureliya Sports Club 179/10"
+   "Burgher Recreation Club 111/4 & 142/10 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -7900,9 +7920,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 21,
-  "fail": 16,
-  "limit": 30
+  "ok": 30,
+  "fail": 25,
+  "limit": 48
  },
  "posted_heads": [
   {
@@ -8227,7 +8247,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 02:40",
+  "time": "2026-12-29 02:51",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8330,12 +8350,12 @@
  },
  "article_diag": {
   "date": "2026-12-29",
-  "tried": 1,
-  "decoded": 1,
-  "text": 1,
-  "story": 1
+  "tried": 3,
+  "decoded": 3,
+  "text": 3,
+  "story": 3
  },
- "ai_last_error": "02:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "02:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8377,7 +8397,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 17,
+   "ok": 18,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8385,7 +8405,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8393,7 +8413,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8401,7 +8421,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8409,7 +8429,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8417,7 +8437,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8426,14 +8446,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 18,
+   "fail": 19,
    "items": 10,
-   "fail_streak": 802,
+   "fail_streak": 803,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 18,
+   "ok": 19,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8625,8 +8645,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8720,8 +8740,8 @@
   "date": "2026-12-29",
   "count": 2,
   "last": 1798488082.1624174,
-  "city_i": 18,
-  "dry": 1798491687.5430202
+  "city_i": 22,
+  "dry": 1798494670.7847545
  },
  "gemini_day_dead": {
   "day": "2026-12-28",
@@ -9332,13 +9352,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 20:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 20:30",
    "ok": false,
    "n": 0,
@@ -9606,6 +9619,13 @@
   },
   {
    "t": "12-29 02:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 02:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13295,11 +13315,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-25 22:22",
-   "new": "سنڌ | سندھ جي وچ ۽ مٿైن ضلعن ۾ صبح جو কুঁھৰ پੈڻ جو امڪान",
-   "old": "موٽر ويز تي ڪوهيڙو، رات جو سفر کان پاسو ڪيو وڃي: عليم خان"
-  },
-  {
    "t": "12-26 06:21",
    "new": "ڊراپ پاران جعلي ۽ غير معياري دوائون واپس",
    "old": "جعلي ۽ غير معياري دوائن جو نوٽيس جاري"
@@ -13443,6 +13458,11 @@
    "t": "12-28 18:31",
    "new": "ارڙهين ترميم موجب صوبن کي مڪمل اختيار ڏيو: بلاول ڀٽو",
    "old": "سنڌ ۾ دل جي علاج جو سڀ کان وڏو نيٽ ورڪ آهي: بلاول"
+  },
+  {
+   "t": "12-29 02:51",
+   "new": "سنڌ ۽ پاڪستان ۾ ڪڻڪ ۽ گني جي اگهن خلاف احتجاج",
+   "old": "صبح جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13459,10 +13479,11 @@
  "quality": {
   "date": "2026-12-29",
   "editor_fixed": 2,
-  "editor_rejected": 0,
+  "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 0
- }
+  "repeat": 1
+ },
+ "_dup": true
 }
