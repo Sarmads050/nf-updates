@@ -1,6 +1,5 @@
 {
  "seen": {
-  "d243ac6e4fdcb0fa": 1797866457.3609512,
   "15c4f5f57f118e07": 1797867089.0866587,
   "0328ccba290ad866": 1797867117.6532526,
   "ea46e23d35e811dd": 1797869632.2788444,
@@ -1514,7 +1513,8 @@
   "4539dcc0270a7a03": 1798467684.145005,
   "1e3b761339eabc2c": 1798468921.761975,
   "a88497936d613f08": 1798468921.7619774,
-  "1faa18eca3a2ff9f": 1798470969.5010707
+  "1faa18eca3a2ff9f": 1798470969.5010707,
+  "0f96a2e771be84da": 1798471903.9360905
  },
  "pending": {},
  "queue": [],
@@ -2487,11 +2487,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 20:21",
+  "time": "2026-12-28 20:31",
   "items": 14,
   "sample": [
    "Australia 228/10 v New Zealand 346/7 *",
-   "South Africa 247/10 & 392/9 * v England 267/10",
+   "South Africa 247/10 & 403/9 * v England 267/10",
    "Burgher Recreation Club 111/4 & 142/10 * v Badureliya Sports Club 179/10"
   ]
  },
@@ -7970,9 +7970,9 @@
  },
  "ai_usage": {
   "date": "2026-12-28",
-  "ok": 287,
-  "fail": 222,
-  "limit": 424
+  "ok": 288,
+  "fail": 223,
+  "limit": 426
  },
  "posted_heads": [
   {
@@ -8297,7 +8297,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 20:21",
+  "time": "2026-12-28 20:31",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8405,7 +8405,7 @@
   "text": 19,
   "story": 15
  },
- "ai_last_error": "20:17 openrouter google/gemma-4-31b-it:free 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily ra",
+ "ai_last_error": "20:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-28",
   "models": [
@@ -8447,7 +8447,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
-   "ok": 106,
+   "ok": 107,
    "fail": 20,
    "items": 10,
    "fail_streak": 0,
@@ -8455,7 +8455,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
-   "ok": 116,
+   "ok": 117,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8463,7 +8463,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
-   "ok": 116,
+   "ok": 117,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8471,7 +8471,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 123,
+   "ok": 124,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8479,7 +8479,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8487,7 +8487,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8496,14 +8496,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 126,
+   "fail": 127,
    "items": 10,
-   "fail_streak": 763,
+   "fail_streak": 764,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8695,8 +8695,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 2,
-  "old": 2,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8788,9 +8788,9 @@
  "sindh_stream": {
   "date": "2026-12-28",
   "count": 17,
-  "last": 1798470964.4078708,
-  "city_i": 8,
-  "dry": 1798468921.761979
+  "last": 1798471902.0567086,
+  "city_i": 12,
+  "dry": 1798471903.9360929
  },
  "gemini_day_dead": {
   "day": "2026-12-28",
@@ -9429,13 +9429,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 14:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 14:10",
    "ok": true,
    "n": 0,
@@ -9707,6 +9700,13 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-28 20:30",
+   "ok": false,
+   "n": 0,
+   "ids": [],
+   "err": "{}"
   }
  ],
  "recent_seeded": "2026-12-28",
