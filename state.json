@@ -1,8 +1,5 @@
 {
  "seen": {
-  "2d7f2cac8e6c7528": 1797828084.0085356,
-  "822d4a4e077fdf3d": 1797828084.0085385,
-  "56bbb152a50f6095": 1797828084.0087552,
   "5d8eafd52c81368b": 1797829289.4705145,
   "0f3a8db500e8a130": 1797829289.4705167,
   "92ad892f8fb3f350": 1797830486.7353842,
@@ -2532,12 +2529,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 09:41",
+  "time": "2026-12-28 09:51",
   "items": 13,
   "sample": [
-   "Australia 228/10 v New Zealand 262/6 *",
-   "South Africa 247/10 & 83/2 * v England 267/10",
-   "Burgher Recreation Club 142/10 v Badureliya Sports Club 77/6 *"
+   "Australia 228/10 v New Zealand 265/6 *",
+   "South Africa 83/2 & 247/10 * v England 267/10",
+   "Burgher Recreation Club 142/10 v Badureliya Sports Club 89/6 *"
   ]
  },
  "agri_news": {
@@ -4960,32 +4957,8 @@
   "last": 1798432431.7207618
  },
  "trends": {
-  "last": 1798422077.533338,
+  "last": 1798433482.0000205,
   "terms": [
-   {
-    "term": "carlos tevez farewell match",
-    "traffic": 100,
-    "news": "Adios Apache LIVE: Carlos Tevez bids farewell to football in star-studded exhibition",
-    "t": 1797818203,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "la liga",
-    "traffic": 500,
-    "news": "Rayo Vallecano beat Málaga 3-2 after comeback as Paco López suffers defeat in his first match in charge",
-    "t": 1797818203,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "charli xcx",
-    "traffic": 500,
-    "news": "Timothée Chalamet and Charli xcx rock Saturday Night Live , slightly out of sync",
-    "t": 1797818203,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "tim paine",
     "traffic": 200,
@@ -7969,15 +7942,71 @@
     "t": 1798422077,
     "cat": "none",
     "sindh": false
+   },
+   {
+    "term": "aiden markram apologizes to fan",
+    "traffic": 500,
+    "news": "South Africa apology after Markram's bat hits fan",
+    "t": 1798433482,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "پٹرولیم",
+    "traffic": 200,
+    "news": "",
+    "t": 1798433482,
+    "cat": "fuel",
+    "sindh": false
+   },
+   {
+    "term": "bangladesh prime minister sheikh hasina",
+    "traffic": 100,
+    "news": "Ahsan Iqbal begins three-day visit to Bangladesh to bolster ties",
+    "t": 1798433482,
+    "cat": "transport_trade",
+    "sindh": false
+   },
+   {
+    "term": "bernie sanders",
+    "traffic": 200,
+    "news": "Bernie Sanders warns AI could threaten humanity, urges US Congress to act on safety risks",
+    "t": 1798433482,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "بلوچستان",
+    "traffic": 200,
+    "news": "",
+    "t": 1798433482,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "آٹا",
+    "traffic": 100,
+    "news": "",
+    "t": 1798433482,
+    "cat": "inflation",
+    "sindh": false
+   },
+   {
+    "term": "imdb",
+    "traffic": 100,
+    "news": "MrBeast's Squid Game video reaches one billion views as creator reveals YouTube advertising earnings",
+    "t": 1798433482,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-28",
-  "ok": 114,
-  "fail": 97,
-  "limit": 190
+  "ok": 115,
+  "fail": 98,
+  "limit": 192
  },
  "posted_heads": [
   {
@@ -8302,7 +8331,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 09:41",
+  "time": "2026-12-28 09:51",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8410,7 +8439,7 @@
   "text": 13,
   "story": 11
  },
- "ai_last_error": "09:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-28",
   "models": [
@@ -8453,14 +8482,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
    "ok": 49,
-   "fail": 12,
+   "fail": 13,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
-   "ok": 55,
+   "ok": 56,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8468,7 +8497,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
-   "ok": 55,
+   "ok": 56,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8476,7 +8505,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8484,7 +8513,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8492,7 +8521,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8501,14 +8530,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 61,
+   "fail": 62,
    "items": 10,
-   "fail_streak": 698,
+   "fail_streak": 699,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8798,8 +8827,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 12,
-  "old": 12,
+  "found": 15,
+  "old": 15,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8892,8 +8921,8 @@
   "date": "2026-12-28",
   "count": 1,
   "last": 1798402871.6591778,
-  "city_i": 4,
-  "dry": 1798432290.1995392
+  "city_i": 8,
+  "dry": 1798433503.0615106
  },
  "gemini_day_dead": {
   "day": "2026-12-27",
@@ -9552,13 +9581,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 03:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 03:30",
    "ok": true,
    "n": 0,
@@ -9826,6 +9848,13 @@
   },
   {
    "t": "12-28 09:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-28 09:50",
    "ok": true,
    "n": 0,
    "ids": [],
