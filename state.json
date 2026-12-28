@@ -1575,7 +1575,8 @@
   "607fa20fb18e8d6c": 1798428089.4976604,
   "1cba5ae981b83837": 1798429285.447166,
   "6e55408242794b67": 1798429285.447312,
-  "833d4f969b837991": 1798430499.4011705
+  "833d4f969b837991": 1798430499.4011705,
+  "d1d4dfdf1e1f2fdb": 1798431082.8644764
  },
  "pending": {},
  "queue": [],
@@ -2533,10 +2534,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-28 09:01",
+  "time": "2026-12-28 09:11",
   "items": 13,
   "sample": [
-   "Australia 228/10 v New Zealand 253/5 *",
+   "Australia 228/10 v New Zealand 258/5 *",
    "South Africa 83/2 & 247/10 * v England 267/10",
    "Burgher Recreation Club 142/10 v Badureliya Sports Club 77/6 *"
   ]
@@ -7976,9 +7977,9 @@
  },
  "ai_usage": {
   "date": "2026-12-28",
-  "ok": 104,
-  "fail": 90,
-  "limit": 176
+  "ok": 105,
+  "fail": 91,
+  "limit": 178
  },
  "posted_heads": [
   {
@@ -8303,7 +8304,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-28 09:01",
+  "time": "2026-12-28 09:11",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8411,7 +8412,7 @@
   "text": 12,
   "story": 10
  },
- "ai_last_error": "09:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-28",
   "models": [
@@ -8453,7 +8454,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-28",
-   "ok": 45,
+   "ok": 46,
    "fail": 12,
    "items": 10,
    "fail_streak": 0,
@@ -8461,7 +8462,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-28",
-   "ok": 51,
+   "ok": 52,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8469,7 +8470,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-28",
-   "ok": 51,
+   "ok": 52,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8477,7 +8478,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8485,7 +8486,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-28",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8493,7 +8494,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-28",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8502,14 +8503,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-28",
    "ok": 0,
-   "fail": 57,
+   "fail": 58,
    "items": 10,
-   "fail_streak": 694,
+   "fail_streak": 695,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-28",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8799,8 +8800,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8893,8 +8894,8 @@
   "date": "2026-12-28",
   "count": 1,
   "last": 1798402871.6591778,
-  "city_i": 14,
-  "dry": 1798430489.3494697
+  "city_i": 18,
+  "dry": 1798431070.2368822
  },
  "gemini_day_dead": {
   "day": "2026-12-27",
@@ -9561,13 +9562,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 02:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 03:00",
    "ok": true,
    "n": 0,
@@ -9835,6 +9829,13 @@
   },
   {
    "t": "12-28 09:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-28 09:10",
    "ok": true,
    "n": 0,
    "ids": [],
