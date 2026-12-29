@@ -1,7 +1,5 @@
 {
  "seen": {
-  "f52c5fab8e61ed44": 1797942688.8040674,
-  "97b267667dfbe85a": 1797942755.5387752,
   "4744d99a05cb2415": 1797943920.4418905,
   "8ee5d09c92f59967": 1797943920.4418933,
   "cf85931b59d3bcb0": 1797945719.1411495,
@@ -1495,7 +1493,15 @@
   "24fb1e61d8287f4e": 1798546878.0234954,
   "3e8819a5c691b0e6": 1798546878.0234964,
   "0c85fca74dcd2a64": 1798546878.0234969,
-  "fa7dd5550580ea4e": 1798546878.0234985
+  "fa7dd5550580ea4e": 1798546878.0234985,
+  "3030df6cd4fa33df": 1798548079.762208,
+  "20f5348d12cff584": 1798548083.2832565,
+  "0caf3306303f2ac3": 1798548089.8829346,
+  "1e58a6294527486d": 1798548089.8829372,
+  "c80fb3174aed4e27": 1798548089.8829386,
+  "a27b0de3d99d897b": 1798548089.8829393,
+  "5fc33150ab52c737": 1798548089.8829408,
+  "224d0dfdf991e083": 1798548089.8829422
  },
  "pending": {},
  "queue": [],
@@ -2472,11 +2478,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 17:31",
+  "time": "2026-12-29 17:41",
   "items": 35,
   "sample": [
    "Australia 228/10 & 233/4 * v New Zealand 374/10",
-   "South Africa 428/10 & 247/10 v England 165/8 & 267/10 *",
+   "South Africa 247/10 & 428/10 v England 181/8 & 267/10 *",
    "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 49 & 179/10 *"
   ]
  },
@@ -7859,9 +7865,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 285,
-  "fail": 248,
-  "limit": 455
+  "ok": 288,
+  "fail": 251,
+  "limit": 461
  },
  "posted_heads": [
   {
@@ -8186,7 +8192,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 17:31",
+  "time": "2026-12-29 17:41",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8294,7 +8300,7 @@
   "text": 23,
   "story": 18
  },
- "ai_last_error": "17:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8336,7 +8342,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 95,
+   "ok": 96,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8344,7 +8350,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 101,
+   "ok": 102,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8352,7 +8358,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 101,
+   "ok": 102,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8360,7 +8366,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8368,7 +8374,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8376,7 +8382,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8385,14 +8391,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 108,
+   "fail": 109,
    "items": 10,
-   "fail_streak": 892,
+   "fail_streak": 893,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8616,8 +8622,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8710,9 +8716,9 @@
  "sindh_stream": {
   "date": "2026-12-29",
   "count": 13,
-  "last": 1798546875.735989,
-  "city_i": 24,
-  "dry": 1798538640.6164184
+  "last": 1798548078.7192364,
+  "city_i": 6,
+  "dry": 1798548079.7622106
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9370,7 +9376,8 @@
  "reels": {
   "date": "2026-12-29",
   "done": [
-   "15:00"
+   "15:00",
+   "18:30"
   ]
  },
  "kawish_queue": [],
@@ -9380,13 +9387,6 @@
   "last": 1798545848.4319804
  },
  "tg_debug": [
-  {
-   "t": "12-29 11:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-29 11:20",
    "ok": true,
@@ -9655,6 +9655,13 @@
   },
   {
    "t": "12-29 17:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 17:40",
    "ok": true,
    "n": 0,
    "ids": [],
