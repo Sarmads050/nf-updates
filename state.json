@@ -1503,7 +1503,12 @@
   "13dce380055720e7": 1798584077.4898698,
   "d2daba1e930afd81": 1798584077.4898732,
   "115af723be90e359": 1798584077.4898748,
-  "79b172fd50a0242f": 1798584077.4900548
+  "79b172fd50a0242f": 1798584077.4900548,
+  "15a64059c77e3218": 1798587076.9472806,
+  "d9711509ce91d7ab": 1798587076.947283,
+  "a2f6caf5ec18c0b0": 1798587076.9472842,
+  "c174baeb89adadf2": 1798587076.9475029,
+  "5a075cde3d010e5a": 1798587094.2554753
  },
  "pending": {},
  "queue": [],
@@ -2506,10 +2511,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 04:20",
+  "time": "2026-12-30 04:31",
   "items": 14,
   "sample": [
-   "Australia 228/10 & 243/5 * v New Zealand 374/10",
+   "Australia 228/10 & 257/5 * v New Zealand 374/10",
    "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 179/10 & 49 *",
    "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 187/6 *"
   ]
@@ -7901,9 +7906,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 28,
-  "fail": 23,
-  "limit": 46
+  "ok": 32,
+  "fail": 27,
+  "limit": 54
  },
  "posted_heads": [
   {
@@ -8228,7 +8233,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 04:20",
+  "time": "2026-12-30 04:31",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8331,12 +8336,12 @@
  },
  "article_diag": {
   "date": "2026-12-30",
-  "tried": 3,
-  "decoded": 3,
-  "text": 3,
-  "story": 2
+  "tried": 4,
+  "decoded": 4,
+  "text": 4,
+  "story": 3
  },
- "ai_last_error": "03:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "04:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8378,7 +8383,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 22,
+   "ok": 23,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8386,7 +8391,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 26,
+   "ok": 27,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8394,7 +8399,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 26,
+   "ok": 27,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8402,7 +8407,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 27,
+   "ok": 28,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8410,7 +8415,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 27,
+   "ok": 28,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8418,7 +8423,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 27,
+   "ok": 28,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8427,14 +8432,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 27,
+   "fail": 28,
    "items": 10,
-   "fail_streak": 958,
+   "fail_streak": 959,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 27,
+   "ok": 28,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8754,8 +8759,8 @@
   "date": "2026-12-30",
   "count": 0,
   "last": 1798573862.3002586,
-  "city_i": 16,
-  "dry": 1798584064.9831357
+  "city_i": 20,
+  "dry": 1798587073.0747697
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9414,13 +9419,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 22:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 22:10",
    "ok": true,
    "n": 0,
@@ -9688,6 +9686,13 @@
   },
   {
    "t": "12-30 04:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 04:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13775,11 +13780,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 16:18",
-   "new": "ڳڙهي خدابخش ۾ شهيد بينظير ڀٽو جي ورسي جون تياريون مڪمل",
-   "old": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل"
-  },
-  {
    "t": "12-27 16:47",
    "new": "خيبرپختونخوا جي علائقي ۾ جنازي نماز دوران آپگهاتي حملو، 27 ڄڻا شهيد، 5",
    "old": "نوشهروفيروز جو اڄ | 27-12-2026"
@@ -13923,6 +13923,11 @@
    "t": "12-29 20:21",
    "new": "وفاقي ريئل اسٽيٽ ايڪٽ سنڌ جي وسيلن لاءِ خطرو: مسرور شاهه",
    "old": "وفاقي ريئل اسٽيٽ مئنيجمينٽ اٿارٽي ايڪٽ بابت پيپلز پارٽيءَ جواب ڏي"
+  },
+  {
+   "t": "12-30 04:31",
+   "new": "برآمدات وڌائڻ لاءِ صنعتي بجلي جو اگهه سستو",
+   "old": "صنعتي شعبي لاءِ بجلي 7 رپين تائين سستي ڪرڻ جو اعلان اڄ ٿيندو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13943,6 +13948,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 0
- }
+  "repeat": 1
+ },
+ "_dup": true
 }
