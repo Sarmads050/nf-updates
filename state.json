@@ -1539,7 +1539,8 @@
   "8207b649dd27ddc9": 1798557079.5705411,
   "17ad0f4bebb18efc": 1798557079.570542,
   "05df2dcb794a8b5d": 1798557079.5705428,
-  "eed0cd74dfd52a42": 1798557079.5705435
+  "eed0cd74dfd52a42": 1798557079.5705435,
+  "731c76b9aca55059": 1798557685.5433874
  },
  "pending": {},
  "queue": [],
@@ -2531,12 +2532,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 20:11",
+  "time": "2026-12-29 20:21",
   "items": 32,
   "sample": [
-   "Australia 228/10 & 233/4 * v New Zealand 374/10",
-   "South Africa 247/10 & 428/10 v England 267/10 & 217/10 *",
-   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 49 & 179/10 *"
+   "Australia 233/4 & 228/10 * v New Zealand 374/10",
+   "South Africa 428/10 & 247/10 v England 267/10 & 217/10 *",
+   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 179/10 & 49 *"
   ]
  },
  "agri_news": {
@@ -7942,9 +7943,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 331,
-  "fail": 296,
-  "limit": 541
+  "ok": 333,
+  "fail": 299,
+  "limit": 545
  },
  "posted_heads": [
   {
@@ -8269,7 +8270,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 20:11",
+  "time": "2026-12-29 20:21",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8377,7 +8378,7 @@
   "text": 27,
   "story": 21
  },
- "ai_last_error": "20:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "20:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8419,7 +8420,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 106,
+   "ok": 107,
    "fail": 18,
    "items": 10,
    "fail_streak": 0,
@@ -8427,7 +8428,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 113,
+   "ok": 114,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8435,7 +8436,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 113,
+   "ok": 114,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8443,7 +8444,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 124,
+   "ok": 125,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8451,7 +8452,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 124,
+   "ok": 125,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8459,7 +8460,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 124,
+   "ok": 125,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8468,14 +8469,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 124,
+   "fail": 125,
    "items": 10,
-   "fail_streak": 908,
+   "fail_streak": 909,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 124,
+   "ok": 125,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8699,8 +8700,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 1,
-  "old": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8793,8 +8794,8 @@
  "sindh_stream": {
   "date": "2026-12-29",
   "count": 14,
-  "last": 1798556497.464739,
-  "city_i": 16,
+  "last": 1798557670.0688283,
+  "city_i": 20,
   "dry": 1798555869.1098034
  },
  "gemini_day_dead": {
@@ -9458,13 +9459,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 13:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 14:00",
    "ok": true,
    "n": 0,
@@ -9732,6 +9726,13 @@
   },
   {
    "t": "12-29 20:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 20:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13671,11 +13672,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 15:51",
-   "new": "شهيد بينظير ڀٽو جي 19هين ورسي، ڳڙهي خدابخش ۾ تياريون ممل",
-   "old": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل"
-  },
-  {
    "t": "12-27 16:18",
    "new": "ڳڙهي خدابخش ۾ شهيد بينظير ڀٽو جي ورسي جون تياريون مڪمل",
    "old": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل"
@@ -13819,6 +13815,11 @@
    "t": "12-29 20:03",
    "new": "پاڪستان جي 2026 جي ڪڻڪ بحران تي ڳالهه",
    "old": "سال 2026 ۾ مهانگي کاڌ خوراڪ جو چئلينج"
+  },
+  {
+   "t": "12-29 20:21",
+   "new": "وفاقي ريئل اسٽيٽ ايڪٽ سنڌ جي وسيلن لاءِ خطرو: مسرور شاهه",
+   "old": "وفاقي ريئل اسٽيٽ مئنيجمينٽ اٿارٽي ايڪٽ بابت پيپلز پارٽيءَ جواب ڏي"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13839,7 +13840,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 1,
-  "repeat": 17
+  "repeat": 18
  },
  "_dup": true
 }
