@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a68868bccaf38235": 1797950561.5817182,
   "d7f8fab39d4f1ecf": 1797953147.2580974,
   "8ba3861aaa3f6e8c": 1797955927.5211189,
   "10c689395cbf9bd8": 1797957083.8421109,
@@ -1516,7 +1515,13 @@
   "b97f3b08cc41924a": 1798554097.9243684,
   "7ad236b101ac3d5c": 1798554097.924515,
   "8528a1f9393c9682": 1798554843.7110105,
-  "77242c4af674a9ff": 1798554964.8534398
+  "77242c4af674a9ff": 1798554964.8534398,
+  "d6c921099bf95e8d": 1798555875.9131043,
+  "590278fd3cf5beb8": 1798555875.9131079,
+  "aec506484e11e3bb": 1798555875.9131093,
+  "3e6dad2322560bd9": 1798555875.91311,
+  "0624246eefcbb0b3": 1798555875.9133458,
+  "20cb872c0eb0a686": 1798555893.1582496
  },
  "pending": {},
  "queue": [],
@@ -2499,12 +2504,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 19:42",
+  "time": "2026-12-29 19:51",
   "items": 32,
   "sample": [
-   "Australia 228/10 & 233/4 * v New Zealand 374/10",
-   "South Africa 247/10 & 428/10 v England 267/10 & 217/10 *",
-   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 49 *"
+   "Australia 233/4 & 228/10 * v New Zealand 374/10",
+   "South Africa 428/10 & 247/10 v England 267/10 & 217/10 *",
+   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 179/10 & 49 *"
   ]
  },
  "agri_news": {
@@ -7886,9 +7891,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 320,
-  "fail": 280,
-  "limit": 517
+  "ok": 325,
+  "fail": 285,
+  "limit": 527
  },
  "posted_heads": [
   {
@@ -8213,7 +8218,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 19:42",
+  "time": "2026-12-29 19:51",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8316,12 +8321,12 @@
  },
  "article_diag": {
   "date": "2026-12-29",
-  "tried": 26,
-  "decoded": 26,
-  "text": 24,
-  "story": 19
+  "tried": 27,
+  "decoded": 27,
+  "text": 25,
+  "story": 20
  },
- "ai_last_error": "19:36 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "19:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8363,31 +8368,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 104,
+   "ok": 105,
    "fail": 17,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 110,
+   "ok": 111,
    "fail": 11,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 110,
+   "ok": 111,
    "fail": 11,
    "items": 10,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 121,
+   "ok": 122,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8395,7 +8400,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 121,
+   "ok": 122,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8403,7 +8408,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 121,
+   "ok": 122,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8412,14 +8417,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 121,
+   "fail": 122,
    "items": 10,
-   "fail_streak": 905,
+   "fail_streak": 906,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 121,
+   "ok": 122,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8643,8 +8648,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8738,8 +8743,8 @@
   "date": "2026-12-29",
   "count": 14,
   "last": 1798553044.1263993,
-  "city_i": 8,
-  "dry": 1798554834.0530572
+  "city_i": 12,
+  "dry": 1798555869.1098034
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9401,13 +9406,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 13:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 13:30",
    "ok": true,
    "n": 0,
@@ -9675,6 +9673,13 @@
   },
   {
    "t": "12-29 19:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 19:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13614,11 +13619,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 10:41",
-   "new": "لوهي اگهن ۾ واڌ سبب ڪڻڪ جي درآمد جو فيصلو",
-   "old": "ڪڻڪ درآمد باوجود اٽو مھانگو ٿي ويو"
-  },
-  {
    "t": "12-27 14:32",
    "new": "پيٽرول اگهه ۾ واڌ جو امڪان",
    "old": "پيٽرول ۽ ڊيزل جي اگهن ۾ وڏو واڌارو"
@@ -13762,6 +13762,11 @@
    "t": "12-29 19:21",
    "new": "مقامي ۽ عالمي مارڪيٽن ۾ سوني اگھه ۾ واڌ",
    "old": "پاڪستان ۾ سون جي اگهه ۾ واڌ"
+  },
+  {
+   "t": "12-29 19:51",
+   "new": "پاڪستان ۾ سوني جي اگهه ۾ واڌ",
+   "old": "پاڪستان ۾ سون جي اگهه ۾ واڌ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13782,6 +13787,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 15
- }
+  "repeat": 16
+ },
+ "_dup": true
 }
