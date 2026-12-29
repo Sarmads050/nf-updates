@@ -1509,7 +1509,8 @@
   "270adb7f2cb7f235": 1798537278.7384622,
   "032969d7c28311a3": 1798538655.4942532,
   "22bab2de3b171d6f": 1798538757.019909,
-  "60d1169e024144a4": 1798539072.5409465
+  "60d1169e024144a4": 1798539072.5409465,
+  "b0e1af8716d96fd9": 1798540275.1214852
  },
  "pending": {},
  "queue": [],
@@ -1754,20 +1755,8 @@
    "22bab2de3b171d6f"
   ]
  },
- "last_post_id": "1444130002106066_122132798565503839",
+ "last_post_id": "1444130002106066_122132802147503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132592105503839",
-   "title": "ڪاروباري هفتي جي پهرئين ڏينهن سون هزارين روپيا سستو ٿي ويو",
-   "t": 1798460550.580058,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132592105503839"
-  },
   {
    "id": "1444130002106066_122132595825503839",
    "title": "سنڌ ۾ دل جي علاج جو سڀ کان وڏو نيٽ ورڪ آهي: بلاول",
@@ -2087,6 +2076,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132798565503839"
+  },
+  {
+   "id": "1444130002106066_122132802147503839",
+   "title": "ڪينسر کي شڪست ڏيندڙ نينگري هٿان شوڪت خانم اسپتال جو افتتاح",
+   "t": 1798540304.0733986,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132802147503839"
   }
  ],
  "share_sent": {
@@ -2486,12 +2487,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 15:20",
+  "time": "2026-12-29 15:31",
   "items": 29,
   "sample": [
-   "Australia 228/10 & 233/4 * v New Zealand 374/10",
-   "South Africa 428/10 & 247/10 v England 64/5 & 267/10 *",
-   "Burgher Recreation Club 308/7 & 142/10 * v Badureliya Sports Club 179/10"
+   "Australia 233/4 & 228/10 * v New Zealand 374/10",
+   "South Africa 247/10 & 428/10 v England 76/5 & 267/10 *",
+   "Burgher Recreation Club 142/10 & 319/7 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -2501,17 +2502,11 @@
  },
  "all_posts": {
   "date": "2026-12-29",
-  "count": 22,
-  "last": 1798539186.0834253
+  "count": 23,
+  "last": 1798540299.8458343
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130035505503839",
-    "sec": "public_news",
-    "cat": "dollar_gold_business",
-    "t": 1797561221
-   },
    {
     "id": "1444130002106066_122130038553503839",
     "sec": "sindh_single",
@@ -4905,6 +4900,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798539191
+   },
+   {
+    "id": "1444130002106066_122132802147503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1798540304
    }
   ]
  },
@@ -7873,15 +7874,11 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 228,
-  "fail": 210,
-  "limit": 390
+  "ok": 233,
+  "fail": 214,
+  "limit": 398
  },
  "posted_heads": [
-  {
-   "h": "Wheat prices rise in Lahore as flour shortage continues",
-   "t": 1798321948
-  },
   {
    "h": "No toll at forced motorway exits during fog across Pakistan",
    "t": 1798324905
@@ -8197,10 +8194,14 @@
   {
    "h": "شھباز شريف خلاف ڪنھن بہ سازش ۾ شامل نہ ٿيندس: بلاول ڀٽو",
    "t": 1798539191
+  },
+  {
+   "h": "ڪينسر کي شڪست ڏيندڙ نينگري هٿان شوڪت خانم اسپتال جو افتتاح",
+   "t": 1798540304
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 15:20",
+  "time": "2026-12-29 15:31",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8308,7 +8309,7 @@
   "text": 22,
   "story": 18
  },
- "ai_last_error": "15:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8322,9 +8323,9 @@
  },
  "img_diag": {
   "date": "2026-12-29",
-  "tried": 21,
+  "tried": 22,
   "gemini": 0,
-  "pollinations": 9,
+  "pollinations": 10,
   "skip": 4,
   "fail": 5,
   "last_note": "microphone and university podium",
@@ -8350,7 +8351,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8358,7 +8359,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 89,
+   "ok": 90,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8366,7 +8367,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 89,
+   "ok": 90,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8374,7 +8375,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8382,7 +8383,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8390,7 +8391,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8399,14 +8400,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 94,
+   "fail": 95,
    "items": 10,
-   "fail_streak": 878,
+   "fail_streak": 879,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 94,
+   "ok": 95,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8593,11 +8594,11 @@
  "region_posts": {
   "date": "2026-12-29",
   "district": 0,
-  "sindh": 12,
+  "sindh": 13,
   "pakistan": 9
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -8691,9 +8692,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-29",
-  "count": 10,
-  "last": 1798539062.9978855,
-  "city_i": 12,
+  "count": 11,
+  "last": 1798540272.3286192,
+  "city_i": 16,
   "dry": 1798538640.6164184
  },
  "gemini_day_dead": {
@@ -9299,6 +9300,14 @@
    "t": 1798539191,
    "s": true,
    "r": 0
+  },
+  {
+   "k": "b0e1af8716d96fd9",
+   "h": "ڪينسر کي شڪست ڏيندڙ نينگري هٿان شوڪت خانم اسپتال جو افتتاح",
+   "x": "ڪراچي ۾ ڪينسر جي مريضن لاءِ علاج جون سهولتون وڌائڻ جي سلسلي ۾ هڪ اهم اڳڀرائي ٿي آهي، ڊي ايڇ اي سٽي ۾ شوڪت خانم ميموريل ڪينسر اسپتال اينڊ ريسرچ سينٽر جو افتتاح ڪيو ويو آهي، جنهن جي خاص ڳالهه اها آهي ته اسپتال جو افتتاح ڪنهن سياسي يا سرڪاري شخصيت بدران ڪينسر کي شڪست ڏيندڙ هڪ نينگري پنهنجي هٿن سان ڪيو. حيدرآباد سان تعلق رکندڙ ڪينسر سروائيور وجيهه مسعود خان اسپتال جو افتتاح ڪيو، جنهن جو علاج پڻ لاهور جي شوڪت خانم اسپتال ۾ ٿيو هو. افتتاحي تقريب ۾ اسپتال جي چيف ايگزيڪيوٽو آفيسر ڊاڪٽر فيصل سلطان پڻ شرڪت ڪئي.",
+   "t": 1798540304,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9314,13 +9323,6 @@
   "last": 1798465304.369571
  },
  "tg_debug": [
-  {
-   "t": "12-29 08:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-29 08:50",
    "ok": true,
@@ -9589,6 +9591,13 @@
   },
   {
    "t": "12-29 15:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 15:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13352,6 +13361,57 @@
     "ڪندي",
     "ڳڻتي"
    ]
+  },
+  {
+   "t": 1798540304,
+   "h": "ڪينسر کي شڪست ڏيندڙ نينگري هٿان شوڪت خانم اسپتال جو افتتاح",
+   "b": "ڪراچي ۾ ڪينسر جي مريضن لاءِ علاج جون سهولتون وڌائڻ جي سلسلي ۾ هڪ اهم اڳڀرائي ٿي آهي، ڊي ايڇ اي سٽي ۾ شوڪت",
+   "tt": [
+    "اسپتال",
+    "افتتاح",
+    "خانم",
+    "شوڪت",
+    "شڪست",
+    "نينگري",
+    "هٿان",
+    "ڏيندڙ",
+    "ڪينسر"
+   ],
+   "bt": [
+    "اسپتال",
+    "افتتاح",
+    "اهم",
+    "اهي",
+    "اهي،",
+    "اينڊ",
+    "ايڇ",
+    "اڳڀرائي",
+    "بدران",
+    "خاص",
+    "خانم",
+    "ريسرچ",
+    "سرڪاري",
+    "سلسلي",
+    "سهولتون",
+    "سياسي",
+    "سينٽر",
+    "سٽي",
+    "شخصيت",
+    "شوڪت",
+    "شڪست",
+    "علاج",
+    "مريضن",
+    "ميموريل",
+    "نينگري",
+    "هٿان",
+    "هٿن",
+    "وڌائڻ",
+    "پنهنجي",
+    "ڏيندڙ",
+    "ڪراچي",
+    "ڪينسر",
+    "ڳالهه"
+   ]
   }
  ],
  "repeat_log": [
@@ -13519,7 +13579,7 @@
  },
  "quality": {
   "date": "2026-12-29",
-  "editor_fixed": 18,
+  "editor_fixed": 19,
   "editor_rejected": 7,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
