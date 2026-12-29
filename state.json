@@ -1513,7 +1513,9 @@
   "57b0bee2d7274c69": 1798524111.2376695,
   "39cf1e31b661fc56": 1798525298.1585503,
   "18cd8d6e84b6687d": 1798526474.2179246,
-  "9ff02ac263414695": 1798526474.2179272
+  "9ff02ac263414695": 1798526474.2179272,
+  "ef407c94378c07e9": 1798527688.4503622,
+  "bec4787e39f1adfd": 1798527688.4503646
  },
  "pending": {},
  "queue": [],
@@ -2493,12 +2495,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 11:51",
+  "time": "2026-12-29 12:01",
   "items": 29,
   "sample": [
-   "Australia 230/4 & 228/10 * v New Zealand 374/10",
-   "South Africa 247/10 & 405/9 * v England 267/10",
-   "Burgher Recreation Club 195/5 & 142/10 * v Badureliya Sports Club 179/10"
+   "Australia 233/4 & 228/10 * v New Zealand 374/10",
+   "South Africa 405/9 & 247/10 * v England 267/10",
+   "Burgher Recreation Club 142/10 & 195/5 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -7864,9 +7866,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 171,
-  "fail": 146,
-  "limit": 288
+  "ok": 172,
+  "fail": 147,
+  "limit": 290
  },
  "posted_heads": [
   {
@@ -8191,7 +8193,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 11:51",
+  "time": "2026-12-29 12:01",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8299,7 +8301,7 @@
   "text": 19,
   "story": 15
  },
- "ai_last_error": "11:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8341,7 +8343,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 65,
+   "ok": 66,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8349,7 +8351,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 70,
+   "ok": 71,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8357,7 +8359,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 70,
+   "ok": 71,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8365,7 +8367,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 73,
+   "ok": 74,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8375,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 73,
+   "ok": 74,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8383,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 73,
+   "ok": 74,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8390,14 +8392,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 73,
+   "fail": 74,
    "items": 10,
-   "fail_streak": 857,
+   "fail_streak": 858,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 73,
+   "ok": 74,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8588,14 +8590,14 @@
   "pakistan": 7
  },
  "report_acc": {
-  "posted": 2,
-  "found": 4,
-  "old": 4,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-29 11",
+ "report_hour": "2026-12-29 12",
  "kawish_upload_times": {
   "_date": "2026-12-29",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8683,8 +8685,8 @@
  "sindh_stream": {
   "date": "2026-12-29",
   "count": 6,
-  "last": 1798526471.940759,
-  "city_i": 8,
+  "last": 1798527680.846185,
+  "city_i": 12,
   "dry": 1798518671.3558793
  },
  "gemini_day_dead": {
@@ -9304,13 +9306,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 05:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 05:31",
    "ok": true,
    "n": 0,
@@ -9578,6 +9573,13 @@
   },
   {
    "t": "12-29 11:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 12:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13385,11 +13387,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 00:51",
-   "new": "پداڪستان ۾ مهانگائي جي شرح 9.29 سيڪڙو تي پهچي وئي",
-   "old": "ملڪ ۾ مهانگائي جي شرح ۾ واڌ"
-  },
-  {
    "t": "12-27 05:21",
    "new": "ڪراچي ۾ پارو اڪيلي عددي انگ تائين ڪرڻ جو امڪان",
    "old": "ڪراچي ۾ سخت سردي جي لهر"
@@ -13533,6 +13530,11 @@
    "t": "12-29 10:41",
    "new": "نادرا فنگر پرنٽس مسئلي جي حل لاءِ نئون نظام متعارف ڪرائي ڇڏيو",
    "old": "نادرا جو فنگر پرنٽس جو متبادل آڻڻ جو حڪم"
+  },
+  {
+   "t": "12-29 12:01",
+   "new": "پي ايس ايل 12 لاءِ شاداب خان اسلام آباد يونائيٽيڊ جو ڪپتان برقرار",
+   "old": "شاداب خان اسلام آباد يونائيٽيڊ جو ڪپتان برقرار"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13553,6 +13555,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 8
- }
+  "repeat": 9
+ },
+ "_dup": true
 }
