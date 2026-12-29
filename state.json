@@ -1,8 +1,5 @@
 {
  "seen": {
-  "84d497a6d9bcbe3b": 1797913886.566754,
-  "508f18383890635e": 1797914482.719359,
-  "31863f8464e22677": 1797914482.7195044,
   "3317f88739a18365": 1797915088.6854522,
   "2ad1ef475c20ddd4": 1797915088.6854544,
   "d6e46fcea9a7c27b": 1797915697.7685664,
@@ -1540,7 +1537,11 @@
   "be74de683351d945": 1798516283.7589,
   "2c3360e0f0c1f453": 1798516283.7591343,
   "7789e0f26df08d30": 1798518092.4838436,
-  "ff41dc95faee4c5a": 1798518092.4838464
+  "ff41dc95faee4c5a": 1798518092.4838464,
+  "74fbcdcd2786d414": 1798519867.9685388,
+  "574d4cfd1480f106": 1798519877.7327144,
+  "a6dafce9718444b6": 1798519877.7327178,
+  "e4fbba0fbb64bc4a": 1798519877.7329047
  },
  "pending": {},
  "queue": [],
@@ -2521,12 +2522,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 09:31",
+  "time": "2026-12-29 09:51",
   "items": 29,
   "sample": [
-   "Australia 228/10 & 157/3 * v New Zealand 374/10",
+   "Australia 228/10 & 167/3 * v New Zealand 374/10",
    "South Africa 247/10 & 405/9 * v England 267/10",
-   "Burgher Recreation Club 117/4 & 142/10 * v Badureliya Sports Club 179/10"
+   "Burgher Recreation Club 131/4 & 142/10 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -7924,9 +7925,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 133,
-  "fail": 116,
-  "limit": 228
+  "ok": 140,
+  "fail": 123,
+  "limit": 242
  },
  "posted_heads": [
   {
@@ -8251,7 +8252,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 09:31",
+  "time": "2026-12-29 09:51",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8354,12 +8355,12 @@
  },
  "article_diag": {
   "date": "2026-12-29",
-  "tried": 18,
-  "decoded": 18,
-  "text": 18,
-  "story": 14
+  "tried": 19,
+  "decoded": 19,
+  "text": 19,
+  "story": 15
  },
- "ai_last_error": "09:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8401,7 +8402,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 56,
+   "ok": 57,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8409,7 +8410,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 59,
+   "ok": 60,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8417,7 +8418,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 59,
+   "ok": 60,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8425,7 +8426,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8433,7 +8434,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8441,7 +8442,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8450,14 +8451,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 60,
+   "fail": 61,
    "items": 10,
-   "fail_streak": 844,
+   "fail_streak": 845,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 60,
+   "ok": 61,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8743,8 +8744,8 @@
  "sindh_stream": {
   "date": "2026-12-29",
   "count": 2,
-  "last": 1798515071.9656832,
-  "city_i": 6,
+  "last": 1798519862.084567,
+  "city_i": 10,
   "dry": 1798518671.3558793
  },
  "gemini_day_dead": {
@@ -9340,13 +9341,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 03:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 03:20",
    "ok": true,
    "n": 0,
@@ -9614,6 +9608,13 @@
   },
   {
    "t": "12-29 09:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 09:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13251,11 +13252,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-26 17:50",
-   "new": "مهانگائي، بي روزگاري ۽ معاشي جهاز",
-   "old": "ملڪ ۾ مهانگائي جي شرح ۾ واڌ"
-  },
-  {
    "t": "12-27 00:01",
    "new": "ڪراچي ۾ ٿڌ ۾ واڌ، پارو اٺ ڊگري تائين ڪرڻ جو امڪان",
    "old": "ڪراچي ۾ سخت سردي جي لهر"
@@ -13399,6 +13395,11 @@
    "t": "12-29 07:21",
    "new": "موٽرسائيڪل لائسنس: سکيا واري مدت ختم",
    "old": "موٽرسائيڪل لائسنس لاءِ 42 ڏينهن جو انتظار ختم"
+  },
+  {
+   "t": "12-29 09:51",
+   "new": "سنڌ جو ٿڌو ترين شهر موهن جو دڙو رڪارڊ",
+   "old": "ڪراچي ۾ گرمي پد 8.5 ڊگري تائين ڪري پيو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13415,10 +13416,11 @@
  "quality": {
   "date": "2026-12-29",
   "editor_fixed": 8,
-  "editor_rejected": 5,
+  "editor_rejected": 6,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
- }
+  "repeat": 7
+ },
+ "_dup": true
 }
