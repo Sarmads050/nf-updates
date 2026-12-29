@@ -1,6 +1,5 @@
 {
  "seen": {
-  "10c689395cbf9bd8": 1797957083.8421109,
   "313f4adfe10f045f": 1797959785.5200322,
   "6540f5d31a292d63": 1797966170.8128679,
   "929d3c65bedce4a5": 1797966170.812871,
@@ -1541,7 +1540,9 @@
   "731c76b9aca55059": 1798557685.5433874,
   "1af94e3205ffb882": 1798559534.2898977,
   "415a64ef0ac5b67a": 1798560747.7701814,
-  "fbd6206a22146a11": 1798561896.630163
+  "fbd6206a22146a11": 1798561896.630163,
+  "2448ae4139114fef": 1798562520.1769624,
+  "80bd171089215b64": 1798562520.1769643
  },
  "pending": {},
  "queue": [],
@@ -1636,7 +1637,7 @@
  "sindh_single": {
   "date": "2026-12-29",
   "count": 2,
-  "last": 1798554936.6732552,
+  "last": 1798562578.6411755,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2539,12 +2540,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 21:31",
+  "time": "2026-12-29 21:43",
   "items": 32,
   "sample": [
-   "Australia 228/10 & 233/4 * v New Zealand 374/10",
-   "South Africa 428/10 & 247/10 v England 267/10 & 217/10 *",
-   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 49 & 179/10 *"
+   "Australia 233/4 & 228/10 * v New Zealand 374/10",
+   "South Africa 247/10 & 428/10 v England 267/10 & 217/10 *",
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 49 & 179/10 *"
   ]
  },
  "agri_news": {
@@ -7950,9 +7951,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 344,
-  "fail": 308,
-  "limit": 563
+  "ok": 347,
+  "fail": 311,
+  "limit": 569
  },
  "posted_heads": [
   {
@@ -8277,7 +8278,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 21:31",
+  "time": "2026-12-29 21:43",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8385,7 +8386,7 @@
   "text": 27,
   "story": 21
  },
- "ai_last_error": "21:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "21:43 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8427,7 +8428,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 113,
+   "ok": 114,
    "fail": 19,
    "items": 10,
    "fail_streak": 0,
@@ -8435,7 +8436,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 121,
+   "ok": 122,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8443,7 +8444,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 121,
+   "ok": 122,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8451,7 +8452,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 130,
+   "ok": 131,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8459,7 +8460,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 132,
+   "ok": 133,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8467,7 +8468,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 132,
+   "ok": 133,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8476,14 +8477,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 132,
+   "fail": 133,
    "items": 10,
-   "fail_streak": 916,
+   "fail_streak": 917,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 132,
+   "ok": 133,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8707,8 +8708,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8802,8 +8803,8 @@
   "date": "2026-12-29",
   "count": 16,
   "last": 1798560739.7481897,
-  "city_i": 14,
-  "dry": 1798561892.6428714
+  "city_i": 18,
+  "dry": 1798562514.7980108
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9450,13 +9451,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 15:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 15:20",
    "ok": true,
    "n": 0,
@@ -9724,6 +9718,13 @@
   },
   {
    "t": "12-29 21:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 21:40",
    "ok": true,
    "n": 0,
    "ids": [],
