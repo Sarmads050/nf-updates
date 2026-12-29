@@ -1,16 +1,5 @@
 {
  "seen": {
-  "022dcbff3d1246df": 1797930090.060437,
-  "58e23e8582257fcf": 1797930097.7864764,
-  "4dcf6b44495c6261": 1797930097.7864785,
-  "58115f5bd48d9c66": 1797930097.7864797,
-  "1bb621d340b488f9": 1797930097.7864802,
-  "4a4b6fcf00db76f4": 1797930097.7864811,
-  "0317d9b535d5df3d": 1797930097.7864816,
-  "099ee113c9af6c79": 1797930097.7864823,
-  "da6cb00e35213c3f": 1797930097.786483,
-  "7e0eec41337859fa": 1797930097.7864838,
-  "a9bd1655c91be5cd": 1797930097.7866902,
   "058f006e7281304b": 1797931296.056291,
   "32c2c041e2bfcba9": 1797931948.8779714,
   "9299d096977359c3": 1797932044.7925003,
@@ -1522,7 +1511,8 @@
   "404072fd83ba9220": 1798534907.8064656,
   "aee221e8b6d0b259": 1798534907.8066359,
   "01d7dca23cea823c": 1798534934.9470398,
-  "a456f4afc5c9c510": 1798534934.9470415
+  "a456f4afc5c9c510": 1798534934.9470415,
+  "bf468e3ebf3a631a": 1798535647.2892163
  },
  "pending": {},
  "queue": [],
@@ -2500,12 +2490,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 14:02",
+  "time": "2026-12-29 14:14",
   "items": 29,
   "sample": [
-   "Australia 233/4 & 228/10 * v New Zealand 374/10",
-   "South Africa 428/10 & 247/10 * v England 267/10",
-   "Burgher Recreation Club 142/10 & 261/6 * v Badureliya Sports Club 179/10"
+   "Australia 228/10 & 233/4 * v New Zealand 374/10",
+   "South Africa 428/10 & 247/10 v England 10 & 267/10 *",
+   "Burgher Recreation Club 277/6 & 142/10 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -7887,9 +7877,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 206,
-  "fail": 190,
-  "limit": 354
+  "ok": 207,
+  "fail": 191,
+  "limit": 356
  },
  "posted_heads": [
   {
@@ -8214,7 +8204,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 14:02",
+  "time": "2026-12-29 14:14",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8322,7 +8312,7 @@
   "text": 21,
   "story": 17
  },
- "ai_last_error": "14:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "14:14 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8365,30 +8355,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
    "ok": 77,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
    "ok": 83,
-   "fail": 3,
+   "fail": 4,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
    "ok": 83,
-   "fail": 3,
+   "fail": 4,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8396,7 +8386,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8404,7 +8394,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8413,14 +8403,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 86,
+   "fail": 87,
    "items": 10,
-   "fail_streak": 870,
+   "fail_streak": 871,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 86,
+   "ok": 87,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8707,8 +8697,8 @@
   "date": "2026-12-29",
   "count": 8,
   "last": 1798533672.223887,
-  "city_i": 14,
-  "dry": 1798534901.9454606
+  "city_i": 18,
+  "dry": 1798535638.3397021
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9317,7 +9307,9 @@
  ],
  "reels": {
   "date": "2026-12-29",
-  "done": []
+  "done": [
+   "15:00"
+  ]
  },
  "kawish_queue": [],
  "kawish_post": {
@@ -9326,13 +9318,6 @@
   "last": 1798465304.369571
  },
  "tg_debug": [
-  {
-   "t": "12-29 07:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-29 07:40",
    "ok": true,
@@ -9601,6 +9586,13 @@
   },
   {
    "t": "12-29 14:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 14:10",
    "ok": true,
    "n": 0,
    "ids": [],
