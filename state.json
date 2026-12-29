@@ -1509,7 +1509,13 @@
   "4bc413aa78c8873c": 1798551683.757816,
   "b61c454883d08775": 1798551683.7579463,
   "ae0b5ef16a1e2ba6": 1798553047.2801425,
-  "cf71d6a67e024644": 1798553047.2801452
+  "cf71d6a67e024644": 1798553047.2801452,
+  "34934f65e20f928c": 1798554097.9243617,
+  "7a73dd728b5a9104": 1798554097.9243646,
+  "6a4c22447d0eaba0": 1798554097.9243655,
+  "a4a279aae569e16c": 1798554097.9243674,
+  "b97f3b08cc41924a": 1798554097.9243684,
+  "7ad236b101ac3d5c": 1798554097.924515
  },
  "pending": {},
  "queue": [],
@@ -2493,12 +2499,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 19:10",
+  "time": "2026-12-29 19:21",
   "items": 32,
   "sample": [
-   "Australia 233/4 & 228/10 * v New Zealand 374/10",
+   "Australia 228/10 & 233/4 * v New Zealand 374/10",
    "South Africa 247/10 & 428/10 v England 267/10 & 217/10 *",
-   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 179/10 & 49 *"
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 49 *"
   ]
  },
  "agri_news": {
@@ -7880,9 +7886,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 309,
-  "fail": 271,
-  "limit": 499
+  "ok": 311,
+  "fail": 273,
+  "limit": 503
  },
  "posted_heads": [
   {
@@ -8207,7 +8213,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 19:10",
+  "time": "2026-12-29 19:21",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8310,12 +8316,12 @@
  },
  "article_diag": {
   "date": "2026-12-29",
-  "tried": 25,
-  "decoded": 25,
+  "tried": 26,
+  "decoded": 26,
   "text": 24,
   "story": 19
  },
- "ai_last_error": "19:04 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "19:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8357,7 +8363,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 103,
+   "ok": 104,
    "fail": 15,
    "items": 10,
    "fail_streak": 0,
@@ -8365,7 +8371,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 109,
+   "ok": 110,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8379,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 109,
+   "ok": 110,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8387,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 118,
+   "ok": 119,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8395,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 118,
+   "ok": 119,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8403,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 118,
+   "ok": 119,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8406,14 +8412,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 118,
+   "fail": 119,
    "items": 10,
-   "fail_streak": 902,
+   "fail_streak": 903,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 118,
+   "ok": 119,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8732,8 +8738,8 @@
   "date": "2026-12-29",
   "count": 14,
   "last": 1798553044.1263993,
-  "city_i": 22,
-  "dry": 1798551073.3999727
+  "city_i": 4,
+  "dry": 1798554094.4760554
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9395,13 +9401,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 12:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 13:01",
    "ok": true,
    "n": 0,
@@ -9669,6 +9668,13 @@
   },
   {
    "t": "12-29 19:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 19:21",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13607,11 +13613,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 09:52",
-   "new": "ڪراچي ۾ سياري جو گھٽ ۾ گھٽ گرمي پد 11 ڊگري سينٽي گريڊ رڪارڊ",
-   "old": "ڪراچي ۾ سخت سردي جي لهر"
-  },
-  {
    "t": "12-27 10:41",
    "new": "لوهي اگهن ۾ واڌ سبب ڪڻڪ جي درآمد جو فيصلو",
    "old": "ڪڻڪ درآمد باوجود اٽو مھانگو ٿي ويو"
@@ -13755,6 +13756,11 @@
    "t": "12-29 18:41",
    "new": "ميثاق جمهوريت تي قائم آهيون، وزيراعظم 5 سال پورا ڪري: بلاول",
    "old": "بلاول ڀٽو: شهباز شريف خلاف ڪنهن به سازش ۾ شامل نه ٿيندس"
+  },
+  {
+   "t": "12-29 19:21",
+   "new": "مقامي ۽ عالمي مارڪيٽن ۾ سوني اگھه ۾ واڌ",
+   "old": "پاڪستان ۾ سون جي اگهه ۾ واڌ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13775,6 +13781,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 14
- }
+  "repeat": 15
+ },
+ "_dup": true
 }
