@@ -1,8 +1,5 @@
 {
  "seen": {
-  "d9e5c041a413e27f": 1797916443.6195216,
-  "96170b68c6a6acb5": 1797916443.619525,
-  "dfe66d7082c87c20": 1797916443.619526,
   "2a143e87d622497b": 1797916876.2651987,
   "2d9c51bac68913a6": 1797916916.4045284,
   "8590c25ef3e583f5": 1797916916.404532,
@@ -1532,7 +1529,8 @@
   "a6dafce9718444b6": 1798519877.7327178,
   "e4fbba0fbb64bc4a": 1798519877.7329047,
   "1c19d2505d53280c": 1798521082.7034216,
-  "50827f493d9089dd": 1798521082.703425
+  "50827f493d9089dd": 1798521082.703425,
+  "61a235a43b2c59fb": 1798522111.8993592
  },
  "pending": {},
  "queue": [],
@@ -1607,8 +1605,8 @@
  "last_question": "2026-12-28",
  "sindh_single": {
   "date": "2026-12-29",
-  "count": 0,
-  "last": 1798514533.6159968,
+  "count": 1,
+  "last": 1798522102.144252,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1772,23 +1770,12 @@
    "95e32e7d2b9cc74f",
    "607fa20fb18e8d6c",
    "c32d0013898aece5",
-   "738885b348662e6d"
+   "738885b348662e6d",
+   "61a235a43b2c59fb"
   ]
  },
- "last_post_id": "1444130002106066_122132746035503839",
+ "last_post_id": "1444130002106066_122132749491503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132544585503839",
-   "title": "مير رضا جي مڱيندي کي حراسان ڪرڻ کان روڪي ڇيو",
-   "t": 1798441913.9092197,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132544585503839"
-  },
   {
    "id": "1444130002106066_122132547303503839",
    "title": "شهيد بينظير ڀٽو جو عوامي سياست ۽ بهادريءَ جو باب",
@@ -2114,6 +2101,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132746035503839"
+  },
+  {
+   "id": "1444130002106066_122132749491503839",
+   "title": "بجلي جي شعبي جو سرڪلر قرض ٻيهر ۱.۷ ٽريلين روپين کان وڌي ويو سيپٽمبر جي آخر تائين بجلي جي",
+   "t": 1798522239.085368,
+   "tags": [
+    "general",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132749491503839"
   }
  ],
  "share_sent": {
@@ -2513,12 +2510,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 10:11",
+  "time": "2026-12-29 10:30",
   "items": 29,
   "sample": [
-   "Australia 228/10 & 177/4 * v New Zealand 374/10",
-   "South Africa 247/10 & 405/9 * v England 267/10",
-   "Burgher Recreation Club 139/4 & 142/10 * v Badureliya Sports Club 179/10"
+   "Australia 228/10 & 186/4 * v New Zealand 374/10",
+   "South Africa 405/9 & 247/10 * v England 267/10",
+   "Burgher Recreation Club 147/4 & 142/10 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -2528,17 +2525,11 @@
  },
  "all_posts": {
   "date": "2026-12-29",
-  "count": 12,
-  "last": 1798521104.6097631
+  "count": 13,
+  "last": 1798522233.1688724
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122129953809503839",
-    "sec": "kawish",
-    "cat": "sindh",
-    "t": 1797525796
-   },
    {
     "id": "1444130002106066_122129958123503839",
     "sec": "kawish",
@@ -4932,6 +4923,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798521109
+   },
+   {
+    "id": "1444130002106066_122132749491503839",
+    "sec": "sindh_single",
+    "cat": "sindh",
+    "t": 1798522233
    }
   ]
  },
@@ -7916,9 +7913,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 143,
-  "fail": 126,
-  "limit": 248
+  "ok": 151,
+  "fail": 131,
+  "limit": 258
  },
  "posted_heads": [
   {
@@ -8243,7 +8240,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 10:11",
+  "time": "2026-12-29 10:30",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8351,7 +8348,7 @@
   "text": 19,
   "story": 15
  },
- "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:28 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8365,13 +8362,13 @@
  },
  "img_diag": {
   "date": "2026-12-29",
-  "tried": 11,
+  "tried": 12,
   "gemini": 0,
   "pollinations": 6,
   "skip": 2,
   "fail": 0,
-  "last_note": "wheat flour sacks and food items",
-  "mismatch": 1603,
+  "last_note": "electricity meter and bill",
+  "mismatch": 1606,
   "unverified": 4
  },
  "gemini_img": {
@@ -8394,30 +8391,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
    "ok": 58,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
    "ok": 62,
-   "fail": 1,
+   "fail": 2,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
    "ok": 62,
-   "fail": 1,
+   "fail": 2,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8425,7 +8422,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8433,7 +8430,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8442,14 +8439,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 63,
+   "fail": 64,
    "items": 10,
-   "fail_streak": 847,
+   "fail_streak": 848,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8636,11 +8633,11 @@
  "region_posts": {
   "date": "2026-12-29",
   "district": 0,
-  "sindh": 4,
+  "sindh": 5,
   "pakistan": 7
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -9340,13 +9337,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 03:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 03:50",
    "ok": true,
    "n": 0,
@@ -9618,50 +9608,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-29 10:19",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-29",
  "recent_posts": [
-  {
-   "t": 1798348438,
-   "h": "سنڌ | سنڌ جي ملازمن کي ڊسمبر جي پگهارن لاءِ ٽن ڏينهن جو انتظار ڪرڻو پوندو",
-   "b": "سنڌ حڪومت جي ملازمن کي ڊسمبر مهيني جي پگهارن لاءِ وڌيڪ ٽن ڏينهن جو انتظار ڪرڻو پوندو. رپورٽ موجب سنڌ جي",
-   "tt": [
-    "انتظار",
-    "سنڌ",
-    "ملازمن",
-    "پوندو",
-    "پگهارن",
-    "ڊسمبر",
-    "ڏينهن",
-    "ڪرڻو"
-   ],
-   "bt": [
-    "ادائيگي",
-    "اميد",
-    "انتظار",
-    "اهي",
-    "ايو",
-    "جلد",
-    "حڪومت",
-    "رپورٽ",
-    "سنڌ",
-    "مالي",
-    "معاملن",
-    "ملازمن",
-    "ملڻ",
-    "مهيني",
-    "موجب",
-    "وقفو",
-    "وڌيڪ",
-    "پوندو",
-    "پگهارن",
-    "پگهارون",
-    "ڊسمبر",
-    "ڏينهن",
-    "ڪرڻو"
-   ]
-  },
   {
    "t": 1798350894,
    "h": "ايف بي آر جا ٽيڪس هڙاپ هدف",
@@ -13297,6 +13254,58 @@
     "ڪيوبا",
     "گڏيل"
    ]
+  },
+  {
+   "t": 1798522233,
+   "h": "سنڌ | بجلي جي شعبي جو سرڪلر قرض ٻيهر ۱.۷ ٽريلين روپين کان وڌي ويو",
+   "b": "سيپٽمبر جي آخر تائين بجلي جي شعبي جو سرڪلر قرض ٻيهر ۱.۷ ٽريلين روپين کان وڌي ويو آهي. بجلي جي تقسيم ڪندڙ",
+   "tt": [
+    "#1.7",
+    "بجلي",
+    "روپين",
+    "سرڪلر",
+    "سنڌ",
+    "شعبي",
+    "قرض",
+    "وڌي",
+    "ٻيهر",
+    "ٽريلين",
+    "ڪان"
+   ],
+   "bt": [
+    "#1.7",
+    "#226",
+    "اخر",
+    "ارب",
+    "اضافو",
+    "اهي",
+    "اپريشنل",
+    "بجلي",
+    "بلن",
+    "تائين",
+    "تقسيم",
+    "روپين",
+    "رڪارڊ",
+    "سال",
+    "سرڪلر",
+    "سنڌ",
+    "سيپٽمبر",
+    "شعبي",
+    "قرض",
+    "مقابلي",
+    "نااهلي",
+    "نقصانن",
+    "واڌ",
+    "وصولي",
+    "وڌي",
+    "ٻيهر",
+    "ٽريلين",
+    "ڪان",
+    "ڪمپنين",
+    "ڪندڙ",
+    "گذريل",
+    "گهٽ"
+   ]
   }
  ],
  "repeat_log": [
@@ -13464,7 +13473,7 @@
  },
  "quality": {
   "date": "2026-12-29",
-  "editor_fixed": 9,
+  "editor_fixed": 10,
   "editor_rejected": 6,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
