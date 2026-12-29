@@ -1742,20 +1742,8 @@
    "22bab2de3b171d6f"
   ]
  },
- "last_post_id": "1444130002106066_122132813901503839",
+ "last_post_id": "1444130002106066_122132817087503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132611587503839",
-   "title": "بلاول ڀٽو سان علي گوهر مهر جي ملاقات",
-   "t": 1798465914.140084,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132611587503839"
-  },
   {
    "id": "1444130002106066_122132616813503839",
    "title": "واٽس ايپ جو نئون ميڊيا شيئرڊ فيچر متعارف",
@@ -2077,6 +2065,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132813901503839"
+  },
+  {
+   "id": "1444130002106066_122132817087503839",
+   "title": "جوڙيا جا وڏ ڪهن ۽ وسرندا ڪندي",
+   "t": 1798544674.9437926,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132817087503839"
   }
  ],
  "share_sent": {
@@ -2476,12 +2476,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 16:31",
+  "time": "2026-12-29 16:44",
   "items": 35,
   "sample": [
    "Australia 228/10 & 233/4 * v New Zealand 374/10",
-   "South Africa 428/10 & 247/10 v England 101/5 & 267/10 *",
-   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 14 & 179/10 *"
+   "South Africa 428/10 & 247/10 v England 267/10 & 110/5 *",
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 29 *"
   ]
  },
  "agri_news": {
@@ -2491,17 +2491,11 @@
  },
  "all_posts": {
   "date": "2026-12-29",
-  "count": 27,
-  "last": 1798543377.0727463
+  "count": 28,
+  "last": 1798544669.7008874
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130055503503839",
-    "sec": "public_news",
-    "cat": "transport_trade",
-    "t": 1797570762
-   },
    {
     "id": "1444130002106066_122130063807503839",
     "sec": "sindh_stream",
@@ -4895,6 +4889,12 @@
     "sec": "kawish",
     "cat": "sindh",
     "t": 1798543382
+   },
+   {
+    "id": "1444130002106066_122132817087503839",
+    "sec": "kawish",
+    "cat": "sindh",
+    "t": 1798544674
    }
   ]
  },
@@ -7863,9 +7863,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 269,
-  "fail": 232,
-  "limit": 425
+  "ok": 272,
+  "fail": 235,
+  "limit": 431
  },
  "posted_heads": [
   {
@@ -8191,10 +8191,14 @@
   {
    "h": "سنڌي سنڌ جي ڪوڏهن نه وسريو",
    "t": 1798543383
+  },
+  {
+   "h": "جوڙيا جا وڏ ڪهن ۽ وسرندا ڪندي",
+   "t": 1798544675
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 16:31",
+  "time": "2026-12-29 16:44",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8302,7 +8306,7 @@
   "text": 22,
   "story": 18
  },
- "ai_last_error": "16:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8316,11 +8320,11 @@
  },
  "img_diag": {
   "date": "2026-12-29",
-  "tried": 26,
+  "tried": 27,
   "gemini": 0,
   "pollinations": 13,
   "skip": 4,
-  "fail": 9,
+  "fail": 12,
   "last_note": "pollinations 402 {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n",
   "mismatch": 1614,
   "unverified": 4
@@ -8345,30 +8349,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
    "ok": 91,
-   "fail": 11,
+   "fail": 12,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
    "ok": 97,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
    "ok": 97,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8376,7 +8380,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8384,7 +8388,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8393,14 +8397,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 102,
+   "fail": 103,
    "items": 10,
-   "fail_streak": 886,
+   "fail_streak": 887,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 102,
+   "ok": 103,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8619,13 +8623,13 @@
  "region_posts": {
   "date": "2026-12-29",
   "district": 0,
-  "sindh": 17,
+  "sindh": 18,
   "pakistan": 9
  },
  "report_acc": {
-  "posted": 2,
-  "found": 1,
-  "old": 0,
+  "posted": 3,
+  "found": 2,
+  "old": 1,
   "irrelevant": 1,
   "blocked": 0,
   "errors": []
@@ -9365,6 +9369,14 @@
    "t": 1798543382,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "7f9df0140602083b",
+   "h": "جوڙيا جا وڏ ڪهن ۽ وسرندڙ تاريخ",
+   "x": "جوڙيا جا وڏ ۽ تاريخي ماڳن بابت خبر شايع ٿي آهي. خبر ۾ چيو ويو آهي ته تاريخي ماڳن جي سارسنڀال نه پئي وڃي، جنهن ڪري اهي برباد ٿي رهيا آهن. لاڳاپيل کاتي کي گهرجي ته اهڙن ماڳن جي بقا لاءِ قدم کڻي. مقامي ماڻهن تاريخي ماڳن جي تباهي تي سخت تشويش جو اظهار ڪيو آهي.",
+   "t": 1798544674,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9374,22 +9386,6 @@
   ]
  },
  "kawish_queue": [
-  {
-   "key": "a9af869100a77b72",
-   "page": 4,
-   "head": "جوڙيا جا وڏ ڪهن ۽ وسرندا ڪندي",
-   "summary": "جوڙيا جا وڏ ۽ تاريخي ماڳن بابت خبر شايع ٿي آهي. خبر ۾ چيو ويو آهي ته تاريخي ماڳن جي سارسنڀال نه پئي وڃي، جنهن ڪري اهي برباد ٿي رهيا آهن. لاڳاپيل کاتي کي گهرجي ته اهڙن ماڳن جي بقا لاءِ قدم کڻي. مقامي ماڻهن تاريخي ماڳن جي تباهي تي سخت تشويش جو اظهار ڪيو آهي.",
-   "card": "تاريخي ماڳن ۽ جوڙيا جا وڏ جي حالت بابت خبر، جنهن ۾ سارسنڀال نه ٿيڻ، تباهي ۽ مقامي ماڻهن جي تشويش جو ذڪر آهي.",
-   "printed": "جوڙيا جا وڏ ڪهن ۽ وسرندا ڪندي ",
-   "search_en": "historical sites destruction sindh",
-   "search_ur": "تاریخی مقامات کی تباہی سندھ",
-   "district": false,
-   "sensitive": false,
-   "confidence": "high",
-   "link": "https://www.thekawish.com/beta/index.php?date=2026-12-29&pageno=4",
-   "message": "📰 جوڙيا جا وڏ ڪهن ۽ وسرندا ڪندي\n\nجوڙيا جا وڏ ۽ تاريخي ماڳن بابت خبر شايع ٿي آهي. خبر ۾ چيو ويو آهي ته تاريخي ماڳن جي سارسنڀال نه پئي وڃي، جنهن ڪري اهي برباد ٿي رهيا آهن. لاڳاپيل کاتي کي گهرجي ته اهڙن ماڳن جي بقا لاءِ قدم کڻي. مقامي ماڻهن تاريخي ماڳن جي تباهي تي سخت تشويش جو اظهار ڪيو آهي!\n\n📌 ذريعو: روزاني ڪاوش (صفحو 4)\n\n📲 Naushahro Feroze Updates | نوشهروفيروز جون تازيون خبرون سڀ کان پهرين ڏسڻ لاءِ پيج کي Follow ڪريو ۽ دوستن سان Share ڪريو!\n\n#NaushahroFerozeUpdates #NaushahroFeroze #NausheroFeroz #Padidan #نوشهروفيروز #نوشہروفیروز #پڊعيدن",
-   "added_day": "2026-12-29"
-  },
   {
    "key": "d2fbde27a152f4ca",
    "page": 4,
@@ -9409,17 +9405,10 @@
  ],
  "kawish_post": {
   "date": "2026-12-29",
-  "count": 3,
-  "last": 1798543382.8784158
+  "count": 4,
+  "last": 1798544674.943759
  },
  "tg_debug": [
-  {
-   "t": "12-29 10:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-29 10:19",
    "ok": true,
@@ -9688,6 +9677,13 @@
   },
   {
    "t": "12-29 16:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 16:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13688,6 +13684,48 @@
     "ڪوڏهن",
     "ڪڏهن"
    ]
+  },
+  {
+   "t": 1798544674,
+   "h": "جوڙيا جا وڏ ڪهن ۽ وسرندڙ تاريخ",
+   "b": "جوڙيا جا وڏ ۽ تاريخي ماڳن بابت خبر شايع ٿي آهي. خبر ۾ چيو ويو آهي ته تاريخي ماڳن جي سارسنڀال نه پئي وڃي، جنهن",
+   "tt": [
+    "تاريخ",
+    "جوڙيا",
+    "وسرندڙ",
+    "ڪهن"
+   ],
+   "bt": [
+    "اظهار",
+    "اهن",
+    "اهي",
+    "اهڙن",
+    "بابت",
+    "برباد",
+    "بقا",
+    "تاريخ",
+    "تاريخي",
+    "تباهي",
+    "تشويش",
+    "جوڙيا",
+    "خبر",
+    "رهيا",
+    "سارسنڀال",
+    "سخت",
+    "شايع",
+    "قدم",
+    "لاڳاپيل",
+    "ماڳن",
+    "ماڻهن",
+    "مقامي",
+    "وسرندڙ",
+    "وڃي،",
+    "پئي",
+    "ڪاتي",
+    "ڪهن",
+    "ڪڻي",
+    "گهرجي"
+   ]
   }
  ],
  "repeat_log": [
@@ -13855,7 +13893,7 @@
  },
  "quality": {
   "date": "2026-12-29",
-  "editor_fixed": 22,
+  "editor_fixed": 23,
   "editor_rejected": 7,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
