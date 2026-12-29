@@ -1511,7 +1511,13 @@
   "374bde091b8bbb29": 1798532694.2499049,
   "e8217f12ff647f2d": 1798532694.2499058,
   "db7af7a77dd68a19": 1798532694.2499075,
-  "6384cb5063004020": 1798532694.2500844
+  "6384cb5063004020": 1798532694.2500844,
+  "9417fcc20b7527ef": 1798533770.1697433,
+  "a3c2a84b5e599452": 1798533770.1697462,
+  "d1e5c6296e989c0e": 1798533837.0109167,
+  "05a8c97e5b558bf3": 1798533837.0109196,
+  "5c1410a6d31ceace": 1798533837.010921,
+  "532015469c09bb1e": 1798533837.0109215
  },
  "pending": {},
  "queue": [],
@@ -2489,12 +2495,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 13:31",
+  "time": "2026-12-29 13:43",
   "items": 29,
   "sample": [
-   "Australia 233/4 & 228/10 * v New Zealand 374/10",
-   "South Africa 405/9 & 247/10 * v England 267/10",
-   "Burgher Recreation Club 142/10 & 226/6 * v Badureliya Sports Club 179/10"
+   "Australia 228/10 & 233/4 * v New Zealand 374/10",
+   "South Africa 247/10 & 412/9 * v England 267/10",
+   "Burgher Recreation Club 246/6 & 142/10 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -7860,9 +7866,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 193,
-  "fail": 176,
-  "limit": 330
+  "ok": 197,
+  "fail": 183,
+  "limit": 340
  },
  "posted_heads": [
   {
@@ -8187,7 +8193,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 13:31",
+  "time": "2026-12-29 13:43",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8295,7 +8301,7 @@
   "text": 20,
   "story": 16
  },
- "ai_last_error": "13:25 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:43 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8337,7 +8343,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 74,
+   "ok": 75,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8345,7 +8351,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 80,
+   "ok": 81,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8353,7 +8359,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 80,
+   "ok": 81,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8361,7 +8367,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8369,7 +8375,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8377,7 +8383,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8386,14 +8392,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 83,
+   "fail": 84,
    "items": 10,
-   "fail_streak": 867,
+   "fail_streak": 868,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8679,8 +8685,8 @@
  "sindh_stream": {
   "date": "2026-12-29",
   "count": 8,
-  "last": 1798532489.821797,
-  "city_i": 6,
+  "last": 1798533672.223887,
+  "city_i": 10,
   "dry": 1798532660.4772189
  },
  "gemini_day_dead": {
@@ -8688,7 +8694,9 @@
   "models": [
    "gemini-flash-latest",
    "gemini-3.8-flash",
-   "gemini-3.7-flash"
+   "gemini-3.7-flash",
+   "gemini-3.5-flash",
+   "gemini-3.6-flash"
   ]
  },
  "tg_done": [
@@ -9298,13 +9306,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 07:09",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 07:10",
    "ok": true,
    "n": 0,
@@ -9572,6 +9573,13 @@
   },
   {
    "t": "12-29 13:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 13:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13386,11 +13394,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 05:22",
-   "new": "سنڌ ۾ ڪڻڪ جي وارداتن خلاف احتجاج ۽ حڪومت جو امپورٽ جو منصوبو",
-   "old": "ڪڻڪ درآمد باوجود اٽو مھانگو ٿي ويو"
-  },
-  {
    "t": "12-27 06:01",
    "new": "پاڪستان ۾ مهانگائي جي شرح 9 سيڪڙو کان وڌي وئي",
    "old": "ملڪ ۾ مهانگائي جي شرح ۾ واڌ"
@@ -13534,6 +13537,11 @@
    "t": "12-29 13:08",
    "new": "نئين وفاقي ريئل اسٽيٽ ايڪٽ جا سنڌ لاءِ ڪهڙا اثر ٿي سگهن ٿا؟",
    "old": "وفاقي ريئل اسٽيٽ مئنيجمينٽ اٿارٽي ايڪٽ بابت پيپلز پارٽيءَ جواب ڏي"
+  },
+  {
+   "t": "12-29 13:43",
+   "new": "پيپلز پارٽي بہ نون صوبن تي راضي ٿي ويندي: مصطفيٰ ڪمال",
+   "old": "نون صوبن جو عمل تيز ٿيندو: مصطفيٰ ڪمال"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13554,6 +13562,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 10
- }
+  "repeat": 11
+ },
+ "_dup": true
 }
