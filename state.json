@@ -2535,12 +2535,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 03:42",
+  "time": "2026-12-30 03:51",
   "items": 14,
   "sample": [
    "Australia 228/10 & 233/4 * v New Zealand 374/10",
-   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 49 & 179/10 *",
-   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 187/6 & 292/10 *"
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 49 *",
+   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 187/6 *"
   ]
  },
  "agri_news": {
@@ -8257,7 +8257,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 03:42",
+  "time": "2026-12-30 03:51",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8408,14 +8408,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
    "ok": 20,
-   "fail": 3,
+   "fail": 4,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 23,
+   "ok": 24,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8423,7 +8423,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 23,
+   "ok": 24,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8431,7 +8431,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 23,
+   "ok": 24,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8439,7 +8439,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 23,
+   "ok": 24,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8447,7 +8447,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 23,
+   "ok": 24,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8456,14 +8456,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 23,
+   "fail": 24,
    "items": 10,
-   "fail_streak": 954,
+   "fail_streak": 955,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 23,
+   "ok": 24,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8687,8 +8687,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 4,
-  "old": 4,
+  "found": 5,
+  "old": 5,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9443,13 +9443,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 21:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 21:30",
    "ok": true,
    "n": 0,
@@ -9717,6 +9710,13 @@
   },
   {
    "t": "12-30 03:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 03:50",
    "ok": true,
    "n": 0,
    "ids": [],
