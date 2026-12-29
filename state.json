@@ -1,6 +1,5 @@
 {
  "seen": {
-  "b6b2f5c0e87f53e4": 1797947497.5547228,
   "8d20779da014f135": 1797948345.985717,
   "b3bd3f7dbc9e9368": 1797948345.9857192,
   "b95140ecc30e5bfb": 1797948345.9857209,
@@ -1513,7 +1512,9 @@
   "9b7f3225e41fc310": 1798551683.7578137,
   "4e0b2c40f112a192": 1798551683.7578146,
   "4bc413aa78c8873c": 1798551683.757816,
-  "b61c454883d08775": 1798551683.7579463
+  "b61c454883d08775": 1798551683.7579463,
+  "ae0b5ef16a1e2ba6": 1798553047.2801425,
+  "cf71d6a67e024644": 1798553047.2801452
  },
  "pending": {},
  "queue": [],
@@ -1768,20 +1769,8 @@
    "22bab2de3b171d6f"
   ]
  },
- "last_post_id": "1444130002106066_122132841609503839",
+ "last_post_id": "1444130002106066_122132846187503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132668143503839",
-   "title": "سنڌ جي وحدت ۽ خودمختياري جو تحفظ ڪنداسين: بلاول ڀٽو",
-   "t": 1798484626.2898097,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132668143503839"
-  },
   {
    "id": "1444130002106066_122132676429503839",
    "title": "ڪوٽڏيجي ۾ هٿياربندن صحافي جي والد کي گوليون هڻي قتل ڪري ڇڏيو",
@@ -2098,6 +2087,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132841609503839"
+  },
+  {
+   "id": "1444130002106066_122132846187503839",
+   "title": "وطن يا ڪفن هاڻي منهنجو نعرو آهي: بلاول ڀٽو زرداري",
+   "t": 1798553199.765864,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132846187503839"
   }
  ],
  "share_sent": {
@@ -2497,12 +2498,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 18:51",
+  "time": "2026-12-29 19:06",
   "items": 32,
   "sample": [
    "Australia 228/10 & 233/4 * v New Zealand 374/10",
    "South Africa 428/10 & 247/10 v England 267/10 & 217/10 *",
-   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 49 *"
+   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 49 & 179/10 *"
   ]
  },
  "agri_news": {
@@ -2512,17 +2513,11 @@
  },
  "all_posts": {
   "date": "2026-12-29",
-  "count": 33,
-  "last": 1798551739.0825865
+  "count": 34,
+  "last": 1798553185.737626
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130090219503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797582451
-   },
    {
     "id": "1444130002106066_122130098691503839",
     "sec": "sindh_single",
@@ -4916,6 +4911,12 @@
     "sec": "public_news",
     "cat": "electricity_gas",
     "t": 1798551742
+   },
+   {
+    "id": "1444130002106066_122132846187503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1798553199
    }
   ]
  },
@@ -7884,15 +7885,11 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 305,
-  "fail": 267,
-  "limit": 491
+  "ok": 309,
+  "fail": 271,
+  "limit": 499
  },
  "posted_heads": [
-  {
-   "h": "شهيد بي بي جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل",
-   "t": 1798356703
-  },
   {
    "h": "Pakistan's 2026 energy crisis: petrol hits Rs458, diesel Rs520 per litre",
    "t": 1798357320
@@ -8208,10 +8205,14 @@
   {
    "h": "Agritech Shuts Urea Plant as Winter Gas Supply Constraints Bite",
    "t": 1798551743
+  },
+  {
+   "h": "”وطن يا ڪفن“ هاڻي منهنجو نعرو آهي، ڪنهن ٻئي جو نه: بلاول ڀٽو زرداري",
+   "t": 1798553199
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 18:51",
+  "time": "2026-12-29 19:06",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8319,7 +8320,7 @@
   "text": 24,
   "story": 19
  },
- "ai_last_error": "18:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "19:04 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8333,11 +8334,11 @@
  },
  "img_diag": {
   "date": "2026-12-29",
-  "tried": 31,
+  "tried": 32,
   "gemini": 0,
   "pollinations": 16,
   "skip": 5,
-  "fail": 13,
+  "fail": 16,
   "last_note": "pollinations 402 {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n",
   "mismatch": 1614,
   "unverified": 4
@@ -8362,30 +8363,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
    "ok": 102,
-   "fail": 14,
+   "fail": 15,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
    "ok": 108,
-   "fail": 8,
+   "fail": 9,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
    "ok": 108,
-   "fail": 8,
+   "fail": 9,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 116,
+   "ok": 117,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8393,7 +8394,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 116,
+   "ok": 117,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8401,7 +8402,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 116,
+   "ok": 117,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8410,14 +8411,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 116,
+   "fail": 117,
    "items": 10,
-   "fail_streak": 900,
+   "fail_streak": 901,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 116,
+   "ok": 117,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8636,18 +8637,18 @@
  "region_posts": {
   "date": "2026-12-29",
   "district": 1,
-  "sindh": 20,
+  "sindh": 21,
   "pakistan": 11
  },
  "report_acc": {
-  "posted": 2,
-  "found": 5,
-  "old": 5,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-29 18",
+ "report_hour": "2026-12-29 19",
  "kawish_upload_times": {
   "_date": "2026-12-29",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8734,9 +8735,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-29",
-  "count": 13,
-  "last": 1798551666.7788773,
-  "city_i": 18,
+  "count": 14,
+  "last": 1798553044.1263993,
+  "city_i": 22,
   "dry": 1798551073.3999727
  },
  "gemini_day_dead": {
@@ -9374,6 +9375,14 @@
    "t": 1798551742,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "cfc9cea78378c782",
+   "h": "وطن يا ڪفن هاڻي منهنجو نعرو آهي: بلاول ڀٽو زرداري",
+   "x": "پ پ چيئرمين بلاول ڀٽو زرداري لاڙڪاڻي ۾ هڪ ڪانووڪيشن کي خطاب ڪندي چيو آهي ته پنهنجي امڙ کي دفن ڪرڻ کانپوءِ ”پاڪستان کپي“ جو نعرو هنيو پر اڄ کيس ئي اينٽي پاڪستان چيو پيو وڃي. هن چيو ته ”وطن يا ڪفن“ هاڻي منهنجو نعرو آهي، ڪنهن ٻئي جو نه. بلاول ڀٽو زرداري واضح ڪيو ته هو وزيراعظم ۽ پنجاب خلاف ڪنهن به سازش جو حصو نه بڻجندو. هن چيو ته پيپلز پارٽي ميثاقِ جمهوريت تي قائم آهي ۽ چاهي ٿي ته وزيراعظم پنهنجا پنج سال پورا ڪري. هن وڌيڪ چيو ته ڪجهه وزير پنهنجي ئي وزيراعظم خلاف سازشون ڪري رهيا آهن، جن سان ملڪ جو نقصان ٿيندو. آخر ۾ هن چيو ته وزيراعظم اتفاقِ راءِ پيدا ڪرڻ چاهي ٿو، جنهن تي عمل ڪرڻ گهرجي. بيان: پ پ چيئرمين بلاول ڀٽو زرداري",
+   "t": 1798553199,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9390,13 +9399,6 @@
   "last": 1798545848.4319804
  },
  "tg_debug": [
-  {
-   "t": "12-29 12:31",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-29 12:40",
    "ok": true,
@@ -9665,6 +9667,13 @@
   },
   {
    "t": "12-29 18:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 19:01",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13554,6 +13563,51 @@
     "گئس",
     "گيسيفائيڊ"
    ]
+  },
+  {
+   "t": 1798553199,
+   "h": "وطن يا ڪفن هاڻي منهنجو نعرو آهي: بلاول ڀٽو زرداري",
+   "b": "پ پ چيئرمين بلاول ڀٽو زرداري لاڙڪاڻي ۾ هڪ ڪانووڪيشن کي خطاب ڪندي چيو آهي ته پنهنجي امڙ کي دفن ڪرڻ کانپوءِ",
+   "tt": [
+    "اهي",
+    "بلاول",
+    "زرداري",
+    "منهنجو",
+    "نعرو",
+    "هاڻي",
+    "وطن",
+    "ڀٽو",
+    "ڪفن"
+   ],
+   "bt": [
+    "امڙ",
+    "اهي",
+    "اهي،",
+    "اينٽي",
+    "بلاول",
+    "خطاب",
+    "دفن",
+    "زرداري",
+    "لاڙڪاڻي",
+    "منهنجو",
+    "نعرو",
+    "هاڻي",
+    "هنيو",
+    "وطن",
+    "ٻئي",
+    "پاڪستان",
+    "پنهنجي",
+    "پيو",
+    "ڀٽو",
+    "چيئرمين",
+    "ڪانووڪيشن",
+    "ڪانپوء",
+    "ڪرڻ",
+    "ڪفن",
+    "ڪندي",
+    "ڪيس",
+    "ڪپي"
+   ]
   }
  ],
  "repeat_log": [
@@ -13721,7 +13775,7 @@
  },
  "quality": {
   "date": "2026-12-29",
-  "editor_fixed": 27,
+  "editor_fixed": 28,
   "editor_rejected": 7,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
