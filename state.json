@@ -1,7 +1,5 @@
 {
  "seen": {
-  "fee0b8c145b9cb2e": 1797918078.864684,
-  "e26f902c73256720": 1797918078.8646877,
   "e4391be5d5757a69": 1797918667.73655,
   "45b4f7c354cbf2e6": 1797919530.4107888,
   "39d82264a677d9a4": 1797919879.2132998,
@@ -1528,7 +1526,8 @@
   "50827f493d9089dd": 1798521082.703425,
   "61a235a43b2c59fb": 1798522111.8993592,
   "38cb244cf6340d34": 1798522865.604016,
-  "d2c550602ec1b88d": 1798522865.6040187
+  "d2c550602ec1b88d": 1798522865.6040187,
+  "da20641394311ff3": 1798523475.620736
  },
  "pending": {},
  "queue": [],
@@ -2508,12 +2507,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 10:41",
+  "time": "2026-12-29 10:51",
   "items": 29,
   "sample": [
-   "Australia 228/10 & 196/4 * v New Zealand 374/10",
+   "Australia 202/4 & 228/10 * v New Zealand 374/10",
    "South Africa 247/10 & 405/9 * v England 267/10",
-   "Burgher Recreation Club 152/5 & 142/10 * v Badureliya Sports Club 179/10"
+   "Burgher Recreation Club 162/5 & 142/10 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -4936,64 +4935,8 @@
   "last": 1798516442.774543
  },
  "trends": {
-  "last": 1798512055.4202282,
+  "last": 1798523483.4166474,
   "terms": [
-   {
-    "term": "sahibzada farhan century national t20",
-    "traffic": 500,
-    "news": "Sahibzada Farhan hits 41-ball century in National T20 Cup Silver",
-    "t": 1797907943,
-    "cat": "cricket",
-    "sindh": false
-   },
-   {
-    "term": "athletic bilbao vs real betis standings",
-    "traffic": 100,
-    "news": "Williams brothers hero and villain as resilient Bilbao beat Betis in Christmas thriller",
-    "t": 1797907943,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "korean drama",
-    "traffic": 100,
-    "news": "New K-Dramas on Netflix in January 2027",
-    "t": 1797907943,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "price",
-    "traffic": 500,
-    "news": "PM’s fuel subsidy scheme ends today after Rs80b relief",
-    "t": 1797907943,
-    "cat": "fuel",
-    "sindh": false
-   },
-   {
-    "term": "sri lanka national cricket team",
-    "traffic": 1000,
-    "news": "India v Sri Lanka First T20 Tips: Back Kishan and Sharma as hosts' batters dominate",
-    "t": 1797907943,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "claude opus 5.6",
-    "traffic": 500,
-    "news": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "t": 1797907943,
-    "cat": "technology",
-    "sindh": false
-   },
-   {
-    "term": "jannik sinner",
-    "traffic": 100,
-    "news": "Sinner, definito il programma di recupero: dopo Natale volerà a Doha",
-    "t": 1797907943,
-    "cat": "none",
-    "sindh": false
-   },
    {
     "term": "benjamin netanyahu",
     "traffic": 100,
@@ -7905,15 +7848,39 @@
     "t": 1798512055,
     "cat": "education_jobs",
     "sindh": false
+   },
+   {
+    "term": "realme 17 ultra",
+    "traffic": 200,
+    "news": "OnePlus 16R vs Realme 17 Ultra: Key Differences Revealed",
+    "t": 1798523483,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "grand theft auto vi",
+    "traffic": 200,
+    "news": "Actor Sues Rockstar Games, Saying GTA 6 Character Boobie Ike Uses His Likeness",
+    "t": 1798523483,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "kyle jamieson",
+    "traffic": 1000,
+    "news": "Vidler four-for, Weibgen's blazing fifty lead Heat to back-to-back wins",
+    "t": 1798523483,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 153,
-  "fail": 133,
-  "limit": 262
+  "ok": 155,
+  "fail": 134,
+  "limit": 264
  },
  "posted_heads": [
   {
@@ -8238,7 +8205,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 10:41",
+  "time": "2026-12-29 10:51",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8346,7 +8313,7 @@
   "text": 19,
   "story": 15
  },
- "ai_last_error": "10:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8388,7 +8355,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 60,
+   "ok": 61,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8396,7 +8363,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 64,
+   "ok": 65,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8404,7 +8371,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 64,
+   "ok": 65,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8412,7 +8379,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8420,7 +8387,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8428,7 +8395,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8437,14 +8404,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 66,
+   "fail": 67,
    "items": 10,
-   "fail_streak": 850,
+   "fail_streak": 851,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8636,9 +8603,9 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 0,
+  "found": 1,
   "old": 0,
-  "irrelevant": 0,
+  "irrelevant": 1,
   "blocked": 0,
   "errors": []
  },
@@ -9335,13 +9302,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 04:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 04:20",
    "ok": true,
    "n": 0,
@@ -9609,6 +9569,13 @@
   },
   {
    "t": "12-29 10:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 10:50",
    "ok": true,
    "n": 0,
    "ids": [],
