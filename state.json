@@ -1,6 +1,5 @@
 {
  "seen": {
-  "4c9f13d4c8af0a2c": 1797949344.8690383,
   "a68868bccaf38235": 1797950561.5817182,
   "d7f8fab39d4f1ecf": 1797953147.2580974,
   "8ba3861aaa3f6e8c": 1797955927.5211189,
@@ -1515,7 +1514,9 @@
   "6a4c22447d0eaba0": 1798554097.9243655,
   "a4a279aae569e16c": 1798554097.9243674,
   "b97f3b08cc41924a": 1798554097.9243684,
-  "7ad236b101ac3d5c": 1798554097.924515
+  "7ad236b101ac3d5c": 1798554097.924515,
+  "8528a1f9393c9682": 1798554843.7110105,
+  "77242c4af674a9ff": 1798554964.8534398
  },
  "pending": {},
  "queue": [],
@@ -1600,8 +1601,8 @@
  "last_question": "2026-12-28",
  "sindh_single": {
   "date": "2026-12-29",
-  "count": 1,
-  "last": 1798547482.0263314,
+  "count": 2,
+  "last": 1798554936.6732552,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1767,23 +1768,12 @@
    "c32d0013898aece5",
    "738885b348662e6d",
    "61a235a43b2c59fb",
-   "22bab2de3b171d6f"
+   "22bab2de3b171d6f",
+   "77242c4af674a9ff"
   ]
  },
- "last_post_id": "1444130002106066_122132846187503839",
+ "last_post_id": "1444130002106066_122132851653503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132676429503839",
-   "title": "ڪوٽڏيجي ۾ هٿياربندن صحافي جي والد کي گوليون هڻي قتل ڪري ڇڏيو",
-   "t": 1798488114.798912,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132676429503839"
-  },
   {
    "id": "1444130002106066_122132685357503839",
    "title": "پاکستان سپر ليگ جي فرنچائز اسلام آباد يونائيٽيڊ پنهنجي ڪپتان شاداب خان کي عهدي تي برقرار",
@@ -2100,6 +2090,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132846187503839"
+  },
+  {
+   "id": "1444130002106066_122132851653503839",
+   "title": "سندھ ۾ پاڻي ۽ صفائي جي سهولتن لاءِ منصوبو پاڪستان ۽ ايشيائي ترقياتي بئنڪ جي وچ ۾ سندھ ۾",
+   "t": 1798555004.645969,
+   "tags": [
+    "general",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132851653503839"
   }
  ],
  "share_sent": {
@@ -2499,11 +2499,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 19:21",
+  "time": "2026-12-29 19:36",
   "items": 32,
   "sample": [
-   "Australia 228/10 & 233/4 * v New Zealand 374/10",
-   "South Africa 247/10 & 428/10 v England 267/10 & 217/10 *",
+   "Australia 233/4 & 228/10 * v New Zealand 374/10",
+   "South Africa 428/10 & 247/10 v England 267/10 & 217/10 *",
    "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 49 *"
   ]
  },
@@ -2514,17 +2514,11 @@
  },
  "all_posts": {
   "date": "2026-12-29",
-  "count": 34,
-  "last": 1798553185.737626
+  "count": 35,
+  "last": 1798555001.3042243
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130098691503839",
-    "sec": "sindh_single",
-    "cat": "sindh",
-    "t": 1797584787
-   },
    {
     "id": "1444130002106066_122130101955503839",
     "sec": "public_news",
@@ -4918,6 +4912,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798553199
+   },
+   {
+    "id": "1444130002106066_122132851653503839",
+    "sec": "sindh_single",
+    "cat": "sindh",
+    "t": 1798555001
    }
   ]
  },
@@ -7886,9 +7886,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 311,
-  "fail": 273,
-  "limit": 503
+  "ok": 320,
+  "fail": 280,
+  "limit": 517
  },
  "posted_heads": [
   {
@@ -8213,7 +8213,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 19:21",
+  "time": "2026-12-29 19:36",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8321,7 +8321,7 @@
   "text": 24,
   "story": 19
  },
- "ai_last_error": "19:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "19:36 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8335,9 +8335,9 @@
  },
  "img_diag": {
   "date": "2026-12-29",
-  "tried": 32,
+  "tried": 33,
   "gemini": 0,
-  "pollinations": 16,
+  "pollinations": 17,
   "skip": 5,
   "fail": 16,
   "last_note": "pollinations 402 {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n",
@@ -8364,30 +8364,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
    "ok": 104,
-   "fail": 15,
+   "fail": 16,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
    "ok": 110,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
    "ok": 110,
-   "fail": 9,
+   "fail": 10,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8395,7 +8395,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8403,7 +8403,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8412,14 +8412,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 119,
+   "fail": 120,
    "items": 10,
-   "fail_streak": 903,
+   "fail_streak": 904,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 119,
+   "ok": 120,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8638,13 +8638,13 @@
  "region_posts": {
   "date": "2026-12-29",
   "district": 1,
-  "sindh": 21,
+  "sindh": 22,
   "pakistan": 11
  },
  "report_acc": {
-  "posted": 0,
-  "found": 1,
-  "old": 1,
+  "posted": 1,
+  "found": 2,
+  "old": 2,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -8738,8 +8738,8 @@
   "date": "2026-12-29",
   "count": 14,
   "last": 1798553044.1263993,
-  "city_i": 4,
-  "dry": 1798554094.4760554
+  "city_i": 8,
+  "dry": 1798554834.0530572
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9401,13 +9401,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 13:01",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 13:10",
    "ok": true,
    "n": 0,
@@ -9679,57 +9672,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "12-29 19:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2026-12-29",
  "recent_posts": [
-  {
-   "t": 1798381306,
-   "h": "ڪراچي سنڌ جي شهه رڳ آهي: صدر آصف علي زرداري",
-   "b": "ڳڙهي خدا بخش ۾ شهيد محترمه بينظير ڀٽو جي ورسيءَ جي جلسي کي خطاب ڪندي صدر آصف علي زرداري چيو آهي ته ڪراچي سنڌ",
-   "tt": [
-    "اصف",
-    "اهي",
-    "زرداري",
-    "سنڌ",
-    "شهه",
-    "صدر",
-    "علي",
-    "ڪراچي"
-   ],
-   "bt": [
-    "اصف",
-    "الڳ",
-    "اهي",
-    "اهي،",
-    "بخش",
-    "بينظير",
-    "جلسي",
-    "خدا",
-    "خطاب",
-    "زرداري",
-    "سنڌ",
-    "سگهجي،",
-    "سگهي",
-    "شهه",
-    "شهيد",
-    "صدر",
-    "علي",
-    "ماء",
-    "محترمه",
-    "نٿو",
-    "ورسيء",
-    "وفائي",
-    "پنهنجي",
-    "ڀٽو",
-    "ڌرتيء",
-    "ڪان",
-    "ڪراچي",
-    "ڪندي",
-    "ڪڏهن",
-    "ڳڙهي"
-   ]
-  },
   {
    "t": 1798382490,
    "h": "سنڌ ۾ نئون صوبو ٺاهڻ نه ڏينداسين: بلاول ڀٽو",
@@ -13609,6 +13562,54 @@
     "ڪيس",
     "ڪپي"
    ]
+  },
+  {
+   "t": 1798555001,
+   "h": "سنڌ | سنڌ ۾ پاڻي ۽ صفائي جي سهولتن لاءِ منصوبو",
+   "b": "پاڪستان ۽ ايشيائي ترقياتي بئنڪ جي وچ ۾ سنڌ ۾ پاڻي ۽ شهري بنيادي ڍاچي جي منصوبن لاءِ قرض جي معاهدن تي دستخط ٿي",
+   "tt": [
+    "سنڌ",
+    "سهولتن",
+    "صفائي",
+    "منصوبو",
+    "پاڻي"
+   ],
+   "bt": [
+    "اهن",
+    "ايشيائي",
+    "بئنڪ",
+    "بنايون",
+    "بنيادي",
+    "بهتر",
+    "ترقياتي",
+    "تقريبن",
+    "دستخط",
+    "ذريعي",
+    "سنڌ",
+    "سهولتن",
+    "سهولتون",
+    "سٿرائي",
+    "شهري",
+    "صفائي",
+    "ضلعن",
+    "فراهمي",
+    "قدم",
+    "قرض",
+    "ماڻهو",
+    "مستفيد",
+    "معاهدن",
+    "منصوبن",
+    "منصوبو",
+    "منصوبي",
+    "وينديون",
+    "پاڪستان",
+    "پاڻي",
+    "پسمانده",
+    "پندره",
+    "ٿيندا",
+    "ڍاچي",
+    "ڏهن"
+   ]
   }
  ],
  "repeat_log": [
@@ -13776,12 +13777,11 @@
  },
  "quality": {
   "date": "2026-12-29",
-  "editor_fixed": 28,
+  "editor_fixed": 29,
   "editor_rejected": 7,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
   "repeat": 15
- },
- "_dup": true
+ }
 }
