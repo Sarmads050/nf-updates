@@ -1,9 +1,5 @@
 {
  "seen": {
-  "c8159d8976223f64": 1797937916.8597584,
-  "1785b0551e824499": 1797937916.8597603,
-  "b91f89ac48913ab1": 1797937916.8597617,
-  "dd64735d429809de": 1797937916.8597636,
   "2509938a077e943a": 1797938508.6253338,
   "6f17f056bc41e320": 1797938508.638979,
   "3adafe006b49f436": 1797938508.6411963,
@@ -1751,20 +1747,8 @@
    "22bab2de3b171d6f"
   ]
  },
- "last_post_id": "1444130002106066_122132811603503839",
+ "last_post_id": "1444130002106066_122132813901503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132608719503839",
-   "title": "ميرپورخاص: ڊاڪٽر حافظ محمد بخش خاصخيلي جي گرفتاري خلاف احتجاج",
-   "t": 1798465304.3696098,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132608719503839"
-  },
   {
    "id": "1444130002106066_122132611587503839",
    "title": "بلاول ڀٽو سان علي گوهر مهر جي ملاقات",
@@ -2086,6 +2070,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122132811603503839"
+  },
+  {
+   "id": "1444130002106066_122132813901503839",
+   "title": "سنڌي سنڌ جي ڪوڏهن نه وسريو",
+   "t": 1798543382.878444,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122132813901503839"
   }
  ],
  "share_sent": {
@@ -2485,12 +2481,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 16:11",
+  "time": "2026-12-29 16:23",
   "items": 35,
   "sample": [
-   "Australia 233/4 & 228/10 * v New Zealand 374/10",
-   "South Africa 247/10 & 428/10 v England 267/10 & 81/5 *",
-   "Burgher Recreation Club 142/10 & 365/7 * v Badureliya Sports Club 179/10"
+   "Australia 228/10 & 233/4 * v New Zealand 374/10",
+   "South Africa 428/10 & 247/10 v England 267/10 & 92/5 *",
+   "Burgher Recreation Club 369/7 & 142/10 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -2500,17 +2496,11 @@
  },
  "all_posts": {
   "date": "2026-12-29",
-  "count": 26,
-  "last": 1798542700.0870292
+  "count": 27,
+  "last": 1798543377.0727463
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130051705503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797568979
-   },
    {
     "id": "1444130002106066_122130055503503839",
     "sec": "public_news",
@@ -4904,6 +4894,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798542705
+   },
+   {
+    "id": "1444130002106066_122132813901503839",
+    "sec": "kawish",
+    "cat": "sindh",
+    "t": 1798543382
    }
   ]
  },
@@ -7872,9 +7868,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 263,
-  "fail": 230,
-  "limit": 420
+  "ok": 266,
+  "fail": 232,
+  "limit": 425
  },
  "posted_heads": [
   {
@@ -8196,10 +8192,14 @@
   {
    "h": "تعليم کانپوءِ سنڌ جي بجيٽ ۾ صحت لاءِ سڀ کان وڌيڪ فنڊ رکيا وڃن ٿا: عذرا پيچوھو",
    "t": 1798542705
+  },
+  {
+   "h": "سنڌي سنڌ جي ڪوڏهن نه وسريو",
+   "t": 1798543383
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 16:11",
+  "time": "2026-12-29 16:23",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8307,7 +8307,7 @@
   "text": 22,
   "story": 18
  },
- "ai_last_error": "16:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "16:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8321,12 +8321,12 @@
  },
  "img_diag": {
   "date": "2026-12-29",
-  "tried": 25,
+  "tried": 26,
   "gemini": 0,
   "pollinations": 13,
   "skip": 4,
-  "fail": 6,
-  "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
+  "fail": 9,
+  "last_note": "pollinations 402 {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n",
   "mismatch": 1614,
   "unverified": 4
  },
@@ -8349,7 +8349,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 89,
+   "ok": 90,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8357,7 +8357,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 95,
+   "ok": 96,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8365,7 +8365,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 95,
+   "ok": 96,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8373,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8381,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8389,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8398,14 +8398,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 100,
+   "fail": 101,
    "items": 10,
-   "fail_streak": 884,
+   "fail_streak": 885,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 100,
+   "ok": 101,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8624,11 +8624,11 @@
  "region_posts": {
   "date": "2026-12-29",
   "district": 0,
-  "sindh": 16,
+  "sindh": 17,
   "pakistan": 9
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -9362,6 +9362,14 @@
    "t": 1798542705,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "a6a9ad457138d2ba",
+   "h": "سنڌي سنڌ جي ڪوڏهن نه وسريو",
+   "x": "سنڌي ٻولي، تاريخ ۽ ثقافت بابت هي خبر يا مضمون آهي. جنهن ۾ چيو ويو آهي ته سنڌي ماڻهن پنهنجي ثقافت ۽ ٻولي کي ڪڏهن به نه وساريو آهي. تاريخي حوالي سان سنڌ هميشه صوفي ۽ امن جي ڌرتي رهي آهي. سنڌي قوم پنهنجي سڃاڻپ برقرار رکڻ لاءِ هميشه جدوجهد ڪئي آهي!",
+   "t": 1798543382,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9371,22 +9379,6 @@
   ]
  },
  "kawish_queue": [
-  {
-   "key": "a6a9ad457138d2ba",
-   "page": 4,
-   "head": "سنڌي سنڌ جي ڪوڏهن نه وسريو",
-   "summary": "سنڌي ٻولي، تاريخ ۽ ثقافت بابت هي خبر يا مضمون آهي. جنهن ۾ چيو ويو آهي ته سنڌي ماڻهن پنهنجي ثقافت ۽ ٻولي کي ڪڏهن به نه وساريو آهي. تاريخي حوالي سان سنڌ هميشه صوفي ۽ امن جي ڌرتي رهي آهي. سنڌي قوم پنهنجي سڃاڻپ برقرار رکڻ لاءِ هميشه جدوجهد ڪئي آهي.",
-   "card": "سنڌي ٻولي، تاريخ ۽ ثقافت بابت خبر، جنهن ۾ سنڌ جي صوفي تاريخ، ثقافتي سڃاڻپ ۽ سنڌي قوم جي جدوجهد جو ذڪر ڪيو ويو آهي.",
-   "printed": "سنڌي سنڌ جي ڪوڏهن نه وسريو ",
-   "search_en": "sindhi language culture history",
-   "search_ur": "سندھی زبان ثقافت تاریخ",
-   "district": false,
-   "sensitive": false,
-   "confidence": "high",
-   "link": "https://www.thekawish.com/beta/index.php?date=2026-12-29&pageno=4",
-   "message": "📰 سنڌي سنڌ جي ڪوڏهن نه وسريو\n\nسنڌي ٻولي، تاريخ ۽ ثقافت بابت هي خبر يا مضمون آهي. جنهن ۾ چيو ويو آهي ته سنڌي ماڻهن پنهنجي ثقافت ۽ ٻولي کي ڪڏهن به نه وساريو آهي. تاريخي حوالي سان سنڌ هميشه صوفي ۽ امن جي ڌرتي رهي آهي. سنڌي قوم پنهنجي سڃاڻپ برقرار رکڻ لاءِ هميشه جدوجهد ڪئي آهي!\n\n📌 ذريعو: روزاني ڪاوش (صفحو 4)\n\n📲 Naushahro Feroze Updates | نوشهروفيروز جون تازيون خبرون سڀ کان پهرين ڏسڻ لاءِ پيج کي Follow ڪريو ۽ دوستن سان Share ڪريو!\n\n#NaushahroFerozeUpdates #NaushahroFeroze #NausheroFeroz #Padidan #نوشهروفيروز #نوشہروفیروز #پڊعيدن",
-   "added_day": "2026-12-29"
-  },
   {
    "key": "a9af869100a77b72",
    "page": 4,
@@ -9422,17 +9414,10 @@
  ],
  "kawish_post": {
   "date": "2026-12-29",
-  "count": 2,
-  "last": 1798542102.0188336
+  "count": 3,
+  "last": 1798543382.8784158
  },
  "tg_debug": [
-  {
-   "t": "12-29 09:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-29 10:00",
    "ok": true,
@@ -9701,6 +9686,13 @@
   },
   {
    "t": "12-29 16:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 16:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13659,6 +13651,47 @@
     "ڪراچي",
     "ڪندي",
     "ڪيترائي"
+   ]
+  },
+  {
+   "t": 1798543382,
+   "h": "سنڌي سنڌ جي ڪوڏهن نه وسريو",
+   "b": "سنڌي ٻولي، تاريخ ۽ ثقافت بابت هي خبر يا مضمون آهي. جنهن ۾ چيو ويو آهي ته سنڌي ماڻهن پنهنجي ثقافت ۽ ٻولي کي",
+   "tt": [
+    "سنڌ",
+    "سنڌي",
+    "وسريو",
+    "ڪوڏهن"
+   ],
+   "bt": [
+    "امن",
+    "اهي",
+    "بابت",
+    "برقرار",
+    "تاريخ",
+    "تاريخي",
+    "ثقافت",
+    "جدوجهد",
+    "حوالي",
+    "خبر",
+    "رهي",
+    "رڪڻ",
+    "سنڌ",
+    "سنڌي",
+    "سڃاڻپ",
+    "صوفي",
+    "قوم",
+    "ماڻهن",
+    "مضمون",
+    "هميشه",
+    "وساريو",
+    "وسريو",
+    "ٻولي",
+    "ٻولي،",
+    "پنهنجي",
+    "ڌرتي",
+    "ڪوڏهن",
+    "ڪڏهن"
    ]
   }
  ],
