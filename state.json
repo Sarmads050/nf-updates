@@ -1521,7 +1521,18 @@
   "5776f93fc7fcb0ef": 1798501908.861323,
   "d51c640e33193a26": 1798501908.8613238,
   "c9853093c858e59d": 1798501908.8613245,
-  "38c35858c73bc50c": 1798501908.86155
+  "38c35858c73bc50c": 1798501908.86155,
+  "d4f2cb160b1b7729": 1798504881.943373,
+  "00fb86c4a644c6b8": 1798504881.9433756,
+  "7c63354dce502290": 1798504881.9433765,
+  "06a510958d92b501": 1798504881.9433775,
+  "8b7ffcc7739f36e0": 1798504881.9433782,
+  "d7546a37df7d6fd4": 1798504881.943379,
+  "ba768b4b82a5e737": 1798504881.94338,
+  "69f863d089e88c78": 1798504881.9433813,
+  "46b48984fe95f1fe": 1798504881.943382,
+  "d45fef7aafda7ff0": 1798504881.9435978,
+  "331d3260eb4fdbb2": 1798504896.9564137
  },
  "pending": {},
  "queue": [],
@@ -2502,12 +2513,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-29 05:31",
+  "time": "2026-12-29 05:41",
   "items": 29,
   "sample": [
-   "Australia 228/10 & 42 * v New Zealand 374/10",
+   "Australia 54/1 & 228/10 * v New Zealand 374/10",
    "South Africa 247/10 & 405/9 * v England 267/10",
-   "Burgher Recreation Club 111/4 & 142/10 * v Badureliya Sports Club 179/10"
+   "Burgher Recreation Club 142/10 & 111/4 * v Badureliya Sports Club 179/10"
   ]
  },
  "agri_news": {
@@ -7889,9 +7900,9 @@
  },
  "ai_usage": {
   "date": "2026-12-29",
-  "ok": 69,
-  "fail": 58,
-  "limit": 114
+  "ok": 73,
+  "fail": 62,
+  "limit": 122
  },
  "posted_heads": [
   {
@@ -8216,7 +8227,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-29 05:31",
+  "time": "2026-12-29 05:41",
   "steps": []
  },
  "roundup_am": "2026-12-28",
@@ -8319,12 +8330,12 @@
  },
  "article_diag": {
   "date": "2026-12-29",
-  "tried": 9,
-  "decoded": 9,
-  "text": 9,
+  "tried": 10,
+  "decoded": 10,
+  "text": 10,
   "story": 7
  },
- "ai_last_error": "04:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-29",
   "models": [
@@ -8366,15 +8377,15 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-29",
-   "ok": 32,
+   "ok": 33,
    "fail": 3,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-29",
-   "ok": 34,
+   "ok": 35,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8382,7 +8393,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-29",
-   "ok": 34,
+   "ok": 35,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8390,7 +8401,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 35,
+   "ok": 36,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8398,7 +8409,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-29",
-   "ok": 35,
+   "ok": 36,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8406,7 +8417,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-29",
-   "ok": 35,
+   "ok": 36,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8415,14 +8426,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-29",
    "ok": 0,
-   "fail": 35,
+   "fail": 36,
    "items": 10,
-   "fail_streak": 819,
+   "fail_streak": 820,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-29",
-   "ok": 35,
+   "ok": 36,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8709,8 +8720,8 @@
   "date": "2026-12-29",
   "count": 2,
   "last": 1798488082.1624174,
-  "city_i": 16,
-  "dry": 1798501863.9106808
+  "city_i": 20,
+  "dry": 1798504876.6550593
  },
  "gemini_day_dead": {
   "day": "2026-12-28",
@@ -9321,13 +9332,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-28 23:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-28 23:20",
    "ok": true,
    "n": 0,
@@ -9595,6 +9599,13 @@
   },
   {
    "t": "12-29 05:31",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-29 05:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13295,11 +13306,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-26 06:51",
-   "new": "مري ۽ گليات ۾ برفباري جاري، ٽريفڪ ايڊوائزري جاري",
-   "old": "ملڪ جي مختلف شهرن ۾ برسات ۽ ٿڌ"
-  },
-  {
    "t": "12-26 07:21",
    "new": "پنجاب ۾ ڌند ۽ مٿاڇري علائقن ۾ برسات",
    "old": "ملڪ جي مختلف شهرن ۾ برسات ۽ ٿڌ"
@@ -13443,6 +13449,11 @@
    "t": "12-29 04:51",
    "new": "پاڪستان ۾ سون جي قيمت ۾ وڏي لاٿ",
    "old": "شام جون خبرون | سومر، 28 ڊسمبر 2026"
+  },
+  {
+   "t": "12-29 05:41",
+   "new": "پيٽرول ۽ ڊيزل جي اگهن ۾ ڪابه واڌ يا گهٽتائي نه ڪئي وئي",
+   "old": "سنڌ | پيٽرول ۽ ڊيزل جون قيمتون برقرار"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13463,6 +13474,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
