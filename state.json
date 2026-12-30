@@ -1,8 +1,5 @@
 {
  "seen": {
-  "c76f2aae5fb6e412": 1798004518.201232,
-  "31952807ef4af448": 1798004518.201234,
-  "25f5171a36244076": 1798004518.20138,
   "18fbe8b3c9af1b53": 1798005687.5063167,
   "62258c412d96e5ac": 1798005723.7475288,
   "f7f0be8fa031c2d7": 1798005723.747531,
@@ -1493,7 +1490,17 @@
   "8a3180d7cb17c3c4": 1798607485.8579855,
   "3e02addc798d8f36": 1798608677.016859,
   "c889e2e89408e4f6": 1798608677.0168622,
-  "c190d5173fb8e3c7": 1798608680.5952084
+  "c190d5173fb8e3c7": 1798608680.5952084,
+  "0c58b46bafa2427d": 1798609875.68775,
+  "405fd9e70f990941": 1798609875.687753,
+  "5246dba80bb3a289": 1798609875.6877542,
+  "88572b8ad78ee18d": 1798609875.687755,
+  "bc0488d07e2a3b0a": 1798609875.6877558,
+  "556fcc7b40de4144": 1798609875.6877568,
+  "a9e229561002caf9": 1798609875.6877577,
+  "87ad4795419d4973": 1798609875.6877584,
+  "2e5a13fc6dea840b": 1798609875.6877592,
+  "5a0f8e3799212b38": 1798609875.687977
  },
  "pending": {},
  "queue": [],
@@ -2466,12 +2473,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 10:42",
+  "time": "2026-12-30 10:51",
   "items": 14,
   "sample": [
-   "Australia 228/10 & 346/10 v New Zealand 27/1 & 374/10 *",
-   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 121 *",
-   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 214/6 & 292/10 *"
+   "Australia 346/10 & 228/10 v New Zealand 27/1 & 374/10 *",
+   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 179/10 & 125 *",
+   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 221/6 *"
   ]
  },
  "agri_news": {
@@ -7805,9 +7812,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 111,
-  "fail": 99,
-  "limit": 190
+  "ok": 114,
+  "fail": 102,
+  "limit": 196
  },
  "posted_heads": [
   {
@@ -8132,7 +8139,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 10:42",
+  "time": "2026-12-30 10:51",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8235,12 +8242,12 @@
  },
  "article_diag": {
   "date": "2026-12-30",
-  "tried": 13,
-  "decoded": 13,
-  "text": 13,
-  "story": 10
+  "tried": 14,
+  "decoded": 14,
+  "text": 14,
+  "story": 11
  },
- "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8282,31 +8289,31 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 54,
+   "ok": 55,
    "fail": 13,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 62,
+   "ok": 63,
    "fail": 5,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 62,
+   "ok": 63,
    "fail": 5,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8314,7 +8321,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8322,7 +8329,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8331,14 +8338,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 67,
+   "fail": 68,
    "items": 10,
-   "fail_streak": 998,
+   "fail_streak": 999,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 67,
+   "ok": 68,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8658,8 +8665,8 @@
   "date": "2026-12-30",
   "count": 0,
   "last": 1798608675.8309982,
-  "city_i": 6,
-  "dry": 1798608677.016864
+  "city_i": 10,
+  "dry": 1798609868.8143516
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9286,13 +9293,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 04:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 04:40",
    "ok": true,
    "n": 0,
@@ -9560,6 +9560,13 @@
   },
   {
    "t": "12-30 10:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 10:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13421,11 +13428,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 18:31",
-   "new": "محمد اسحاق دار جو قائد اعظم جي 150 هين جنم ڏينهن تي پيغام",
-   "old": "محمد شهباز شريف جو قائد اعظم جي 150 هين جنم ڏينهن تي پيغام"
-  },
-  {
    "t": "12-27 18:40",
    "new": "عطاالله تارڙ جو قائد اعظم جي جنم ڏينهن تي خراج تحسين",
    "old": "وفاقی وزير محسن نقوي جي صدارت ۾ قائد اعظم جي 150 هين سالگره جي سلسلي ۾"
@@ -13569,6 +13571,11 @@
    "t": "12-30 09:41",
    "new": "پاڪستان ۾ سوناڻي اگهن ۾ واڌ",
    "old": "پاڪستان ۾ سون جي اگهه ۾ واڌ"
+  },
+  {
+   "t": "12-30 10:51",
+   "new": "بجلي جي اگهن ۾ گهٽتائي جو اعلان",
+   "old": "صنعتي شعبي لاءِ بجلي 7 رپين تائين سستي ڪرڻ جو اعلان اڄ ٿيندو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13589,6 +13596,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
