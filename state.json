@@ -1550,7 +1550,9 @@
   "24cbf61e66b66741": 1798625506.457818,
   "3390327fb5784cf2": 1798625506.457819,
   "d0c282833074d103": 1798625506.4578202,
-  "a955bf242aa9ef16": 1798625506.457957
+  "a955bf242aa9ef16": 1798625506.457957,
+  "e99ee1c0700752db": 1798626083.0571032,
+  "3d508eb951f27604": 1798626102.2439997
  },
  "pending": {},
  "queue": [],
@@ -2517,12 +2519,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 15:11",
+  "time": "2026-12-30 15:21",
   "items": 14,
   "sample": [
-   "Australia 228/10 & 346/10 v New Zealand 374/10 & 27/1 *",
-   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 260/2 *",
-   "Colts Cricket Club 116/1 & 470/10 * v Kurunegala Youth Cricket Club 292/10 & 293/10"
+   "Australia 228/10 & 346/10 v New Zealand 27/1 & 374/10 *",
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 272/2 & 179/10 *",
+   "Colts Cricket Club 470/10 & 116/1 * v Kurunegala Youth Cricket Club 292/10 & 293/10"
   ]
  },
  "agri_news": {
@@ -7840,9 +7842,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 198,
-  "fail": 175,
-  "limit": 338
+  "ok": 202,
+  "fail": 179,
+  "limit": 346
  },
  "posted_heads": [
   {
@@ -8167,7 +8169,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 15:11",
+  "time": "2026-12-30 15:21",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8270,12 +8272,12 @@
  },
  "article_diag": {
   "date": "2026-12-30",
-  "tried": 26,
-  "decoded": 24,
-  "text": 23,
-  "story": 20
+  "tried": 27,
+  "decoded": 25,
+  "text": 24,
+  "story": 21
  },
- "ai_last_error": "15:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "15:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8317,7 +8319,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 76,
+   "ok": 77,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8325,7 +8327,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 85,
+   "ok": 86,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8333,7 +8335,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 85,
+   "ok": 86,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8341,7 +8343,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 90,
+   "ok": 91,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8349,7 +8351,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8357,7 +8359,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8366,14 +8368,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 93,
+   "fail": 94,
    "items": 10,
-   "fail_streak": 1024,
+   "fail_streak": 1025,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 93,
+   "ok": 94,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8693,8 +8695,8 @@
   "date": "2026-12-30",
   "count": 5,
   "last": 1798620067.2808404,
-  "city_i": 18,
-  "dry": 1798625469.289872
+  "city_i": 22,
+  "dry": 1798626078.9705215
  },
  "gemini_day_dead": {
   "day": "2026-12-30",
@@ -9323,13 +9325,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 08:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 08:50",
    "ok": true,
    "n": 0,
@@ -9597,6 +9592,13 @@
   },
   {
    "t": "12-30 15:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 15:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13337,11 +13339,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-29 05:41",
-   "new": "پيٽرول ۽ ڊيزل جي اگهن ۾ ڪابه واڌ يا گهٽتائي نه ڪئي وئي",
-   "old": "سنڌ | پيٽرول ۽ ڊيزل جون قيمتون برقرار"
-  },
-  {
    "t": "12-29 05:51",
    "new": "پيٽرول ۽ ڊيزل اگهه برقرار",
    "old": "سنڌ | پيٽرول ۽ ڊيزل جون قيمتون برقرار"
@@ -13485,6 +13482,11 @@
    "t": "12-30 15:11",
    "new": "زرعي ترقي لاءِ 15 سالا منصوبو پيش",
    "old": "زرعي ترقي لاءِ 15 سالا منصوبو تجويز"
+  },
+  {
+   "t": "12-30 15:21",
+   "new": "پيٽرول اگهه ۾ واڌ",
+   "old": "پيٽرول اگھن ۾ واڌ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13505,7 +13507,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 14
+  "repeat": 15
  },
  "_dup": true
 }
