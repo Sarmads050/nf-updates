@@ -1,15 +1,5 @@
 {
  "seen": {
-  "057049ca05fa27e9": 1797987110.7348301,
-  "f2a793863891b802": 1797987110.7348325,
-  "fc83dd5f32c77c99": 1797987110.734834,
-  "97a4ce0f617fc2b2": 1797987110.7348347,
-  "99f83ef70387b0f9": 1797987110.7348354,
-  "d376befae839f9ec": 1797987110.7348368,
-  "9744949b76f46774": 1797987110.7348375,
-  "7a315afed17d0d7d": 1797987110.7348382,
-  "56e3449f5a6eb5b9": 1797987110.7348392,
-  "6d14fad93e2237dd": 1797987110.735066,
   "bd7529c81d8faa63": 1797987725.149341,
   "498251eeefd135c6": 1797987725.1493442,
   "dc025d901262e451": 1797987725.1493454,
@@ -1522,7 +1512,11 @@
   "87c0dbdf51c500af": 1798591278.9710371,
   "c312116a1787267b": 1798591278.971039,
   "8a00d68254c46781": 1798591871.0962667,
-  "10541d97e07d3648": 1798591879.9604537
+  "10541d97e07d3648": 1798591879.9604537,
+  "1471f71726a4fb82": 1798592514.1432576,
+  "7473b155b23ae10c": 1798592514.14326,
+  "d7ac20d36f9fda67": 1798592514.1432612,
+  "682f0ffb403740dd": 1798592514.1434305
  },
  "pending": {},
  "queue": [],
@@ -2525,10 +2519,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 05:51",
+  "time": "2026-12-30 06:02",
   "items": 14,
   "sample": [
-   "Australia 228/10 & 298/6 * v New Zealand 374/10",
+   "Australia 228/10 & 301/6 * v New Zealand 374/10",
    "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 49 *",
    "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 187/6 *"
   ]
@@ -7872,9 +7866,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 48,
-  "fail": 42,
-  "limit": 84
+  "ok": 52,
+  "fail": 46,
+  "limit": 92
  },
  "posted_heads": [
   {
@@ -8199,7 +8193,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 05:51",
+  "time": "2026-12-30 06:02",
   "steps": []
  },
  "roundup_am": "2026-12-29",
@@ -8302,12 +8296,12 @@
  },
  "article_diag": {
   "date": "2026-12-30",
-  "tried": 6,
-  "decoded": 6,
-  "text": 6,
-  "story": 5
+  "tried": 7,
+  "decoded": 7,
+  "text": 7,
+  "story": 6
  },
- "ai_last_error": "05:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "06:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8349,7 +8343,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 30,
+   "ok": 31,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8357,7 +8351,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 35,
+   "ok": 36,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8365,7 +8359,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 35,
+   "ok": 36,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8373,7 +8367,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8381,7 +8375,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8383,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8398,14 +8392,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 37,
+   "fail": 38,
    "items": 10,
-   "fail_streak": 968,
+   "fail_streak": 969,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 37,
+   "ok": 38,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8635,7 +8629,7 @@
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-30 05",
+ "report_hour": "2026-12-30 06",
  "kawish_upload_times": {
   "_date": "2026-12-30",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8725,8 +8719,8 @@
   "date": "2026-12-30",
   "count": 0,
   "last": 1798573862.3002586,
-  "city_i": 14,
-  "dry": 1798591867.24571
+  "city_i": 18,
+  "dry": 1798592486.0689185
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9385,13 +9379,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-29 23:35",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-29 23:40",
    "ok": true,
    "n": 0,
@@ -9659,6 +9646,13 @@
   },
   {
    "t": "12-30 05:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 06:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13753,11 +13747,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 17:51",
-   "new": "آصف علي زرداري جو قائد اعظم جي 150 هين جنم ڏينهن تي پيغام",
-   "old": "وفاقی وزير محسن نقوي جي صدارت ۾ قائد اعظم جي 150 هين سالگره جي سلسلي ۾"
-  },
-  {
    "t": "12-27 18:21",
    "new": "آصفه ڀٽو پاران امڙ بيبي بينظير کي ياد",
    "old": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل"
@@ -13901,6 +13890,11 @@
    "t": "12-30 04:53",
    "new": "پيٽرول اگھه ۾ واڌ",
    "old": "پيٽرول اگھن ۾ واڌ"
+  },
+  {
+   "t": "12-30 06:02",
+   "new": "ڪڻڪ جي کوٽ سبب اٽي جي قيمت وڌڻ جو خطرو",
+   "old": "سال 2026 ۾ مهانگي کاڌ خوراڪ جو چئلينج"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13921,6 +13915,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
