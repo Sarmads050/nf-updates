@@ -1,8 +1,5 @@
 {
  "seen": {
-  "481fa1bc04fc71ad": 1798003303.9361084,
-  "802ffec7f5113036": 1798003303.93611,
-  "0a294874924a48ff": 1798003303.9361122,
   "c76f2aae5fb6e412": 1798004518.201232,
   "31952807ef4af448": 1798004518.201234,
   "25f5171a36244076": 1798004518.20138,
@@ -1493,7 +1490,10 @@
   "31a2fd5a73bdf21c": 1798605679.8685918,
   "e04dcdb72e01af20": 1798605679.868594,
   "c83d2184b1176d14": 1798605679.868812,
-  "8a3180d7cb17c3c4": 1798607485.8579855
+  "8a3180d7cb17c3c4": 1798607485.8579855,
+  "3e02addc798d8f36": 1798608677.016859,
+  "c889e2e89408e4f6": 1798608677.0168622,
+  "c190d5173fb8e3c7": 1798608680.5952084
  },
  "pending": {},
  "queue": [],
@@ -1569,7 +1569,7 @@
  "sindh_single": {
   "date": "2026-12-30",
   "count": 0,
-  "last": 1798600898.5143354,
+  "last": 1798608694.9024568,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2466,12 +2466,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 10:21",
+  "time": "2026-12-30 10:31",
   "items": 14,
   "sample": [
-   "Australia 346/10 & 228/10 v New Zealand 374/10 & 27/1 *",
-   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 179/10 & 97 *",
-   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 207/6 *"
+   "Australia 346/10 & 228/10 v New Zealand 27/1 & 374/10 *",
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 104 & 179/10 *",
+   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 213/6 *"
   ]
  },
  "agri_news": {
@@ -7805,9 +7805,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 108,
-  "fail": 96,
-  "limit": 184
+  "ok": 111,
+  "fail": 99,
+  "limit": 190
  },
  "posted_heads": [
   {
@@ -8132,7 +8132,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 10:21",
+  "time": "2026-12-30 10:31",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8240,7 +8240,7 @@
   "text": 13,
   "story": 10
  },
- "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8282,15 +8282,15 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 53,
+   "ok": 54,
    "fail": 12,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 61,
+   "ok": 62,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8298,7 +8298,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 61,
+   "ok": 62,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8306,7 +8306,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8314,7 +8314,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8322,7 +8322,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8331,14 +8331,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 65,
+   "fail": 66,
    "items": 10,
-   "fail_streak": 996,
+   "fail_streak": 997,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8657,9 +8657,9 @@
  "sindh_stream": {
   "date": "2026-12-30",
   "count": 0,
-  "last": 1798573862.3002586,
-  "city_i": 24,
-  "dry": 1798607467.9451241
+  "last": 1798608675.8309982,
+  "city_i": 6,
+  "dry": 1798608677.016864
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9286,13 +9286,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 04:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 04:20",
    "ok": true,
    "n": 0,
@@ -9560,6 +9553,13 @@
   },
   {
    "t": "12-30 10:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 10:30",
    "ok": true,
    "n": 0,
    "ids": [],
