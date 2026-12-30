@@ -1,6 +1,5 @@
 {
  "seen": {
-  "d04b49f52df106f2": 1798036350.115463,
   "e86ce417b04c604f": 1798037510.476403,
   "a38a39756ba1979f": 1798038726.5331187,
   "34bd03ce47885865": 1798038726.533122,
@@ -1578,7 +1577,8 @@
   "14fb493079977a2d": 1798639294.2470975,
   "24e0b5a9bf185e76": 1798639294.2471006,
   "cb79c0358e0fa1c2": 1798640499.4730942,
-  "427b1bb84968e9d3": 1798640499.4730968
+  "427b1bb84968e9d3": 1798640499.4730968,
+  "ff2cb668187b74dc": 1798641710.417433
  },
  "pending": {},
  "queue": [],
@@ -1653,8 +1653,8 @@
  "last_question": "2026-12-28",
  "sindh_single": {
   "date": "2026-12-30",
-  "count": 0,
-  "last": 1798633904.1174734,
+  "count": 1,
+  "last": 1798641695.4094405,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1822,23 +1822,12 @@
    "61a235a43b2c59fb",
    "22bab2de3b171d6f",
    "77242c4af674a9ff",
-   "b219ed4d2ecc7b4b"
+   "b219ed4d2ecc7b4b",
+   "ff2cb668187b74dc"
   ]
  },
- "last_post_id": "1444130002106066_122133063993503839",
+ "last_post_id": "1444130002106066_122133067551503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122132873985503839",
-   "title": "ويڀَو منهنجي دور ۾ هجي ها ته مٿي ۾ بال هڻان ها: بريٽ لي",
-   "t": 1798560799.0459576,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122132873985503839"
-  },
   {
    "id": "1444130002106066_122132888403503839",
    "title": "بکر جو قلعو ۽ ان جي تاريخ",
@@ -2147,6 +2136,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122133063993503839"
+  },
+  {
+   "id": "1444130002106066_122133067551503839",
+   "title": "سنڌ جي سرڪاري ڪالنجمين ۾ آن لائين حاضري جو نظام شروع ڪرڻ جو اعلان سنڌ جي سرڪاري ڪالنجمين",
+   "t": 1798641795.0624974,
+   "tags": [
+    "general",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122133067551503839"
   }
  ],
  "share_sent": {
@@ -2546,7 +2545,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 19:31",
+  "time": "2026-12-30 19:43",
   "items": 11,
   "sample": [
    "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 335/3 & 179/10 *",
@@ -2561,17 +2560,11 @@
  },
  "all_posts": {
   "date": "2026-12-30",
-  "count": 29,
-  "last": 1798640630.3930752
+  "count": 30,
+  "last": 1798641787.8782694
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130324645503839",
-    "sec": "public_news",
-    "cat": "budget_tax_imf",
-    "t": 1797657220
-   },
    {
     "id": "1444130002106066_122130329109503839",
     "sec": "public_news",
@@ -4965,6 +4958,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798640640
+   },
+   {
+    "id": "1444130002106066_122133067551503839",
+    "sec": "sindh_single",
+    "cat": "sindh",
+    "t": 1798641787
    }
   ]
  },
@@ -7869,9 +7868,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 291,
-  "fail": 242,
-  "limit": 456
+  "ok": 297,
+  "fail": 249,
+  "limit": 466
  },
  "posted_heads": [
   {
@@ -8196,7 +8195,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 19:31",
+  "time": "2026-12-30 19:43",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8304,7 +8303,7 @@
   "text": 27,
   "story": 23
  },
- "ai_last_error": "19:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "19:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8318,9 +8317,9 @@
  },
  "img_diag": {
   "date": "2026-12-30",
-  "tried": 27,
+  "tried": 28,
   "gemini": 0,
-  "pollinations": 20,
+  "pollinations": 21,
   "skip": 1,
   "fail": 10,
   "last_note": "pollinations 503 {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now",
@@ -8347,14 +8346,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
    "ok": 101,
-   "fail": 19,
+   "fail": 20,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 111,
+   "ok": 112,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8362,7 +8361,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 111,
+   "ok": 112,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8370,7 +8369,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 117,
+   "ok": 118,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8378,7 +8377,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8386,7 +8385,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8395,14 +8394,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 120,
+   "fail": 121,
    "items": 10,
-   "fail_streak": 1051,
+   "fail_streak": 1052,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 120,
+   "ok": 121,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8540,11 +8539,11 @@
  "region_posts": {
   "date": "2026-12-30",
   "district": 0,
-  "sindh": 13,
+  "sindh": 14,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -8641,8 +8640,8 @@
   "date": "2026-12-30",
   "count": 11,
   "last": 1798640489.6667147,
-  "city_i": 8,
-  "dry": 1798638077.7507265
+  "city_i": 12,
+  "dry": 1798641683.1323447
  },
  "gemini_day_dead": {
   "day": "2026-12-30",
@@ -9248,13 +9247,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 13:16",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 13:25",
    "ok": true,
    "n": 0,
@@ -9522,6 +9514,13 @@
   },
   {
    "t": "12-30 19:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 19:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13070,6 +13069,46 @@
     "چيئرمين",
     "ڊيسڪ"
    ]
+  },
+  {
+   "t": 1798641787,
+   "h": "سنڌ | سنڌ جي سرڪاري ڪاليجن ۾ آن لائين حاضري جو نظام شروع ڪرڻ جو اعلان",
+   "b": "سنڌ جي سرڪاري ڪاليجن ۾ انٽرميڊيٽ جي شاگردن جي حاضري کي يقيني بڻائڻ جي لاءِ فيشل ريڪگنیشن بيس آن لائين",
+   "tt": [
+    "اعلان",
+    "حاضري",
+    "سرڪاري",
+    "سنڌ",
+    "شروع",
+    "لائين",
+    "نظام",
+    "ڪاليجن",
+    "ڪرڻ"
+   ],
+   "bt": [
+    "ائٽينڊنس",
+    "اعلان",
+    "انٽرميڊيٽ",
+    "اهي",
+    "بيس",
+    "بڻائڻ",
+    "حاضري",
+    "ريڪگنيشن",
+    "سرڪاري",
+    "سسٽم",
+    "سنڌ",
+    "شاگردن",
+    "شروع",
+    "طور",
+    "فوري",
+    "فيشل",
+    "فيصلو",
+    "لائين",
+    "نظام",
+    "يقيني",
+    "ڪاليجن",
+    "ڪرڻ"
+   ]
   }
  ],
  "repeat_log": [
@@ -13237,7 +13276,7 @@
  },
  "quality": {
   "date": "2026-12-30",
-  "editor_fixed": 22,
+  "editor_fixed": 23,
   "editor_rejected": 3,
   "kawish_rejected": 1,
   "kawish_crosschecked": 0,
