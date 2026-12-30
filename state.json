@@ -1,14 +1,5 @@
 {
  "seen": {
-  "18fbe8b3c9af1b53": 1798005687.5063167,
-  "62258c412d96e5ac": 1798005723.7475288,
-  "f7f0be8fa031c2d7": 1798005723.747531,
-  "db524cdcf32e9d02": 1798005723.7475324,
-  "b44e6e0d91852f01": 1798005723.7475336,
-  "9731ec7a76c04bf4": 1798005728.1332633,
-  "4fda1fdb408a5e42": 1798005728.1332667,
-  "36fa4a904232e62d": 1798005728.1332679,
-  "d4e3d1fc477c9937": 1798005743.0880024,
   "b155b92b783368ac": 1798007078.489699,
   "37ea549c63657e3f": 1798007078.4897013,
   "72d569a75f79bdd1": 1798007078.4897032,
@@ -1503,7 +1494,11 @@
   "5a0f8e3799212b38": 1798609875.687977,
   "1a9001c1a3c30876": 1798610499.6386123,
   "d12db28b36f0a89a": 1798610506.9571028,
-  "67328a46416a00b3": 1798610519.02292
+  "67328a46416a00b3": 1798610519.02292,
+  "75e7653ff9af4a45": 1798611065.0151758,
+  "62ac56186ceee196": 1798611065.0151782,
+  "47b24a53a3a699ba": 1798611065.0151792,
+  "45b54b99833234e0": 1798611065.0153441
  },
  "pending": {},
  "queue": [],
@@ -2476,12 +2471,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 11:01",
+  "time": "2026-12-30 11:11",
   "items": 14,
   "sample": [
    "Australia 346/10 & 228/10 v New Zealand 374/10 & 27/1 *",
-   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 127 & 179/10 *",
-   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 227/7 *"
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 127/1 & 179/10 *",
+   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 239/8 & 292/10 *"
   ]
  },
  "agri_news": {
@@ -7815,9 +7810,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 118,
-  "fail": 106,
-  "limit": 204
+  "ok": 121,
+  "fail": 111,
+  "limit": 210
  },
  "posted_heads": [
   {
@@ -8142,7 +8137,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 11:02",
+  "time": "2026-12-30 11:11",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8245,12 +8240,12 @@
  },
  "article_diag": {
   "date": "2026-12-30",
-  "tried": 14,
-  "decoded": 14,
-  "text": 14,
-  "story": 11
+  "tried": 15,
+  "decoded": 15,
+  "text": 15,
+  "story": 12
  },
- "ai_last_error": "11:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8292,7 +8287,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 56,
+   "ok": 57,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8300,7 +8295,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 64,
+   "ok": 65,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8308,7 +8303,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 64,
+   "ok": 65,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8316,7 +8311,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8324,7 +8319,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8332,7 +8327,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8341,14 +8336,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 69,
+   "fail": 70,
    "items": 10,
-   "fail_streak": 1000,
+   "fail_streak": 1001,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 69,
+   "ok": 70,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9296,13 +9291,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 04:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 04:55",
    "ok": true,
    "n": 0,
@@ -9570,6 +9558,13 @@
   },
   {
    "t": "12-30 11:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 11:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13431,11 +13426,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 22:51",
-   "new": "سنڌ جي وحدت تي ڪوبه ٺاهه نه ٿيندو: صدر زرداري",
-   "old": "ڪراچي سنڌ جي شهه رڳ آهي: صدر آصف علي زرداري"
-  },
-  {
    "t": "12-28 00:16",
    "new": "ڪراچي سنڌ جي شهه رڳ آهي: صدر زرداري",
    "old": "ڪراچي سنڌ جي شهه رڳ آهي: صدر آصف علي زرداري"
@@ -13579,6 +13569,11 @@
    "t": "12-30 11:01",
    "new": "جاز ڪيش، ايزي پيسا سميت ڊجيٽل والٽس سروسز معطل",
    "old": "موبائيل بئنڪنگ واهپيدار هوشيار! سائبر حملي جي ڪوشش کانپوءِ ايپس عارضي "
+  },
+  {
+   "t": "12-30 11:11",
+   "new": "پاڪستان ۾ ڊجيٽل ادائيگي جون خدمتون متاثر",
+   "old": "موبائيل بئنڪنگ واهپيدار هوشيار! سائبر حملي جي ڪوشش کانپوءِ ايپس عارضي "
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13599,7 +13594,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
+  "repeat": 7
  },
  "_dup": true
 }
