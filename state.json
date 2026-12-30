@@ -1,10 +1,5 @@
 {
  "seen": {
-  "b155b92b783368ac": 1798007078.489699,
-  "37ea549c63657e3f": 1798007078.4897013,
-  "72d569a75f79bdd1": 1798007078.4897032,
-  "216b976bd7e1c8be": 1798007078.4897041,
-  "1c433fd53e5c3f57": 1798007078.4898593,
   "de0e09b98d729000": 1798008123.5697591,
   "e22572fa390817fd": 1798008123.5697618,
   "75b145e2c91b6e6f": 1798008123.5697634,
@@ -1500,7 +1495,11 @@
   "47b24a53a3a699ba": 1798611065.0151792,
   "45b54b99833234e0": 1798611065.0153441,
   "c5d2682029e54809": 1798611688.886997,
-  "9769ba85b8387543": 1798611688.8869991
+  "9769ba85b8387543": 1798611688.8869991,
+  "a2d4258637173cfd": 1798612281.701005,
+  "2f1f829af9c7ee13": 1798612281.701008,
+  "6fe3d495cac01b36": 1798612281.7010095,
+  "4f24ca56243508e6": 1798612281.7011476
  },
  "pending": {},
  "queue": [],
@@ -1518,7 +1517,7 @@
   "last_week": "",
   "last_check": "2026-12-30"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.1-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2473,12 +2472,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 11:22",
+  "time": "2026-12-30 11:31",
   "items": 14,
   "sample": [
-   "Australia 346/10 & 228/10 v New Zealand 27/1 & 374/10 *",
-   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 129/1 & 179/10 *",
-   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 254/8 *"
+   "Australia 346/10 & 228/10 v New Zealand 374/10 & 27/1 *",
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 136/1 & 179/10 *",
+   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 270/8 & 292/10 *"
   ]
  },
  "agri_news": {
@@ -7812,9 +7811,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 126,
-  "fail": 115,
-  "limit": 218
+  "ok": 131,
+  "fail": 120,
+  "limit": 230
  },
  "posted_heads": [
   {
@@ -8139,7 +8138,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 11:22",
+  "time": "2026-12-30 11:31",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8242,12 +8241,12 @@
  },
  "article_diag": {
   "date": "2026-12-30",
-  "tried": 15,
-  "decoded": 15,
-  "text": 15,
-  "story": 12
+  "tried": 16,
+  "decoded": 16,
+  "text": 16,
+  "story": 13
  },
- "ai_last_error": "11:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8289,7 +8288,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 58,
+   "ok": 59,
    "fail": 13,
    "items": 10,
    "fail_streak": 0,
@@ -8297,7 +8296,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 66,
+   "ok": 67,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8305,7 +8304,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 66,
+   "ok": 67,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8313,7 +8312,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8321,7 +8320,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8329,7 +8328,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8338,14 +8337,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 71,
+   "fail": 72,
    "items": 10,
-   "fail_streak": 1002,
+   "fail_streak": 1003,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 71,
+   "ok": 72,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8675,7 +8674,9 @@
    "gemini-3.8-flash",
    "gemini-3.7-flash",
    "gemini-3.5-flash",
-   "gemini-3.6-flash"
+   "gemini-3.6-flash",
+   "gemini-flash-lite-latest",
+   "gemini-3.5-flash-lite"
   ]
  },
  "tg_done": [
@@ -9285,13 +9286,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 05:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 05:10",
    "ok": true,
    "n": 0,
@@ -9559,6 +9553,13 @@
   },
   {
    "t": "12-30 11:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 11:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13352,11 +13353,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-28 00:16",
-   "new": "ڪراچي سنڌ جي شهه رڳ آهي: صدر زرداري",
-   "old": "ڪراچي سنڌ جي شهه رڳ آهي: صدر آصف علي زرداري"
-  },
-  {
    "t": "12-28 10:11",
    "new": "پاڪستان ۾ سوني اگهه جو تفصيل سامهون اچي ويو",
    "old": "مقامي ۽ عالمي مارڪيٽ ۾ سون ۽ چاندي مهانگي ٿي وئي"
@@ -13500,6 +13496,11 @@
    "t": "12-30 11:11",
    "new": "پاڪستان ۾ ڊجيٽل ادائيگي جون خدمتون متاثر",
    "old": "موبائيل بئنڪنگ واهپيدار هوشيار! سائبر حملي جي ڪوشش کانپوءِ ايپس عارضي "
+  },
+  {
+   "t": "12-30 11:31",
+   "new": "ڪراچي ۾ سيءَ جو زور، گرمفارمين گهٽجي 12 سينٽي گريڊ تائين پهتي",
+   "old": "بلوچستان جي ٿڌين هوائن ڪراچي ۾ سيءُ وڌائي ڇڏيو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13520,6 +13521,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
- }
+  "repeat": 8
+ },
+ "_dup": true
 }
