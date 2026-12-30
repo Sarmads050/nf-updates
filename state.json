@@ -1580,7 +1580,11 @@
   "47a783d397a8ca3b": 1798643474.838865,
   "e80e383a4211d5ac": 1798644057.6986918,
   "9748c22076a33dec": 1798644057.698972,
-  "2750290d220baa1c": 1798644082.3005302
+  "2750290d220baa1c": 1798644082.3005302,
+  "62af5b612a0810f3": 1798645257.4059002,
+  "1e7169075eb333ce": 1798645257.4059253,
+  "9935379497f708f3": 1798645257.4061902,
+  "a9b3ff8c2e1bcfc6": 1798645287.4206076
  },
  "pending": {},
  "queue": [],
@@ -2566,12 +2570,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 20:31",
+  "time": "2026-12-30 20:41",
   "items": 11,
   "sample": [
-   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 335/3 & 179/10 *",
-   "Colts Cricket Club 116/1 & 470/10 * v Kurunegala Youth Cricket Club 292/10 & 293/10",
-   "Police Sports Club 227/10 & 176/10 * v Nugegoda Sports Welfare Club 193/6 & 428/10"
+   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 335/3 & 179/10 *",
+   "Colts Cricket Club 470/10 & 116/1 * v Kurunegala Youth Cricket Club 292/10 & 293/10",
+   "Police Sports Club 176/10 & 227/10 * v Nugegoda Sports Welfare Club 428/10 & 193/6"
   ]
  },
  "agri_news": {
@@ -7889,9 +7893,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 303,
-  "fail": 254,
-  "limit": 476
+  "ok": 306,
+  "fail": 256,
+  "limit": 480
  },
  "posted_heads": [
   {
@@ -8216,7 +8220,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 20:31",
+  "time": "2026-12-30 20:41",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8324,7 +8328,7 @@
   "text": 27,
   "story": 23
  },
- "ai_last_error": "20:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "20:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8366,7 +8370,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 105,
+   "ok": 106,
    "fail": 21,
    "items": 10,
    "fail_streak": 0,
@@ -8374,7 +8378,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 117,
+   "ok": 118,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8382,7 +8386,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 117,
+   "ok": 118,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8390,7 +8394,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 123,
+   "ok": 124,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8398,7 +8402,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8406,7 +8410,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8415,14 +8419,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 126,
+   "fail": 127,
    "items": 10,
-   "fail_streak": 1057,
+   "fail_streak": 1058,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 126,
+   "ok": 127,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8660,8 +8664,8 @@
  "sindh_stream": {
   "date": "2026-12-30",
   "count": 12,
-  "last": 1798644069.3973145,
-  "city_i": 20,
+  "last": 1798645272.8339922,
+  "city_i": 24,
   "dry": 1798643485.2745154
  },
  "gemini_day_dead": {
@@ -9269,13 +9273,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 14:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 14:20",
    "ok": true,
    "n": 0,
@@ -9543,6 +9540,13 @@
   },
   {
    "t": "12-30 20:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 20:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13140,11 +13144,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-29 07:21",
-   "new": "موٽرسائيڪل لائسنس: سکيا واري مدت ختم",
-   "old": "موٽرسائيڪل لائسنس لاءِ 42 ڏينهن جو انتظار ختم"
-  },
-  {
    "t": "12-29 09:51",
    "new": "سنڌ جو ٿڌو ترين شهر موهن جو دڙو رڪارڊ",
    "old": "ڪراچي ۾ گرمي پد 8.5 ڊگري تائين ڪري پيو"
@@ -13288,6 +13287,11 @@
    "t": "12-30 17:57",
    "new": "صاحبزاده فرحان ٽي ٽوئنٽي رينڪنگ ۾ پهرين پوزيشن حاصل ڪري ورتي",
    "old": "صاحبزاده فرحان جي عالمي سطح تي پهرين پوزيشن"
+  },
+  {
+   "t": "12-30 20:41",
+   "new": "ايشيائي ترقياتي بئنڪ جو پاڪستان کي 468 ملين ڊالرن جو قرض",
+   "old": "صبح جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13308,6 +13312,7 @@
   "kawish_rejected": 1,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 17
- }
+  "repeat": 18
+ },
+ "_dup": true
 }
