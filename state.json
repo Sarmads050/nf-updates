@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c5e5e895f16a1352": 1798000478.1725655,
   "4553f8069a57d094": 1798000906.4056544,
   "a9876658d00ea7ce": 1798000906.4056575,
   "21a7a9e803a84460": 1798000906.405659,
@@ -1500,7 +1499,10 @@
   "86a1e6a41696856a": 1798601474.064619,
   "1c9854f5d63b98c2": 1798602691.5543897,
   "69a0135f0515af99": 1798605088.0296018,
-  "d398b3a1c1eb5815": 1798605088.0296047
+  "d398b3a1c1eb5815": 1798605088.0296047,
+  "31a2fd5a73bdf21c": 1798605679.8685918,
+  "e04dcdb72e01af20": 1798605679.868594,
+  "c83d2184b1176d14": 1798605679.868812
  },
  "pending": {},
  "queue": [],
@@ -2476,12 +2478,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 09:31",
+  "time": "2026-12-30 09:41",
   "items": 14,
   "sample": [
-   "Australia 346/10 & 228/10 v New Zealand 21 & 374/10 *",
-   "Burgher Recreation Club 142/10 & 369/7 v Badureliya Sports Club 49 & 179/10 *",
-   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 187/6 *"
+   "Australia 346/10 & 228/10 v New Zealand 374/10 & 27/1 *",
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 179/10 & 60 *",
+   "Colts Cricket Club 470/10 v Kurunegala Youth Cricket Club 292/10 & 191/6 *"
   ]
  },
  "agri_news": {
@@ -7815,9 +7817,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 97,
-  "fail": 85,
-  "limit": 166
+  "ok": 101,
+  "fail": 91,
+  "limit": 174
  },
  "posted_heads": [
   {
@@ -8142,7 +8144,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 09:31",
+  "time": "2026-12-30 09:41",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8245,12 +8247,12 @@
  },
  "article_diag": {
   "date": "2026-12-30",
-  "tried": 11,
-  "decoded": 11,
-  "text": 11,
-  "story": 8
+  "tried": 12,
+  "decoded": 12,
+  "text": 12,
+  "story": 9
  },
- "ai_last_error": "09:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8292,7 +8294,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 48,
+   "ok": 49,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8300,7 +8302,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 55,
+   "ok": 56,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8308,7 +8310,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 55,
+   "ok": 56,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8316,7 +8318,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8324,7 +8326,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8332,7 +8334,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8341,14 +8343,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 59,
+   "fail": 60,
    "items": 10,
-   "fail_streak": 990,
+   "fail_streak": 991,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8668,8 +8670,8 @@
   "date": "2026-12-30",
   "count": 0,
   "last": 1798573862.3002586,
-  "city_i": 8,
-  "dry": 1798605079.4290752
+  "city_i": 12,
+  "dry": 1798605672.2394338
  },
  "gemini_day_dead": {
   "day": "2026-12-29",
@@ -9296,13 +9298,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 03:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 03:20",
    "ok": true,
    "n": 0,
@@ -9570,6 +9565,13 @@
   },
   {
    "t": "12-30 09:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 09:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13427,11 +13429,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-27 18:21",
-   "new": "آصفه ڀٽو پاران امڙ بيبي بينظير کي ياد",
-   "old": "شهيد بينظير ڀٽو جو مفاهمتي فلسفو: موجوده بحرانن جو واحد حل"
-  },
-  {
    "t": "12-27 18:31",
    "new": "محمد اسحاق دار جو قائد اعظم جي 150 هين جنم ڏينهن تي پيغام",
    "old": "محمد شهباز شريف جو قائد اعظم جي 150 هين جنم ڏينهن تي پيغام"
@@ -13575,6 +13572,11 @@
    "t": "12-30 06:02",
    "new": "ڪڻڪ جي کوٽ سبب اٽي جي قيمت وڌڻ جو خطرو",
    "old": "سال 2026 ۾ مهانگي کاڌ خوراڪ جو چئلينج"
+  },
+  {
+   "t": "12-30 09:41",
+   "new": "پاڪستان ۾ سوناڻي اگهن ۾ واڌ",
+   "old": "پاڪستان ۾ سون جي اگهه ۾ واڌ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13595,6 +13597,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
- }
+  "repeat": 4
+ },
+ "_dup": true
 }
