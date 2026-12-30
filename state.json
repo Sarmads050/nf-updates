@@ -1524,7 +1524,16 @@
   "8f16967c0b1ce518": 1798620200.5746481,
   "b28fe9a789c3476d": 1798620200.5746489,
   "f8fdb90d4d18d78a": 1798620200.5746496,
-  "b1861355a46d845e": 1798620200.5748568
+  "b1861355a46d845e": 1798620200.5748568,
+  "e360a3311e94b4b3": 1798620671.9352748,
+  "e8976c6ad9cfc81c": 1798620671.9352784,
+  "f87df2eac8d61738": 1798620671.9352808,
+  "17e8028419e18074": 1798620671.935282,
+  "06c28923a386f6fb": 1798620671.9354904,
+  "3c590d3c3e1bf174": 1798620716.9255984,
+  "a1c7207f93076993": 1798620716.9256008,
+  "cde81a3b95663c45": 1798620716.925602,
+  "23f05960c3dc1fc5": 1798620716.925603
  },
  "pending": {},
  "queue": [],
@@ -2499,12 +2508,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-30 13:43",
+  "time": "2026-12-30 13:51",
   "items": 14,
   "sample": [
    "Australia 346/10 & 228/10 v New Zealand 27/1 & 374/10 *",
-   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 189/1 & 179/10 *",
-   "Colts Cricket Club 470/10 & 75/1 * v Kurunegala Youth Cricket Club 293/10 & 292/10"
+   "Burgher Recreation Club 369/7 & 142/10 v Badureliya Sports Club 202/1 & 179/10 *",
+   "Colts Cricket Club 101/1 & 470/10 * v Kurunegala Youth Cricket Club 293/10 & 292/10"
   ]
  },
  "agri_news": {
@@ -7822,9 +7831,9 @@
  },
  "ai_usage": {
   "date": "2026-12-30",
-  "ok": 165,
-  "fail": 142,
-  "limit": 280
+  "ok": 170,
+  "fail": 148,
+  "limit": 290
  },
  "posted_heads": [
   {
@@ -8149,7 +8158,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-30 13:43",
+  "time": "2026-12-30 13:51",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8252,12 +8261,12 @@
  },
  "article_diag": {
   "date": "2026-12-30",
-  "tried": 20,
-  "decoded": 18,
-  "text": 18,
-  "story": 15
+  "tried": 21,
+  "decoded": 19,
+  "text": 19,
+  "story": 16
  },
- "ai_last_error": "13:43 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "13:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-30",
   "models": [
@@ -8299,7 +8308,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-30",
-   "ok": 68,
+   "ok": 69,
    "fail": 16,
    "items": 10,
    "fail_streak": 0,
@@ -8307,7 +8316,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-30",
-   "ok": 78,
+   "ok": 79,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8315,7 +8324,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-30",
-   "ok": 78,
+   "ok": 79,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8323,7 +8332,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 81,
+   "ok": 82,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8331,7 +8340,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-30",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8339,7 +8348,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-30",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8348,14 +8357,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-30",
    "ok": 0,
-   "fail": 84,
+   "fail": 85,
    "items": 10,
-   "fail_streak": 1015,
+   "fail_streak": 1016,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-30",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9287,13 +9296,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 07:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 07:20",
    "ok": true,
    "n": 0,
@@ -9561,6 +9563,13 @@
   },
   {
    "t": "12-30 13:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-30 13:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13460,7 +13469,7 @@
  "quality": {
   "date": "2026-12-30",
   "editor_fixed": 11,
-  "editor_rejected": 2,
+  "editor_rejected": 3,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
