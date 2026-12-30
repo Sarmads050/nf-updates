@@ -1,18 +1,5 @@
 {
  "seen": {
-  "bc87ac860927c4aa": 1798065728.828546,
-  "f85072a51bf2f245": 1798065728.8285487,
-  "8e71bd90f9e8e729": 1798065728.8285499,
-  "9e924a179cdc7177": 1798065734.368677,
-  "5a7bb2b173a6fbb0": 1798065734.36868,
-  "51bba51af8627922": 1798065734.3686812,
-  "1f270134c3a8d786": 1798065734.3686821,
-  "5355dc478a33d6e0": 1798065734.3686833,
-  "fe5f1bab708667b1": 1798065734.3686843,
-  "37dff60d5e6bf2e2": 1798065734.368685,
-  "f2fcecf4f40f23b4": 1798065734.3686857,
-  "bd02ee3546bb19c8": 1798065734.3686867,
-  "fd19eb3f08ea0993": 1798065734.368811,
   "8a1f18bd26e26812": 1798066902.7506585,
   "f62432939c65f7a3": 1798068726.2346995,
   "90a569e79158f6da": 1798068726.234702,
@@ -1578,7 +1565,8 @@
   "5887ed5ec5bd2658": 1798669288.6050222,
   "7cfc041725541835": 1798669288.6050231,
   "634df553fe7fa4f4": 1798669288.6053607,
-  "bfd35ebd6bc0c232": 1798670455.9113243
+  "bfd35ebd6bc0c232": 1798670455.9113243,
+  "bbbc57e3ab3dd8ea": 1798671055.1098363
  },
  "pending": {},
  "queue": [],
@@ -2565,7 +2553,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-31 03:40",
+  "time": "2026-12-31 03:50",
   "items": 1,
   "sample": [
    "Adelaide Strikers v Melbourne Stars"
@@ -8269,7 +8257,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-31 03:40",
+  "time": "2026-12-31 03:50",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8419,7 +8407,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-31",
-   "ok": 23,
+   "ok": 24,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8427,7 +8415,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-31",
-   "ok": 24,
+   "ok": 25,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8435,7 +8423,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-31",
-   "ok": 24,
+   "ok": 25,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8443,7 +8431,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 24,
+   "ok": 25,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8451,7 +8439,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-31",
-   "ok": 24,
+   "ok": 25,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8459,7 +8447,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 24,
+   "ok": 25,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8468,14 +8456,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-31",
    "ok": 0,
-   "fail": 24,
+   "fail": 25,
    "items": 10,
-   "fail_streak": 1101,
+   "fail_streak": 1102,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-31",
-   "ok": 24,
+   "ok": 25,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9335,13 +9323,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 21:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 21:30",
    "ok": true,
    "n": 0,
@@ -9609,6 +9590,13 @@
   },
   {
    "t": "12-31 03:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-31 03:50",
    "ok": true,
    "n": 0,
    "ids": [],
