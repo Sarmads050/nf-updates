@@ -1,7 +1,5 @@
 {
  "seen": {
-  "7f6997e8a4685e6b": 1798089706.8822348,
-  "cd54cb8966a41434": 1798089706.8822386,
   "fc69f54679b60c9b": 1798090284.815537,
   "1678fcb148505104": 1798090325.8319933,
   "44e1413019320c43": 1798092128.4144235,
@@ -1550,7 +1548,9 @@
   "1ed69026764de3b2": 1798692226.940966,
   "a4536f682f728229": 1798692226.9409673,
   "b175f2af89780eff": 1798692226.9411352,
-  "3b458e966449c001": 1798693870.6413643
+  "3b458e966449c001": 1798693870.6413643,
+  "ede476764357c4ab": 1798695062.4483423,
+  "bfda3ed834ea777b": 1798695086.8530068
  },
  "pending": {},
  "queue": [],
@@ -1626,7 +1626,7 @@
  "sindh_single": {
   "date": "2026-12-31",
   "count": 0,
-  "last": 1798687296.7263172,
+  "last": 1798695085.504971,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1796,7 +1796,8 @@
    "77242c4af674a9ff",
    "b219ed4d2ecc7b4b",
    "ff2cb668187b74dc",
-   "f4beb7a2f9f24547"
+   "f4beb7a2f9f24547",
+   "bfda3ed834ea777b"
   ]
  },
  "last_post_id": "1444130002106066_122133200559503839",
@@ -2511,7 +2512,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-31 10:21",
+  "time": "2026-12-31 10:31",
   "items": 1,
   "sample": [
    "Adelaide Strikers v Melbourne Stars"
@@ -7904,9 +7905,9 @@
  },
  "ai_usage": {
   "date": "2026-12-31",
-  "ok": 141,
-  "fail": 122,
-  "limit": 238
+  "ok": 143,
+  "fail": 124,
+  "limit": 242
  },
  "posted_heads": [
   {
@@ -8231,7 +8232,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-31 10:21",
+  "time": "2026-12-31 10:31",
   "steps": []
  },
  "roundup_am": "2026-12-31",
@@ -8339,7 +8340,7 @@
   "text": 17,
   "story": 13
  },
- "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-31",
   "models": [
@@ -8381,7 +8382,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-31",
-   "ok": 60,
+   "ok": 61,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8390,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-31",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8398,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-31",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8406,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8413,7 +8414,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-31",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8421,7 +8422,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8430,14 +8431,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-31",
    "ok": 0,
-   "fail": 65,
+   "fail": 66,
    "items": 10,
-   "fail_streak": 1142,
+   "fail_streak": 1143,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-31",
-   "ok": 65,
+   "ok": 66,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8677,8 +8678,8 @@
   "date": "2026-12-31",
   "count": 1,
   "last": 1798693868.413607,
-  "city_i": 6,
-  "dry": 1798693285.6049995
+  "city_i": 10,
+  "dry": 1798695073.1914537
  },
  "gemini_day_dead": {
   "day": "2026-12-30",
@@ -9347,13 +9348,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-31 04:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-31 04:10",
    "ok": true,
    "n": 0,
@@ -9621,6 +9615,13 @@
   },
   {
    "t": "12-31 10:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-31 10:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13615,11 +13616,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-29 13:43",
-   "new": "پيپلز پارٽي بہ نون صوبن تي راضي ٿي ويندي: مصطفيٰ ڪمال",
-   "old": "نون صوبن جو عمل تيز ٿيندو: مصطفيٰ ڪمال"
-  },
-  {
    "t": "12-29 15:05",
    "new": "سنڌ | صنعتي شعبي لاءِ بجلي سستي ڪرڻ جو اعلان",
    "old": "صنعتي شعبي لاءِ بجلي 7 رپين تائين سستي ڪرڻ جو اعلان اڄ ٿيندو"
@@ -13763,6 +13759,11 @@
    "t": "12-31 09:43",
    "new": "پاڪستان ۾ سخت سردي جو لهر",
    "old": "پاڪستان ۾ موسم: پنجاب ۾ ڌند ۽ اتر ۾ سخت سردي"
+  },
+  {
+   "t": "12-31 10:31",
+   "new": "سنڌ | پيٽرول، ڊيزل ۽ بجلي جي قيمتن ۾ گهٽتائي",
+   "old": "سنڌ | پيٽروليم مصنوعات جي قيمتن جو اعلان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13783,6 +13784,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 4
- }
+  "repeat": 5
+ },
+ "_dup": true
 }
