@@ -1543,7 +1543,17 @@
   "cd1731e18a03c845": 1798743729.9448717,
   "beb86b078f871b78": 1798743729.9448729,
   "76098bcbec53ee97": 1798743729.944874,
-  "73c063623aa88543": 1798743729.9449954
+  "73c063623aa88543": 1798743729.9449954,
+  "b80e11df272e50df": 1798746675.3844182,
+  "1de48361026d57ee": 1798746675.3844209,
+  "ac8f729ec25242a7": 1798746675.3844216,
+  "12e33877528c79e2": 1798746675.384423,
+  "ccaab5ed997ee720": 1798746675.3844237,
+  "ea3231e05e1f0ed1": 1798746675.3844247,
+  "604f366f513303ac": 1798746675.3844254,
+  "19b3909548574f70": 1798746675.3844268,
+  "e94041755d526920": 1798746675.3844273,
+  "fa99c7a770dc1442": 1798746675.3845742
  },
  "pending": {},
  "queue": [],
@@ -2543,7 +2553,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 00:40",
+  "time": "2027-01-01 00:51",
   "items": 4,
   "sample": [
    "Madhesh Province v Nepal Police Club",
@@ -8042,9 +8052,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 12,
-  "fail": 11,
-  "limit": 22
+  "ok": 17,
+  "fail": 16,
+  "limit": 32
  },
  "posted_heads": [
   {
@@ -8369,7 +8379,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 00:40",
+  "time": "2027-01-01 00:51",
   "steps": []
  },
  "roundup_am": "2026-12-31",
@@ -8472,12 +8482,12 @@
  },
  "article_diag": {
   "date": "2027-01-01",
-  "tried": 2,
-  "decoded": 2,
-  "text": 2,
+  "tried": 3,
+  "decoded": 3,
+  "text": 3,
   "story": 1
  },
- "ai_last_error": "00:30 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "00:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8519,7 +8529,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8527,7 +8537,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8535,7 +8545,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8543,7 +8553,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8551,7 +8561,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8559,7 +8569,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8568,14 +8578,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 1230,
+   "fail_streak": 1231,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 5,
+   "ok": 6,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8913,8 +8923,8 @@
   "date": "2027-01-01",
   "count": 0,
   "last": 1798734066.5661485,
-  "city_i": 10,
-  "dry": 1798743683.0193222
+  "city_i": 14,
+  "dry": 1798746660.6369927
  },
  "gemini_day_dead": {
   "day": "2026-12-31",
@@ -9525,13 +9535,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-31 18:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-31 18:30",
    "ok": true,
    "n": 0,
@@ -9799,6 +9802,13 @@
   },
   {
    "t": "01-01 00:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 00:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13448,11 +13458,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-29 20:03",
-   "new": "پاڪستان جي 2026 جي ڪڻڪ بحران تي ڳالهه",
-   "old": "سال 2026 ۾ مهانگي کاڌ خوراڪ جو چئلينج"
-  },
-  {
    "t": "12-29 20:21",
    "new": "وفاقي ريئل اسٽيٽ ايڪٽ سنڌ جي وسيلن لاءِ خطرو: مسرور شاهه",
    "old": "وفاقي ريئل اسٽيٽ مئنيجمينٽ اٿارٽي ايڪٽ بابت پيپلز پارٽيءَ جواب ڏي"
@@ -13596,6 +13601,11 @@
    "t": "01-01 00:01",
    "new": "پاڪستان اولمپڪس ۾ ڪرڪيٽ جي آخري هنڌ لاءِ ويڙھه ۾ شامل",
    "old": "لاس اينجلس اولمپڪس 2028: ڪرڪيٽ لاءِ 5 ٽيمن جو اعلان"
+  },
+  {
+   "t": "01-01 00:51",
+   "new": "آمريڪا ۾ 2028ع جي اولمپڪس، پاڪستان ڪرڪيٽ ٽيم بابت اهم خبر",
+   "old": "لاس اينجلس اولمپڪس 2028: ڪرڪيٽ لاءِ 5 ٽيمن جو اعلان"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13616,6 +13626,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 1
- }
+  "repeat": 2
+ },
+ "_dup": true
 }
