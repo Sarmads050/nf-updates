@@ -1547,7 +1547,9 @@
   "4109c23e0bcd5be0": 1798698089.3351948,
   "25c3e46a49caeba0": 1798699291.2973444,
   "861872dbebdd2959": 1798699291.297346,
-  "db430c7d1e04dcbd": 1798699291.2973475
+  "db430c7d1e04dcbd": 1798699291.2973475,
+  "8289efbfdcbd7f2e": 1798700488.593313,
+  "c35fa0b9ae2f32b4": 1798700488.5933156
  },
  "pending": {},
  "queue": [],
@@ -1797,17 +1799,8 @@
    "bfda3ed834ea777b"
   ]
  },
- "last_post_id": "1444130002106066_122133210201503839",
+ "last_post_id": "1444130002106066_122133212427503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122133041505503839",
-   "title": "قومي ڪرڪيٽ ٽيم جي رانديگر صاحبزادي فرحان ٽي ٽوئنٽي انٽرنيشنل رئنڪنگ ۾ دنيا جو پهريون نمبر",
-   "t": 1798632769.693683,
-   "tags": [
-    "cricket"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122133041505503839"
-  },
   {
    "id": "1444130002106066_122133047139503839",
    "title": "سريلنڪا پاران نيوزيلينڊ خلاف ون ڊي اسڪواڊ جو اعلان",
@@ -2112,6 +2105,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122133210201503839"
+  },
+  {
+   "id": "1444130002106066_122133212427503839",
+   "title": "ايپسٽين ڪيئن سالن تائين جنسي ڏوھن کان بچندو رھيو؟ رپورٽ ۾ انڪشاف",
+   "t": 1798700503.2313163,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122133212427503839"
   }
  ],
  "share_sent": {
@@ -2511,7 +2516,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-31 11:51",
+  "time": "2026-12-31 12:01",
   "items": 1,
   "sample": [
    "Adelaide Strikers v Melbourne Stars"
@@ -2524,17 +2529,11 @@
  },
  "all_posts": {
   "date": "2026-12-31",
-  "count": 22,
-  "last": 1798699409.4406319
+  "count": 23,
+  "last": 1798700497.3268845
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130487107503839",
-    "sec": "public_news",
-    "cat": "transport_trade",
-    "t": 1797710511
-   },
    {
     "id": "1444130002106066_122130495885503839",
     "sec": "sindh_stream",
@@ -4928,6 +4927,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798699417
+   },
+   {
+    "id": "1444130002106066_122133212427503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1798700503
    }
   ]
  },
@@ -7904,15 +7909,11 @@
  },
  "ai_usage": {
   "date": "2026-12-31",
-  "ok": 158,
-  "fail": 138,
-  "limit": 270
+  "ok": 162,
+  "fail": 142,
+  "limit": 278
  },
  "posted_heads": [
-  {
-   "h": "Islamabad Traffic Police abolishes 42-day wait for motorcycle licences",
-   "t": 1798495369
-  },
   {
    "h": "Mobile data costs rise, quality lags",
    "t": 1798499022
@@ -8228,10 +8229,14 @@
   {
    "h": "آمريڪا ۾ چيني گاڏين تي پابندي، صدر ٽرمپ قانون تي صحيح ڪري ڇڏي",
    "t": 1798699417
+  },
+  {
+   "h": "ايپسٽين ڪيئن سالن تائين جنسي ڏوھن کان بچندو رھيو؟ رپورٽ ۾ اهم انڪشاف",
+   "t": 1798700503
   }
  ],
  "last_errors": {
-  "time": "2026-12-31 11:51",
+  "time": "2026-12-31 12:01",
   "steps": []
  },
  "roundup_am": "2026-12-31",
@@ -8339,7 +8344,7 @@
   "text": 17,
   "story": 13
  },
- "ai_last_error": "11:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-31",
   "models": [
@@ -8353,10 +8358,10 @@
  },
  "img_diag": {
   "date": "2026-12-31",
-  "tried": 20,
+  "tried": 21,
   "gemini": 0,
   "pollinations": 13,
-  "skip": 3,
+  "skip": 4,
   "fail": 3,
   "last_note": "pollinations 402 {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n",
   "mismatch": 1647,
@@ -8381,7 +8386,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-31",
-   "ok": 68,
+   "ok": 69,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8389,7 +8394,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-31",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8397,7 +8402,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-31",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8405,7 +8410,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8413,7 +8418,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-31",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8421,7 +8426,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8430,14 +8435,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-31",
    "ok": 0,
-   "fail": 74,
+   "fail": 75,
    "items": 10,
-   "fail_streak": 1151,
+   "fail_streak": 1152,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-31",
-   "ok": 74,
+   "ok": 75,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8575,18 +8580,18 @@
  "region_posts": {
   "date": "2026-12-31",
   "district": 0,
-  "sindh": 5,
+  "sindh": 6,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 2,
+  "posted": 0,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-31 11",
+ "report_hour": "2026-12-31 12",
  "kawish_upload_times": {
   "_date": "2026-12-31",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8675,9 +8680,9 @@
  },
  "sindh_stream": {
   "date": "2026-12-31",
-  "count": 4,
-  "last": 1798699289.4507618,
-  "city_i": 4,
+  "count": 5,
+  "last": 1798700486.9207292,
+  "city_i": 8,
   "dry": 1798695073.1914537
  },
  "gemini_day_dead": {
@@ -9325,6 +9330,14 @@
    "t": 1798699417,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "c5e1e3f15d702655",
+   "h": "ايپسٽين ڪيئن سالن تائين مبينا جنسي ڏوهن کان بچندو رهيو؟ رپورٽ ۾ انڪشاف",
+   "x": "آمريڪا ۾ بدنام جنسي ڏوهاري جيفري ايپسٽين جي مبينا ڏوهن بابت نوان انڪشاف سامهون اچي ويا آهن. نيو ميڪسيڪو ۾ قائم سندس اڳوڻي فارم هائوس ’زورو رينچ‘ بابت جاچ ڪندڙ ڪميشن پنهنجي رپورٽ ۾ انڪشاف ڪيو آهي ته ايپسٽين دولت، بااثر شخصيتن سان ويجهن لاڳاپن ۽ اثر رسوخ ذريعي سالن تائين عورتن سان مبينا جنسي زيادتين ۽ انساني اسمگلنگ جهڙن ڏوهن تي قانوني ڪارروائي کان بچندو رهيو. ڪميشن جي رپورٽ موجب ايپسٽين جا بااثر ماڻهن سان لاڳاپا کيس احتساب کان بچائڻ ۾ مددگار ثابت ٿيا.",
+   "t": 1798700503,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9338,13 +9351,6 @@
   "last": 1798545848.4319804
  },
  "tg_debug": [
-  {
-   "t": "12-31 05:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "12-31 05:40",
    "ok": true,
@@ -9613,6 +9619,13 @@
   },
   {
    "t": "12-31 11:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-31 12:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13522,6 +13535,48 @@
     "ڊونلڊ",
     "گاڏين"
    ]
+  },
+  {
+   "t": 1798700503,
+   "h": "ايپسٽين ڪيئن سالن تائين مبينا جنسي ڏوهن کان بچندو رهيو؟ رپورٽ ۾ انڪشاف",
+   "b": "آمريڪا ۾ بدنام جنسي ڏوهاري جيفري ايپسٽين جي مبينا ڏوهن بابت نوان انڪشاف سامهون اچي ويا آهن.",
+   "tt": [
+    "انڪشاف",
+    "ايپسٽين",
+    "بچندو",
+    "تائين",
+    "جنسي",
+    "رهيو؟",
+    "رپورٽ",
+    "سالن",
+    "مبينا",
+    "ڏوهن",
+    "ڪان",
+    "ڪيئن"
+   ],
+   "bt": [
+    "امريڪا",
+    "انڪشاف",
+    "اهن",
+    "ايپسٽين",
+    "اچي",
+    "بابت",
+    "بدنام",
+    "بچندو",
+    "تائين",
+    "جنسي",
+    "جيفري",
+    "رهيو؟",
+    "رپورٽ",
+    "سالن",
+    "سامهون",
+    "مبينا",
+    "نوان",
+    "ڏوهاري",
+    "ڏوهن",
+    "ڪان",
+    "ڪيئن"
+   ]
   }
  ],
  "repeat_log": [
@@ -13689,7 +13744,7 @@
  },
  "quality": {
   "date": "2026-12-31",
-  "editor_fixed": 16,
+  "editor_fixed": 17,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
