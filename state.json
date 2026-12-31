@@ -1,6 +1,5 @@
 {
  "seen": {
-  "5586e38621b2809b": 1798116753.7626154,
   "9b0379db7f8cc179": 1798118505.0360518,
   "c254719eb32b48c9": 1798119666.443107,
   "d4d6be70061e6569": 1798122107.6032295,
@@ -1559,7 +1558,7 @@
  "tg_offset": 92058811,
  "daily": {
   "date": "2026-12-31",
-  "count": 1
+  "count": 2
  },
  "last_digest": "2026-12-31",
  "alert_day": "2026-12-14",
@@ -1617,7 +1616,7 @@
   ]
  },
  "last_daily": "2026-12-31",
- "roundup_pm": "2026-12-30",
+ "roundup_pm": "2026-12-31",
  "replied": [
   "122131190415503839_2132488727402538",
   "122132622261503839_1860908534958411"
@@ -1803,7 +1802,7 @@
    "b2c32bee21788c58"
   ]
  },
- "last_post_id": "1444130002106066_122133269805503839",
+ "last_post_id": "1444130002106066_122133271347503839",
  "shareable": [
   {
    "id": "1444130002106066_122133129609503839",
@@ -2531,10 +2530,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-31 17:51",
-  "items": 1,
+  "time": "2026-12-31 18:01",
+  "items": 2,
   "sample": [
-   "Adelaide Strikers 167/5 v Melbourne Stars 103/10 *"
+   "Adelaide Strikers 167/5 v Melbourne Stars 103/10 *",
+   "Melbourne Renegades v Sydney Sixers"
   ]
  },
  "agri_news": {
@@ -2544,8 +2544,8 @@
  },
  "all_posts": {
   "date": "2026-12-31",
-  "count": 35,
-  "last": 1798721509.1727219
+  "count": 36,
+  "last": 1798722103.1269014
  },
  "perf": {
   "posts": [
@@ -7972,9 +7972,9 @@
  },
  "ai_usage": {
   "date": "2026-12-31",
-  "ok": 262,
-  "fail": 201,
-  "limit": 399
+  "ok": 264,
+  "fail": 203,
+  "limit": 403
  },
  "posted_heads": [
   {
@@ -8299,7 +8299,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-31 17:51",
+  "time": "2026-12-31 18:01",
   "steps": []
  },
  "roundup_am": "2026-12-31",
@@ -8407,7 +8407,7 @@
   "text": 19,
   "story": 14
  },
- "ai_last_error": "17:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "18:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-31",
   "models": [
@@ -8449,7 +8449,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-31",
-   "ok": 103,
+   "ok": 104,
    "fail": 8,
    "items": 10,
    "fail_streak": 0,
@@ -8457,7 +8457,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-31",
-   "ok": 109,
+   "ok": 110,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8465,7 +8465,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-31",
-   "ok": 109,
+   "ok": 110,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8473,7 +8473,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 111,
+   "ok": 112,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8481,7 +8481,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-31",
-   "ok": 111,
+   "ok": 112,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8489,7 +8489,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 111,
+   "ok": 112,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8498,14 +8498,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-31",
    "ok": 0,
-   "fail": 111,
+   "fail": 112,
    "items": 10,
-   "fail_streak": 1188,
+   "fail_streak": 1189,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-31",
-   "ok": 111,
+   "ok": 112,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8740,18 +8740,18 @@
  "region_posts": {
   "date": "2026-12-31",
   "district": 0,
-  "sindh": 18,
+  "sindh": 19,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 4,
+  "posted": 0,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-31 17",
+ "report_hour": "2026-12-31 18",
  "kawish_upload_times": {
   "_date": "2026-12-31",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9481,13 +9481,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-31 11:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-31 11:41",
    "ok": true,
    "n": 0,
@@ -9755,6 +9748,13 @@
   },
   {
    "t": "12-31 17:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-31 18:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13570,6 +13570,57 @@
     "گهٽ",
     "گهٽجي",
     "گوشوارا"
+   ]
+  },
+  {
+   "t": 1798722103,
+   "h": "شام جون سنڌ جون اهم خبرون",
+   "b": "31 ڊسمبر 2026 1️⃣ ملڪ ۾ روايتي ڊسپوزيبل سرنجن جي استعمال تي پابندي لاڳو ڊرگ ريگيوليٽري اٿارٽي پاڪستان پهرين",
+   "tt": [
+    "اهم",
+    "خبرون",
+    "سنڌ",
+    "شام"
+   ],
+   "bt": [
+    "#31",
+    "اجازت",
+    "استعمال",
+    "اهم",
+    "اهي",
+    "اهڙين",
+    "اٿارٽي",
+    "جنوري",
+    "خبرون",
+    "روايتي",
+    "ريگيوليٽري",
+    "رڳو",
+    "سرنجن",
+    "سرڪاري",
+    "سنڌ",
+    "سڄي",
+    "شام",
+    "شعبي",
+    "صحت",
+    "صوبن",
+    "لاڳو",
+    "لڳائي",
+    "ملڪ",
+    "موجب",
+    "هاڻي",
+    "هوندي",
+    "وزارت",
+    "ٻيهر",
+    "پابندي",
+    "پاڪستان",
+    "پهرين",
+    "ٿيندڙ",
+    "ڇڏي",
+    "ڊرگ",
+    "ڊسمبر",
+    "ڊسپوزيبل",
+    "ڪان",
+    "ڪانپوء"
    ]
   }
  ],
