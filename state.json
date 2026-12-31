@@ -1550,7 +1550,13 @@
   "9102f14eebacd986": 1798747280.32549,
   "b1093f609882643b": 1798747280.3254907,
   "7b7205db31eaf3a3": 1798747280.3254917,
-  "2a15ea31e480142d": 1798747280.3256938
+  "2a15ea31e480142d": 1798747280.3256938,
+  "60a8a42ed787207a": 1798750269.114989,
+  "40c469fef959e10c": 1798750269.1149917,
+  "f9f141402283d6e2": 1798750269.1149929,
+  "692975b6b32ab5ef": 1798750269.1149936,
+  "8691562fa416471b": 1798750269.1151302,
+  "49c21b9419f46668": 1798750289.223973
  },
  "pending": {},
  "queue": [],
@@ -2549,7 +2555,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 01:40",
+  "time": "2027-01-01 01:51",
   "items": 4,
   "sample": [
    "Madhesh Province v Nepal Police Club",
@@ -8048,9 +8054,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 25,
-  "fail": 21,
-  "limit": 42
+  "ok": 29,
+  "fail": 24,
+  "limit": 48
  },
  "posted_heads": [
   {
@@ -8375,7 +8381,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 01:40",
+  "time": "2027-01-01 01:51",
   "steps": []
  },
  "roundup_am": "2026-12-31",
@@ -8478,12 +8484,12 @@
  },
  "article_diag": {
   "date": "2027-01-01",
-  "tried": 4,
-  "decoded": 4,
-  "text": 4,
-  "story": 2
+  "tried": 5,
+  "decoded": 5,
+  "text": 5,
+  "story": 3
  },
- "ai_last_error": "01:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "01:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8525,7 +8531,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 11,
+   "ok": 12,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8533,7 +8539,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 11,
+   "ok": 12,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8541,7 +8547,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 11,
+   "ok": 12,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8549,7 +8555,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 11,
+   "ok": 12,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8557,7 +8563,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 11,
+   "ok": 12,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8565,7 +8571,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 11,
+   "ok": 12,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8574,14 +8580,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 11,
+   "fail": 12,
    "items": 10,
-   "fail_streak": 1236,
+   "fail_streak": 1237,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 11,
+   "ok": 12,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8919,8 +8925,8 @@
   "date": "2027-01-01",
   "count": 0,
   "last": 1798734066.5661485,
-  "city_i": 18,
-  "dry": 1798747275.734648
+  "city_i": 22,
+  "dry": 1798750263.82703
  },
  "gemini_day_dead": {
   "day": "2026-12-31",
@@ -9539,13 +9545,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-31 19:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-31 19:30",
    "ok": true,
    "n": 0,
@@ -9813,6 +9812,13 @@
   },
   {
    "t": "01-01 01:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 01:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13500,11 +13506,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-29 20:21",
-   "new": "وفاقي ريئل اسٽيٽ ايڪٽ سنڌ جي وسيلن لاءِ خطرو: مسرور شاهه",
-   "old": "وفاقي ريئل اسٽيٽ مئنيجمينٽ اٿارٽي ايڪٽ بابت پيپلز پارٽيءَ جواب ڏي"
-  },
-  {
    "t": "12-30 04:31",
    "new": "برآمدات وڌائڻ لاءِ صنعتي بجلي جو اگهه سستو",
    "old": "صنعتي شعبي لاءِ بجلي 7 رپين تائين سستي ڪرڻ جو اعلان اڄ ٿيندو"
@@ -13648,6 +13649,11 @@
    "t": "01-01 00:51",
    "new": "آمريڪا ۾ 2028ع جي اولمپڪس، پاڪستان ڪرڪيٽ ٽيم بابت اهم خبر",
    "old": "لاس اينجلس اولمپڪس 2028: ڪرڪيٽ لاءِ 5 ٽيمن جو اعلان"
+  },
+  {
+   "t": "01-01 01:51",
+   "new": "بجلي جو اگهه سستو",
+   "old": "جنوري کان صنعتي بجلي جو اگهه سستو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13668,6 +13674,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 2
- }
+  "repeat": 3
+ },
+ "_dup": true
 }
