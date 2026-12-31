@@ -1522,7 +1522,9 @@
   "6a028fdd49f32715": 1798703615.5749767,
   "38b16ae02c0964b2": 1798704830.9247496,
   "281a9c2281ac871b": 1798707916.095446,
-  "79cea9078fb606bd": 1798709015.039377
+  "79cea9078fb606bd": 1798709015.039377,
+  "4b6c659ef97133dd": 1798710094.2223363,
+  "a8899a407662880e": 1798710094.2223387
  },
  "pending": {},
  "queue": [],
@@ -1540,7 +1542,7 @@
   "last_week": "",
   "last_check": "2026-12-31"
  },
- "gemini_model": "gemini-3.6-flash",
+ "gemini_model": "gemini-flash-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1598,7 +1600,7 @@
  "sindh_single": {
   "date": "2026-12-31",
   "count": 1,
-  "last": 1798702889.669759,
+  "last": 1798710107.7788913,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -2492,10 +2494,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-31 14:31",
+  "time": "2026-12-31 14:42",
   "items": 1,
   "sample": [
-   "Adelaide Strikers 145/3 * v Melbourne Stars"
+   "Adelaide Strikers 166/4 * v Melbourne Stars"
   ]
  },
  "agri_news": {
@@ -7933,7 +7935,7 @@
  },
  "ai_usage": {
   "date": "2026-12-31",
-  "ok": 183,
+  "ok": 185,
   "fail": 157,
   "limit": 305
  },
@@ -8260,7 +8262,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-31 14:31",
+  "time": "2026-12-31 14:42",
   "steps": []
  },
  "roundup_am": "2026-12-31",
@@ -8410,7 +8412,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-31",
-   "ok": 84,
+   "ok": 85,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8418,7 +8420,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-31",
-   "ok": 90,
+   "ok": 91,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8426,7 +8428,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-31",
-   "ok": 90,
+   "ok": 91,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8434,7 +8436,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8442,7 +8444,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-31",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8450,7 +8452,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8459,14 +8461,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-31",
    "ok": 0,
-   "fail": 91,
+   "fail": 92,
    "items": 10,
-   "fail_streak": 1168,
+   "fail_streak": 1169,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-31",
-   "ok": 91,
+   "ok": 92,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8705,9 +8707,9 @@
  "sindh_stream": {
   "date": "2026-12-31",
   "count": 8,
-  "last": 1798708876.558181,
-  "city_i": 22,
-  "dry": 1798709015.0393796
+  "last": 1798710059.8371131,
+  "city_i": 4,
+  "dry": 1798710094.2223403
  },
  "gemini_day_dead": {
   "day": "2026-12-31",
@@ -9372,13 +9374,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-31 08:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-31 08:20",
    "ok": true,
    "n": 0,
@@ -9646,6 +9641,13 @@
   },
   {
    "t": "12-31 14:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-31 14:40",
    "ok": true,
    "n": 0,
    "ids": [],
