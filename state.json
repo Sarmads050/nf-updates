@@ -1552,7 +1552,27 @@
   "bfd35ebd6bc0c232": 1798670455.9113243,
   "bbbc57e3ab3dd8ea": 1798671055.1098363,
   "dd2d13e9da8f1048": 1798672271.0634677,
-  "61052e16d1d40f1a": 1798672271.0636563
+  "61052e16d1d40f1a": 1798672271.0636563,
+  "5ec71dd14afa67e2": 1798675309.2486804,
+  "0a37afc0d5f47fd4": 1798675309.2486832,
+  "90e0049e188136d9": 1798675309.2486844,
+  "901d6ce9c94147b3": 1798675309.2486851,
+  "9a41d7db9b0b97fb": 1798675309.2486856,
+  "919278c7aa0c5cbe": 1798675309.2486866,
+  "4335ae8d18fcb36d": 1798675309.248687,
+  "0eaa300fe94e0abd": 1798675309.2486875,
+  "34a038b77a77e0f2": 1798675309.2486887,
+  "a3f999bb058b856f": 1798675309.2486892,
+  "269a975f0b0b0289": 1798675321.798135,
+  "cf92a942de0dceaa": 1798675321.7981372,
+  "32152b3665b506d8": 1798675321.7981384,
+  "f9f0f345c8bd5e4c": 1798675321.798139,
+  "df75d6ae9198d029": 1798675321.7981398,
+  "34ba3c086e884774": 1798675321.798141,
+  "3386451842818efb": 1798675321.7981415,
+  "aa0a2f50edbd40bb": 1798675321.7981422,
+  "b497c65e942890a2": 1798675321.7981427,
+  "64deefd21f7a899c": 1798675321.7983909
  },
  "pending": {},
  "queue": [],
@@ -2540,7 +2560,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-31 04:50",
+  "time": "2026-12-31 05:02",
   "items": 1,
   "sample": [
    "Adelaide Strikers v Melbourne Stars"
@@ -7917,9 +7937,9 @@
  },
  "ai_usage": {
   "date": "2026-12-31",
-  "ok": 51,
-  "fail": 45,
-  "limit": 84
+  "ok": 56,
+  "fail": 50,
+  "limit": 94
  },
  "posted_heads": [
   {
@@ -8244,7 +8264,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-31 04:50",
+  "time": "2026-12-31 05:02",
   "steps": []
  },
  "roundup_am": "2026-12-30",
@@ -8347,12 +8367,12 @@
  },
  "article_diag": {
   "date": "2026-12-31",
-  "tried": 7,
-  "decoded": 7,
-  "text": 6,
-  "story": 5
+  "tried": 8,
+  "decoded": 8,
+  "text": 7,
+  "story": 6
  },
- "ai_last_error": "04:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "05:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-31",
   "models": [
@@ -8394,7 +8414,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-31",
-   "ok": 30,
+   "ok": 31,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8402,7 +8422,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-31",
-   "ok": 31,
+   "ok": 32,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8410,7 +8430,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-31",
-   "ok": 31,
+   "ok": 32,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8418,7 +8438,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 31,
+   "ok": 32,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8426,7 +8446,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-31",
-   "ok": 31,
+   "ok": 32,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8434,7 +8454,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 31,
+   "ok": 32,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8443,14 +8463,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-31",
    "ok": 0,
-   "fail": 31,
+   "fail": 32,
    "items": 10,
-   "fail_streak": 1108,
+   "fail_streak": 1109,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-31",
-   "ok": 31,
+   "ok": 32,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8592,14 +8612,14 @@
   "pakistan": 6
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 0,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2026-12-31 04",
+ "report_hour": "2026-12-31 05",
  "kawish_upload_times": {
   "_date": "2026-12-31",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8690,8 +8710,8 @@
   "date": "2026-12-31",
   "count": 0,
   "last": 1798647673.9463203,
-  "city_i": 20,
-  "dry": 1798672263.4066072
+  "city_i": 24,
+  "dry": 1798675283.452811
  },
  "gemini_day_dead": {
   "day": "2026-12-30",
@@ -9310,13 +9330,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-30 22:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-30 22:40",
    "ok": true,
    "n": 0,
@@ -9584,6 +9597,13 @@
   },
   {
    "t": "12-31 04:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-31 05:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13316,11 +13336,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-29 10:41",
-   "new": "نادرا فنگر پرنٽس مسئلي جي حل لاءِ نئون نظام متعارف ڪرائي ڇڏيو",
-   "old": "نادرا جو فنگر پرنٽس جو متبادل آڻڻ جو حڪم"
-  },
-  {
    "t": "12-29 12:01",
    "new": "پي ايس ايل 12 لاءِ شاداب خان اسلام آباد يونائيٽيڊ جو ڪپتان برقرار",
    "old": "شاداب خان اسلام آباد يونائيٽيڊ جو ڪپتان برقرار"
@@ -13464,6 +13479,11 @@
    "t": "12-31 01:41",
    "new": "پيٽرول اگهه برقرار، ڊيزل سستو",
    "old": "سنڌ | پيٽروليم مصنوعات جي قيمتن جو اعلان"
+  },
+  {
+   "t": "12-31 05:02",
+   "new": "پاڪستان کي آبپاشي ۽ ٻوڏ جي بچاءُ لاءِ قرض منظور",
+   "old": "صبح جون سنڌ جون اهم خبرون"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13484,6 +13504,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 1
- }
+  "repeat": 2
+ },
+ "_dup": true
 }
