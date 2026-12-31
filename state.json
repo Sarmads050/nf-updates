@@ -1,7 +1,5 @@
 {
  "seen": {
-  "fc69f54679b60c9b": 1798090284.815537,
-  "1678fcb148505104": 1798090325.8319933,
   "44e1413019320c43": 1798092128.4144235,
   "c89739057ca4164d": 1798092128.4144263,
   "745ea3687089ec98": 1798092128.4144273,
@@ -1550,7 +1548,8 @@
   "b175f2af89780eff": 1798692226.9411352,
   "3b458e966449c001": 1798693870.6413643,
   "ede476764357c4ab": 1798695062.4483423,
-  "bfda3ed834ea777b": 1798695086.8530068
+  "bfda3ed834ea777b": 1798695086.8530068,
+  "92bc9171677aed5b": 1798695676.9142427
  },
  "pending": {},
  "queue": [],
@@ -2512,7 +2511,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2026-12-31 10:31",
+  "time": "2026-12-31 10:41",
   "items": 1,
   "sample": [
    "Adelaide Strikers v Melbourne Stars"
@@ -7905,9 +7904,9 @@
  },
  "ai_usage": {
   "date": "2026-12-31",
-  "ok": 143,
-  "fail": 124,
-  "limit": 242
+  "ok": 145,
+  "fail": 126,
+  "limit": 246
  },
  "posted_heads": [
   {
@@ -8232,7 +8231,7 @@
   }
  ],
  "last_errors": {
-  "time": "2026-12-31 10:31",
+  "time": "2026-12-31 10:41",
   "steps": []
  },
  "roundup_am": "2026-12-31",
@@ -8340,7 +8339,7 @@
   "text": 17,
   "story": 13
  },
- "ai_last_error": "10:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2026-12-31",
   "models": [
@@ -8382,7 +8381,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2026-12-31",
-   "ok": 61,
+   "ok": 62,
    "fail": 5,
    "items": 10,
    "fail_streak": 0,
@@ -8390,7 +8389,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2026-12-31",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8398,7 +8397,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2026-12-31",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8406,7 +8405,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8414,7 +8413,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2026-12-31",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8422,7 +8421,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2026-12-31",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8431,14 +8430,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2026-12-31",
    "ok": 0,
-   "fail": 66,
+   "fail": 67,
    "items": 10,
-   "fail_streak": 1143,
+   "fail_streak": 1144,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2026-12-31",
-   "ok": 66,
+   "ok": 67,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8677,8 +8676,8 @@
  "sindh_stream": {
   "date": "2026-12-31",
   "count": 1,
-  "last": 1798693868.413607,
-  "city_i": 10,
+  "last": 1798695666.6905212,
+  "city_i": 14,
   "dry": 1798695073.1914537
  },
  "gemini_day_dead": {
@@ -9348,13 +9347,6 @@
  },
  "tg_debug": [
   {
-   "t": "12-31 04:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "12-31 04:20",
    "ok": true,
    "n": 0,
@@ -9622,6 +9614,13 @@
   },
   {
    "t": "12-31 10:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "12-31 10:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13616,11 +13615,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-29 15:05",
-   "new": "سنڌ | صنعتي شعبي لاءِ بجلي سستي ڪرڻ جو اعلان",
-   "old": "صنعتي شعبي لاءِ بجلي 7 رپين تائين سستي ڪرڻ جو اعلان اڄ ٿيندو"
-  },
-  {
    "t": "12-29 18:13",
    "new": "خواجا آصف جي بيان تي ردعمل ضرور ايندو: فيصل ڪريم ڪُنڊي",
    "old": "خواجہ آصف جي بيانن تي خاموش نه رھنداسين: فيصل ڪريم ڪنڊي"
@@ -13764,6 +13758,11 @@
    "t": "12-31 10:31",
    "new": "سنڌ | پيٽرول، ڊيزل ۽ بجلي جي قيمتن ۾ گهٽتائي",
    "old": "سنڌ | پيٽروليم مصنوعات جي قيمتن جو اعلان"
+  },
+  {
+   "t": "12-31 10:41",
+   "new": "نون صوبن جي مخالفت تي خواجا آصف صدر زرداري کي ڪھڙي صلاح ڏني؟",
+   "old": "سنڌ جي ورهاڱي بابت بيان سياسي هئا: راڻا ثناءُ الله"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13784,7 +13783,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 5
+  "repeat": 6
  },
  "_dup": true
 }
