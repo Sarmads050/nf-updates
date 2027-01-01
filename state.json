@@ -1605,7 +1605,12 @@
   "321dd81e48623cc3": 1798822293.6951377,
   "1adbde372fe8a34f": 1798822293.6951396,
   "a8a9069bd059f34f": 1798825247.113797,
-  "0172bce02110cd94": 1798825270.412259
+  "0172bce02110cd94": 1798825270.412259,
+  "af4bff7bde3787da": 1798827051.7935538,
+  "598c31b74b8fc205": 1798827051.7949612,
+  "ff9357a2a94afb7a": 1798827051.7949853,
+  "e1a646c6022ebf4c": 1798827051.7950008,
+  "933153eac09eea2a": 1798827051.7950168
  },
  "pending": {
   "culture2027-01-01": {
@@ -1621,7 +1626,17 @@
   }
  },
  "queue": [],
- "jobs": [],
+ "jobs": [
+  {
+   "key": "af4bff7bde3787da",
+   "title": "Oman Extends Loan Instalment Deferral for Citizens Laid Off From Jobs",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDY5WEtXdjVWMGcxekc0cHVJdGFyaHV6OVdsZHhrTGxCa1dkTWI4eHFicDl3MmJjNFNuN0UyYnZ1eHZOTWxRLUxKVDFhRFJpUlNRZWhmemdXV1R0S0RGUTdkRVI3bEM4QzgyQkZLMnhwdklPcDdTOGRCa09PbzNmWXFHUFpjQ084NWhBLQ?oc=5",
+   "domain": "urdupoint.com",
+   "source": "UrduPoint",
+   "ts": 1798826598,
+   "local": false
+  }
+ ],
  "tg_offset": 92058811,
  "daily": {
   "date": "2027-01-01",
@@ -2626,7 +2641,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 23:01",
+  "time": "2027-01-01 23:11",
   "items": 6,
   "sample": [
    "Madhesh Province v Nepal Police Club 233/3 *",
@@ -8492,7 +8507,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 23:01",
+  "time": "2027-01-01 23:11",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8643,14 +8658,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
    "ok": 124,
-   "fail": 18,
+   "fail": 19,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 136,
+   "ok": 137,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8658,7 +8673,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 136,
+   "ok": 137,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8666,7 +8681,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8674,7 +8689,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8682,7 +8697,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8690,7 +8705,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 41,
+   "ok": 42,
    "fail": 101,
    "items": 10,
    "fail_streak": 0,
@@ -8698,7 +8713,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 142,
+   "ok": 143,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9196,8 +9211,8 @@
   "date": "2027-01-01",
   "count": 15,
   "last": 1798825258.8589113,
-  "city_i": 8,
-  "dry": 1798824674.1078625
+  "city_i": 12,
+  "dry": 1798827068.7193172
  },
  "gemini_day_dead": {
   "day": "2027-01-01",
@@ -9924,13 +9939,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 16:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 16:40",
    "ok": true,
    "n": 0,
@@ -10198,6 +10206,13 @@
   },
   {
    "t": "01-01 23:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 23:10",
    "ok": true,
    "n": 0,
    "ids": [],
