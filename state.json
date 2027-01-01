@@ -1574,7 +1574,8 @@
   "566eb789bd903247": 1798788058.4604702,
   "f34452c3458abe09": 1798788058.4604723,
   "4979f174d9b5bf20": 1798789267.0427008,
-  "7c003f05b7e6d673": 1798789267.0427032
+  "7c003f05b7e6d673": 1798789267.0427032,
+  "c10dc19427e02455": 1798792552.1228895
  },
  "pending": {
   "culture2027-01-01": {
@@ -1604,7 +1605,7 @@
   "last_week": "",
   "last_check": "2027-01-01"
  },
- "gemini_model": "gemini-3.5-flash",
+ "gemini_model": "gemini-3.6-flash",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1839,20 +1840,8 @@
    "c237e6cc91d770e2"
   ]
  },
- "last_post_id": "1444130002106066_122133436749503839",
+ "last_post_id": "1444130002106066_122133445461503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122133254595503839",
-   "title": "سند ڪابينا پاران سنڌ چائلڊ پروٽيڪشن اٿارٽي رولز 2026 جي منظوري",
-   "t": 1798716700.7329714,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122133254595503839"
-  },
   {
    "id": "1444130002106066_122133257679503839",
    "title": "شهيد بينظيرآباد ڊي سي پاران روينيو شڪايتن کي اوليت ڏيڻ جو حڪم",
@@ -2160,6 +2149,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122133436749503839"
+  },
+  {
+   "id": "1444130002106066_122133445461503839",
+   "title": "نون صوبن جي قيام بابت وزيراعظم وٽ تجويز موجود آهي: راڻا ثناءُ الله",
+   "t": 1798793121.568092,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122133445461503839"
   }
  ],
  "share_sent": {
@@ -2559,12 +2560,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 13:23",
+  "time": "2027-01-01 13:45",
   "items": 4,
   "sample": [
-   "Madhesh Province v Nepal Police Club 127/1 *",
+   "Madhesh Province v Nepal Police Club 143/2 *",
    "Lumbini Province 71/6 * v Nepal APF Club",
-   "Melbourne Renegades 159/7 * v Sydney Sixers 164/5"
+   "Melbourne Renegades 163/9 * v Sydney Sixers 164/5"
   ]
  },
  "agri_news": {
@@ -2574,17 +2575,11 @@
  },
  "all_posts": {
   "date": "2027-01-01",
-  "count": 21,
-  "last": 1798789320.2051616
+  "count": 22,
+  "last": 1798793114.824798
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130841125503839",
-    "sec": "cricket_news",
-    "cat": "cricket_news",
-    "t": 1797819813
-   },
    {
     "id": "1444130002106066_122130844557503839",
     "sec": "agri_news",
@@ -4978,6 +4973,12 @@
     "sec": "sindh_stream",
     "cat": "sindh",
     "t": 1798789326
+   },
+   {
+    "id": "1444130002106066_122133445461503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1798793121
    }
   ]
  },
@@ -8082,15 +8083,11 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 210,
-  "fail": 181,
-  "limit": 348
+  "ok": 216,
+  "fail": 183,
+  "limit": 351
  },
  "posted_heads": [
-  {
-   "h": "PMD Forecasts Very Cold Weather in Northern Pakistan, Dense Fog in Punjab",
-   "t": 1798584144
-  },
   {
    "h": "Rana Tanveer briefs committee on wheat theft and sugarcane crisis",
    "t": 1798588492
@@ -8406,10 +8403,14 @@
   {
    "h": "اي آءِ جا سائبر حملا حڪومت لاءِ چئلينج بڻجي ويا، هنگامي قدم کڻڻ جو فيصلو",
    "t": 1798789326
+  },
+  {
+   "h": "نون صوبن جو فارمولو تيار، پيپلزپارٽي ۽ ايم ڪيو ايم بہ راضي ٿينديون: راڻا ثناءُ الله",
+   "t": 1798793121
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 13:23",
+  "time": "2027-01-01 13:45",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8517,7 +8518,7 @@
   "text": 23,
   "story": 17
  },
- "ai_last_error": "13:21 gemini-3.7-flash 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "13:44 gemini-flash-latest 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8531,13 +8532,13 @@
  },
  "img_diag": {
   "date": "2027-01-01",
-  "tried": 20,
+  "tried": 21,
   "gemini": 0,
-  "pollinations": 12,
+  "pollinations": 13,
   "skip": 3,
   "fail": 0,
-  "last_note": "foreign currency notes",
-  "mismatch": 1669,
+  "last_note": "Pakistan map on wooden table",
+  "mismatch": 1670,
   "unverified": 4
  },
  "gemini_img": {
@@ -8559,7 +8560,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 72,
+   "ok": 73,
    "fail": 11,
    "items": 10,
    "fail_streak": 0,
@@ -8567,7 +8568,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 80,
+   "ok": 81,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8575,7 +8576,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 80,
+   "ok": 81,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8583,7 +8584,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8591,7 +8592,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8599,7 +8600,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8608,14 +8609,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 83,
+   "fail": 84,
    "items": 10,
-   "fail_streak": 1308,
+   "fail_streak": 1309,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 83,
+   "ok": 84,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8850,11 +8851,11 @@
  "region_posts": {
   "date": "2027-01-01",
   "district": 0,
-  "sindh": 5,
+  "sindh": 6,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 0,
+  "posted": 1,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -8951,14 +8952,18 @@
  },
  "sindh_stream": {
   "date": "2027-01-01",
-  "count": 4,
-  "last": 1798789263.9369118,
-  "city_i": 14,
+  "count": 5,
+  "last": 1798792272.5991552,
+  "city_i": 18,
   "dry": 1798791654.2121155
  },
  "gemini_day_dead": {
   "day": "2027-01-01",
-  "models": []
+  "models": [
+   "gemini-3.8-flash",
+   "gemini-3.7-flash",
+   "gemini-flash-latest"
+  ]
  },
  "tg_done": [
   92058696,
@@ -9034,14 +9039,6 @@
   92058810
  ],
  "reel_pool": [
-  {
-   "k": "39c627e2507e440c",
-   "h": "پاڪستان جنوري ۾ آئرلينڊ خلاف 6 ميچن جي ميزباني ڪندو",
-   "x": "پاڪستاني ڪرڪيٽ ٽيم جنوري ۾ آئرلينڊ خلاف ڇهن ميچن تي مشتمل ڪرڪيٽ سيريز جي ميزباني ڪندي!",
-   "t": 1798619126,
-   "s": false,
-   "r": 0
-  },
   {
    "k": "a7ccb91135f406b1",
    "h": "پاڪستان ۽ گلف ڪارپوريشن ڪائونسل وچ ۾ واپاري معاهدي جو مسودو منظور",
@@ -9585,6 +9582,14 @@
    "t": 1798789326,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "41899645fccdb75d",
+   "h": "نون صوبن جي قيام بابت وزيراعظم وٽ تجويز موجود آهي: راڻا ثناءُ الله",
+   "x": "ملڪ ۾ نون صوبن جي قيام بابت سياسي بحث هڪ ڀيرو ٻيهر تيز ٿي ويو آهي. وزيراعظم جي صلاحڪار سينيٽر راڻا ثناءُ الله انڪشاف ڪيو آهي ته وزيراعظم شهباز شريف جي ذهن ۾ نون صوبن ۽ انتظامي ڍانچي بابت هڪ تجويز ڪيل خاڪو موجود آهي، جنهن تي پيپلزپارٽي ۽ ايم ڪيو ايم کي به اتفاق راءِ لاءِ راضي ڪري سگهجي ٿو. خانگي ٽي وي جي پروگرام ۾ ڳالهائيندي راڻا ثناءُ الله چيو ته انتظامي يونٽن، صوبن ۽ مڪاني حڪومتن جي نظام وچ ۾ اهڙو رستو ڳوليو پيو وڃي، جيڪو سمورين سياسي جماعتن لاءِ قابل قبول هجي. بيان: وزيراعظم جو صلاحڪار سينيٽر راڻا ثناءُ الله",
+   "t": 1798793121,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9598,13 +9603,6 @@
   "last": 1798720885.1794477
  },
  "tg_debug": [
-  {
-   "t": "01-01 07:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "01-01 07:10",
    "ok": true,
@@ -9877,40 +9875,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "01-01 13:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2027-01-01",
  "recent_posts": [
-  {
-   "t": 1798619126,
-   "h": "پاڪستان جنوري ۾ آئرلينڊ خلاف 6 ميچن جي ميزباني ڪندو",
-   "b": "پاڪستاني ڪرڪيٽ ٽيم جنوري ۾ آئرلينڊ خلاف ڇهن ميچن تي مشتمل ڪرڪيٽ سيريز جي ميزباني ڪندي!",
-   "tt": [
-    "ائرلينڊ",
-    "جنوري",
-    "خلاف",
-    "ميزباني",
-    "ميچن",
-    "پاڪستان",
-    "ڪندو"
-   ],
-   "bt": [
-    "ائرلينڊ",
-    "جنوري",
-    "خلاف",
-    "سيريز",
-    "مشتمل",
-    "ميزباني",
-    "ميچن",
-    "ٽيم",
-    "پاڪستان",
-    "پاڪستاني",
-    "ڇهن",
-    "ڪرڪيٽ",
-    "ڪندو",
-    "ڪندي"
-   ]
-  },
   {
    "t": 1798621332,
    "h": "پاڪستان ۽ گلف ڪارپوريشن ڪائونسل وچ ۾ واپاري معاهدي جو مسودو منظور",
@@ -13721,6 +13696,60 @@
     "ڪڻڻ",
     "گڏيل"
    ]
+  },
+  {
+   "t": 1798793121,
+   "h": "نون صوبن جي قيام بابت وزيراعظم وٽ تجويز موجود آهي: راڻا ثناءُ الله",
+   "b": "ملڪ ۾ نون صوبن جي قيام بابت سياسي بحث هڪ ڀيرو ٻيهر تيز ٿي ويو آهي. وزيراعظم جي صلاحڪار سينيٽر راڻا ثناءُ الله",
+   "tt": [
+    "الله",
+    "اهي",
+    "بابت",
+    "تجويز",
+    "ثناء",
+    "راڻا",
+    "صوبن",
+    "قيام",
+    "موجود",
+    "نون",
+    "وزيراعظم"
+   ],
+   "bt": [
+    "اتفاق",
+    "الله",
+    "انتظامي",
+    "انڪشاف",
+    "اهي",
+    "اهي،",
+    "ايم",
+    "بابت",
+    "بحث",
+    "تجويز",
+    "تيز",
+    "ثناء",
+    "خاڪو",
+    "ذهن",
+    "راء",
+    "راضي",
+    "راڻا",
+    "سياسي",
+    "سينيٽر",
+    "سگهجي",
+    "شريف",
+    "شهباز",
+    "صلاحڪار",
+    "صوبن",
+    "قيام",
+    "ملڪ",
+    "موجود",
+    "نون",
+    "وزيراعظم",
+    "ٻيهر",
+    "پيپلزپارٽي",
+    "ڀيرو",
+    "ڍانچي",
+    "ڪيل"
+   ]
   }
  ],
  "repeat_log": [
@@ -13888,7 +13917,7 @@
  },
  "quality": {
   "date": "2027-01-01",
-  "editor_fixed": 18,
+  "editor_fixed": 19,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
