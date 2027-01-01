@@ -1,8 +1,5 @@
 {
  "seen": {
-  "7a09172a475156b8": 1798177869.87991,
-  "ea83e0cb4efc5a2d": 1798177869.879912,
-  "7445dc9968e4792c": 1798177869.8799148,
   "eb2268decdabf16a": 1798179064.7064703,
   "73a84be10c0dc7c4": 1798179064.7064724,
   "d19bb1f471e08841": 1798179073.7133813,
@@ -1595,7 +1592,8 @@
   "23b14cfccba1ebe1": 1798782676.3123953,
   "63f3c8122513e2d9": 1798782676.312397,
   "74023c8fca575023": 1798782676.3123977,
-  "56a81edfd84c4670": 1798782676.3124
+  "56a81edfd84c4670": 1798782676.3124,
+  "8db0142f5312f619": 1798783276.6251872
  },
  "pending": {
   "culture2027-01-01": {
@@ -2583,12 +2581,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 10:51",
+  "time": "2027-01-01 11:01",
   "items": 4,
   "sample": [
-   "Madhesh Province v Nepal Police Club 63 *",
+   "Madhesh Province v Nepal Police Club 64 *",
    "Lumbini Province * v Nepal APF Club",
-   "Melbourne Renegades v Sydney Sixers 81/4 *"
+   "Melbourne Renegades v Sydney Sixers 98/4 *"
   ]
  },
  "agri_news": {
@@ -8098,9 +8096,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 188,
-  "fail": 156,
-  "limit": 310
+  "ok": 189,
+  "fail": 157,
+  "limit": 312
  },
  "posted_heads": [
   {
@@ -8425,7 +8423,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 10:51",
+  "time": "2027-01-01 11:01",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8533,7 +8531,7 @@
   "text": 22,
   "story": 16
  },
- "ai_last_error": "10:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8575,15 +8573,15 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 59,
+   "ok": 60,
    "fail": 9,
    "items": 10,
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 66,
+   "ok": 67,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8591,7 +8589,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 66,
+   "ok": 67,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8599,7 +8597,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8607,7 +8605,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8615,7 +8613,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8624,14 +8622,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 68,
+   "fail": 69,
    "items": 10,
-   "fail_streak": 1293,
+   "fail_streak": 1294,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 68,
+   "ok": 69,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8870,14 +8868,14 @@
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 2,
+  "posted": 0,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2027-01-01 10",
+ "report_hour": "2027-01-01 11",
  "kawish_upload_times": {
   "_date": "2027-01-01",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9637,13 +9635,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 04:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 04:40",
    "ok": true,
    "n": 0,
@@ -9911,6 +9902,13 @@
   },
   {
    "t": "01-01 10:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 11:00",
    "ok": true,
    "n": 0,
    "ids": [],
