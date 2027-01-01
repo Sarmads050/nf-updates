@@ -1567,7 +1567,14 @@
   "fae81d3e7705f50f": 1798774888.277617,
   "124d4e15449b29a5": 1798774888.2776203,
   "7cc209be41b0c9b0": 1798774888.277759,
-  "c237e6cc91d770e2": 1798776122.1999447
+  "c237e6cc91d770e2": 1798776122.1999447,
+  "b8fc280507218c2a": 1798776679.271292,
+  "6dcd1e191c547f52": 1798776679.2712948,
+  "89439f7e2c1c6cbd": 1798776679.271296,
+  "6259ced9aa29b104": 1798776679.2712972,
+  "ffb4bf1b3dbfd951": 1798776679.2712986,
+  "f48903c7aacc0509": 1798776679.2712994,
+  "a82bbeb8713dd58f": 1798776679.2714431
  },
  "pending": {
   "culture2027-01-01": {
@@ -2556,7 +2563,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 09:02",
+  "time": "2027-01-01 09:11",
   "items": 4,
   "sample": [
    "Madhesh Province v Nepal Police Club",
@@ -8055,9 +8062,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 154,
-  "fail": 125,
-  "limit": 248
+  "ok": 159,
+  "fail": 130,
+  "limit": 258
  },
  "posted_heads": [
   {
@@ -8382,7 +8389,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 09:02",
+  "time": "2027-01-01 09:11",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8485,12 +8492,12 @@
  },
  "article_diag": {
   "date": "2027-01-01",
-  "tried": 18,
-  "decoded": 18,
-  "text": 18,
-  "story": 12
+  "tried": 19,
+  "decoded": 19,
+  "text": 19,
+  "story": 13
  },
- "ai_last_error": "09:02 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8533,14 +8540,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
    "ok": 51,
-   "fail": 6,
+   "fail": 7,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 56,
+   "ok": 57,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8548,7 +8555,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 56,
+   "ok": 57,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8556,7 +8563,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8564,7 +8571,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8572,7 +8579,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8581,14 +8588,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 57,
+   "fail": 58,
    "items": 10,
-   "fail_streak": 1282,
+   "fail_streak": 1283,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 57,
+   "ok": 58,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8926,8 +8933,8 @@
   "date": "2027-01-01",
   "count": 0,
   "last": 1798734066.5661485,
-  "city_i": 12,
-  "dry": 1798776086.3339014
+  "city_i": 16,
+  "dry": 1798776671.7856991
  },
  "gemini_day_dead": {
   "day": "2026-12-31",
@@ -9586,13 +9593,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 02:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 02:51",
    "ok": true,
    "n": 0,
@@ -9860,6 +9860,13 @@
   },
   {
    "t": "01-01 09:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 09:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13763,11 +13770,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-30 09:41",
-   "new": "پاڪستان ۾ سوناڻي اگهن ۾ واڌ",
-   "old": "پاڪستان ۾ سون جي اگهه ۾ واڌ"
-  },
-  {
    "t": "12-30 10:51",
    "new": "بجلي جي اگهن ۾ گهٽتائي جو اعلان",
    "old": "صنعتي شعبي لاءِ بجلي 7 رپين تائين سستي ڪرڻ جو اعلان اڄ ٿيندو"
@@ -13911,6 +13913,11 @@
    "t": "01-01 09:02",
    "new": "سنڌ | پيٹرول ۽ ڈیزل جي قيمتن ۾ تبديلي جو اعلان",
    "old": "پيٽرل جي قيمت ۾ واڌ، ڊيزل سستو"
+  },
+  {
+   "t": "01-01 09:11",
+   "new": "پيٽرول اگھن ۾ واڌ ۽ڊيزل سستو",
+   "old": "پيٽرل جي قيمت ۾ واڌ، ڊيزل سستو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13931,7 +13938,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 6
+  "repeat": 7
  },
  "_dup": true
 }
