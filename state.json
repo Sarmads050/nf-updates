@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c08cd842460336f5": 1798174270.7427025,
   "e42669b92cfd41a9": 1798175486.022625,
   "8e2d64ad3138da60": 1798176714.6371112,
   "7a09172a475156b8": 1798177869.87991,
@@ -1578,7 +1577,8 @@
   "d175ed4c1e95a84b": 1798778466.3220701,
   "9911fb08fe982563": 1798778466.3220713,
   "30d3f058e5e07170": 1798778466.3220723,
-  "25e6a6b20d0289b1": 1798778466.3221965
+  "25e6a6b20d0289b1": 1798778466.3221965,
+  "3a79d6f8d12c9bfd": 1798779684.4513412
  },
  "pending": {
   "culture2027-01-01": {
@@ -2174,13 +2174,9 @@
   "16": "2026-10-18",
   "21": "2026-10-17",
   "17": "2026-12-31",
-  "10": "2026-12-31"
+  "10": "2027-01-01"
  },
  "share_done": [
-  "1444130002106066_122131427253503839",
-  "1444130002106066_122131405461503839",
-  "1444130002106066_122131375821503839",
-  "1444130002106066_122131366473503839",
   "1444130002106066_122131551951503839",
   "1444130002106066_122131547547503839",
   "1444130002106066_122131544637503839",
@@ -2276,7 +2272,11 @@
   "1444130002106066_122133284061503839",
   "1444130002106066_122133280317503839",
   "1444130002106066_122133276309503839",
-  "1444130002106066_122133269805503839"
+  "1444130002106066_122133269805503839",
+  "1444130002106066_122133410757503839",
+  "1444130002106066_122133404649503839",
+  "1444130002106066_122133402225503839",
+  "1444130002106066_122133397047503839"
  ],
  "group_index": 0,
  "token_check": {
@@ -2565,12 +2565,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 09:50",
+  "time": "2027-01-01 10:01",
   "items": 4,
   "sample": [
-   "Madhesh Province v Nepal Police Club 23 *",
+   "Madhesh Province v Nepal Police Club 28 *",
    "Lumbini Province v Nepal APF Club",
-   "Melbourne Renegades v Sydney Sixers"
+   "Melbourne Renegades v Sydney Sixers 0 *"
   ]
  },
  "agri_news": {
@@ -8080,9 +8080,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 169,
-  "fail": 137,
-  "limit": 272
+  "ok": 174,
+  "fail": 142,
+  "limit": 282
  },
  "posted_heads": [
   {
@@ -8407,40 +8407,40 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 09:50",
+  "time": "2027-01-01 10:01",
   "steps": []
  },
  "roundup_am": "2027-01-01",
  "group_shares": {
   "1": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "count": 3,
-   "last": 1798693285.6064432
+   "last": 1798779689.4459476
   },
   "14": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "count": 3,
-   "last": 1798693285.6064465
+   "last": 1798779689.445951
   },
   "0": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "count": 3,
-   "last": 1798693285.60645
+   "last": 1798779689.4459543
   },
   "5": {
-   "date": "2026-12-31",
-   "count": 3,
-   "last": 1798718771.4182565
+   "date": "2027-01-01",
+   "count": 1,
+   "last": 1798779689.4459982
   },
   "10": {
-   "date": "2026-12-31",
-   "count": 3,
-   "last": 1798718771.4182587
+   "date": "2027-01-01",
+   "count": 1,
+   "last": 1798779689.446005
   },
   "13": {
-   "date": "2026-12-31",
-   "count": 3,
-   "last": 1798718771.4182608
+   "date": "2027-01-01",
+   "count": 1,
+   "last": 1798779689.4460115
   },
   "4": {
    "date": "2026-12-31",
@@ -8510,12 +8510,12 @@
  },
  "article_diag": {
   "date": "2027-01-01",
-  "tried": 20,
-  "decoded": 20,
-  "text": 20,
-  "story": 14
+  "tried": 21,
+  "decoded": 21,
+  "text": 21,
+  "story": 15
  },
- "ai_last_error": "09:50 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8557,7 +8557,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 55,
+   "ok": 56,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8565,7 +8565,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 61,
+   "ok": 62,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8573,7 +8573,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 61,
+   "ok": 62,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8581,7 +8581,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8589,7 +8589,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8597,7 +8597,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8606,14 +8606,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 62,
+   "fail": 63,
    "items": 10,
-   "fail_streak": 1287,
+   "fail_streak": 1288,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8852,14 +8852,14 @@
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 0,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2027-01-01 09",
+ "report_hour": "2027-01-01 10",
  "kawish_upload_times": {
   "_date": "2027-01-01",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -8951,8 +8951,8 @@
   "date": "2027-01-01",
   "count": 0,
   "last": 1798734066.5661485,
-  "city_i": 6,
-  "dry": 1798778460.4899707
+  "city_i": 10,
+  "dry": 1798779672.846983
  },
  "gemini_day_dead": {
   "day": "2026-12-31",
@@ -9611,13 +9611,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 03:30",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 03:40",
    "ok": true,
    "n": 0,
@@ -9885,6 +9878,13 @@
   },
   {
    "t": "01-01 09:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 10:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13972,7 +13972,7 @@
  "quality": {
   "date": "2027-01-01",
   "editor_fixed": 13,
-  "editor_rejected": 0,
+  "editor_rejected": 1,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
