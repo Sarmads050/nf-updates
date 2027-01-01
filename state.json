@@ -2573,12 +2573,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 12:01",
+  "time": "2027-01-01 12:13",
   "items": 4,
   "sample": [
-   "Madhesh Province v Nepal Police Club 97/1 *",
-   "Lumbini Province 33/2 * v Nepal APF Club",
-   "Melbourne Renegades 18 * v Sydney Sixers 164/5"
+   "Madhesh Province v Nepal Police Club 113/1 *",
+   "Lumbini Province 35/3 * v Nepal APF Club",
+   "Melbourne Renegades 74/1 * v Sydney Sixers 164/5"
   ]
  },
  "agri_news": {
@@ -8415,7 +8415,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 12:01",
+  "time": "2027-01-01 12:13",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8566,30 +8566,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
    "ok": 65,
-   "fail": 10,
+   "fail": 11,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
    "ok": 73,
-   "fail": 2,
+   "fail": 3,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
    "ok": 73,
-   "fail": 2,
+   "fail": 3,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 75,
+   "ok": 76,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8597,7 +8597,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 75,
+   "ok": 76,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8605,7 +8605,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 75,
+   "ok": 76,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8614,14 +8614,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 75,
+   "fail": 76,
    "items": 10,
-   "fail_streak": 1300,
+   "fail_streak": 1301,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 75,
+   "ok": 76,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8959,8 +8959,8 @@
   "date": "2027-01-01",
   "count": 3,
   "last": 1798785662.2051013,
-  "city_i": 16,
-  "dry": 1798784484.0407283
+  "city_i": 20,
+  "dry": 1798787628.870823
  },
  "gemini_day_dead": {
   "day": "2026-12-31",
@@ -9635,13 +9635,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 05:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 05:50",
    "ok": true,
    "n": 0,
@@ -9909,6 +9902,13 @@
   },
   {
    "t": "01-01 12:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 12:10",
    "ok": true,
    "n": 0,
    "ids": [],
