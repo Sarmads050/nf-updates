@@ -1,6 +1,5 @@
 {
  "seen": {
-  "94cb25cffa93542d": 1798180298.2076926,
   "fdd03c620160981e": 1798181333.4871652,
   "d8857ee0ecc951c1": 1798181333.4871683,
   "7343f3285ef702f5": 1798181333.4871695,
@@ -1596,7 +1595,9 @@
   "f29026f337330e20": 1798784487.8323033,
   "f936e73feb073eae": 1798784487.8323073,
   "955b5f0c7faa7682": 1798785060.2966404,
-  "f2d859951cc185d4": 1798785060.2968938
+  "f2d859951cc185d4": 1798785060.2968938,
+  "6287359d29b3a260": 1798785664.1222432,
+  "d793caab22319470": 1798785664.1222458
  },
  "pending": {
   "culture2027-01-01": {
@@ -1861,20 +1862,8 @@
    "c237e6cc91d770e2"
   ]
  },
- "last_post_id": "1444130002106066_122133428817503839",
+ "last_post_id": "1444130002106066_122133429861503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122133229341503839",
-   "title": "هوائي فائرنگ ۽ ون ويلنگ ڪندڙن خلاف سخت ڪارروائي جو اعلان",
-   "t": 1798707960.3710833,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122133229341503839"
-  },
   {
    "id": "1444130002106066_122133252033503839",
    "title": "سنڌ ۾ دھشتگردي جي واقعن ۾ 60 سيڪڙو گھٽتائي",
@@ -2182,6 +2171,18 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122133428817503839"
+  },
+  {
+   "id": "1444130002106066_122133429861503839",
+   "title": "پنجاب ۾ شادي جي لالچ تي ماءُ هٿان پٽ جو قتل",
+   "t": 1798785689.004109,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122133429861503839"
   }
  ],
  "share_sent": {
@@ -2581,12 +2582,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 11:31",
+  "time": "2027-01-01 11:41",
   "items": 4,
   "sample": [
-   "Madhesh Province v Nepal Police Club 66 *",
+   "Madhesh Province v Nepal Police Club 81 *",
    "Lumbini Province 32/2 * v Nepal APF Club",
-   "Melbourne Renegades v Sydney Sixers 146/5 *"
+   "Melbourne Renegades v Sydney Sixers 164/5 *"
   ]
  },
  "agri_news": {
@@ -2596,17 +2597,11 @@
  },
  "all_posts": {
   "date": "2027-01-01",
-  "count": 19,
-  "last": 1798785087.9045436
+  "count": 20,
+  "last": 1798785681.420615
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130829203503839",
-    "sec": "public_news",
-    "cat": "fuel",
-    "t": 1797815000
-   },
    {
     "id": "1444130002106066_122130833565503839",
     "sec": "agri_news",
@@ -5000,6 +4995,12 @@
     "sec": "public_news",
     "cat": "transport_trade",
     "t": 1798785092
+   },
+   {
+    "id": "1444130002106066_122133429861503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1798785689
    }
   ]
  },
@@ -8096,15 +8097,11 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 199,
-  "fail": 166,
-  "limit": 330
+  "ok": 202,
+  "fail": 169,
+  "limit": 336
  },
  "posted_heads": [
-  {
-   "h": "Fuel prices: Petrol rises to Rs306, diesel falls by Re1",
-   "t": 1798577509
-  },
   {
    "h": "Faisalabad Livestock Department takes veterinary care to rural farmers",
    "t": 1798580579
@@ -8420,10 +8417,14 @@
   {
    "h": "Motorway Fog Advisory for 1 January 2027 – Recommended Driving Hours and M-11 Heavy Traffic Ban",
    "t": 1798785092
+  },
+  {
+   "h": "شادي خاطر ماءُ هٿان 5 ورھين جي پٽ جو قتل، جاچ ۾ ڇرڪائيندڙ انڪشاف",
+   "t": 1798785689
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 11:31",
+  "time": "2027-01-01 11:41",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8531,7 +8532,7 @@
   "text": 23,
   "story": 17
  },
- "ai_last_error": "11:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "11:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8545,10 +8546,10 @@
  },
  "img_diag": {
   "date": "2027-01-01",
-  "tried": 18,
+  "tried": 19,
   "gemini": 0,
   "pollinations": 11,
-  "skip": 2,
+  "skip": 3,
   "fail": 0,
   "last_note": "foreign currency notes",
   "mismatch": 1669,
@@ -8573,7 +8574,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 62,
+   "ok": 63,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8581,7 +8582,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 70,
+   "ok": 71,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8589,7 +8590,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 70,
+   "ok": 71,
    "fail": 2,
    "items": 10,
    "fail_streak": 0,
@@ -8597,7 +8598,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8605,7 +8606,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8613,7 +8614,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8622,14 +8623,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 72,
+   "fail": 73,
    "items": 10,
-   "fail_streak": 1297,
+   "fail_streak": 1298,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 72,
+   "ok": 73,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8864,11 +8865,11 @@
  "region_posts": {
   "date": "2027-01-01",
   "district": 0,
-  "sindh": 3,
+  "sindh": 4,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -8965,9 +8966,9 @@
  },
  "sindh_stream": {
   "date": "2027-01-01",
-  "count": 2,
-  "last": 1798784477.0822728,
-  "city_i": 12,
+  "count": 3,
+  "last": 1798785662.2051013,
+  "city_i": 16,
   "dry": 1798784484.0407283
  },
  "gemini_day_dead": {
@@ -9621,6 +9622,14 @@
    "t": 1798785092,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "f2533ab7dd5bf688",
+   "h": "پنجاب ۾ شادي جي مبينا لالچ تي ماءُ هٿان ٻار جو قتل",
+   "x": "پنجاب جي شهر سرگوڌا ۾ هڪ معصوم ٻار جي قتل واري ڪيس ۾ نوان ۽ ڇرڪائيندڙ انڪشاف سامهون آيا آهن، پوليس موجب عورت پنهنجي پٽ کي قتل ڪرڻ جو قدم هڪ شخص جي شاديءَ جي لالچ ۽ شرط تي کنيو. پوليس جي دعويٰ موجب، گرفتار عورت جاچ دوران ٻڌايو ته جوابدار ساڻس شادي ڪرڻ جو واعدو ڪري سندس وڊيو ٺاهي هئي، جڏهن ته شادي ڪرڻ لاءِ ٻار جي قتل جي شرط رکي هئي. عورت موجب، جوابدار کيس يقين ڏياريو هو ته ٻار جي قتل کانپوءِ قانوني ڪارروائي دوران کيس آزاد ڪرائي ڇڏيندو.",
+   "t": 1798785689,
+   "s": true,
+   "r": 0
   }
  ],
  "reels": {
@@ -9634,13 +9643,6 @@
   "last": 1798720885.1794477
  },
  "tg_debug": [
-  {
-   "t": "01-01 05:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "01-01 05:20",
    "ok": true,
@@ -9909,6 +9911,13 @@
   },
   {
    "t": "01-01 11:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 11:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13876,6 +13885,51 @@
     "ڪيل",
     "ڪيو،"
    ]
+  },
+  {
+   "t": 1798785689,
+   "h": "پنجاب ۾ شادي جي مبينا لالچ تي ماءُ هٿان ٻار جو قتل",
+   "b": "پنجاب جي شهر سرگوڌا ۾ هڪ معصوم ٻار جي قتل واري ڪيس ۾ نوان ۽ ڇرڪائيندڙ انڪشاف سامهون آيا آهن، پوليس موجب عورت",
+   "tt": [
+    "شادي",
+    "قتل",
+    "لالچ",
+    "ماء",
+    "مبينا",
+    "هٿان",
+    "ٻار",
+    "پنجاب"
+   ],
+   "bt": [
+    "انڪشاف",
+    "اهن،",
+    "ايا",
+    "سامهون",
+    "سرگوڌا",
+    "شادي",
+    "شاديء",
+    "شخص",
+    "شرط",
+    "شهر",
+    "عورت",
+    "قتل",
+    "قدم",
+    "لالچ",
+    "ماء",
+    "مبينا",
+    "معصوم",
+    "موجب",
+    "نوان",
+    "هٿان",
+    "ٻار",
+    "پنجاب",
+    "پنهنجي",
+    "پوليس",
+    "ڇرڪائيندڙ",
+    "ڪرڻ",
+    "ڪنيو",
+    "ڪيس"
+   ]
   }
  ],
  "repeat_log": [
@@ -14043,7 +14097,7 @@
  },
  "quality": {
   "date": "2027-01-01",
-  "editor_fixed": 16,
+  "editor_fixed": 17,
   "editor_rejected": 2,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
