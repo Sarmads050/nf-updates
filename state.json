@@ -1596,7 +1596,8 @@
   "7a600c4032b45f5c": 1798816868.8183327,
   "e7db15b7333cd77b": 1798816868.818335,
   "8bab1aefcbfde200": 1798816868.8183377,
-  "fd906c0e93d8fb09": 1798818083.674376
+  "fd906c0e93d8fb09": 1798818083.674376,
+  "4150b7731a488619": 1798821342.944674
  },
  "pending": {
   "culture2027-01-01": {
@@ -1683,8 +1684,8 @@
  "last_question": "2027-01-01",
  "sindh_single": {
   "date": "2027-01-01",
-  "count": 0,
-  "last": 1798809707.4844463,
+  "count": 1,
+  "last": 1798821324.103561,
   "used": [
    "f0e315bbf5358e4c",
    "38db7f5995e31068",
@@ -1858,21 +1859,12 @@
    "bfda3ed834ea777b",
    "bb0bf68ca17c37fc",
    "b2c32bee21788c58",
-   "c237e6cc91d770e2"
+   "c237e6cc91d770e2",
+   "4150b7731a488619"
   ]
  },
- "last_post_id": "1444130002106066_122133517173503839",
+ "last_post_id": "1444130002106066_122133521751503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122133410757503839",
-   "title": "سال 2027 جي پهرين ڏينهن تي پاڪستان ۾ آمريڪي ڊالر، سعودي ريال، گلف درهم ۽ يورو جا نوان",
-   "t": 1798778611.6866262,
-   "tags": [
-    "business",
-    "general"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122133410757503839"
-  },
   {
    "id": "1444130002106066_122133419001503839",
    "title": "ملير ۾ مبينا پوليس مقابلو، هڪ جوابدار زخمي گرفتار",
@@ -2217,6 +2209,16 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122133517173503839"
+  },
+  {
+   "id": "1444130002106066_122133521751503839",
+   "title": "پيٹرول جي قيمتن جو جائزو وفاقی کابینہ پٹرول تي عائد ليوي جي طريقيڪار ۾ ست جنوري تائين واڌ",
+   "t": 1798821419.2933307,
+   "tags": [
+    "general",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122133521751503839"
   }
  ],
  "share_sent": {
@@ -2616,7 +2618,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 21:20",
+  "time": "2027-01-01 21:37",
   "items": 7,
   "sample": [
    "Madhesh Province v Nepal Police Club 233/3 *",
@@ -2631,17 +2633,11 @@
  },
  "all_posts": {
   "date": "2027-01-01",
-  "count": 47,
-  "last": 1798819864.9193418
+  "count": 48,
+  "last": 1798821414.6120753
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130949899503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797857082
-   },
    {
     "id": "1444130002106066_122130959913503839",
     "sec": "public_news",
@@ -5035,6 +5031,12 @@
     "sec": "kawish",
     "cat": "sindh",
     "t": 1798819867
+   },
+   {
+    "id": "1444130002106066_122133521751503839",
+    "sec": "sindh_single",
+    "cat": "sindh",
+    "t": 1798821414
    }
   ]
  },
@@ -8139,9 +8141,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 348,
-  "fail": 270,
-  "limit": 525
+  "ok": 355,
+  "fail": 276,
+  "limit": 537
  },
  "posted_heads": [
   {
@@ -8474,7 +8476,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 21:20",
+  "time": "2027-01-01 21:37",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8582,7 +8584,7 @@
   "text": 23,
   "story": 17
  },
- "ai_last_error": "21:10 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "21:35 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8596,11 +8598,11 @@
  },
  "img_diag": {
   "date": "2027-01-01",
-  "tried": 44,
+  "tried": 45,
   "gemini": 0,
-  "pollinations": 21,
+  "pollinations": 22,
   "skip": 14,
-  "fail": 12,
+  "fail": 13,
   "last_note": "pollinations 402 {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per n",
   "mismatch": 1673,
   "unverified": 4
@@ -8625,30 +8627,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
    "ok": 116,
-   "fail": 16,
+   "fail": 17,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
    "ok": 127,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
    "ok": 127,
-   "fail": 5,
+   "fail": 6,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 132,
+   "ok": 133,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8656,7 +8658,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 132,
+   "ok": 133,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8664,7 +8666,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 132,
+   "ok": 133,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8672,7 +8674,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 31,
+   "ok": 32,
    "fail": 101,
    "items": 10,
    "fail_streak": 0,
@@ -8680,7 +8682,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 132,
+   "ok": 133,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9075,11 +9077,11 @@
  "region_posts": {
   "date": "2027-01-01",
   "district": 0,
-  "sindh": 30,
+  "sindh": 31,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 2,
   "old": 2,
   "irrelevant": 0,
@@ -9178,8 +9180,8 @@
   "date": "2027-01-01",
   "count": 14,
   "last": 1798818079.3683848,
-  "city_i": 6,
-  "dry": 1798812662.310795
+  "city_i": 10,
+  "dry": 1798821237.7233596
  },
  "gemini_day_dead": {
   "day": "2027-01-01",
@@ -9906,13 +9908,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 15:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 15:07",
    "ok": true,
    "n": 0,
@@ -10184,48 +10179,17 @@
    "n": 0,
    "ids": [],
    "err": null
+  },
+  {
+   "t": "01-01 21:31",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
   }
  ],
  "recent_seeded": "2027-01-01",
  "recent_posts": [
-  {
-   "t": 1798647818,
-   "h": "سائبر سيڪيورٽي کي قومي سلامتي جو معاملو قرار ڏنو ويو",
-   "b": "اسلام آباد ۾ حڪومت سائبر سيڪيورٽي کي قومي سلامتي جو اهم معاملو تسليم ڪندي عالمي سائبر خطرن کي منهن ڏيڻ لاءِ",
-   "tt": [
-    "سائبر",
-    "سلامتي",
-    "سيڪيورٽي",
-    "قرار",
-    "قومي",
-    "معاملو"
-   ],
-   "bt": [
-    "اباد",
-    "اسلام",
-    "اسٽريٽجڪ",
-    "اهم",
-    "اهي",
-    "تسليم",
-    "حتمي",
-    "حڪومت",
-    "خطرن",
-    "سائبر",
-    "سلامتي",
-    "سيڪيورٽي",
-    "شڪل",
-    "عالمي",
-    "قرار",
-    "قومي",
-    "معاملو",
-    "منصوبي",
-    "منهن",
-    "ڇڏي",
-    "ڏئي",
-    "ڏيڻ",
-    "ڪندي"
-   ]
-  },
   {
    "t": 1798649514,
    "h": "سنڌ | پيٽروليم مصنوعات جي قيمتن جو اعلان",
@@ -14312,6 +14276,45 @@
     "ڪين",
     "گئس"
    ]
+  },
+  {
+   "t": 1798821414,
+   "h": "سنڌ | پيٽرول جي قيمتن جو جائزو",
+   "b": "وفاقي ڪابينه پيٽرول تي عائد ليوِي جي طريقيڪار ۾ ست جنوري تائين واڌ ڪري ڇڏي آهي. وزيراعظم پيٽرول جي قيمتن جي",
+   "tt": [
+    "جائزو",
+    "سنڌ",
+    "قيمتن",
+    "پيٽرول"
+   ],
+   "bt": [
+    "اهي",
+    "تائين",
+    "تشڪيل",
+    "تعين",
+    "جائزو",
+    "جائزي",
+    "جنوري",
+    "سفارشون",
+    "سنڌ",
+    "طريقيڪار",
+    "عائد",
+    "قيمتن",
+    "ليوي",
+    "نئين",
+    "واڌ",
+    "وزيراعظم",
+    "وفاقي",
+    "پنهنجون",
+    "پيش",
+    "پيٽرول",
+    "ڇڏي",
+    "ڏني",
+    "ڏينهن",
+    "ڪابينه",
+    "ڪميٽي",
+    "ڪندي"
+   ]
   }
  ],
  "repeat_log": [
@@ -14479,7 +14482,7 @@
  },
  "quality": {
   "date": "2027-01-01",
-  "editor_fixed": 39,
+  "editor_fixed": 40,
   "editor_rejected": 4,
   "kawish_rejected": 2,
   "kawish_crosschecked": 3,
