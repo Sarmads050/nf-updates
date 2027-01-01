@@ -1,7 +1,5 @@
 {
  "seen": {
-  "7887812a1edf93bd": 1798169626.0137553,
-  "4304b2912cb6a734": 1798169626.0139186,
   "9c23d29bf87ae137": 1798170676.884226,
   "35bc191b35075f96": 1798170676.8844666,
   "fa54508a37f92010": 1798171875.0393271,
@@ -1567,7 +1565,10 @@
   "1f659b58e9f40025": 1798773668.8693094,
   "f1d39658932464f8": 1798773668.8693106,
   "7808792a322f7811": 1798773668.8693125,
-  "07dfbe92701203de": 1798773668.8696132
+  "07dfbe92701203de": 1798773668.8696132,
+  "fae81d3e7705f50f": 1798774888.277617,
+  "124d4e15449b29a5": 1798774888.2776203,
+  "7cc209be41b0c9b0": 1798774888.277759
  },
  "pending": {},
  "queue": [],
@@ -1829,20 +1830,8 @@
    "b2c32bee21788c58"
   ]
  },
- "last_post_id": "1444130002106066_122133402225503839",
+ "last_post_id": "1444130002106066_122133404649503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122133210201503839",
-   "title": "آمريڪا پاران چيني گاڏين جي درآمد تي پابندي لاڳو",
-   "t": 1798699417.2708807,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122133210201503839"
-  },
   {
    "id": "1444130002106066_122133212427503839",
    "title": "ايپسٽين ڪيئن سالن تائين جنسي ڏوھن کان بچندو رھيو؟ رپورٽ ۾ انڪشاف",
@@ -2156,6 +2145,16 @@
     "general"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122133402225503839"
+  },
+  {
+   "id": "1444130002106066_122133404649503839",
+   "title": "ملڪ جي مٿانهن علائقن ۾ ٻه ۽ ٽن جنوري تي برسات ۽ برفباري جو امڪان ظاهر ڪيو ويو آهي",
+   "t": 1798774931.4730213,
+   "tags": [
+    "general",
+    "local"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122133404649503839"
   }
  ],
  "share_sent": {
@@ -2555,7 +2554,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 08:30",
+  "time": "2027-01-01 08:42",
   "items": 4,
   "sample": [
    "Madhesh Province v Nepal Police Club",
@@ -2570,17 +2569,11 @@
  },
  "all_posts": {
   "date": "2027-01-01",
-  "count": 14,
-  "last": 1798773701.6648102
+  "count": 15,
+  "last": 1798774926.609851
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130648213503839",
-    "sec": "sindh_stream",
-    "cat": "sindh",
-    "t": 1797774095
-   },
    {
     "id": "1444130002106066_122130653157503839",
     "sec": "sindh_single",
@@ -4974,13 +4967,19 @@
     "sec": "public_news",
     "cat": "electricity_gas",
     "t": 1798773708
+   },
+   {
+    "id": "1444130002106066_122133404649503839",
+    "sec": "public_news",
+    "cat": "weather_disaster",
+    "t": 1798774931
    }
   ]
  },
  "public_news": {
   "date": "2027-01-01",
-  "count": 8,
-  "last": 1798773708.2860863
+  "count": 9,
+  "last": 1798774931.472989
  },
  "trends": {
   "last": 1798767651.6866398,
@@ -8054,15 +8053,11 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 140,
-  "fail": 111,
-  "limit": 222
+  "ok": 148,
+  "fail": 118,
+  "limit": 236
  },
  "posted_heads": [
-  {
-   "h": "موبائل بئنڪنگ واهپيدار هوشيار! سائبر حملي جي ڪوشش کانپوءِ 6 کان 7 بئنڪن جون ايپس عارضي بند",
-   "t": 1798559674
-  },
   {
    "h": "ويڀَو منهنجي دور ۾ هجي ها ته کيس مٿي ۾ بال هڻان ها: بريٽ لي",
    "t": 1798560799
@@ -8378,10 +8373,14 @@
   {
    "h": "PTEA welcomes cut in industrial power tariff",
    "t": 1798773708
+  },
+  {
+   "h": "Rain, snowfall forecast in upper parts of country on Jan 2–3",
+   "t": 1798774931
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 08:30",
+  "time": "2027-01-01 08:42",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8484,12 +8483,12 @@
  },
  "article_diag": {
   "date": "2027-01-01",
-  "tried": 17,
-  "decoded": 17,
-  "text": 17,
+  "tried": 18,
+  "decoded": 18,
+  "text": 18,
   "story": 12
  },
- "ai_last_error": "08:21 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8503,9 +8502,9 @@
  },
  "img_diag": {
   "date": "2027-01-01",
-  "tried": 13,
+  "tried": 14,
   "gemini": 0,
-  "pollinations": 8,
+  "pollinations": 9,
   "skip": 0,
   "fail": 0,
   "last_note": "mobile phone and SIM card",
@@ -8532,14 +8531,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
    "ok": 50,
-   "fail": 4,
+   "fail": 5,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 53,
+   "ok": 54,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8547,7 +8546,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 53,
+   "ok": 54,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8555,7 +8554,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 54,
+   "ok": 55,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8563,7 +8562,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 54,
+   "ok": 55,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8571,7 +8570,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 54,
+   "ok": 55,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8580,14 +8579,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 54,
+   "fail": 55,
    "items": 10,
-   "fail_streak": 1279,
+   "fail_streak": 1280,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 54,
+   "ok": 55,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8823,10 +8822,10 @@
   "date": "2027-01-01",
   "district": 0,
   "sindh": 1,
-  "pakistan": 12
+  "pakistan": 13
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -8925,8 +8924,8 @@
   "date": "2027-01-01",
   "count": 0,
   "last": 1798734066.5661485,
-  "city_i": 4,
-  "dry": 1798773662.7601871
+  "city_i": 8,
+  "dry": 1798774884.6067955
  },
  "gemini_day_dead": {
   "day": "2026-12-31",
@@ -9563,6 +9562,14 @@
    "t": 1798773708,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "3bc0baefb057cfc5",
+   "h": "ملڪ جي مٿانهن حصن ۾ برسات ۽ برفباري جي اڳڪٿي",
+   "x": "ملڪ جي مٿانهن علائقن ۾ ٻه ۽ ٽن جنوري تي برسات ۽ برفباري جو امڪان ظاهر ڪيو ويو آهي.",
+   "t": 1798774931,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
@@ -9576,13 +9583,6 @@
   "last": 1798720885.1794477
  },
  "tg_debug": [
-  {
-   "t": "01-01 02:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "01-01 02:30",
    "ok": true,
@@ -9851,6 +9851,13 @@
   },
   {
    "t": "01-01 08:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 08:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13724,6 +13731,32 @@
     "ڪرڻ",
     "گهٽتائي"
    ]
+  },
+  {
+   "t": 1798774931,
+   "h": "ملڪ جي مٿانهن حصن ۾ برسات ۽ برفباري جي اڳڪٿي",
+   "b": "ملڪ جي مٿانهن علائقن ۾ ٻه ۽ ٽن جنوري تي برسات ۽ برفباري جو امڪان ظاهر ڪيو ويو آهي.",
+   "tt": [
+    "اڳڪٿي",
+    "برسات",
+    "برفباري",
+    "حصن",
+    "ملڪ",
+    "مٿانهن"
+   ],
+   "bt": [
+    "امڪان",
+    "اهي",
+    "اڳڪٿي",
+    "برسات",
+    "برفباري",
+    "جنوري",
+    "حصن",
+    "ظاهر",
+    "علائقن",
+    "ملڪ",
+    "مٿانهن"
+   ]
   }
  ],
  "repeat_log": [
@@ -13891,7 +13924,7 @@
  },
  "quality": {
   "date": "2027-01-01",
-  "editor_fixed": 11,
+  "editor_fixed": 12,
   "editor_rejected": 0,
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
