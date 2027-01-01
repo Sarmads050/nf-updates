@@ -1,8 +1,5 @@
 {
  "seen": {
-  "19cdd49afaa5683f": 1798201305.647759,
-  "19142c5b07caa137": 1798201345.8090737,
-  "f808ba59386f67e8": 1798201345.810738,
   "4e468789ba2322d1": 1798203074.8035846,
   "d3397c164b224caf": 1798204918.6273682,
   "4d17e118c3b79b88": 1798206135.7057471,
@@ -1594,7 +1591,8 @@
   "03b04b2295ce4967": 1798803675.6078928,
   "527a87af9eb90d65": 1798803675.6078937,
   "1b66c7d411b9f927": 1798804880.109329,
-  "177885b615b285a2": 1798804880.1093323
+  "177885b615b285a2": 1798804880.1093323,
+  "d0cde526b06c292a": 1798806657.7764468
  },
  "pending": {
   "culture2027-01-01": {
@@ -1624,7 +1622,7 @@
   "last_week": "",
   "last_check": "2027-01-01"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2581,7 +2579,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 17:21",
+  "time": "2027-01-01 17:31",
   "items": 7,
   "sample": [
    "Madhesh Province v Nepal Police Club 233/3 *",
@@ -8112,9 +8110,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 286,
-  "fail": 215,
-  "limit": 419
+  "ok": 287,
+  "fail": 217,
+  "limit": 421
  },
  "posted_heads": [
   {
@@ -8443,7 +8441,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 17:21",
+  "time": "2027-01-01 17:31",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8551,7 +8549,7 @@
   "text": 23,
   "story": 17
  },
- "ai_last_error": "17:20 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "17:31 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8593,7 +8591,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 94,
+   "ok": 95,
    "fail": 14,
    "items": 10,
    "fail_streak": 0,
@@ -8601,7 +8599,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 105,
+   "ok": 106,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8609,7 +8607,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 105,
+   "ok": 106,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8617,7 +8615,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8625,7 +8623,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8633,7 +8631,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8641,7 +8639,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 7,
+   "ok": 8,
    "fail": 101,
    "items": 10,
    "fail_streak": 0,
@@ -8649,7 +8647,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 108,
+   "ok": 109,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9146,8 +9144,8 @@
  "sindh_stream": {
   "date": "2027-01-01",
   "count": 9,
-  "last": 1798804876.489609,
-  "city_i": 18,
+  "last": 1798806082.036266,
+  "city_i": 22,
   "dry": 1798803675.6078951
  },
  "gemini_day_dead": {
@@ -9988,13 +9986,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 11:00",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 11:10",
    "ok": true,
    "n": 0,
@@ -10262,6 +10253,13 @@
   },
   {
    "t": "01-01 17:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 17:30",
    "ok": true,
    "n": 0,
    "ids": [],
