@@ -2565,10 +2565,10 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 09:43",
+  "time": "2027-01-01 09:50",
   "items": 4,
   "sample": [
-   "Madhesh Province v Nepal Police Club 13 *",
+   "Madhesh Province v Nepal Police Club 23 *",
    "Lumbini Province v Nepal APF Club",
    "Melbourne Renegades v Sydney Sixers"
   ]
@@ -4993,32 +4993,8 @@
   "last": 1798778611.686611
  },
  "trends": {
-  "last": 1798767651.6866398,
+  "last": 1798779051.728753,
   "terms": [
-   {
-    "term": "weather",
-    "traffic": 50000,
-    "news": "Weather Update: NYS warns of weather-related disruptions in Genesee and Erie counties",
-    "t": 1798164137,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "پاکستان",
-    "traffic": 100,
-    "news": "انفجار مرگبار در مراسم تشییع جنازه در پاکستان؛ ۲۷ کشته و ده‌ها زخمی",
-    "t": 1798164137,
-    "cat": "none",
-    "sindh": false
-   },
-   {
-    "term": "weather karachi",
-    "traffic": 200,
-    "news": "Landslide, avalanche risks loom over Murree, Galiyat between Dec 25 and 27: PDMA",
-    "t": 1798164137,
-    "cat": "weather_disaster",
-    "sindh": false
-   },
    {
     "term": "thailand vs uzbekistan",
     "traffic": 200,
@@ -8058,15 +8034,55 @@
     "t": 1798767651,
     "cat": "fuel",
     "sindh": false
+   },
+   {
+    "term": "grok 5",
+    "traffic": 100,
+    "news": "Elon Musk: Grok 5 is not nerfed and ranks #1 for AI/SI work",
+    "t": 1798779051,
+    "cat": "technology",
+    "sindh": false
+   },
+   {
+    "term": "fuel price revision petrol diesel",
+    "traffic": 500,
+    "news": "Finance Vice Minister: 'Need to Pursue an Orderly Phaseout of Petroleum Price Cap'; 15th Cap Announcement Today",
+    "t": 1798779051,
+    "cat": "fuel",
+    "sindh": false
+   },
+   {
+    "term": "حکومت",
+    "traffic": 200,
+    "news": "",
+    "t": 1798779051,
+    "cat": "none",
+    "sindh": false
+   },
+   {
+    "term": "vehicle",
+    "traffic": 1000,
+    "news": "White House plans tariffs hike on Canadian automobiles, parts to 35%",
+    "t": 1798779051,
+    "cat": "transport_trade",
+    "sindh": false
+   },
+   {
+    "term": "pakistani",
+    "traffic": 100,
+    "news": "Security forces kill 6 terrorists in separate operations in KP, Balochistan: state media",
+    "t": 1798779051,
+    "cat": "none",
+    "sindh": false
    }
   ],
   "ai_ok": true
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 168,
-  "fail": 136,
-  "limit": 270
+  "ok": 169,
+  "fail": 137,
+  "limit": 272
  },
  "posted_heads": [
   {
@@ -8391,7 +8407,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 09:43",
+  "time": "2027-01-01 09:50",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8499,7 +8515,7 @@
   "text": 20,
   "story": 14
  },
- "ai_last_error": "09:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:50 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8541,7 +8557,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 54,
+   "ok": 55,
    "fail": 7,
    "items": 10,
    "fail_streak": 0,
@@ -8549,7 +8565,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 60,
+   "ok": 61,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8557,7 +8573,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 60,
+   "ok": 61,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8565,7 +8581,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8573,7 +8589,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8581,7 +8597,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8590,14 +8606,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 61,
+   "fail": 62,
    "items": 10,
-   "fail_streak": 1286,
+   "fail_streak": 1287,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 61,
+   "ok": 62,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9595,13 +9611,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 03:20",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 03:30",
    "ok": true,
    "n": 0,
@@ -9869,6 +9878,13 @@
   },
   {
    "t": "01-01 09:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 09:50",
    "ok": true,
    "n": 0,
    "ids": [],
