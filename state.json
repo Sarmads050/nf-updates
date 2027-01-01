@@ -1597,7 +1597,17 @@
   "e7db15b7333cd77b": 1798816868.818335,
   "8bab1aefcbfde200": 1798816868.8183377,
   "fd906c0e93d8fb09": 1798818083.674376,
-  "4150b7731a488619": 1798821342.944674
+  "4150b7731a488619": 1798821342.944674,
+  "839635d6e717a839": 1798822293.695131,
+  "f99dabc78f30419e": 1798822293.6951332,
+  "af323c947be5b85e": 1798822293.6951346,
+  "3da28807686971c5": 1798822293.6951356,
+  "114604c38749ff83": 1798822293.695136,
+  "67ebd9d9bb6ff467": 1798822293.6951365,
+  "3b77e3654329ad59": 1798822293.6951368,
+  "d2496150c67e1482": 1798822293.6951373,
+  "321dd81e48623cc3": 1798822293.6951377,
+  "1adbde372fe8a34f": 1798822293.6951396
  },
  "pending": {
   "culture2027-01-01": {
@@ -2618,7 +2628,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 21:40",
+  "time": "2027-01-01 21:51",
   "items": 7,
   "sample": [
    "Madhesh Province v Nepal Police Club 233/3 *",
@@ -8141,9 +8151,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 355,
-  "fail": 276,
-  "limit": 537
+  "ok": 358,
+  "fail": 278,
+  "limit": 540
  },
  "posted_heads": [
   {
@@ -8476,7 +8486,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 21:40",
+  "time": "2027-01-01 21:51",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8584,7 +8594,7 @@
   "text": 23,
   "story": 17
  },
- "ai_last_error": "21:35 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "21:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8626,7 +8636,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 117,
+   "ok": 118,
    "fail": 17,
    "items": 10,
    "fail_streak": 0,
@@ -8634,7 +8644,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 128,
+   "ok": 129,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8642,7 +8652,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 128,
+   "ok": 129,
    "fail": 6,
    "items": 10,
    "fail_streak": 0,
@@ -8650,7 +8660,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 134,
+   "ok": 135,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8658,7 +8668,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 134,
+   "ok": 135,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8666,7 +8676,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 134,
+   "ok": 135,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8674,7 +8684,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 33,
+   "ok": 34,
    "fail": 101,
    "items": 10,
    "fail_streak": 0,
@@ -8682,7 +8692,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 134,
+   "ok": 135,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8693,7 +8703,7 @@
   "last": "2027-01-01",
   "idx": 11
  },
- "ai_last_model": "google/gemma-4-31b-it:free",
+ "ai_last_model": "google/gemma-4-26b-a4b-it:free",
  "probe": {
   "date": "2026-10-18",
   "targets": [
@@ -9082,8 +9092,8 @@
  },
  "report_acc": {
   "posted": 2,
-  "found": 3,
-  "old": 3,
+  "found": 4,
+  "old": 4,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9179,8 +9189,8 @@
  "sindh_stream": {
   "date": "2027-01-01",
   "count": 14,
-  "last": 1798818079.3683848,
-  "city_i": 10,
+  "last": 1798822261.175911,
+  "city_i": 14,
   "dry": 1798821237.7233596
  },
  "gemini_day_dead": {
@@ -9908,13 +9918,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 15:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 15:20",
    "ok": true,
    "n": 0,
@@ -10182,6 +10185,13 @@
   },
   {
    "t": "01-01 21:40",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 21:50",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14319,11 +14329,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-30 11:01",
-   "new": "جاز ڪيش، ايزي پيسا سميت ڊجيٽل والٽس سروسز معطل",
-   "old": "موبائيل بئنڪنگ واهپيدار هوشيار! سائبر حملي جي ڪوشش کانپوءِ ايپس عارضي "
-  },
-  {
    "t": "12-30 11:11",
    "new": "پاڪستان ۾ ڊجيٽل ادائيگي جون خدمتون متاثر",
    "old": "موبائيل بئنڪنگ واهپيدار هوشيار! سائبر حملي جي ڪوشش کانپوءِ ايپس عارضي "
@@ -14467,6 +14472,11 @@
    "t": "01-01 10:23",
    "new": "بجلي جي خريداري جو اوسط اگهه مقرر",
    "old": "صنعتڪارن پاران بجلي جي اگهن ۾ گهٽتائي جو سڳاڻ"
+  },
+  {
+   "t": "01-01 21:51",
+   "new": "سنڌ گيمز: خانپور مهر ۾ ڪوڏي ڪوڏي مقابلا، سکر ڊويزن پهرين پوزيشن ماڻي و",
+   "old": "سکر، سنڌ گيمز مختلف راندين جا مقابلا اڄ کان شروع ٿيندا"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14487,6 +14497,7 @@
   "kawish_rejected": 2,
   "kawish_crosschecked": 3,
   "wrong_place": 0,
-  "repeat": 8
- }
+  "repeat": 9
+ },
+ "_dup": true
 }
