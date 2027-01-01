@@ -1,11 +1,5 @@
 {
  "seen": {
-  "d9d7ee4564038114": 1798188090.5915277,
-  "f3f54501ccb52f26": 1798188100.9111583,
-  "bde4dd647be5c62c": 1798188100.911161,
-  "98ce3edaf34a15b2": 1798188100.9111624,
-  "1eb06ebdad6cc359": 1798188100.911163,
-  "9ab64cb48fe23f08": 1798188170.8452485,
   "eace43b8bac274df": 1798188677.675071,
   "9770a523bb21c660": 1798189453.958868,
   "a07f2046ec33d603": 1798189453.9590125,
@@ -1575,7 +1569,8 @@
   "f34452c3458abe09": 1798788058.4604723,
   "4979f174d9b5bf20": 1798789267.0427008,
   "7c003f05b7e6d673": 1798789267.0427032,
-  "c10dc19427e02455": 1798792552.1228895
+  "c10dc19427e02455": 1798792552.1228895,
+  "a4fe929a71fce444": 1798793170.4785907
  },
  "pending": {
   "culture2027-01-01": {
@@ -2560,7 +2555,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 13:45",
+  "time": "2027-01-01 13:46",
   "items": 4,
   "sample": [
    "Madhesh Province v Nepal Police Club 143/2 *",
@@ -8410,7 +8405,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 13:45",
+  "time": "2027-01-01 13:46",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8561,14 +8556,14 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
    "ok": 73,
-   "fail": 11,
+   "fail": 12,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 81,
+   "ok": 82,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8576,7 +8571,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 81,
+   "ok": 82,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8584,7 +8579,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8592,7 +8587,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8600,7 +8595,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8609,14 +8604,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 84,
+   "fail": 85,
    "items": 10,
-   "fail_streak": 1309,
+   "fail_streak": 1310,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 84,
+   "ok": 85,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9604,13 +9599,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 07:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 07:20",
    "ok": true,
    "n": 0,
@@ -9878,6 +9866,13 @@
   },
   {
    "t": "01-01 13:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 13:45",
    "ok": true,
    "n": 0,
    "ids": [],
