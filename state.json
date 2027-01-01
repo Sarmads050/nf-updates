@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e42669b92cfd41a9": 1798175486.022625,
   "8e2d64ad3138da60": 1798176714.6371112,
   "7a09172a475156b8": 1798177869.87991,
   "ea83e0cb4efc5a2d": 1798177869.879912,
@@ -1581,7 +1580,12 @@
   "3a79d6f8d12c9bfd": 1798779684.4513412,
   "807caf7aeb335066": 1798780261.710606,
   "cb9a0e5945118c7e": 1798780261.7106085,
-  "53a57986756ffbdd": 1798780269.3994374
+  "53a57986756ffbdd": 1798780269.3994374,
+  "98249010cda0ce1d": 1798781034.132787,
+  "472726d941758e54": 1798781034.1327891,
+  "ce0088ddb280af20": 1798781034.1327913,
+  "056ccf4f7d8a5c42": 1798781034.132792,
+  "1970ca5c4ffda11a": 1798781034.1329296
  },
  "pending": {
   "culture2027-01-01": {
@@ -2568,12 +2572,12 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 10:11",
+  "time": "2027-01-01 10:24",
   "items": 4,
   "sample": [
-   "Madhesh Province v Nepal Police Club 32 *",
+   "Madhesh Province v Nepal Police Club 42 *",
    "Lumbini Province v Nepal APF Club",
-   "Melbourne Renegades v Sydney Sixers 16/1 *"
+   "Melbourne Renegades v Sydney Sixers 27/2 *"
   ]
  },
  "agri_news": {
@@ -8083,9 +8087,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 179,
-  "fail": 147,
-  "limit": 292
+  "ok": 181,
+  "fail": 149,
+  "limit": 296
  },
  "posted_heads": [
   {
@@ -8410,7 +8414,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 10:11",
+  "time": "2027-01-01 10:24",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8513,12 +8517,12 @@
  },
  "article_diag": {
   "date": "2027-01-01",
-  "tried": 22,
+  "tried": 23,
   "decoded": 22,
   "text": 22,
   "story": 16
  },
- "ai_last_error": "10:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:23 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8561,30 +8565,30 @@
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
    "ok": 57,
-   "fail": 7,
+   "fail": 8,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 200
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
    "ok": 63,
-   "fail": 1,
+   "fail": 2,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
    "ok": 63,
-   "fail": 1,
+   "fail": 2,
    "items": 10,
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_status": 0
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8592,7 +8596,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8600,7 +8604,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8609,14 +8613,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 64,
+   "fail": 65,
    "items": 10,
-   "fail_streak": 1289,
+   "fail_streak": 1290,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 64,
+   "ok": 65,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8954,8 +8958,8 @@
   "date": "2027-01-01",
   "count": 0,
   "last": 1798734066.5661485,
-  "city_i": 14,
-  "dry": 1798780258.567044
+  "city_i": 18,
+  "dry": 1798781031.0093505
  },
  "gemini_day_dead": {
   "day": "2026-12-31",
@@ -9614,13 +9618,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 03:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 04:00",
    "ok": true,
    "n": 0,
@@ -9888,6 +9885,13 @@
   },
   {
    "t": "01-01 10:10",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 10:20",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13811,11 +13815,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-30 10:51",
-   "new": "بجلي جي اگهن ۾ گهٽتائي جو اعلان",
-   "old": "صنعتي شعبي لاءِ بجلي 7 رپين تائين سستي ڪرڻ جو اعلان اڄ ٿيندو"
-  },
-  {
    "t": "12-30 11:01",
    "new": "جاز ڪيش، ايزي پيسا سميت ڊجيٽل والٽس سروسز معطل",
    "old": "موبائيل بئنڪنگ واهپيدار هوشيار! سائبر حملي جي ڪوشش کانپوءِ ايپس عارضي "
@@ -13959,6 +13958,11 @@
    "t": "01-01 09:11",
    "new": "پيٽرول اگھن ۾ واڌ ۽ڊيزل سستو",
    "old": "پيٽرل جي قيمت ۾ واڌ، ڊيزل سستو"
+  },
+  {
+   "t": "01-01 10:23",
+   "new": "بجلي جي خريداري جو اوسط اگهه مقرر",
+   "old": "صنعتڪارن پاران بجلي جي اگهن ۾ گهٽتائي جو سڳاڻ"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -13979,6 +13983,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 7
- }
+  "repeat": 8
+ },
+ "_dup": true
 }
