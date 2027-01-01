@@ -1591,7 +1591,7 @@
  "tg_offset": 92058811,
  "daily": {
   "date": "2026-12-31",
-  "count": 3
+  "count": 4
  },
  "last_digest": "2026-12-31",
  "alert_day": "2026-12-14",
@@ -1835,7 +1835,7 @@
    "b2c32bee21788c58"
   ]
  },
- "last_post_id": "1444130002106066_122133397047503839",
+ "last_post_id": "1444130002106066_122133399567503839",
  "shareable": [
   {
    "id": "1444130002106066_122133208221503839",
@@ -2564,7 +2564,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 07:50",
+  "time": "2027-01-01 08:01",
   "items": 4,
   "sample": [
    "Madhesh Province v Nepal Police Club",
@@ -2579,8 +2579,8 @@
  },
  "all_posts": {
   "date": "2027-01-01",
-  "count": 12,
-  "last": 1798771344.3928738
+  "count": 13,
+  "last": 1798772486.9518068
  },
  "perf": {
   "posts": [
@@ -8063,9 +8063,9 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 128,
-  "fail": 100,
-  "limit": 200
+  "ok": 130,
+  "fail": 102,
+  "limit": 204
  },
  "posted_heads": [
   {
@@ -8390,10 +8390,10 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 07:50",
+  "time": "2027-01-01 08:01",
   "steps": []
  },
- "roundup_am": "2026-12-31",
+ "roundup_am": "2027-01-01",
  "group_shares": {
   "1": {
    "date": "2026-12-31",
@@ -8498,7 +8498,7 @@
   "text": 16,
   "story": 11
  },
- "ai_last_error": "07:42 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "08:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8540,7 +8540,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 46,
+   "ok": 47,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8548,7 +8548,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 49,
+   "ok": 50,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8556,7 +8556,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 49,
+   "ok": 50,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8564,7 +8564,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8572,7 +8572,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8580,7 +8580,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8589,14 +8589,14 @@
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
    "ok": 0,
-   "fail": 50,
+   "fail": 51,
    "items": 10,
-   "fail_streak": 1275,
+   "fail_streak": 1276,
    "last_status": 403
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 50,
+   "ok": 51,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8831,18 +8831,18 @@
  "region_posts": {
   "date": "2027-01-01",
   "district": 0,
-  "sindh": 0,
+  "sindh": 1,
   "pakistan": 11
  },
  "report_acc": {
-  "posted": 2,
+  "posted": 0,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2027-01-01 07",
+ "report_hour": "2027-01-01 08",
  "kawish_upload_times": {
   "_date": "2027-01-01",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9578,13 +9578,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-01 01:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-01 01:50",
    "ok": true,
    "n": 0,
@@ -9852,6 +9845,13 @@
   },
   {
    "t": "01-01 07:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 08:00",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -13685,6 +13685,44 @@
     "ڪميٽي",
     "ڪنڊ",
     "ڪڻڪ"
+   ]
+  },
+  {
+   "t": 1798772486,
+   "h": "صبح جون سنڌ جون اهم خبرون",
+   "b": "1 جنوري 2027 1️⃣ پيٽروليم شين جي قيمتن ۾ ردو بدل جو نوٽيفڪيشن جاري اوگرا پاران پيٽروليم شين جي قيمتن ۾ ردو",
+   "tt": [
+    "اهم",
+    "خبرون",
+    "سنڌ",
+    "صبح"
+   ],
+   "bt": [
+    "اسپيڊ",
+    "اضافو",
+    "اهم",
+    "اهي",
+    "اوگرا",
+    "بدل",
+    "تحت",
+    "جاري",
+    "جنوري",
+    "خبرون",
+    "ردو",
+    "روپيه",
+    "سنڌ",
+    "شين",
+    "صبح",
+    "قيمت",
+    "قيمتن",
+    "ليٽر",
+    "نوٽيفڪيشن",
+    "هاء",
+    "پاران",
+    "پيٽرول",
+    "پيٽروليم",
+    "ډيزل",
+    "گهٽتائي"
    ]
   }
  ],
