@@ -1592,7 +1592,9 @@
   "527a87af9eb90d65": 1798803675.6078937,
   "1b66c7d411b9f927": 1798804880.109329,
   "177885b615b285a2": 1798804880.1093323,
-  "d0cde526b06c292a": 1798806657.7764468
+  "d0cde526b06c292a": 1798806657.7764468,
+  "90fa886c0ead678a": 1798807287.0950232,
+  "2d4cab78a73cb281": 1798807287.095027
  },
  "pending": {
   "culture2027-01-01": {
@@ -1622,7 +1624,7 @@
   "last_week": "",
   "last_check": "2027-01-01"
  },
- "gemini_model": "gemini-3.5-flash-lite",
+ "gemini_model": "gemini-flash-lite-latest",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -1857,20 +1859,8 @@
    "c237e6cc91d770e2"
   ]
  },
- "last_post_id": "1444130002106066_122133480291503839",
+ "last_post_id": "1444130002106066_122133483651503839",
  "shareable": [
-  {
-   "id": "1444130002106066_122133284061503839",
-   "title": "لاس اينجلس اولمپڪس 2028: ڪرڪيٽ لاءِ 5 ٽيمن جو اعلان",
-   "t": 1798726372.1881464,
-   "tags": [
-    "general",
-    "local",
-    "padidan",
-    "sindh"
-   ],
-   "url": "https://www.facebook.com/122107077483503839/posts/122133284061503839"
-  },
   {
    "id": "1444130002106066_122133300081503839",
    "title": "آن لائن سيڙپڪاري اسڪيم خلاف الرٽ جاري",
@@ -2180,6 +2170,18 @@
     "sindh"
    ],
    "url": "https://www.facebook.com/122107077483503839/posts/122133480291503839"
+  },
+  {
+   "id": "1444130002106066_122133483651503839",
+   "title": "صائم ايوب جو لسٽ اي ڪرڪيٽ ۾ شاندار نئون رڪارڊ",
+   "t": 1798807320.9705396,
+   "tags": [
+    "general",
+    "local",
+    "padidan",
+    "sindh"
+   ],
+   "url": "https://www.facebook.com/122107077483503839/posts/122133483651503839"
   }
  ],
  "share_sent": {
@@ -2579,7 +2581,7 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-01 17:31",
+  "time": "2027-01-01 17:42",
   "items": 7,
   "sample": [
    "Madhesh Province v Nepal Police Club 233/3 *",
@@ -2594,17 +2596,11 @@
  },
  "all_posts": {
   "date": "2027-01-01",
-  "count": 30,
-  "last": 1798806073.2331705
+  "count": 31,
+  "last": 1798807310.1988666
  },
  "perf": {
   "posts": [
-   {
-    "id": "1444130002106066_122130885675503839",
-    "sec": "public_news",
-    "cat": "dollar_gold_business",
-    "t": 1797837864
-   },
    {
     "id": "1444130002106066_122130888687503839",
     "sec": "sindh_stream",
@@ -4998,6 +4994,12 @@
     "sec": "kawish",
     "cat": "sindh",
     "t": 1798806077
+   },
+   {
+    "id": "1444130002106066_122133483651503839",
+    "sec": "sindh_stream",
+    "cat": "sindh",
+    "t": 1798807320
    }
   ]
  },
@@ -8110,19 +8112,11 @@
  },
  "ai_usage": {
   "date": "2027-01-01",
-  "ok": 287,
-  "fail": 217,
-  "limit": 421
+  "ok": 296,
+  "fail": 225,
+  "limit": 435
  },
  "posted_heads": [
-  {
-   "h": "خيبرپختونخوا ۾ دهشتگردي، 2026ع دوران 549 ڄڻا حياتيون وڃائي ويٺا",
-   "t": 1798614114
-  },
-  {
-   "h": "ڊجيٽل والٽس تي سائبر حملن جون خبرون، اسٽيٽ بئنڪ جي وضاحت",
-   "t": 1798615454
-  },
   {
    "h": "هڪ وڏو وزير سڄي صوبي جا مسئلا نٿو سنڀالي سگهي: مصطفيٰ ڪمال",
    "t": 1798616485
@@ -8438,10 +8432,14 @@
   {
    "h": "سال ٢٠٢٦ع يادگار واقعن جو سال رهيو",
    "t": 1798806077
+  },
+  {
+   "h": "خراب فارم سبب پاڻ کي عالمي ڪرڪيٽ کان پري ڪندڙ صائم ايوب جي پريزيڊنٽس ڪپ ۾ 264 رنسن جي اننگز",
+   "t": 1798807321
   }
  ],
  "last_errors": {
-  "time": "2027-01-01 17:31",
+  "time": "2027-01-01 17:42",
   "steps": []
  },
  "roundup_am": "2027-01-01",
@@ -8549,7 +8547,7 @@
   "text": 23,
   "story": 17
  },
- "ai_last_error": "17:31 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
+ "ai_last_error": "17:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-01",
   "models": [
@@ -8563,9 +8561,9 @@
  },
  "img_diag": {
   "date": "2027-01-01",
-  "tried": 29,
+  "tried": 30,
   "gemini": 0,
-  "pollinations": 16,
+  "pollinations": 17,
   "skip": 6,
   "fail": 3,
   "last_note": "gold jewellery and rupee notes",
@@ -8591,7 +8589,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-01",
-   "ok": 95,
+   "ok": 96,
    "fail": 14,
    "items": 10,
    "fail_streak": 0,
@@ -8599,7 +8597,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-01",
-   "ok": 106,
+   "ok": 107,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8607,7 +8605,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-01",
-   "ok": 106,
+   "ok": 107,
    "fail": 3,
    "items": 10,
    "fail_streak": 0,
@@ -8615,7 +8613,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 109,
+   "ok": 110,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8623,7 +8621,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 109,
+   "ok": 110,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8631,7 +8629,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-01",
-   "ok": 109,
+   "ok": 110,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8639,7 +8637,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-01",
-   "ok": 8,
+   "ok": 9,
    "fail": 101,
    "items": 10,
    "fail_streak": 0,
@@ -8647,7 +8645,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-01",
-   "ok": 109,
+   "ok": 110,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -8658,7 +8656,7 @@
   "last": "2027-01-01",
   "idx": 11
  },
- "ai_last_model": "google/gemma-4-26b-a4b-it:free",
+ "ai_last_model": "google/gemma-4-31b-it:free",
  "probe": {
   "date": "2026-10-18",
   "targets": [
@@ -9042,11 +9040,11 @@
  "region_posts": {
   "date": "2027-01-01",
   "district": 0,
-  "sindh": 14,
+  "sindh": 15,
   "pakistan": 15
  },
  "report_acc": {
-  "posted": 1,
+  "posted": 2,
   "found": 0,
   "old": 0,
   "irrelevant": 0,
@@ -9143,9 +9141,9 @@
  },
  "sindh_stream": {
   "date": "2027-01-01",
-  "count": 9,
-  "last": 1798806082.036266,
-  "city_i": 22,
+  "count": 10,
+  "last": 1798807282.121701,
+  "city_i": 4,
   "dry": 1798803675.6078951
  },
  "gemini_day_dead": {
@@ -9783,36 +9781,24 @@
    "t": 1798806077,
    "s": false,
    "r": 0
+  },
+  {
+   "k": "fb072d8e9145db6a",
+   "h": "صائم ايوب جو لسٽ اي ڪرڪيٽ ۾ شاندار نئون رڪارڊ",
+   "x": "پريزيڊنٽس ڪپ ون ڊي ٽورنامينٽ ۾ ڪنگزمين اڪيڊمي ۽ غني گلاس وچ ۾ کيڏيل ميچ دوران لسٽ اي ڪرڪيٽ جا رڪارڊ قائم ٿي ويا. ڪراچي ۾ جاري پريزيڊنٽس ڪپ ون ڊي ٽورنامينٽ ۾ قومي ڪرڪيٽ ٽيم جي اوپنر صائم ايوب 264 رنسن جي شاندار اننگز کيڏي نئون رڪارڊ پنهنجي نالي ڪري ورتو. ڪراچي جي اسٽيٽ بئنڪ گرائونڊ ۾ ڪنگزمين اڪيڊمي جي نمائندگي ڪندي صائم ايوب 264 رنسن جي ناٽ آئوٽ اننگز کيڏي، جيڪا ڪنهن به پاڪستاني بيٽر جو لسٽ اي ڪرڪيٽ ۾ سڀ کان وڏو انفرادي اسڪور آهي. صائم ايوب 141 بالن تي 18 چوڪن ۽ 20 ڇڪن جي مدد سان اهو شاندار رڪارڊ قائم ڪيو.",
+   "t": 1798807320,
+   "s": false,
+   "r": 0
   }
  ],
  "reels": {
   "date": "2027-01-01",
   "done": [
-   "15:00"
+   "15:00",
+   "18:30"
   ]
  },
  "kawish_queue": [
-  {
-   "key": "a2a36005deb87fbe",
-   "page": 7,
-   "head": "حيدرآباد ۾ مبينا پوليس جائون ڪارروائيون، 2 طرفن جي فائرنگ ۾ حيدرآباد (رپورٽ)",
-   "summary": "حيدرآباد ۾ پوليس ۽ جوابدارن وچ ۾ مقابلي جو واقعو پيش آيو آهي. پوليس موجب واقعي دوران مبينا طور هڪ جوابدار مارجي ويو آهي جڏهن ته ٻيو گرفتار ڪيو ويو آهي. واقعي واري هنڌان پوليس پاران هٿيار ۽ ٻيو سامان پڻ هٿ ڪرڻ جي دعويٰ ڪئي وئي آهي. پوليس موجب جوابدار مختلف ڏوهن ۾ گهربل هئا.",
-   "card": "حيدرآباد ۾ پوليس ۽ جوابدارن وچ ۾ مبينا مقابلي جو واقعو پيش آيو، جنهن دوران هڪ جوابدار مارجي ويو ۽ ٻيو گرفتار ڪيو ويو. واقعي واري هنڌان هٿيار ۽ ٻيو سامان پڻ هٿ ڪيو ويو.",
-   "printed": "حيدرآباد ۾ مبينا پوليس جائون ڪارروائيون، 2 طرفن جي فائرنگ ۾ حيدرآباد (رپورٽ)",
-   "search_en": "Hyderabad police encounter suspect killed",
-   "search_ur": "حیدرآباد پولیس مقابلہ ملزم ہلاک",
-   "district": false,
-   "sensitive": true,
-   "confidence": "high",
-   "link": "https://www.thekawish.com/beta/index.php?date=2027-01-01&pageno=7",
-   "message": "📰 حيدرآباد ۾ مبينا پوليس جائون ڪارروائيون، 2 طرفن جي فائرنگ ۾ حيدرآباد (رپورٽ)\n\nحيدرآباد ۾ پوليس ۽ جوابدارن وچ ۾ مقابلي جو واقعو پيش آيو آهي. پوليس موجب واقعي دوران مبينا طور هڪ جوابدار مارجي ويو آهي جڏهن ته ٻيو گرفتار ڪيو ويو آهي. واقعي واري هنڌان پوليس پاران هٿيار ۽ ٻيو سامان پڻ هٿ ڪرڻ جي دعويٰ ڪئي وئي آهي. پوليس موجب جوابدار مختلف ڏوهن ۾ گهربل هئا!\n\n📌 ذريعو: روزاني ڪاوش (صفحو 7) + UrduPoint\n\n📲 Naushahro Feroze Updates | نوشهروفيروز جون تازيون خبرون سڀ کان پهرين ڏسڻ لاءِ پيج کي Follow ڪريو ۽ دوستن سان Share ڪريو!\n\n#NaushahroFerozeUpdates #NaushahroFeroze #NausheroFeroz #Padidan #نوشهروفيروز #نوشہروفیروز #پڊعيدن",
-   "verify_problem": "The item states one suspect was killed and the other was arrested while injured (زخمي حالت ۾ گرفتار), whereas the newspaper headline says one was killed and the second was arrested (ٻيو گرفتار) withou",
-   "extra_sources": [
-    "UrduPoint"
-   ],
-   "crosschecked": true,
-   "added_day": "2027-01-01"
-  },
   {
    "key": "5f5a934a3241daec",
    "page": 7,
@@ -9985,13 +9971,6 @@
   "last": 1798806077.3966246
  },
  "tg_debug": [
-  {
-   "t": "01-01 11:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
   {
    "t": "01-01 11:20",
    "ok": true,
@@ -10260,6 +10239,13 @@
   },
   {
    "t": "01-01 17:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-01 17:40",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14131,6 +14117,51 @@
     "ڪراچي",
     "گذريل"
    ]
+  },
+  {
+   "t": 1798807320,
+   "h": "صائم ايوب جو لسٽ اي ڪرڪيٽ ۾ شاندار نئون رڪارڊ",
+   "b": "پريزيڊنٽس ڪپ ون ڊي ٽورنامينٽ ۾ ڪنگزمين اڪيڊمي ۽ غني گلاس وچ ۾ کيڏيل ميچ دوران لسٽ اي ڪرڪيٽ جا رڪارڊ قائم ٿي",
+   "tt": [
+    "ايوب",
+    "رڪارڊ",
+    "شاندار",
+    "صائم",
+    "لسٽ",
+    "نئون",
+    "ڪرڪيٽ"
+   ],
+   "bt": [
+    "#264",
+    "اننگز",
+    "اوپنر",
+    "ايوب",
+    "اڪيڊمي",
+    "جاري",
+    "دوران",
+    "رنسن",
+    "رڪارڊ",
+    "شاندار",
+    "صائم",
+    "غني",
+    "قائم",
+    "قومي",
+    "لسٽ",
+    "ميچ",
+    "نئون",
+    "نالي",
+    "ورتو",
+    "ٽورنامينٽ",
+    "ٽيم",
+    "پريزيڊنٽس",
+    "پنهنجي",
+    "ڪراچي",
+    "ڪرڪيٽ",
+    "ڪنگزمين",
+    "ڪيڏي",
+    "ڪيڏيل",
+    "گلاس"
+   ]
   }
  ],
  "repeat_log": [
@@ -14298,8 +14329,8 @@
  },
  "quality": {
   "date": "2027-01-01",
-  "editor_fixed": 25,
-  "editor_rejected": 2,
+  "editor_fixed": 26,
+  "editor_rejected": 3,
   "kawish_rejected": 2,
   "kawish_crosschecked": 3,
   "wrong_place": 0,
