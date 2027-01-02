@@ -1,13 +1,5 @@
 {
  "seen": {
-  "57a8299b9c36ba67": 1798270292.9354703,
-  "997f8cf2706a9304": 1798270292.9354718,
-  "c82295f7d2fdfb6a": 1798270292.935473,
-  "8e6460ae329d111f": 1798270292.9354737,
-  "0e448bd59ef7f4d0": 1798270292.935475,
-  "da31d1a5098b7544": 1798270292.935476,
-  "89448e54cffde86e": 1798270292.935477,
-  "9cab592ca9c1f0ae": 1798270292.9354784,
   "1ef3385d7bcb0765": 1798270871.7723887,
   "80d52de2039e63e7": 1798271627.3206408,
   "aa39449828b071de": 1798271630.2838662,
@@ -1634,7 +1626,8 @@
   "52f361a5b5ddace5": 1798868469.8561113,
   "651c8ef8ebe04dd4": 1798869043.6999695,
   "8d3cf44cd9f07ae3": 1798869675.8808744,
-  "5d7644e4d71f00d9": 1798869675.8808773
+  "5d7644e4d71f00d9": 1798869675.8808773,
+  "0883470c68575ada": 1798875666.921452
  },
  "pending": {},
  "queue": [],
@@ -2603,11 +2596,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-02 12:31",
+  "time": "2027-01-02 12:41",
   "items": 9,
   "sample": [
-   "Madhesh Province 59/5 * v Nepal Police Club 317/8",
-   "Lumbini Province 83/10 v Nepal APF Club 179/8 *",
+   "Madhesh Province 62/5 * v Nepal Police Club 317/8",
+   "Lumbini Province 83/10 v Nepal APF Club 187/10 *",
    "Central Districts v Canterbury"
   ]
  },
@@ -8158,9 +8151,9 @@
  },
  "ai_usage": {
   "date": "2027-01-02",
-  "ok": 164,
-  "fail": 139,
-  "limit": 277
+  "ok": 167,
+  "fail": 142,
+  "limit": 283
  },
  "posted_heads": [
   {
@@ -8485,7 +8478,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-02 12:31",
+  "time": "2027-01-02 12:41",
   "steps": []
  },
  "roundup_am": "2027-01-02",
@@ -8593,7 +8586,7 @@
   "text": 20,
   "story": 18
  },
- "ai_last_error": "11:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "12:41 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-02",
   "models": [
@@ -8635,7 +8628,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-02",
-   "ok": 68,
+   "ok": 69,
    "fail": 10,
    "items": 10,
    "fail_streak": 0,
@@ -8643,7 +8636,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-02",
-   "ok": 74,
+   "ok": 75,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8651,7 +8644,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-02",
-   "ok": 74,
+   "ok": 75,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8659,7 +8652,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-02",
-   "ok": 77,
+   "ok": 78,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8667,7 +8660,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-02",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8675,7 +8668,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-02",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8683,7 +8676,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-02",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8691,7 +8684,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-02",
-   "ok": 78,
+   "ok": 79,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9091,8 +9084,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 6,
-  "old": 6,
+  "found": 8,
+  "old": 8,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9189,8 +9182,8 @@
  "sindh_stream": {
   "date": "2027-01-02",
   "count": 2,
-  "last": 1798869671.6855352,
-  "city_i": 14,
+  "last": 1798875660.0510056,
+  "city_i": 18,
   "dry": 1798875070.3654485
  },
  "gemini_day_dead": {
@@ -9930,13 +9923,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-02 06:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-02 06:20",
    "ok": true,
    "n": 0,
@@ -10204,6 +10190,13 @@
   },
   {
    "t": "01-02 12:30",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-02 12:40",
    "ok": true,
    "n": 0,
    "ids": [],
