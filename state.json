@@ -1,9 +1,5 @@
 {
  "seen": {
-  "8634042333a5e966": 1798261287.9505327,
-  "2a61b124139abc1f": 1798261287.9505343,
-  "b23703764b747ff2": 1798261287.9505363,
-  "73ae893a881e5c28": 1798261287.9505386,
   "7f30f5b36d3a563e": 1798261855.5628572,
   "f69d70b3337f425c": 1798262650.6160798,
   "97f498b4e59c42e6": 1798263095.8149683,
@@ -1657,7 +1653,8 @@
   "23cb0cc42c79a24d": 1798865463.664177,
   "89c0a3f1d37a683b": 1798865481.5106385,
   "69f850036c9677ac": 1798866096.2618234,
-  "efc44f31de5e856e": 1798866096.2618258
+  "efc44f31de5e856e": 1798866096.2618258,
+  "3043bc8cb7bbcc14": 1798866660.6811988
  },
  "pending": {},
  "queue": [],
@@ -1675,7 +1672,7 @@
   "last_week": "",
   "last_check": "2027-01-02"
  },
- "gemini_model": "gemini-flash-lite-latest",
+ "gemini_model": "gemini-3.5-flash-lite",
  "job_links": [
   "https://www.ilmkidunya.com/jobs/technician-lab-jobs-in-pphi-sindh-242409",
   "https://www.ilmkidunya.com/jobs/it-infrastructure-head-jobs-in-punjab-social-protection-authority-242317",
@@ -2631,11 +2628,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-02 10:01",
+  "time": "2027-01-02 10:11",
   "items": 9,
   "sample": [
-   "Madhesh Province v Nepal Police Club 317/6 *",
-   "Lumbini Province 83/10 v Nepal APF Club 95/2 *",
+   "Madhesh Province/1 * v Nepal Police Club 317/8",
+   "Lumbini Province 83/10 v Nepal APF Club 96/2 *",
    "Central Districts v Canterbury"
   ]
  },
@@ -8162,9 +8159,9 @@
  },
  "ai_usage": {
   "date": "2027-01-02",
-  "ok": 140,
-  "fail": 118,
-  "limit": 237
+  "ok": 143,
+  "fail": 122,
+  "limit": 243
  },
  "posted_heads": [
   {
@@ -8489,7 +8486,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-02 10:01",
+  "time": "2027-01-02 10:11",
   "steps": []
  },
  "roundup_am": "2027-01-02",
@@ -8592,12 +8589,12 @@
  },
  "article_diag": {
   "date": "2027-01-02",
-  "tried": 20,
-  "decoded": 20,
-  "text": 18,
-  "story": 16
+  "tried": 21,
+  "decoded": 21,
+  "text": 19,
+  "story": 17
  },
- "ai_last_error": "10:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:11 gemini-flash-lite-latest 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later",
  "gemini_disc": {
   "date": "2027-01-02",
   "models": [
@@ -8639,7 +8636,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-02",
-   "ok": 54,
+   "ok": 55,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8647,7 +8644,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-02",
-   "ok": 59,
+   "ok": 60,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8655,7 +8652,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-02",
-   "ok": 59,
+   "ok": 60,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8663,7 +8660,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-02",
-   "ok": 62,
+   "ok": 63,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8671,7 +8668,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-02",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8679,7 +8676,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-02",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8687,7 +8684,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-02",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8695,7 +8692,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-02",
-   "ok": 63,
+   "ok": 64,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9095,8 +9092,8 @@
  },
  "report_acc": {
   "posted": 0,
-  "found": 0,
-  "old": 0,
+  "found": 1,
+  "old": 1,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9194,8 +9191,8 @@
   "date": "2027-01-02",
   "count": 0,
   "last": 1798825258.8589113,
-  "city_i": 10,
-  "dry": 1798866076.1441903
+  "city_i": 14,
+  "dry": 1798866656.4468753
  },
  "gemini_day_dead": {
   "day": "2027-01-01",
@@ -9926,13 +9923,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-02 03:50",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-02 04:00",
    "ok": true,
    "n": 0,
@@ -10200,6 +10190,13 @@
   },
   {
    "t": "01-02 10:00",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-02 10:10",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14527,11 +14524,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-30 13:19",
-   "new": "سنڌ ۾ پاڻي ۽ شهري رٿائن لاءِ 165 ملين ڊالر معاهدو",
-   "old": "سنڌ | سنڌ ۾ پاڻي ۽ صفائي جي سهولتن لاءِ منصوبو"
-  },
-  {
    "t": "12-30 13:43",
    "new": "پاڪستان ۾ سون جي قيمت ۾ 5,900 رپيا في توله گهٽتائي",
    "old": "پاڪستان ۾ سون جي اگهه ۾ واڌ"
@@ -14675,6 +14667,11 @@
    "t": "01-02 09:51",
    "new": "اڄ پاڪستان ۾ سون جي اگهه ۾ تبديلي",
    "old": "نئين سال جي پهرئين ڏينهن سون 1600 رپيا مهانگو"
+  },
+  {
+   "t": "01-02 10:11",
+   "new": "پاڪستان ۾ مهانگائي جو اگهه وڌي ويو",
+   "old": "پاڪستان ۾ ڪڻڪ جو اگهه وڌي ويو"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14695,7 +14692,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 3
+  "repeat": 4
  },
  "_dup": true
 }
