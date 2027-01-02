@@ -1652,7 +1652,11 @@
   "015ccf881d84aca0": 1798863063.9717388,
   "9837604da3c44812": 1798863063.9717393,
   "e2b3f1d5277ac732": 1798863063.971741,
-  "ea70238b766688f0": 1798863063.9719532
+  "ea70238b766688f0": 1798863063.9719532,
+  "7e872e4cba7c384a": 1798864278.497198,
+  "e19af9ddbdd1e954": 1798864278.4972007,
+  "ffe4b37f9abd5dec": 1798864278.4972026,
+  "3feb8e97c9eabbcf": 1798864278.4973762
  },
  "pending": {},
  "queue": [],
@@ -2626,11 +2630,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-02 09:21",
+  "time": "2027-01-02 09:31",
   "items": 9,
   "sample": [
-   "Madhesh Province v Nepal Police Club 280/3 *",
-   "Lumbini Province 83/10 v Nepal APF Club 59/2 *",
+   "Madhesh Province v Nepal Police Club 308/3 *",
+   "Lumbini Province 83/10 v Nepal APF Club 65/2 *",
    "Central Districts v Canterbury"
   ]
  },
@@ -8157,9 +8161,9 @@
  },
  "ai_usage": {
   "date": "2027-01-02",
-  "ok": 128,
-  "fail": 106,
-  "limit": 213
+  "ok": 130,
+  "fail": 108,
+  "limit": 217
  },
  "posted_heads": [
   {
@@ -8484,7 +8488,7 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-02 09:21",
+  "time": "2027-01-02 09:31",
   "steps": []
  },
  "roundup_am": "2027-01-02",
@@ -8587,12 +8591,12 @@
  },
  "article_diag": {
   "date": "2027-01-02",
-  "tried": 17,
-  "decoded": 17,
-  "text": 15,
-  "story": 13
+  "tried": 18,
+  "decoded": 18,
+  "text": 16,
+  "story": 14
  },
- "ai_last_error": "09:11 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "09:31 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-02",
   "models": [
@@ -8634,7 +8638,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-02",
-   "ok": 50,
+   "ok": 51,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8642,7 +8646,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-02",
-   "ok": 55,
+   "ok": 56,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8650,7 +8654,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-02",
-   "ok": 55,
+   "ok": 56,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8658,7 +8662,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8666,7 +8670,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-02",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8674,7 +8678,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-02",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8682,7 +8686,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-02",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8690,7 +8694,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-02",
-   "ok": 59,
+   "ok": 60,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9090,8 +9094,8 @@
  },
  "report_acc": {
   "posted": 1,
-  "found": 2,
-  "old": 2,
+  "found": 3,
+  "old": 3,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
@@ -9189,8 +9193,8 @@
   "date": "2027-01-02",
   "count": 0,
   "last": 1798825258.8589113,
-  "city_i": 16,
-  "dry": 1798863667.0558703
+  "city_i": 20,
+  "dry": 1798864274.1689298
  },
  "gemini_day_dead": {
   "day": "2027-01-01",
@@ -9921,13 +9925,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-02 03:10",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-02 03:20",
    "ok": true,
    "n": 0,
@@ -10195,6 +10192,13 @@
   },
   {
    "t": "01-02 09:20",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-02 09:30",
    "ok": true,
    "n": 0,
    "ids": [],
@@ -14522,11 +14526,6 @@
  ],
  "repeat_log": [
   {
-   "t": "12-30 11:31",
-   "new": "ڪراچي ۾ سيءَ جو زور، گرمفارمين گهٽجي 12 سينٽي گريڊ تائين پهتي",
-   "old": "بلوچستان جي ٿڌين هوائن ڪراچي ۾ سيءُ وڌائي ڇڏيو"
-  },
-  {
    "t": "12-30 12:51",
    "new": "سنڌ | اسٽيٽ بئنڪ پاران آن لائن بئنڪنگ جي استعمال بابت هدايتون",
    "old": "موبائيل بئنڪنگ واهپيدار هوشيار! سائبر حملي جي ڪوشش کانپوءِ ايپس عارضي "
@@ -14670,6 +14669,11 @@
    "t": "01-02 05:01",
    "new": "پيٽرول ۽ ڊيزل جون قيمتون برقرار",
    "old": "صبح جون سنڌ جون اهم خبرون"
+  },
+  {
+   "t": "01-02 09:31",
+   "new": "پيٽرول ۽ ڊيزل اگهه برقرار",
+   "old": "پيٽرول ۽ هاءِ اسپيڊ ڊيزل جون قيمتون برقرار"
   }
  ],
  "tg_bot_id": 8610497682,
@@ -14690,6 +14694,7 @@
   "kawish_rejected": 0,
   "kawish_crosschecked": 0,
   "wrong_place": 0,
-  "repeat": 1
- }
+  "repeat": 2
+ },
+ "_dup": true
 }
