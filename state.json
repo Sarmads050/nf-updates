@@ -1655,7 +1655,9 @@
   "a89e2b8fdbd42a81": 1798865463.664063,
   "0c18418b88e14e57": 1798865463.6640642,
   "23cb0cc42c79a24d": 1798865463.664177,
-  "89c0a3f1d37a683b": 1798865481.5106385
+  "89c0a3f1d37a683b": 1798865481.5106385,
+  "69f850036c9677ac": 1798866096.2618234,
+  "efc44f31de5e856e": 1798866096.2618258
  },
  "pending": {},
  "queue": [],
@@ -2238,13 +2240,9 @@
   "16": "2026-10-18",
   "21": "2026-10-17",
   "17": "2027-01-01",
-  "10": "2027-01-01"
+  "10": "2027-01-02"
  },
  "share_done": [
-  "1444130002106066_122131655385503839",
-  "1444130002106066_122131651527503839",
-  "1444130002106066_122131639827503839",
-  "1444130002106066_122131635093503839",
   "1444130002106066_122131794249503839",
   "1444130002106066_122131786527503839",
   "1444130002106066_122131781109503839",
@@ -2340,7 +2338,11 @@
   "1444130002106066_122133505755503839",
   "1444130002106066_122133503253503839",
   "1444130002106066_122133501447503839",
-  "1444130002106066_122133497697503839"
+  "1444130002106066_122133497697503839",
+  "1444130002106066_122133609957503839",
+  "1444130002106066_122133606279503839",
+  "1444130002106066_122133603393503839",
+  "1444130002106066_122133600033503839"
  ],
  "group_index": 0,
  "token_check": {
@@ -2629,11 +2631,11 @@
   }
  },
  "cricket_feed": {
-  "time": "2027-01-02 09:51",
+  "time": "2027-01-02 10:01",
   "items": 9,
   "sample": [
-   "Madhesh Province v Nepal Police Club 317/7 *",
-   "Lumbini Province 83/10 v Nepal APF Club 87/2 *",
+   "Madhesh Province v Nepal Police Club 317/6 *",
+   "Lumbini Province 83/10 v Nepal APF Club 95/2 *",
    "Central Districts v Canterbury"
   ]
  },
@@ -8160,9 +8162,9 @@
  },
  "ai_usage": {
   "date": "2027-01-02",
-  "ok": 139,
-  "fail": 117,
-  "limit": 235
+  "ok": 140,
+  "fail": 118,
+  "limit": 237
  },
  "posted_heads": [
   {
@@ -8487,40 +8489,40 @@
   }
  ],
  "last_errors": {
-  "time": "2027-01-02 09:51",
+  "time": "2027-01-02 10:01",
   "steps": []
  },
  "roundup_am": "2027-01-02",
  "group_shares": {
   "1": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "count": 3,
-   "last": 1798779689.4459476
+   "last": 1798866109.8911257
   },
   "14": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "count": 3,
-   "last": 1798779689.445951
+   "last": 1798866109.8911304
   },
   "0": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "count": 3,
-   "last": 1798779689.4459543
+   "last": 1798866109.8911328
   },
   "5": {
-   "date": "2027-01-01",
-   "count": 3,
-   "last": 1798805009.6661592
+   "date": "2027-01-02",
+   "count": 1,
+   "last": 1798866109.8911629
   },
   "10": {
-   "date": "2027-01-01",
-   "count": 3,
-   "last": 1798805009.6661623
+   "date": "2027-01-02",
+   "count": 1,
+   "last": 1798866109.8911672
   },
   "13": {
-   "date": "2027-01-01",
-   "count": 3,
-   "last": 1798805009.6661654
+   "date": "2027-01-02",
+   "count": 1,
+   "last": 1798866109.891172
   },
   "4": {
    "date": "2027-01-01",
@@ -8595,7 +8597,7 @@
   "text": 18,
   "story": 16
  },
- "ai_last_error": "09:51 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
+ "ai_last_error": "10:01 openrouter nvidia/nemotron-3-super-120b-a12b:free 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: nvid",
  "gemini_disc": {
   "date": "2027-01-02",
   "models": [
@@ -8637,7 +8639,7 @@
  "source_health": {
   "https://pahenjiakhbar.com/feed/": {
    "date": "2027-01-02",
-   "ok": 53,
+   "ok": 54,
    "fail": 9,
    "items": 10,
    "fail_streak": 0,
@@ -8645,7 +8647,7 @@
   },
   "https://wtnsindhi.com/feed/": {
    "date": "2027-01-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8653,7 +8655,7 @@
   },
   "https://sindhvoice.com/feed/": {
    "date": "2027-01-02",
-   "ok": 58,
+   "ok": 59,
    "fail": 4,
    "items": 10,
    "fail_streak": 0,
@@ -8661,7 +8663,7 @@
   },
   "https://www.awamiawaz.pk/feed/": {
    "date": "2027-01-02",
-   "ok": 61,
+   "ok": 62,
    "fail": 1,
    "items": 10,
    "fail_streak": 0,
@@ -8669,7 +8671,7 @@
   },
   "https://www.ktnnews.tv/feed/": {
    "date": "2027-01-02",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8677,7 +8679,7 @@
   },
   "https://www.express.pk/feed/": {
    "date": "2027-01-02",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 50,
    "fail_streak": 0,
@@ -8685,7 +8687,7 @@
   },
   "https://urdu.arynews.tv/feed/": {
    "date": "2027-01-02",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 10,
    "fail_streak": 0,
@@ -8693,7 +8695,7 @@
   },
   "https://arynews.tv/tag/naushahro-feroze/feed/": {
    "date": "2027-01-02",
-   "ok": 62,
+   "ok": 63,
    "fail": 0,
    "items": 15,
    "fail_streak": 0,
@@ -9092,14 +9094,14 @@
   "pakistan": 14
  },
  "report_acc": {
-  "posted": 1,
-  "found": 5,
-  "old": 5,
+  "posted": 0,
+  "found": 0,
+  "old": 0,
   "irrelevant": 0,
   "blocked": 0,
   "errors": []
  },
- "report_hour": "2027-01-02 09",
+ "report_hour": "2027-01-02 10",
  "kawish_upload_times": {
   "_date": "2027-01-02",
   "19-10-2026": "2026-10-19 19:10 PKT",
@@ -9192,8 +9194,8 @@
   "date": "2027-01-02",
   "count": 0,
   "last": 1798825258.8589113,
-  "city_i": 6,
-  "dry": 1798865459.9394698
+  "city_i": 10,
+  "dry": 1798866076.1441903
  },
  "gemini_day_dead": {
   "day": "2027-01-01",
@@ -9924,13 +9926,6 @@
  },
  "tg_debug": [
   {
-   "t": "01-02 03:40",
-   "ok": true,
-   "n": 0,
-   "ids": [],
-   "err": null
-  },
-  {
    "t": "01-02 03:50",
    "ok": true,
    "n": 0,
@@ -10198,6 +10193,13 @@
   },
   {
    "t": "01-02 09:50",
+   "ok": true,
+   "n": 0,
+   "ids": [],
+   "err": null
+  },
+  {
+   "t": "01-02 10:00",
    "ok": true,
    "n": 0,
    "ids": [],
